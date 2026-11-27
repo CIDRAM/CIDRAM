@@ -8,7 +8,7 @@
  * License: GNU/GPLv2
  * @see LICENSE.txt
  *
- * This file: Functions file (last modified: 2026.06.22).
+ * This file: Functions file (last modified: 2026.11.27).
  */
 
 /** Autoloader for CIDRAM classes. */
@@ -583,13 +583,13 @@ $CIDRAM['ZeroOutBlockInfo'] = function (bool $Whitelist = false) use (&$CIDRAM):
  *      the expiry tag doesn't contain a valid ISO 8601 date/time.
  */
 $CIDRAM['FetchExpires'] = function (string $in) {
-    static $CommonPart = '([12]\d{3})(?:\xe2\x88\x92|[\x2d-\x2f\x5c])?(0[1-9]|1[0-2])(?:\xe2\x88\x92|[\x2d-\x2f\x5c])?(0[1-9]|[1-2]\d|3[01])';
+    static $CommonPart = '([12]\d{3})(?:\xE2\x88\x92|[\x2D-\x2F\x5C])?(0[1-9]|1[0-2])(?:\xE2\x88\x92|[\x2D-\x2F\x5C])?(0[1-9]|[1-2]\d|3[01])';
     if (
-        preg_match('/^' . $CommonPart . '\x20?T?([01]\d|2[0-3])[\x2d\x2e\x3a]?([0-5]\d)[\x2d\x2e\x3a]?([0-5]\d)$/i', $in, $Arr) ||
-        preg_match('/^' . $CommonPart . '\x20?T?([01]\d|2[0-3])[\x2d\x2e\x3a]?([0-5]\d)$/i', $in, $Arr) ||
+        preg_match('/^' . $CommonPart . '\x20?T?([01]\d|2[0-3])[\x2D\x2E\x3A]?([0-5]\d)[\x2D\x2E\x3A]?([0-5]\d)$/i', $in, $Arr) ||
+        preg_match('/^' . $CommonPart . '\x20?T?([01]\d|2[0-3])[\x2D\x2E\x3A]?([0-5]\d)$/i', $in, $Arr) ||
         preg_match('/^' . $CommonPart . '\x20?T?([01]\d|2[0-3])$/i', $in, $Arr) ||
         preg_match('/^' . $CommonPart . '$/i', $in, $Arr) ||
-        preg_match('/^([12]\d{3})(?:\xe2\x88\x92|[\x2d-\x2f\x5c])?(0[1-9]|1[0-2])$/i', $in, $Arr) ||
+        preg_match('/^([12]\d{3})(?:\xE2\x88\x92|[\x2D-\x2F\x5C])?(0[1-9]|1[0-2])$/i', $in, $Arr) ||
         preg_match('/^([12]\d{3})$/i', $in, $Arr)
     ) {
         $Arr = [
@@ -778,7 +778,7 @@ $CIDRAM['DNS-Reverse'] = function (string $Addr, string $DNS = '', int $Timeout 
             chr(strlen($Octets[3])) . $Octets[3] .
             chr(strlen($Octets[2])) . $Octets[2] .
             chr(strlen($Octets[1])) . $Octets[1] .
-            "\7in-addr\4arpa\0\0\x0c\0\1";
+            "\7in-addr\4arpa\0\0\x0C\0\1";
     } elseif (strpos($Addr, '.') === false && strpos($Addr, ':') !== false && $CIDRAM['ExpandIPv6']($Addr, true)) {
         /** The IP address is IPv6. */
         $Lookup = $Addr;
@@ -793,7 +793,7 @@ $CIDRAM['DNS-Reverse'] = function (string $Addr, string $DNS = '', int $Timeout 
                 $Lookup
             );
         }
-        $Lookup = strrev(preg_replace(['/:/', '/(.)/'], ['', "\\1\1"], $Lookup)) . "\3ip6\4arpa\0\0\x0c\0\1";
+        $Lookup = strrev(preg_replace(['/:/', '/(.)/'], ['', "\\1\1"], $Lookup)) . "\3ip6\4arpa\0\0\x0C\0\1";
     } else {
         /** The IP address is.. wrong. Let's exit the closure. */
         return $Addr;
@@ -2362,9 +2362,9 @@ $CIDRAM['OperatorFromAuxValue'] = function (string &$Value, bool $Negate = false
         }
         return $Negate ? '≠' : '=';
     }
-    if ($Stub === "\xe2") {
+    if ($Stub === "\xE2") {
         $Stub = substr($Try, 1, 2);
-        if ($Stub === "\x89\xa5") {
+        if ($Stub === "\x89\xA5") {
             $Try = substr($Try, 3);
             if (is_numeric($Try)) {
                 $Value = $Try;
@@ -2372,7 +2372,7 @@ $CIDRAM['OperatorFromAuxValue'] = function (string &$Value, bool $Negate = false
             }
             return $Negate ? '≠' : '=';
         }
-        if ($Stub === "\x89\xa4") {
+        if ($Stub === "\x89\xA4") {
             $Try = substr($Try, 3);
             if (is_numeric($Try)) {
                 $Value = $Try;

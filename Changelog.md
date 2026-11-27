@@ -615,4 +615,5 @@
 - [2026.11.10]: Common classes package update.
 
 #### Other changes.
+- [2026.11.27]: Normalised casing for hex escapes.
 - *Plus all the regular signature updates.*

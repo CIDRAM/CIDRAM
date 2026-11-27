@@ -1,13 +1,13 @@
 CIDRAM Core:
  Name: "CIDRAM Core"
- Version: "4.2.2"
+ Version: "4.2.3-DEV+263310"
  Dependencies:
   PHP: "^7.2|^8"
   CIDRAM Front-End: "Latest"
   Common Classes Package: "^2.16.2"
   l10n/core/{lang}: ">=2025.237"
  Changelog: "https://github.com/CIDRAM/CIDRAM/blob/v4/Changelog.md"
- Release Notes For: ["4.0.0", "4.0.1", "4.1.0", "4.2.0", "4.2.1", "4.2.2"]
+ Release Notes For: ["4.0.0", "4.0.1", "4.1.0", "4.2.0", "4.2.1", "4.2.2", "4.2.3"]
  When Update Succeeds:
   - "wpVer 4.8 7.1.5 4.2.2 7.2"
   - "foreach {Components.RemoteMeta.CIDRAM Core.Release Notes For} as Key => Value if {Components.Meta.CIDRAM Core.Version}<{Value}&&{Components.RemoteMeta.CIDRAM Core.Version}>={Value} then queue message response.release_notes https://github.com/CIDRAM/CIDRAM/releases/tag/v{Value} CIDRAM v{Value}"
@@ -32,7 +32,7 @@ CIDRAM Core:
    Checksum: "7046b887b6861b29163e83c8dff25bf4aa687717fb2fe60033f7eeba3c1e5c9c:11678"
   CIDRAM/CIDRAM/Core.php:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/CIDRAM/CIDRAM/Core.php"
-   Checksum: "a1ed57ca0a77e88be7c4c9a64a2d43232ce72d45ba8ab133dd983ebe696e6ddc:147062"
+   Checksum: "5a7a9faff345a90a14319b1bc8ad45f82f79f25eae4e53216b27a22a7f2b050b:147062"
   CIDRAM/CIDRAM/Duration.php:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/CIDRAM/CIDRAM/Duration.php"
    Checksum: "1f6bc22975326486947b7e36028e1546304c1604698b8ff11357e7f005dc057c:11664"

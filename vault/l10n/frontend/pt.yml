@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Portuguese language data for the front-end (last modified: 2026.11.13).
+# This file: Portuguese language data for the front-end (last modified: 2026.12.03).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -130,7 +130,7 @@ Glossary: !lazy
    pt-PT: |
     No contexto do CIDRAM, uma assinatura ("signature" em inglês) refere-se a dados, encontrados em arquivos de assinatura e módulos, utilizados pelo CIDRAM para determinar se as solicitações devem ser bloqueadas.
     No caso dos arquivos de assinatura, uma assinatura consiste normalmente num CIDR, um comando que representa a ação desejada a ser tomada quando é encontrado um solicitação de um endereço IP pertencente a esse CIDR e, no caso de um endereço IP ser bloqueado, o motivo do bloqueio. As assinaturas são geralmente agrupadas em secções, acompanhadas de comentários, marcações, e outros metadados para fornecer contexto adicional.
-    Um exemplo de assinatura do arquivo de assinatura de bogon IPv4: {{Excerpts.Bogon signature}}
+    Um exemplo de assinatura do ficheiro de assinatura de bogon IPv4: {{Excerpts.Bogon signature}}
     No caso dos módulos, uma assinatura refere-se normalmente a chamadas no código dos módulos para um método específico responsável por bloquear um solicitação quando determinadas condições são satisfeitas.
     Um exemplo hipotético de uma assinatura de um módulo: {{Excerpts.Module signature}}
  Indexes:
@@ -217,7 +217,7 @@ config: !lazy
  abuseipdb_minimum_total_reports: "O número mínimo de denúncias totais necessários para que o CIDRAM bloqueie um endereço IP. Padrão = 1."
  abuseipdb_report_back:
   pt-BR: "Permitir que o CIDRAM relate o mau comportamento detectado de volta ao AbuseIPDB usando sua chave de API?"
-  pt-PT: "Permitir que o CIDRAM relate o mau comportamento detectado de volta ao AbuseIPDB utilizando a sua chave de API?"
+  pt-PT: "Permitir que o CIDRAM relate o mau comportamento detetado de volta ao AbuseIPDB utilizando a sua chave de API?"
  bgpview: "Configuração para o módulo BGPView (fornece um recurso de pesquisa de código de país e ASN para CIDRAM)."
  bgpview_blocked_asns: &ConfigBlockedASNs "Uma lista de ASNs a serem bloqueados quando correspondidos pelo módulo."
  bgpview_blocked_ccs: &ConfigBlockedCCs "Uma lista de países (identificados por seus códigos de país de 2 dígitos {{Links.ISO.3166}}) a serem bloqueados quando correspondidos pelo módulo."
@@ -233,12 +233,12 @@ config: !lazy
  bobuam_opera: "Versão mais baixa permitida do token "OPR". Recomendado: {{BOBUAM Token.Opera}}."
  bobuam_reason_ambiguous:
   pt-BR: "O motivo do bloqueio mostrado quando um agente de usuário ambígua é detectado."
-  pt-PT: "O motivo do bloqueio mostrado quando um agente de utilizador ambígua é detectado."
+  pt-PT: "O motivo do bloqueio mostrado quando um agente de utilizador ambígua é detetado."
  bobuam_reason_bot: "O motivo do bloqueio mostrado quando os robôs são bloqueados."
  bobuam_reason_browser: "O motivo do bloqueio mostrado quando um navegador muito antigo é bloqueado."
  bobuam_reason_malformed:
   pt-BR: "O motivo do bloqueio mostrado quando um agente de usuário malformado é detectado."
-  pt-PT: "O motivo do bloqueio mostrado quando um agente de utilizador malformado é detectado."
+  pt-PT: "O motivo do bloqueio mostrado quando um agente de utilizador malformado é detetado."
  bobuam_reason_masquerade:
   pt-BR: "O motivo do bloqueio mostrado quando um agente do usuário tenta se disfarçar de outra coisa."
   pt-PT: "O motivo do bloqueio mostrado quando um agente do utilizador tenta se disfarçar de outra coisa."
@@ -286,21 +286,21 @@ config: !lazy
  extras_signatures_ruri: "Assinaturas baseadas em URIs reconstruídas."
  frontend: "Configuração para o front-end."
  frontend_custom_footer:
-  pt-BR: "Inserido como HTML no final de todas as páginas do front-end. Isso pode ser útil caso você queira incluir um aviso legal, link de contato, informações comerciais, ou similares em todas essas páginas."
-  pt-PT: "Inserido como HTML no final de todas as páginas do front-end. Isto pode ser útil no caso de querer incluir um aviso legal, link de contacto, informações comerciais, ou similares em todas estas páginas."
+  pt-BR: "Inserido como HTML no final de todas as páginas do front-end. Isso pode ser útil caso você queira incluir um aviso legal, link de contato, informações comerciais ou algo semelhante em todas essas páginas."
+  pt-PT: "Inserido como HTML no final de todas as páginas do front-end. Isto pode ser útil caso queira incluir um aviso legal, link de contacto, informações comerciais ou algo semelhante em todas estas páginas."
  frontend_custom_header:
-  pt-BR: "Inserido como HTML no início de todas as páginas do front-end. Isso pode ser útil caso você queira incluir um logotipo de site, cabeçalho personalizado, scripts, ou similares em todas essas páginas."
-  pt-PT: "Inserido como HTML no início de todas as páginas do front-end. Isto pode ser útil no caso de querer incluir um logótipo de site, cabeçalho personalizado, scripts, ou similares em todas estas páginas."
+  pt-BR: "Inserido como HTML no início de todas as páginas do front-end. Isso pode ser útil caso você queira incluir um logotipo do site, cabeçalho personalizado, scripts ou algo semelhante em todas essas páginas."
+  pt-PT: "Inserido como HTML no início de todas as páginas do front-end. Isto pode ser útil caso queira incluir um logótipo do site, cabeçalho personalizado, scripts ou algo semelhante em todas estas páginas."
  frontend_enable_two_factor: "Esta diretiva determina se deve usar 2FA para contas front-end."
  frontend_frontend_log:
   pt-BR: "Arquivo para registrar tentativas de login ao front-end. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
-  pt-PT: "Arquivo para registar tentativas de login ao front-end. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
- frontend_magnification: &MagnifDesc "Ampliação de fonte. Padrão = 1."
+  pt-PT: "Arquivo para registar tentativas de login ao front-end. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
+ frontend_magnification: &MagnifDesc "Ampliação da fonte. Padrão = 1."
  frontend_max_login_attempts: "Número máximo de tentativas de login ao front-end. Padrão = 5."
  frontend_remotes: "Uma lista dos endereços usados pelo atualizador para buscar metadados de componentes. Isso pode precisar ser ajustado ao atualizar para uma nova versão principal, ou ao adquirir uma nova fonte para atualizações, mas em circunstâncias normais deve ser deixado de lado."
  frontend_signatures_update_event_log:
   pt-BR: "Um arquivo para registrar quando as assinaturas são atualizadas por meio do front-end. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
-  pt-PT: "Um arquivo para registar quando as assinaturas são atualizadas por meio do front-end. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
+  pt-PT: "Um arquivo para registar quando as assinaturas são atualizadas por meio do front-end. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
  frontend_theme:
   pt-BR: "O tema a ser usado no front-end."
   pt-PT: "O tema a utilizar no front-end."
@@ -335,15 +335,17 @@ config: !lazy
  general_fields: "Controles para os campos durante eventos de bloqueio (quando uma solicitação é bloqueada)."
  general_force_hostname_lookup:
   pt-BR: "Forçar pesquisas de nome de anfitrião? True = Sim; False = Não [Padrão]. As pesquisas de nome de anfitrião normalmente são realizadas com base na necessidade, mas pode ser forçado para todos os solicitações. Isso pode ser útil como forma de fornecer informações mais detalhadas nos arquivos de log, mas também pode ter um efeito ligeiramente negativo sobre o desempenho."
-  pt-PT: "Forçar pesquisas de nome de anfitrião? True = Sim; False = Não [Padrão]. As pesquisas de nome de anfitrião normalmente são realizadas com base na necessidade, mas pode ser forçado para todos os solicitações. Isto pode ser útil como forma de fornecer informações mais detalhadas nos arquivos de log, mas também pode ter um efeito ligeiramente negativo no desempenho."
+  pt-PT: "Forçar pesquisas de nome de anfitrião? True = Sim; False = Não [Padrão]. As pesquisas de nome de anfitrião normalmente são realizadas com base na necessidade, mas pode ser forçado para todos os solicitações. Isto pode ser útil como forma de fornecer informações mais detalhadas nos ficheiros de log, mas também pode ter um efeito ligeiramente negativo no desempenho."
  general_http_response_header_code:
   pt-BR: "Qual mensagem de status HTTP deve enviar o CIDRAM ao bloquear solicitações?"
   pt-PT: "Qual mensagem de estado HTTP deve enviar o CIDRAM ao bloquear solicitações?"
  general_ipaddr:
-  pt-BR: "Onde encontrar o IP endereço das solicitações? (Útil por serviços como o Cloudflare). Padrão = REMOTE_ADDR. ATENÇÃO: Não mude isso a menos que você saiba o que está fazendo!"
-  pt-PT: "Onde encontrar o IP endereço das solicitações? (Útil por serviços como o Cloudflare). Padrão = REMOTE_ADDR. ATENÇÃO: Não mude isso a menos que saiba o que está a fazer!"
+  pt-BR: "Onde encontrar o endereço IP das solicitações recebidas? Útil para serviços como o Cloudflare. Padrão = REMOTE_ADDR. ATENÇÃO: Não altere isso a menos que saiba o que está fazendo!"
+  pt-PT: "Onde encontrar o endereço IP das solicitações recebidas? Útil para serviços como o Cloudflare. Padrão = REMOTE_ADDR. ATENÇÃO: Não altere isto a menos que saiba o que está a fazer!"
  general_lang: "Especificar o padrão da linguagem por CIDRAM."
- general_lang_override: "Localizar de acordo com HTTP_ACCEPT_LANGUAGE sempre que possível? True = Sim [Padrão]; False = Não."
+ general_lang_override:
+  pt-BR: "Detectar automaticamente o idioma conforme HTTP_ACCEPT_LANGUAGE sempre que possível? True = Sim [Padrão]; False = Não."
+  pt-PT: "Detetar automaticamente o idioma conforme HTTP_ACCEPT_LANGUAGE sempre que possível? True = Sim [Padrão]; False = Não."
  general_numbers: "Como você prefere que os números sejam exibidos? Selecione o exemplo que parece mais correto para você."
  general_request_proxy:
   pt-BR: "Se você quiser que solicitações de saída sejam enviadas por meio de um proxy, especifique esse proxy aqui. Caso contrário, deixe em branco."
@@ -381,35 +383,35 @@ config: !lazy
  logging: "Configuração relacionada ao log (excluindo o que é aplicável a outras categorias)."
  logging_apache_style_log:
   pt-BR: "Um arquivo no estilo da Apache para registrar todas as tentativas de acesso bloqueadas. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
-  pt-PT: "Um arquivo ao estilo da Apache para registar todas as tentativas de acesso bloqueadas. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
+  pt-PT: "Um arquivo ao estilo da Apache para registar todas as tentativas de acesso bloqueadas. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
  logging_error_log:
   pt-BR: "Um arquivo para registrar erros detectados que não são fatais. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
-  pt-PT: "Um arquivo para registar erros detectados que não são fatais. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
+  pt-PT: "Um arquivo para registar erros detetados que não são fatais. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
  logging_log_banned_ips: "Incluir solicitações bloqueadas de IPs banidas nos arquivos de log? True = Sim [Padrão]; False = Não."
  logging_log_rotation_action: "A rotação de log limita o número de arquivos de log que devem existir a qualquer momento. Quando novos arquivos de log são criados, se o número total de arquivos de log exceder o limite especificado, a ação especificada será executada. Você pode especificar a ação desejada aqui."
  logging_log_rotation_limit: "A rotação de log limita o número de arquivos de log que devem existir a qualquer momento. Quando novos arquivos de log são criados, se o número total de arquivos de log exceder o limite especificado, a ação especificada será executada. Você pode especificar o limite desejado aqui. Um valor de 0 desativará a rotação de log."
  logging_log_sanitisation:
   pt-BR: "Ao usar o front-end página para os arquivos de log para exibir dados de log, o CIDRAM sanitiza os dados de log antes de exibi-los, para proteger os usuários contra ataques XSS e outras ameaças potenciais que os dados de log podem conter. No entanto, por padrão, os dados não são sanitizados durante o registro. Isso é para assegurar que os dados de log sejam preservados com precisão, para auxiliar qualquer análise heurística ou forense que possa ser necessária no futuro. No entanto, no caso de um usuário tentar ler dados de log usando ferramentas externas, e se essas ferramentas externas não realizarem seu próprio processo de sanitização, o usuário pode estar exposto a ataques XSS. Se necessário, você pode alterar o comportamento padrão usando esta diretiva de configuração. True = Sanitize dados ao registrá-lo (os dados são preservados com menos precisão, mas o risco de XSS é menor). False = Não sanitize dados ao registrá-lo (os dados são preservados com mais precisão, mas o risco de XSS é maior) [Padrão]."
-  pt-PT: "Ao usar o front-end página para os arquivos de log para exibir dados de log, o CIDRAM sanitiza os dados de log antes de exibi-los, para proteger os utilizadores contra ataques XSS e outras ameaças potenciais que os dados de log podem conter. No entanto, por padrão, os dados não são sanitizados durante o registro. Isso é para assegurar que os dados de log sejam preservados com precisão, para auxiliar qualquer análise heurística ou forense que possa ser necessária no futuro. No entanto, no caso de um utilizador tentar ler dados de log utilizando ferramentas externas, e se essas ferramentas externas não realizarem o seu próprio processo de sanitização, o usuário pode estar exposto a ataques XSS. Se necessário, pode alterar o comportamento padrão utilizando esta diretiva de configuração. True = Sanitize dados ao registrá-lo (os dados são preservados com menos precisão, mas o risco de XSS é menor). False = Não sanitize dados ao registrá-lo (os dados são preservados com mais precisão, mas o risco de XSS é maior) [Padrão]."
+  pt-PT: "Ao usar o front-end página para os ficheiros de log para exibir dados de log, o CIDRAM sanitiza os dados de log antes de exibi-los, para proteger os utilizadores contra ataques XSS e outras ameaças potenciais que os dados de log podem conter. No entanto, por padrão, os dados não são sanitizados durante o registro. Isso é para assegurar que os dados de log sejam preservados com precisão, para auxiliar qualquer análise heurística ou forense que possa ser necessária no futuro. No entanto, no caso de um utilizador tentar ler dados de log utilizando ferramentas externas, e se essas ferramentas externas não realizarem o seu próprio processo de sanitização, o usuário pode estar exposto a ataques XSS. Se necessário, pode alterar o comportamento padrão utilizando esta directiva de configuração. True = Sanitize dados ao registrá-lo (os dados são preservados com menos precisão, mas o risco de XSS é menor). False = Não sanitize dados ao registrá-lo (os dados são preservados com mais precisão, mas o risco de XSS é maior) [Padrão]."
  logging_outbound_request_log:
   pt-BR: "Um arquivo para registrar os resultados de quaisquer solicitações de saída. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
-  pt-PT: "Um arquivo para registar os resultados de quaisquer solicitações de saída. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
+  pt-PT: "Um arquivo para registar os resultados de quaisquer solicitações de saída. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
  logging_report_log:
   pt-BR: "Um arquivo para registrar quaisquer denúncias enviadas para APIs externas. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
-  pt-PT: "Um arquivo para registar quaisquer denúncias enviadas para APIs externas. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
+  pt-PT: "Um arquivo para registar quaisquer denúncias enviadas para APIs externas. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
  logging_serialised_log:
   pt-BR: "Um arquivo serializado para registrar todas as tentativas de acesso bloqueadas. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
-  pt-PT: "Um arquivo serializado para registar todas as tentativas de acesso bloqueadas. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
+  pt-PT: "Um arquivo serializado para registar todas as tentativas de acesso bloqueadas. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
  logging_standard_log:
   pt-BR: "Um arquivo legível por humanos para registrar todas as tentativas de acesso bloqueadas. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
-  pt-PT: "Um arquivo legível por humanos para registar todas as tentativas de acesso bloqueadas. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
+  pt-PT: "Um arquivo legível por humanos para registar todas as tentativas de acesso bloqueadas. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
  logging_truncate: "Truncar arquivos de log quando atingem um determinado tamanho? Valor é o tamanho máximo em B/KB/MB/GB/TB que um arquivo de log pode crescer antes de ser truncado. O valor padrão de 0KB desativa o truncamento (arquivos de log podem crescer indefinidamente). Nota: Aplica-se a arquivos de log individuais! O tamanho dos arquivos de log não é considerado coletivamente."
  phpmailer: "Configuração para PHPMailer (usado para autenticação de dois fatores e para notificações por e-mail)."
  phpmailer_add_reply_to_address: "O endereço de resposta a ser citado ao enviar e-mail via SMTP."
  phpmailer_add_reply_to_name: "O nome da resposta a ser citado ao enviar e-mail via SMTP."
  phpmailer_event_log:
   pt-BR: "Um arquivo para registrar todos os eventos em relação ao PHPMailer. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
-  pt-PT: "Um arquivo para registar todos os eventos em relação ao PHPMailer. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
+  pt-PT: "Um arquivo para registar todos os eventos em relação ao PHPMailer. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
  phpmailer_host:
   pt-BR: "O host SMTP a ser usado para e-mail de saída."
   pt-PT: "O host SMTP a utilizar para o e-mail de saída."
@@ -467,7 +469,9 @@ config: !lazy
  shodandb_noteworthy_ports:
   pt-BR: "Uma lista, separada por vírgulas, de portas (e/ou intervalos de portas, por exemplo, 3389-3395) consideradas notáveis ou de alto risco quando encontradas abertas em um endereço IP solicitante (por exemplo, portas de administração remota, IoT, bancos de dados)."
   pt-PT: "Uma lista, separada por vírgulas, de portas (e/ou intervalos de portas, por exemplo, 3389-3395) consideradas notáveis ou de alto risco quando se encontram abertas num endereço IP requerente (por exemplo, portas de administração remota, IoT, base de dados)."
- shodandb_options: "Opções de CAPTCHA a serem aplicadas quando uma porta aberta for detectada, em conformidade com o indicado em <code class=\"s\">ports_action</code>."
+ shodandb_options:
+  pt-BR: "Opções de CAPTCHA a serem aplicadas quando uma porta aberta for detectada, em conformidade com o indicado em <code class=\"s\">ports_action</code>."
+  pt-PT: "Opções de CAPTCHA a serem aplicadas quando uma porta aberta for detetada, em conformidade com o indicado em <code class=\"s\">ports_action</code>."
  shodandb_ports_action:
   pt-BR: "O que fazer quando um endereço IP solicitante tem uma ou mais das "portos notáveis" ou "portas de proxy" configuradas abertas (ou, caso alguma das opções "quaisquer portos" esteja selecionada, qualquer porta aberta, com exceção apenas daquelas especificadas em "tr069_ports")."
   pt-PT: "O que fazer quando um endereço IP requerente tem uma ou mais das "portos notáveis" ou "portas de proxy" configuradas abertas (ou, se for selecionada alguma das opções "quaisquer portos", qualquer porta aberta, com exceção apenas das especificadas em "tr069_ports")."
@@ -479,7 +483,7 @@ config: !lazy
  signatures: "Configuração para assinaturas, arquivos de assinatura, módulos, etc."
  signatures_conflict_response:
   pt-BR: "Quando há muitas tentativas simultâneas de acessar os mesmos recursos (por exemplo, solicitações simultâneas para vários processos PHP na mesma máquina para os mesmos recursos), algumas dessas tentativas podem falhar. No caso raro e improvável de isso afetar arquivos de assinatura ou módulos, o CIDRAM pode ser impedido de tomar uma decisão efetiva sobre a solicitação. Se isso acontecer, a solicitação deve ser bloqueada, e qual mensagem de status HTTP o CIDRAM deve enviar?"
-  pt-PT: "Quando existem muitas tentativas simultâneas de aceder aos mesmos recursos (por exemplo, solicitações simultâneos para vários processos PHP na mesma máquina para os mesmos recursos), algumas destas tentativas podem falhar. No caso raro e improvável de isto afetar arquivos de assinatura ou módulos, o CIDRAM pode ser impedido de tomar uma decisão eficaz sobre o solicitação. Se isto acontecer, a solicitação deve ser bloqueado, e qual a mensagem de estado HTTP que o CIDRAM deve enviar?"
+  pt-PT: "Quando existem muitas tentativas simultâneas de aceder aos mesmos recursos (por exemplo, solicitações simultâneos para vários processos PHP na mesma máquina para os mesmos recursos), algumas destas tentativas podem falhar. No caso raro e improvável de isto afetar ficheiros de assinatura ou módulos, o CIDRAM pode ser impedido de tomar uma decisão eficaz sobre o solicitação. Se isto acontecer, a solicitação deve ser bloqueado, e qual a mensagem de estado HTTP que o CIDRAM deve enviar?"
  signatures_default_tracktime:
   pt-BR: "A duração pela qual os endereços IP devem ser monitorados. Padrão = 7d0°0′0″ (1 semana)."
   pt-PT: "A duração pela qual os endereços IP devem ser monitorizados. Padrão = 7d0°0′0″ (1 semana)."
@@ -516,11 +520,11 @@ config: !lazy
  template_data_captcha_title: "O título da página a ser exibido para solicitações CAPTCHA."
  template_data_css_url: "URL de arquivo CSS para temas personalizados."
  template_data_custom_footer:
-  pt-BR: "Inserido como HTML no final de todas as páginas de "acesso negado". Isso pode ser útil caso você queira incluir um aviso legal, link de contato, informações comerciais, ou similares em todas essas páginas."
-  pt-PT: "Inserido como HTML no final de todas as páginas de "acesso negado". Isto pode ser útil no caso de querer incluir um aviso legal, link de contacto, informações comerciais, ou similares em todas estas páginas."
+  pt-BR: "Inserido como HTML no final de todas as páginas de "acesso negado". Isso pode ser útil caso você queira incluir um aviso legal, link de contato, informações comerciais ou algo semelhante em todas essas páginas."
+  pt-PT: "Inserido como HTML no final de todas as páginas de "acesso negado". Isto pode ser útil caso queira incluir um aviso legal, link de contacto, informações comerciais ou algo semelhante em todas estas páginas."
  template_data_custom_header:
-  pt-BR: "Inserido como HTML no início de todas as páginas de "acesso negado". Isso pode ser útil caso você queira incluir um logotipo de site, cabeçalho personalizado, scripts, ou similares em todas essas páginas."
-  pt-PT: "Inserido como HTML no início de todas as páginas de "acesso negado". Isto pode ser útil no caso de querer incluir um logótipo de site, cabeçalho personalizado, scripts, ou similares em todas estas páginas."
+  pt-BR: "Inserido como HTML no início de todas as páginas de "acesso negado". Isso pode ser útil caso você queira incluir um logotipo do site, cabeçalho personalizado, scripts ou algo semelhante em todas essas páginas."
+  pt-PT: "Inserido como HTML no início de todas as páginas de "acesso negado". Isto pode ser útil caso queira incluir um logótipo do site, cabeçalho personalizado, scripts ou algo semelhante em todas estas páginas."
  template_data_magnification: *MagnifDesc
  template_data_theme:
   pt-BR: "O tema a ser usado para eventos de bloqueio e solicitações CAPTCHA."
@@ -680,7 +684,7 @@ hints_shorthand:
   pt-PT: "Se o seu site precisar de acesso via LAN ou localhost, não bloqueie isso. Caso contrário, pode bloquear isso."
  1.:
   pt-BR: "Nenhum dos arquivos de assinatura padrão usa isso, mas é suportado mesmo assim, caso possa ser útil para alguns usuários."
-  pt-PT: "Nenhum dos arquivos de assinatura padrão usa isso, mas é suportado mesmo assim, caso possa ser útil para alguns utilizadores."
+  pt-PT: "Nenhum dos ficheiros de assinatura padrão usa isso, mas é suportado mesmo assim, caso possa ser útil para alguns utilizadores."
  2.:
   pt-BR: "Se você precisar que os usuários possam acessar seu site por meio de proxies, não bloqueie isso. Caso contrário, você pode bloquear isso."
   pt-PT: "Se precisar que os utilizadores possam aceder ao seu site por meio de proxies, não bloqueie isso. Caso contrário, pode bloquear isso."
@@ -886,9 +890,11 @@ label:
  503 Service Unavailable: "503 Service Unavailable (Serviço indisponível)\nMais robusto, mas menos amigável de usar. Recomendado para quando sob ataque, ou para lidar com tráfego indesejado extremamente persistente."
  A-Z: "A-Z"
  Action: "Ação"
- Active IPv4 signature files: "Arquivos de assinaturas IPv4 ativos"
- Active IPv6 signature files: "Arquivos de assinaturas IPv6 ativos"
- Active configuration file: "Arquivo de configuração ativo:"
+ Active IPv4 signature files: {"pt-BR": "Arquivos de assinaturas IPv4 ativos", "pt-PT": "Ficheiros de assinaturas IPv4 ativos"}
+ Active IPv6 signature files: {"pt-BR": "Arquivos de assinaturas IPv6 ativos", "pt-PT": "Ficheiros de assinaturas IPv6 ativos"}
+ Active configuration file:
+  pt-BR: "Arquivo de configuração ativo:"
+  pt-PT: "Ficheiro de configuração ativo:"
  Active events: "Eventos ativos"
  Active imports: "Importações ativas"
  Active modules: "Módulos ativos"
@@ -1056,7 +1062,9 @@ label:
  Tally: "Contagem"
  Text formatting: "Formatação de texto:"
  The cache is empty: "O cache está vazio."
- This profile was generated by a signature file: "Este perfil foi gerado por um arquivo de assinatura."
+ This profile was generated by a signature file:
+  pt-BR: "Este perfil foi gerado por um arquivo de assinatura."
+  pt-PT: "Este perfil foi gerado por um ficheiro de assinatura."
  This profile was generated by an auxiliary rule: "Este perfil foi gerado por uma regra auxiliar."
  This profile was generated due to verification: "Este perfil foi gerado devido à verificação."
  Total: "Total"
@@ -1180,7 +1188,7 @@ link:
  Rate Limiting: "Limitação de taxa"
  Sections List: {"pt-BR": "Lista de seções", "pt-PT": "Lista de secções"}
  Signature File Fixer: "Fixador para os arquivos de assinatura"
- Statistics: "Estatisticas"
+ Statistics: "Estatísticas"
  Subtractor: "Subtrator"
  Updates: "Atualizações"
  View mode: "Modo de visualização"
@@ -1372,7 +1380,7 @@ response:
   pt-PT: "Falha no login! Esse utilizador não existe!"
  Username field empty: "Entrada de nome de usuário vazio!"
  Verification failed: "Verificação falhada! Componente pode estar corrompido."
- Verification success: "Verificação sucesso! Não foram encontrados problemas."
+ Verification success: "Verificação sucesso! Nenhum problema encontrado."
  Wrong endpoint: "Ponto final errado!"
  _No: "Não"
  _Yes: "Sim"
@@ -1496,7 +1504,7 @@ tip:
   pt-PT: "Insira os agentes do utilizador aqui."
  File Manager:
   pt-BR: "O gerenciador de arquivos permite deletar, editar, carregar e descarregar arquivos. Use com cuidado (você poderia quebrar sua instalação com este)."
-  pt-PT: "O gerenciador de arquivos permite deletar, editar, carregar e descarregar arquivos. Use com cuidado (poderia quebrar a sua instalação com este)."
+  pt-PT: "O gerenciador de arquivos permite deletar, editar, carregar e descarregar ficheiros. Use com cuidado (poderia quebrar a sua instalação com este)."
  Glossary:
   pt-BR: "O glossário descreve alguns dos termos usados pelo CIDRAM, para ajudar a esclarecer o significado pretendido no contexto em que são usados."
   pt-PT: "O glossário descreve alguns dos termos utilizados pelo CIDRAM, para ajudar a esclarecer o significado pretendido no contexto em que são utilizados."
@@ -1527,10 +1535,10 @@ tip:
   pt-PT: "Esta página pode ser utilizada para denunciar endereços IP ao AbuseIPDB, ou para deletar denúncias anteriores caso um endereço IP tenha sido denunciado por engano."
  Sections List:
   pt-BR: "Esta página lista quais seções existem nos arquivos de assinatura atualmente ativos."
-  pt-PT: "Esta página lista quais secções existem nos arquivos de assinatura atualmente ativos."
+  pt-PT: "Esta página lista quais secções existem nos ficheiros de assinatura atualmente ativos."
  See the documentation:
-  pt-BR: "Consulte a <a href="{{Links.CIDRAM.Docs Base Path}}readme.pt.md\#user-content-SECTION5" hreflang="pt" rel="noopener external"><span class="navicon documentation"></span>documentação</a> para obter informações sobre as várias diretrizes de configuração e seus objetivos."
-  pt-PT: "Consulte a <a href="{{Links.CIDRAM.Docs Base Path}}readme.pt.md\#user-content-SECTION5" hreflang="pt" rel="noopener external"><span class="navicon documentation"></span>documentação</a> para obter informações sobre as várias diretrizes de configuração e os seus objetivos."
+  pt-BR: "Consulte a <a href="{{Links.CIDRAM.Docs Base Path}}readme.pt.md\#user-content-SECTION5" hreflang="pt" rel="noopener external"><span class="navicon documentation"></span>documentação</a> para obter informações sobre as várias diretivas de configuração e seus objetivos."
+  pt-PT: "Consulte a <a href="{{Links.CIDRAM.Docs Base Path}}readme.pt.md\#user-content-SECTION5" hreflang="pt" rel="noopener external"><span class="navicon documentation"></span>documentação</a> para obter informações sobre as várias directivas de configuração e os seus objetivos."
  Server log snippets, abuse details, etc: "Trechos de log do servidor, detalhes de abuso, etc."
  Signature File Fixer: "O fixador para os arquivos de assinatura fornece uma maneira de detectar e corrigir possíveis problemas em arquivos de assinatura."
  Specify a URL, or leave blank to disregard:
@@ -1556,23 +1564,23 @@ warning: !lazy
  Cookies: "Nota: CIDRAM usa um cookie para autenticar logins. Ao efetuar o login, você dá seu consentimento para que um cookie seja criado e armazenado pelo seu navegador."
  Editing PHP files:
   pt-BR: "Atenção: Algumas soluções de segurança de hospedagem na web são conhecidas por banir automaticamente endereços IP ao detectar tags PHP em solicitações (por exemplo, ao modificar arquivos PHP por meio de um navegador). O CIDRAM não tem como saber se seu serviço de hospedagem na web usa tal solução de segurança. Para evitar tais problemas, é recomendado não editar arquivos PHP dessa forma quando possível."
-  pt-PT: "Atenção: Algumas soluções de segurança de alojamento web são conhecidas por banir automaticamente os endereços IP ao detetar tags PHP em solicitações (por exemplo, ao modificar arquivos PHP por meio de um navegador). O CIDRAM não tem forma de saber se o seu serviço de alojamento web utiliza tal solução de segurança. Para evitar tais problemas, é recomendado não editar arquivos PHP desta forma quando possível."
+  pt-PT: "Atenção: Algumas soluções de segurança de alojamento web são conhecidas por banir automaticamente os endereços IP ao detetar tags PHP em solicitações (por exemplo, ao modificar arquivos PHP por meio de um navegador). O CIDRAM não tem forma de saber se o seu serviço de alojamento web utiliza tal solução de segurança. Para evitar tais problemas, é recomendado não editar ficheiros PHP desta forma quando possível."
  Extremely common passwords should be avoided: "Atenção: Senhas extremamente comuns devem ser evitadas."
  IP tests are disabled: "Atenção: Os testes de IP estão desabilitados! Os arquivos de assinatura não podem ser utilizados até que isso seja resolvido."
  JavaScript required: "Atenção: Algumas funcionalidades do front-end requerem JavaScript. Para garantir que todo o front-end se comporte conforme o esperado, é recomendável ativar o JavaScript."
  Likely to be overwritten:
   pt-BR: "Atenção: O arquivo que você está editando no momento pertence ao componente \"%s\". Quaisquer alterações feitas neste arquivo provavelmente serão sobrescritas na próxima vez que o componente for atualizado."
-  pt-PT: "Atenção: O arquivo que está a editar no momento pertence ao componente \"%s\". Quaisquer alterações feitas neste arquivo provavelmente serão sobrescritas na próxima vez que o componente for atualizado."
+  pt-PT: "Atenção: O arquivo que está a editar no momento pertence ao componente \"%s\". Quaisquer alterações feitas neste ficheiro provavelmente serão sobrescritas na próxima vez que o componente for atualizado."
  Likely to become corrupted:
-  pt-BR: "Atenção: Bytes não UTF8 foram detectados no arquivo que está sendo editado. O arquivo será provavelmente corrompido se editado usando esta funcionalidade específica."
-  pt-PT: "Atenção: Bytes não UTF8 foram detectados no arquivo que está a ser editado. O arquivo será provavelmente corrompido se editado utilizando esta funcionalidade específica."
+  pt-BR: "Atenção: Bytes não UTF-8 foram detectados no arquivo que está sendo editado. O arquivo será provavelmente corrompido se editado usando esta funcionalidade específica."
+  pt-PT: "Atenção: Bytes não UTF-8 foram detetados no arquivo que está a ser editado. O ficheiro será provavelmente corrompido se editado utilizando esta funcionalidade específica."
  Modules are disabled: "Atenção: Os módulos estão desabilitados! Os módulos não podem ser utilizados até que isso seja resolvido."
  No modules are active:
   pt-BR: "Atenção: Nenhum módulo está ativo! Os módulos podem ser ativados usando as páginas de configuração ou atualizações."
   pt-PT: "Atenção: Nenhum módulo está ativo! Os módulos podem ser ativados utilizando as páginas de configuração ou atualizações."
  No signature files are active:
   pt-BR: "Atenção: Nenhum arquivo de assinatura está ativo! Os arquivos de assinatura podem ser ativados usando as páginas de configuração ou atualizações."
-  pt-PT: "Atenção: Nenhum arquivo de assinatura está ativo! Os arquivos de assinatura podem ser ativados utilizando as páginas de configuração ou atualizações."
+  pt-PT: "Atenção: Nenhum ficheiro de assinatura está ativo! Os ficheiros de assinatura podem ser ativados utilizando as páginas de configuração ou atualizações."
  Operating in dry run mode:
   pt-BR: "Atenção: Operando no modo de seco! Enquanto no modo de seco, as solicitações ainda são verificados e registrados como eventos de bloqueio como de costume, mas nada é bloqueado."
   pt-PT: "Atenção: Funcionamento em modo de seco! Enquanto no modo de seco, as solicitações ainda são verificados e registados como eventos de bloqueio como habitualmente, mas nada é bloqueado."

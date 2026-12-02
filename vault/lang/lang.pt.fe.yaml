@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Portuguese language data for the front-end (last modified: 2026.11.13).
+# This file: Portuguese language data for the front-end (last modified: 2026.12.03).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -115,10 +115,10 @@ config_general_events: "Os arquivos listados aqui são carregados diretamente ap
 config_general_forbid_on_block: "Qual mensagem de status HTTP deve enviar o CIDRAM ao bloquear solicitações?"
 config_general_force_hostname_lookup: "Forçar pesquisas de nome de anfitrião? True = Sim; False = Não [Padrão]. As pesquisas de nome de anfitrião normalmente são realizadas com base na necessidade, mas pode ser forçado para todos os solicitações. Isso pode ser útil como forma de fornecer informações mais detalhadas nos arquivos de log, mas também pode ter um efeito ligeiramente negativo sobre o desempenho."
 config_general_frontend_log: "Arquivo para registrar tentativas de login ao front-end. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
-config_general_hide_version: "Ocultar informações da versão dos logs e da saída da página? True = Sim; False = Não [Padrão]."
+config_general_hide_version: "Ocultar informações de versão dos logs e da saída das páginas? True = Sim; False = Não [Padrão]."
 config_general_ipaddr: "Onde encontrar o IP endereço das solicitações? (Útil por serviços como o Cloudflare e tal). Padrão = REMOTE_ADDR. ATENÇÃO: Não mude isso a menos que você saiba o que está fazendo!"
 config_general_lang: "Especificar o padrão da linguagem por CIDRAM."
-config_general_lang_override: "Localizar de acordo com HTTP_ACCEPT_LANGUAGE sempre que possível? True = Sim [Padrão]; False = Não."
+config_general_lang_override: "Detectar automaticamente o idioma conforme HTTP_ACCEPT_LANGUAGE sempre que possível? True = Sim [Padrão]; False = Não."
 config_general_log_banned_ips: "Incluir solicitações bloqueadas de IPs banidas nos arquivos de log? True = Sim [Padrão]; False = Não."
 config_general_log_rotation_action: "A rotação de log limita o número de arquivos de log que devem existir a qualquer momento. Quando novos arquivos de log são criados, se o número total de arquivos de log exceder o limite especificado, a ação especificada será executada. Você pode especificar a ação desejada aqui."
 config_general_log_rotation_limit: "A rotação de log limita o número de arquivos de log que devem existir a qualquer momento. Quando novos arquivos de log são criados, se o número total de arquivos de log exceder o limite especificado, a ação especificada será executada. Você pode especificar o limite desejado aqui. Um valor de 0 desativará a rotação de log."
@@ -221,7 +221,7 @@ config_template_data: "Configuração para modelos e temas."
 config_template_data_block_event_title: "O título da página a ser exibido para eventos de bloqueio."
 config_template_data_captcha_title: "O título da página a ser exibido para solicitações CAPTCHA."
 config_template_data_css_url: "URL de arquivo CSS para temas personalizados."
-config_template_data_magnification: "Ampliação de fonte. Padrão = 1."
+config_template_data_magnification: "Ampliação da fonte. Padrão = 1."
 config_template_data_theme: "Tema padrão a ser usado para CIDRAM."
 confirm_action: "Você tem certeza de que deseja \"%s\"?"
 confirm_delete: "Você tem certeza de que deseja deletar \"%s\"?"
@@ -538,7 +538,7 @@ link_range_intersector: "Intersetor de alcance"
 link_range_subtractor: "Subtrator de alcance"
 link_rate_limiting: "Limitação de taxa"
 link_sections_list: "Lista de seções"
-link_statistics: "Estatisticas"
+link_statistics: "Estatísticas"
 link_updates: "Atualizações"
 logs_logfile_doesnt_exist: "O arquivo de log selecionado não existe!"
 logs_no_logfile_selected: "Não qualquer arquivo de log selecionado."
@@ -624,7 +624,7 @@ response_updates_outdated: "Desatualizado!"
 response_updates_unable_to_determine: "Não foi possível determinar."
 response_upload_error: "Falha ao carregar!"
 response_verification_failed: "Verificação falhada! Componente pode estar corrompido."
-response_verification_success: "Verificação sucesso! Não foram encontrados problemas."
+response_verification_success: "Verificação sucesso! Nenhum problema encontrado."
 response_yes: "Sim"
 security_warning: "Ocorreu um problema inesperado ao processar sua solicitação. Por favor, tente novamente. Se os problemas persistirem, entre em contato com o suporte."
 state_async_deny: "Permissões não adequadas para executar solicitações assíncronas. Tente fazer o login novamente."
@@ -743,7 +743,7 @@ tip_range_subtractor: "Olá, {username}.<br />O subtrator de alcance pode ser us
 tip_rate_limiting: "Olá, {username}.<br />Esta página mostra o uso e a disponibilidade da cota atual em relação à limitação de taxa."
 tip_rate_limiting_disabled: "Nota: A limitação de taxa está desativado atualmente, mas pode ser ativado através da página de configuração."
 tip_sections_list: "Olá, {username}.<br />Esta página lista quais seções existem nos arquivos de assinatura atualmente ativos."
-tip_see_the_documentation: "Consulte a <a href="{{Links.CIDRAM.Docs Base Path}}v2-and-earlier/readme.pt.md\#user-content-SECTION6" hreflang="pt" rel="noopener external">documentação</a> para obter informações sobre as várias diretrizes de configuração e seus objetivos."
+tip_see_the_documentation: "Consulte a <a href="{{Links.CIDRAM.Docs Base Path}}v2-and-earlier/readme.pt.md\#user-content-SECTION6" hreflang="pt" rel="noopener external">documentação</a> para obter informações sobre as várias directivas de configuração e seus objetivos."
 tip_statistics: "Olá, {username}.<br />Esta página mostra algumas estatísticas de uso básicas relativas à instalação do CIDRAM."
 tip_statistics_disabled: "Nota: O monitoramento de estatísticas está desativado atualmente, mas pode ser ativado através da página de configuração."
 tip_updates: "Olá, {username}.<br />A página de atualizações permite que você instale, desinstale, e atualize os vários componentes do CIDRAM (o pacote principal, assinaturas, arquivos de L10N, etc)."

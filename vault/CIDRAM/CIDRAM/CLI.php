@@ -8,7 +8,7 @@
  * License: GNU/GPLv2
  * @see LICENSE.txt
  *
- * This file: CIDRAM CLI mode (last modified: 2026.09.04).
+ * This file: CIDRAM CLI mode (last modified: 2026.11.29).
  */
 
 namespace CIDRAM\CIDRAM;
@@ -85,7 +85,7 @@ trait CLI
         while (true) {
             /** Set CLI process title. */
             if (\function_exists('cli_set_process_title')) {
-                cli_set_process_title($this->ScriptIdent);
+                \cli_set_process_title($this->ScriptIdent);
             }
 
             /** Echo the CLI-mode prompt. */
@@ -146,7 +146,7 @@ trait CLI
 
             /** Set CLI process title with "working" notice. */
             if (\function_exists('cli_set_process_title')) {
-                cli_set_process_title($this->ScriptIdent . ' - ' . $this->L10N->getString('label.Loading_'));
+                \cli_set_process_title($this->ScriptIdent . ' - ' . $this->L10N->getString('label.Loading_'));
             }
 
             /** Don't execute any commands when receiving multiline input. */

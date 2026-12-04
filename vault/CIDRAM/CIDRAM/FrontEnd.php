@@ -8,7 +8,7 @@
  * License: GNU/GPLv2
  * @see LICENSE.txt
  *
- * This file: The CIDRAM front-end (last modified: 2026.09.06).
+ * This file: The CIDRAM front-end (last modified: 2026.11.29).
  */
 
 namespace CIDRAM\CIDRAM;
@@ -684,7 +684,7 @@ class FrontEnd extends Core
                         $this->FE['MajorVersionCurrent'] < $this->FE['MajorVersionLatest'] &&
                         !empty($RemoteYAMLCIDRAMArray['Stable Minimum PHP Required']) &&
                         \is_string($RemoteYAMLCIDRAMArray['Stable Minimum PHP Required']) &&
-                        version_compare(\PHP_VERSION, $RemoteYAMLCIDRAMArray['Stable Minimum PHP Required'], '>=')
+                        \version_compare(\PHP_VERSION, $RemoteYAMLCIDRAMArray['Stable Minimum PHP Required'], '>=')
                     ) {
                         $this->CIDRAM['MajorVersionNotice'] = \sprintf(
                             $this->L10N->getString('notice_new_major_version'),

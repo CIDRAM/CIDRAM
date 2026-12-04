@@ -1,8 +1,8 @@
 # IPv4 signatures file (unwanted cloud services and non-human endpoints).
 # Canonical link to the online version of this file: https://github.com/CIDRAM/CIDRAM/blob/v4/vault/signatures/ipv4.dat
 
-# Version: 2026.326.0
-# Last modified: 2026.11.23
+# Version: 2026.337.0
+# Last modified: 2026.12.04
 
 # False positive risk (an approximate, rough estimate only):
 # Standard usage (i.e., used with standard CIDRAM features, default bypasses, etc): « [ ]Low [x]Medium [ ]High »
@@ -1242,16 +1242,15 @@ Profile: Dedicated;Webhosting
 Tag: Masterhost
 
 
-# ASNs 26496, 30083, 397514, 397516, 397520, 397521, 397522, 398101, 398104,
-# 398106, 398108, 398109, 398786, 398788 ("GoDaddy.com, LLC").
-# Updated: 2025.08.03
+# ASNs 26496, 30083, 397516, 397522, 398101, 398109, 398786 ("GoDaddy.com, LLC").
+# Updated: 2026.12.04
 
 151.243.201.0/24 Deny Cloud
 Origin: AE
 50.30.32.0/20 Deny Cloud
 69.64.32.0/19 Deny Cloud
-92.204.128.0/20 Deny Cloud
-92.204.144.0/21 Deny Cloud
+92.204.128.0/24 Deny Cloud
+92.204.138.0/24 Deny Cloud
 148.72.128.0/24 Deny Cloud
 148.72.130.0/23 Deny Cloud
 148.72.132.0/23 Deny Cloud
@@ -1267,9 +1266,11 @@ Origin: AE
 148.72.176.0/23 Deny Cloud
 162.211.120.0/21 Deny Cloud
 173.201.16.0/20 Deny Cloud
-173.201.32.0/20 Deny Cloud
+173.201.32.0/21 Deny Cloud
+173.201.40.0/22 Deny Cloud
 173.224.112.0/20 Deny Cloud
 192.155.96.0/23 Deny Cloud
+192.155.98.0/24 Deny Cloud
 192.155.100.0/22 Deny Cloud
 199.189.84.0/22 Deny Cloud
 199.217.112.0/21 Deny Cloud
@@ -1286,7 +1287,6 @@ Origin: DE
 118.139.160.0/19 Deny Cloud
 148.66.128.0/19 Deny Cloud
 182.50.128.0/19 Deny Cloud
-203.124.96.0/19 Deny Cloud
 Origin: SG
 23.229.128.0/17 Deny Cloud
 45.40.128.0/18 Deny Cloud
@@ -1314,19 +1314,21 @@ Origin: SG
 148.72.154.0/24 Deny Cloud
 148.72.160.0/22 Deny Cloud
 148.72.178.0/23 Deny Cloud
-148.72.180.0/22 Deny Cloud
 148.72.192.0/22 Deny Cloud
 148.72.204.0/22 Deny Cloud
 148.72.208.0/21 Deny Cloud
 148.72.220.0/22 Deny Cloud
 148.72.224.0/19 Deny Cloud
-160.153.27.0/24 Deny Cloud
+160.153.26.0/23 Deny Cloud
 160.153.32.0/19 Deny Cloud
 160.153.64.0/18 Deny Cloud
 160.153.172.0/22 Deny Cloud
 160.153.176.0/20 Deny Cloud
 166.62.0.0/17 Deny Cloud
-173.201.0.0/16 Deny Cloud
+173.201.176.0/20 Deny Cloud
+173.201.192.0/22 Deny Cloud
+173.201.248.0/23 Deny Cloud
+173.201.252.0/22 Deny Cloud
 184.168.0.0/18 Deny Cloud
 184.168.96.0/19 Deny Cloud
 184.168.128.0/17 Deny Cloud
@@ -1343,10 +1345,7 @@ Origin: SG
 208.109.64.0/18 Deny Cloud
 208.109.128.0/20 Deny Cloud
 208.109.147.0/24 Deny Cloud
-208.109.148.0/23 Deny Cloud
-208.109.152.0/23 Deny Cloud
-208.109.154.0/24 Deny Cloud
-208.109.156.0/22 Deny Cloud
+208.109.148.0/24 Deny Cloud
 208.109.160.0/19 Deny Cloud
 208.109.192.0/18 Deny Cloud
 216.69.128.0/18 Deny Cloud
@@ -1356,6 +1355,8 @@ Origin: SG
 216.70.96.0/20 Deny Cloud
 216.70.112.0/21 Deny Cloud
 Origin: US
+173.201.0.0/16 Deny Cloud
+Origin: XR
 Profile: Dedicated;Tor endpoints here;Webhosting
 Tag: GoDaddy.com, LLC
 
@@ -5627,13 +5628,14 @@ Tag: ON-LINE Ltd
 
 
 # ASNs 10912, 10913, 11855, 12178, 12179, 12180, 12182, 13789, 13790, 13791,
-# 13792, 14636, 14742, 14743, 14744, 14745, 15570, 17675, 19024, 22132, 24247,
-# 24295, 30282, 30636, 48910 ("Unitas Global").
-# Updated: 2025.08.03
+# 14636, 14742, 14743, 14744, 14745, 15570, 17675, 19024, 24247, 24295, 30282,
+# 48910 ("Unitas Global").
+# Updated: 2026.12.04
 
-202.9.50.0/24 Deny Cloud
-202.9.56.0/24 Deny Cloud
-Origin: AU
+64.74.64.0/20 Deny Cloud
+Origin: AL
+31.186.224.0/19 Deny Cloud
+Origin: DE
 212.118.224.0/19 Deny Cloud
 Origin: ET
 31.186.224.0/24 Deny Cloud
@@ -5644,42 +5646,22 @@ Origin: ET
 95.172.64.0/24 Deny Cloud
 95.172.72.0/23 Deny Cloud
 95.172.76.0/22 Deny Cloud
-95.172.80.0/23 Deny Cloud
+95.172.82.0/23 Deny Cloud
 95.172.84.0/22 Deny Cloud
-95.172.88.0/21 Deny Cloud
+95.172.90.0/23 Deny Cloud
+95.172.94.0/23 Deny Cloud
 Origin: GB
-117.20.45.0/24 Deny Cloud
+103.38.154.0/23 Deny Cloud
+117.20.43.0/24 Deny Cloud
+117.20.44.0/22 Deny Cloud
 202.58.8.0/21 Deny Cloud
+203.190.121.0/24 Deny Cloud
+203.190.122.0/24 Deny Cloud
 Origin: HK
-36.255.216.0/22 Deny Cloud
-36.255.236.0/22 Deny Cloud
-45.116.224.0/22 Deny Cloud
-45.118.40.0/22 Deny Cloud
-45.124.220.0/22 Deny Cloud
 61.211.160.0/20 Deny Cloud
-103.19.116.0/22 Deny Cloud
-103.20.72.0/22 Deny Cloud
 103.28.24.0/22 Deny Cloud
-103.44.208.0/22 Deny Cloud
-103.48.36.0/22 Deny Cloud
-103.58.68.0/22 Deny Cloud
-103.95.180.0/22 Deny Cloud
-103.228.60.0/22 Deny Cloud
-103.228.196.0/22 Deny Cloud
-103.230.24.0/22 Deny Cloud
-103.232.200.0/22 Deny Cloud
-103.240.252.0/22 Deny Cloud
-103.242.4.0/22 Deny Cloud
-103.243.240.0/22 Deny Cloud
-103.250.172.0/22 Deny Cloud
-103.251.156.0/22 Deny Cloud
-103.253.216.0/22 Deny Cloud
-103.254.60.0/22 Deny Cloud
-114.134.28.0/22 Deny Cloud
 122.200.32.0/21 Deny Cloud
 122.255.76.0/22 Deny Cloud
-157.119.64.0/22 Deny Cloud
-180.235.124.0/22 Deny Cloud
 202.183.48.0/20 Deny Cloud
 203.95.24.0/21 Deny Cloud
 203.169.8.0/21 Deny Cloud
@@ -5694,51 +5676,66 @@ Origin: JP
 180.92.184.0/21 Deny Cloud
 223.27.168.0/21 Deny Cloud
 Origin: SG
+95.172.88.0/22 Deny Cloud
+Origin: TE
 81.91.112.0/20 Deny Cloud
 217.17.144.0/20 Deny Cloud
 Origin: TR
 23.92.180.0/22 Deny Cloud
 23.92.184.0/22 Deny Cloud
-23.92.189.0/24 Deny Cloud
-31.186.224.0/19 Deny Cloud
 45.45.144.0/23 Deny Cloud
 63.241.252.0/24 Deny Cloud
 63.250.0.0/22 Deny Cloud
 63.251.16.0/20 Deny Cloud
 63.251.32.0/19 Deny Cloud
-63.251.64.0/20 Deny Cloud
+63.251.64.0/21 Deny Cloud
+63.251.72.0/22 Deny Cloud
+63.251.76.0/23 Deny Cloud
+63.251.84.0/24 Deny Cloud
 63.251.95.0/24 Deny Cloud
 63.251.100.0/22 Deny Cloud
 63.251.110.0/23 Deny Cloud
 63.251.124.0/22 Deny Cloud
-63.251.128.0/18 Deny Cloud
-63.251.192.0/19 Deny Cloud
+63.251.128.0/19 Deny Cloud
+63.251.160.0/20 Deny Cloud
+63.251.192.0/22 Deny Cloud
+63.251.196.0/23 Deny Cloud
+63.251.200.0/24 Deny Cloud
+63.251.203.0/24 Deny Cloud
+63.251.204.0/22 Deny Cloud
+63.251.208.0/20 Deny Cloud
 63.251.244.0/22 Deny Cloud
 63.251.248.0/22 Deny Cloud
 64.7.192.0/23 Deny Cloud
-64.7.195.0/24 Deny Cloud
 64.7.223.0/24 Deny Cloud
 64.27.244.0/23 Deny Cloud
 64.52.82.0/23 Deny Cloud
-64.74.0.0/21 Deny Cloud
 64.74.12.0/22 Deny Cloud
 64.74.16.0/22 Deny Cloud
 64.74.24.0/21 Deny Cloud
 64.74.32.0/21 Deny Cloud
-64.74.44.0/22 Deny Cloud
+64.74.44.0/23 Deny Cloud
 64.74.52.0/23 Deny Cloud
 64.74.55.0/24 Deny Cloud
-64.74.58.0/23 Deny Cloud
 64.74.60.0/22 Deny Cloud
-64.74.64.0/20 Deny Cloud
+64.74.66.0/23 Deny Cloud
+64.74.68.0/23 Deny Cloud
+64.74.72.0/23 Deny Cloud
 64.74.80.0/22 Deny Cloud
-64.74.96.0/19 Deny Cloud
+64.74.96.0/20 Deny Cloud
+64.74.112.0/22 Deny Cloud
+64.74.122.0/24 Deny Cloud
+64.74.126.0/24 Deny Cloud
 64.74.128.0/19 Deny Cloud
 64.74.160.0/20 Deny Cloud
-64.74.180.0/22 Deny Cloud
-64.74.184.0/21 Deny Cloud
-64.74.192.0/18 Deny Cloud
-64.94.0.0/20 Deny Cloud
+64.74.194.0/23 Deny Cloud
+64.74.196.0/24 Deny Cloud
+64.74.208.0/20 Deny Cloud
+64.74.224.0/19 Deny Cloud
+64.94.0.0/21 Deny Cloud
+64.94.8.0/22 Deny Cloud
+64.94.12.0/24 Deny Cloud
+64.94.14.0/23 Deny Cloud
 64.94.16.0/22 Deny Cloud
 64.94.24.0/21 Deny Cloud
 64.94.32.0/19 Deny Cloud
@@ -5747,15 +5744,20 @@ Origin: TR
 64.94.94.0/24 Deny Cloud
 64.94.96.0/19 Deny Cloud
 64.94.136.0/21 Deny Cloud
-64.94.144.0/22 Deny Cloud
 64.94.149.0/24 Deny Cloud
 64.94.158.0/24 Deny Cloud
 64.94.160.0/19 Deny Cloud
 64.94.196.0/22 Deny Cloud
-64.94.224.0/19 Deny Cloud
+64.94.224.0/21 Deny Cloud
+64.94.236.0/23 Deny Cloud
+64.94.239.0/24 Deny Cloud
+64.94.240.0/20 Deny Cloud
 64.95.0.0/22 Deny Cloud
 64.95.20.0/22 Deny Cloud
-64.95.32.0/19 Deny Cloud
+64.95.32.0/20 Deny Cloud
+64.95.52.0/22 Deny Cloud
+64.95.58.0/23 Deny Cloud
+64.95.61.0/24 Deny Cloud
 64.95.68.0/22 Deny Cloud
 64.95.72.0/21 Deny Cloud
 64.95.108.0/22 Deny Cloud
@@ -5763,24 +5765,20 @@ Origin: TR
 64.95.137.0/24 Deny Cloud
 64.95.140.0/22 Deny Cloud
 64.95.144.0/22 Deny Cloud
-64.95.148.0/23 Deny Cloud
-64.95.156.0/24 Deny Cloud
 64.95.160.0/21 Deny Cloud
-64.95.168.0/22 Deny Cloud
 64.95.176.0/20 Deny Cloud
 64.95.208.0/22 Deny Cloud
 64.95.216.0/21 Deny Cloud
 64.95.224.0/20 Deny Cloud
 64.95.240.0/21 Deny Cloud
 64.95.252.0/22 Deny Cloud
-64.113.24.0/22 Deny Cloud
 66.150.0.0/20 Deny Cloud
+66.150.24.0/22 Deny Cloud
 66.150.40.0/21 Deny Cloud
 66.150.48.0/20 Deny Cloud
-66.150.72.0/21 Deny Cloud
+66.150.76.0/22 Deny Cloud
 66.150.88.0/21 Deny Cloud
 66.150.112.0/20 Deny Cloud
-66.150.132.0/22 Deny Cloud
 66.150.136.0/21 Deny Cloud
 66.150.144.0/20 Deny Cloud
 66.150.160.0/20 Deny Cloud
@@ -5788,7 +5786,6 @@ Origin: TR
 66.150.184.0/21 Deny Cloud
 66.150.192.0/19 Deny Cloud
 66.150.224.0/22 Deny Cloud
-66.150.240.0/21 Deny Cloud
 66.150.248.0/22 Deny Cloud
 66.151.4.0/22 Deny Cloud
 66.151.12.0/22 Deny Cloud
@@ -5799,26 +5796,29 @@ Origin: TR
 66.151.56.0/21 Deny Cloud
 66.151.64.0/20 Deny Cloud
 66.151.96.0/20 Deny Cloud
-66.151.124.0/22 Deny Cloud
 66.151.128.0/19 Deny Cloud
-66.151.160.0/22 Deny Cloud
 66.151.176.0/20 Deny Cloud
 66.151.192.0/20 Deny Cloud
-66.151.212.0/22 Deny Cloud
 66.151.220.0/22 Deny Cloud
 66.151.224.0/19 Deny Cloud
 66.171.192.0/20 Deny Cloud
+66.250.216.0/24 Deny Cloud
 67.215.179.0/24 Deny Cloud
 67.215.180.0/24 Deny Cloud
 67.215.182.0/24 Deny Cloud
 67.215.186.0/24 Deny Cloud
-67.215.190.0/24 Deny Cloud
 69.25.0.0/20 Deny Cloud
 69.25.16.0/22 Deny Cloud
 69.25.24.0/21 Deny Cloud
 69.25.32.0/20 Deny Cloud
 69.25.48.0/22 Deny Cloud
-69.25.64.0/19 Deny Cloud
+69.25.56.0/22 Deny Cloud
+69.25.60.0/23 Deny Cloud
+69.25.64.0/20 Deny Cloud
+69.25.80.0/23 Deny Cloud
+69.25.86.0/24 Deny Cloud
+69.25.88.0/24 Deny Cloud
+69.25.94.0/24 Deny Cloud
 69.25.104.0/21 Deny Cloud
 69.25.120.0/21 Deny Cloud
 69.25.128.0/22 Deny Cloud
@@ -5828,11 +5828,9 @@ Origin: TR
 69.25.176.0/22 Deny Cloud
 69.25.184.0/21 Deny Cloud
 69.25.192.0/20 Deny Cloud
-69.25.208.0/22 Deny Cloud
-69.25.216.0/21 Deny Cloud
 69.25.224.0/21 Deny Cloud
 69.25.240.0/21 Deny Cloud
-69.88.148.0/22 Deny Cloud
+69.88.128.0/22 Deny Cloud
 69.88.158.0/23 Deny Cloud
 70.42.0.0/20 Deny Cloud
 70.42.16.0/21 Deny Cloud
@@ -5841,6 +5839,7 @@ Origin: TR
 70.42.56.0/21 Deny Cloud
 70.42.64.0/20 Deny Cloud
 70.42.80.0/22 Deny Cloud
+70.42.88.0/21 Deny Cloud
 70.42.96.0/21 Deny Cloud
 70.42.108.0/22 Deny Cloud
 70.42.128.0/19 Deny Cloud
@@ -5859,10 +5858,6 @@ Origin: TR
 72.5.76.0/22 Deny Cloud
 72.5.84.0/22 Deny Cloud
 72.5.88.0/21 Deny Cloud
-72.5.100.0/22 Deny Cloud
-72.5.104.0/21 Deny Cloud
-72.5.112.0/22 Deny Cloud
-72.5.120.0/21 Deny Cloud
 72.5.144.0/20 Deny Cloud
 72.5.160.0/23 Deny Cloud
 72.5.168.0/22 Deny Cloud
@@ -5870,19 +5865,27 @@ Origin: TR
 72.5.208.0/21 Deny Cloud
 72.5.216.0/22 Deny Cloud
 72.5.224.0/19 Deny Cloud
+72.26.208.0/24 Deny Cloud
 74.201.4.0/22 Deny Cloud
 74.201.8.0/21 Deny Cloud
-74.201.16.0/22 Deny Cloud
 74.201.36.0/22 Deny Cloud
 74.201.40.0/21 Deny Cloud
 74.201.48.0/21 Deny Cloud
 74.201.56.0/22 Deny Cloud
 74.201.64.0/18 Deny Cloud
-74.201.154.0/24 Deny Cloud
-74.201.164.0/24 Deny Cloud
-74.201.170.0/23 Deny Cloud
-74.201.184.0/21 Deny Cloud
-74.201.230.0/23 Deny Cloud
+74.201.128.0/20 Deny Cloud
+74.201.148.0/22 Deny Cloud
+74.201.152.0/22 Deny Cloud
+74.201.160.0/22 Deny Cloud
+74.201.164.0/23 Deny Cloud
+74.201.176.0/20 Deny Cloud
+74.201.198.0/23 Deny Cloud
+74.201.208.0/23 Deny Cloud
+74.201.224.0/22 Deny Cloud
+74.201.236.0/23 Deny Cloud
+74.201.240.0/23 Deny Cloud
+74.201.244.0/23 Deny Cloud
+74.201.248.0/21 Deny Cloud
 74.217.0.0/20 Deny Cloud
 74.217.40.0/21 Deny Cloud
 74.217.48.0/20 Deny Cloud
@@ -5902,30 +5905,25 @@ Origin: TR
 74.217.252.0/22 Deny Cloud
 75.98.0.0/20 Deny Cloud
 75.98.24.0/21 Deny Cloud
-75.98.43.0/24 Deny Cloud
 75.98.48.0/22 Deny Cloud
 75.98.56.0/21 Deny Cloud
 75.98.64.0/20 Deny Cloud
 75.98.80.0/21 Deny Cloud
 75.98.92.0/22 Deny Cloud
-75.124.76.0/24 Deny Cloud
-95.172.82.0/23 Deny Cloud
 104.37.120.0/21 Deny Cloud
 107.6.112.0/21 Deny Cloud
 107.6.120.0/22 Deny Cloud
 107.150.128.0/21 Deny Cloud
-107.150.136.0/23 Deny Cloud
 107.150.139.0/24 Deny Cloud
 107.150.140.0/23 Deny Cloud
 107.150.144.0/24 Deny Cloud
 107.150.149.0/24 Deny Cloud
 107.150.152.0/21 Deny Cloud
 107.191.179.0/24 Deny Cloud
-107.191.186.0/23 Deny Cloud
-107.191.189.0/24 Deny Cloud
+107.191.186.0/24 Deny Cloud
 107.191.190.0/23 Deny Cloud
 147.160.135.0/24 Deny Cloud
-162.217.8.0/21 Deny Cloud
+162.217.12.0/22 Deny Cloud
 173.230.225.0/24 Deny Cloud
 173.230.226.0/23 Deny Cloud
 173.230.230.0/23 Deny Cloud
@@ -5933,16 +5931,12 @@ Origin: TR
 174.34.48.0/20 Deny Cloud
 192.43.206.0/24 Deny Cloud
 192.69.113.0/24 Deny Cloud
-192.81.231.0/24 Deny Cloud
-192.133.254.0/24 Deny Cloud
 192.149.58.0/24 Deny Cloud
 192.170.158.0/23 Deny Cloud
 199.21.76.0/24 Deny Cloud
 199.21.81.0/24 Deny Cloud
 199.244.252.0/22 Deny Cloud
-205.233.126.0/23 Deny Cloud
 206.191.128.0/20 Deny Cloud
-206.191.160.0/21 Deny Cloud
 206.191.168.0/22 Deny Cloud
 206.191.180.0/22 Deny Cloud
 206.253.192.0/21 Deny Cloud
@@ -5950,20 +5944,14 @@ Origin: TR
 206.253.220.0/22 Deny Cloud
 207.60.106.0/23 Deny Cloud
 207.60.108.0/24 Deny Cloud
-208.64.100.0/24 Deny Cloud
-208.64.102.0/23 Deny Cloud
 208.75.208.0/21 Deny Cloud
 209.74.240.0/20 Deny Cloud
 209.191.128.0/21 Deny Cloud
-209.191.138.0/23 Deny Cloud
 209.191.156.0/22 Deny Cloud
-209.191.172.0/22 Deny Cloud
+209.191.160.0/24 Deny Cloud
 209.191.176.0/22 Deny Cloud
-209.191.182.0/23 Deny Cloud
 216.52.13.0/24 Deny Cloud
 216.52.24.0/21 Deny Cloud
-216.52.36.0/22 Deny Cloud
-216.52.40.0/22 Deny Cloud
 216.52.48.0/21 Deny Cloud
 216.52.60.0/22 Deny Cloud
 216.52.64.0/22 Deny Cloud
@@ -5976,30 +5964,35 @@ Origin: TR
 216.52.148.0/22 Deny Cloud
 216.52.156.0/22 Deny Cloud
 216.52.160.0/19 Deny Cloud
-216.52.192.0/19 Deny Cloud
-216.52.232.0/21 Deny Cloud
-216.52.240.0/20 Deny Cloud
+216.52.192.0/20 Deny Cloud
+216.52.208.0/24 Deny Cloud
+216.52.219.0/24 Deny Cloud
+216.52.220.0/23 Deny Cloud
+216.52.223.0/24 Deny Cloud
+216.52.232.0/24 Deny Cloud
+216.52.234.0/24 Deny Cloud
+216.52.241.0/24 Deny Cloud
+216.52.244.0/24 Deny Cloud
+216.52.248.0/24 Deny Cloud
+216.52.253.0/24 Deny Cloud
+216.52.254.0/23 Deny Cloud
 216.126.60.0/22 Deny Cloud
 216.133.224.0/21 Deny Cloud
-216.133.252.0/22 Deny Cloud
+216.133.255.0/24 Deny Cloud
 216.223.0.0/21 Deny Cloud
 216.223.12.0/22 Deny Cloud
-216.223.16.0/22 Deny Cloud
 216.223.32.0/20 Deny Cloud
-216.223.48.0/22 Deny Cloud
 216.223.56.0/21 Deny Cloud
 216.244.64.0/24 Deny Cloud
 Origin: US
-117.20.40.0/21 Deny Cloud
-Origin: XP
 23.92.188.0/22 Deny Cloud
 63.251.0.0/20 Deny Cloud
 63.251.80.0/20 Deny Cloud
 64.7.216.0/22 Deny Cloud
+64.74.0.0/21 Deny Cloud
+64.95.0.0/20 Deny Cloud
 66.150.96.0/20 Deny Cloud
 66.151.40.0/21 Deny Cloud
-69.25.56.0/21 Deny Cloud
-69.88.128.0/20 Deny Cloud
 72.5.160.0/21 Deny Cloud
 72.5.192.0/20 Deny Cloud
 74.201.128.0/17 Deny Cloud
@@ -6007,9 +6000,9 @@ Origin: XP
 75.98.32.0/20 Deny Cloud
 206.191.144.0/21 Deny Cloud
 206.191.176.0/21 Deny Cloud
-209.191.160.0/19 Deny Cloud
+209.191.168.0/21 Deny Cloud
+209.191.182.0/23 Deny Cloud
 216.52.0.0/21 Deny Cloud
-216.223.16.0/20 Deny Cloud
 Origin: XR
 Profile: Dedicated;Infrastructure/Transit;Webhosting
 Tag: Unitas Global
@@ -10479,19 +10472,15 @@ Profile: Dedicated;Infrastructure/Transit;Webhosting
 Tag: HZ Hosting Ltd
 
 
-# ASNs 4213, 18672, 35908 ("Krypt Technologies", "Evocative, Inc").
+# ASNs 4213, 35908 ("Krypt Technologies").
 # Spam and other unwanted traffic detected from here.
-# Stop Forum Spam (SFS) listings: 259 (AS4213), 122 (AS35908).
-# Updated: 2025.08.03
+# Updated: 2026.12.04
 
-83.147.240.0/22 Deny Cloud
-91.186.208.0/22 Deny Cloud
-Origin: GR
 212.56.53.0/24 Deny Cloud
 212.56.54.0/24 Deny Cloud
 Origin: NL
 43.252.120.0/22 Deny Cloud
-103.233.80.0/22 Deny Cloud
+103.233.80.0/23 Deny Cloud
 110.34.131.0/24 Deny Cloud
 110.34.136.0/24 Deny Cloud
 110.34.145.0/24 Deny Cloud
@@ -10500,24 +10489,22 @@ Origin: NL
 110.34.152.0/24 Deny Cloud
 110.34.155.0/24 Deny Cloud
 110.34.161.0/24 Deny Cloud
-110.34.162.0/24 Deny Cloud
 110.34.165.0/24 Deny Cloud
 110.34.166.0/24 Deny Cloud
 110.34.168.0/23 Deny Cloud
 110.34.170.0/24 Deny Cloud
 110.34.176.0/24 Deny Cloud
-110.34.180.0/23 Deny Cloud
 110.34.182.0/24 Deny Cloud
 110.34.186.0/23 Deny Cloud
-110.34.188.0/23 Deny Cloud
-110.34.191.0/24 Deny Cloud
+110.34.188.0/22 Deny Cloud
 110.34.192.0/24 Deny Cloud
 110.34.194.0/24 Deny Cloud
-110.34.217.0/24 Deny Cloud
-110.34.221.0/24 Deny Cloud
+110.34.220.0/22 Deny Cloud
 110.34.224.0/19 Deny Cloud
 Origin: TH
-64.113.24.0/23 Deny Cloud
+64.113.24.0/22 Deny Cloud
+64.239.224.0/24 Deny Cloud
+64.239.226.0/24 Deny Cloud
 66.172.0.0/18 Deny Cloud
 66.180.192.0/20 Deny Cloud
 66.186.32.0/19 Deny Cloud
@@ -10527,8 +10514,7 @@ Origin: TH
 67.198.128.0/19 Deny Cloud
 67.198.160.0/23 Deny Cloud
 67.198.162.0/24 Deny Cloud
-67.198.180.0/22 Deny Cloud
-67.198.184.0/21 Deny Cloud
+67.198.176.0/20 Deny Cloud
 67.198.192.0/23 Deny Cloud
 67.198.194.0/24 Deny Cloud
 67.198.196.0/23 Deny Cloud
@@ -10540,8 +10526,7 @@ Origin: TH
 67.198.225.0/24 Deny Cloud
 67.198.226.0/23 Deny Cloud
 67.198.228.0/22 Deny Cloud
-67.198.232.0/23 Deny Cloud
-67.198.235.0/24 Deny Cloud
+67.198.232.0/22 Deny Cloud
 67.198.236.0/23 Deny Cloud
 67.198.239.0/24 Deny Cloud
 67.198.240.0/22 Deny Cloud
@@ -10603,15 +10588,12 @@ Origin: TH
 67.229.243.0/24 Deny Cloud
 67.229.245.0/24 Deny Cloud
 67.229.247.0/24 Deny Cloud
-67.229.248.0/24 Deny Cloud
+67.229.248.0/23 Deny Cloud
 67.229.250.0/24 Deny Cloud
 67.229.252.0/22 Deny Cloud
 69.194.0.0/22 Deny Cloud
-72.172.81.0/24 Deny Cloud
-72.172.82.0/23 Deny Cloud
-72.172.84.0/24 Deny Cloud
-72.172.86.0/23 Deny Cloud
-72.172.88.0/23 Deny Cloud
+72.172.85.0/24 Deny Cloud
+72.172.88.0/24 Deny Cloud
 74.112.254.0/24 Deny Cloud
 74.222.131.0/24 Deny Cloud
 74.222.132.0/24 Deny Cloud
@@ -10652,11 +10634,8 @@ Origin: TH
 98.126.64.0/20 Deny Cloud
 98.126.80.0/22 Deny Cloud
 98.126.86.0/23 Deny Cloud
-98.126.88.0/22 Deny Cloud
-98.126.93.0/24 Deny Cloud
-98.126.95.0/24 Deny Cloud
-98.126.96.0/23 Deny Cloud
-98.126.98.0/24 Deny Cloud
+98.126.88.0/21 Deny Cloud
+98.126.96.0/22 Deny Cloud
 98.126.101.0/24 Deny Cloud
 98.126.102.0/23 Deny Cloud
 98.126.104.0/24 Deny Cloud
@@ -10692,6 +10671,7 @@ Origin: TH
 98.126.190.0/24 Deny Cloud
 98.126.193.0/24 Deny Cloud
 98.126.194.0/23 Deny Cloud
+98.126.196.0/22 Deny Cloud
 98.126.200.0/23 Deny Cloud
 98.126.202.0/24 Deny Cloud
 98.126.204.0/23 Deny Cloud
@@ -10708,17 +10688,11 @@ Origin: TH
 98.126.232.0/21 Deny Cloud
 98.126.240.0/22 Deny Cloud
 98.126.249.0/24 Deny Cloud
-100.43.129.0/24 Deny Cloud
 100.43.130.0/23 Deny Cloud
 100.43.136.0/21 Deny Cloud
 100.43.152.0/21 Deny Cloud
-100.43.160.0/24 Deny Cloud
-100.43.163.0/24 Deny Cloud
 100.43.168.0/23 Deny Cloud
-100.43.176.0/24 Deny Cloud
-100.43.180.0/24 Deny Cloud
-100.43.182.0/24 Deny Cloud
-100.43.184.0/24 Deny Cloud
+104.251.124.0/24 Deny Cloud
 107.6.208.0/20 Deny Cloud
 107.6.225.0/24 Deny Cloud
 107.6.228.0/23 Deny Cloud
@@ -10730,9 +10704,10 @@ Origin: TH
 107.6.246.0/23 Deny Cloud
 107.6.248.0/23 Deny Cloud
 107.6.252.0/22 Deny Cloud
-130.51.48.0/23 Deny Cloud
+130.51.48.0/22 Deny Cloud
 162.0.152.0/24 Deny Cloud
 162.0.154.0/24 Deny Cloud
+170.76.216.0/24 Deny Cloud
 173.214.20.0/24 Deny Cloud
 173.214.24.0/22 Deny Cloud
 173.214.64.0/24 Deny Cloud
@@ -10801,9 +10776,7 @@ Origin: TH
 174.139.186.0/24 Deny Cloud
 174.139.188.0/24 Deny Cloud
 174.139.190.0/23 Deny Cloud
-174.139.192.0/22 Deny Cloud
-174.139.196.0/24 Deny Cloud
-174.139.199.0/24 Deny Cloud
+174.139.192.0/21 Deny Cloud
 174.139.200.0/22 Deny Cloud
 174.139.206.0/23 Deny Cloud
 174.139.218.0/24 Deny Cloud
@@ -10816,20 +10789,23 @@ Origin: TH
 174.139.240.0/23 Deny Cloud
 174.139.247.0/24 Deny Cloud
 174.139.250.0/24 Deny Cloud
-184.75.176.0/23 Deny Cloud
+184.75.176.0/22 Deny Cloud
 184.75.190.0/23 Deny Cloud
 184.164.192.0/24 Deny Cloud
 184.164.195.0/24 Deny Cloud
-184.164.196.0/23 Deny Cloud
-184.164.199.0/24 Deny Cloud
+184.164.196.0/22 Deny Cloud
+184.164.202.0/24 Deny Cloud
 184.164.216.0/23 Deny Cloud
 184.164.221.0/24 Deny Cloud
-208.66.58.0/24 Deny Cloud
+205.186.78.0/24 Deny Cloud
 209.11.240.0/24 Deny Cloud
 209.11.242.0/23 Deny Cloud
+209.11.244.0/24 Deny Cloud
 209.11.249.0/24 Deny Cloud
 209.11.253.0/24 Deny Cloud
+209.131.72.0/21 Deny Cloud
 209.151.224.0/19 Deny Cloud
+216.71.118.0/24 Deny Cloud
 216.176.192.0/20 Deny Cloud
 Origin: US
 Profile: Dedicated;Infrastructure/Transit;Tor endpoints here;Webhosting
@@ -13969,14 +13945,13 @@ Tag: OJSC RTComm.RU
 
 # ASN 31083 ("Telepoint Ltd").
 # Port scans and hacking detected from here.
-# Updated: 2025.08.03
+# Updated: 2026.12.04
 
-2.56.15.0/24 Deny Cloud
 5.104.175.0/24 Deny Cloud
-77.76.0.0/24 Deny Cloud
 77.76.14.0/24 Deny Cloud
 78.128.1.0/24 Deny Cloud
-78.128.6.0/23 Deny Cloud
+78.128.2.0/24 Deny Cloud
+78.128.6.0/24 Deny Cloud
 78.128.9.0/24 Deny Cloud
 78.128.42.0/24 Deny Cloud
 78.128.62.0/24 Deny Cloud
@@ -14026,8 +14001,6 @@ Tag: OJSC RTComm.RU
 217.174.152.0/23 Deny Cloud
 217.174.155.0/24 Deny Cloud
 Origin: BG
-89.187.83.0/24 Deny Cloud
-Origin: GB
 185.72.151.0/24 Deny Cloud
 Origin: PA
 Profile: Dedicated;Infrastructure/Transit
@@ -20583,38 +20556,27 @@ Tag: EVANZO GmbH
 
 
 # ASN 40065 ("CNSERVERS LLC").
-# Stop Forum Spam (SFS) listings: 69.
-# Updated: 2025.08.03
+# Updated: 2026.12.04
 
 91.148.133.0/24 Deny Cloud
 Origin: BG
-103.138.12.0/24 Deny Cloud
-103.146.90.0/24 Deny Cloud
-123.136.80.0/20 Deny Cloud
+103.146.90.0/23 Deny Cloud
+123.136.80.0/21 Deny Cloud
 Origin: CN
-5.253.16.0/23 Deny Cloud
-45.13.92.0/22 Deny Cloud
 45.80.72.0/22 Deny Cloud
-45.87.84.0/22 Deny Cloud
-45.89.208.0/23 Deny Cloud
-45.93.96.0/24 Deny Cloud
 91.196.71.0/24 Deny Cloud
 145.14.132.0/24 Deny Cloud
 185.173.225.0/24 Deny Cloud
 193.46.241.0/24 Deny Cloud
 Origin: DE
-185.92.47.0/24 Deny Cloud
-Origin: GB
-43.229.154.0/24 Deny Cloud
 43.230.164.0/24 Deny Cloud
 43.230.166.0/23 Deny Cloud
 45.120.208.0/22 Deny Cloud
 91.217.139.0/24 Deny Cloud
 103.20.222.0/23 Deny Cloud
-103.48.169.0/24 Deny Cloud
 103.61.28.0/22 Deny Cloud
 103.103.245.0/24 Deny Cloud
-103.225.199.0/24 Deny Cloud
+103.172.134.0/23 Deny Cloud
 103.230.136.0/22 Deny Cloud
 103.234.53.0/24 Deny Cloud
 103.235.18.0/24 Deny Cloud
@@ -20622,13 +20584,13 @@ Origin: GB
 Origin: HK
 163.53.246.0/24 Deny Cloud
 Origin: MO
+45.87.84.0/22 Deny Cloud
+Origin: NL
 45.199.154.0/24 Deny Cloud
 45.202.214.0/23 Deny Cloud
-45.202.248.0/22 Deny Cloud
 45.205.2.0/23 Deny Cloud
 45.205.8.0/21 Deny Cloud
 45.205.32.0/19 Deny Cloud
-Origin: MU
 154.84.2.0/23 Deny Cloud
 154.84.4.0/22 Deny Cloud
 154.84.8.0/22 Deny Cloud
@@ -20638,20 +20600,15 @@ Origin: MU
 154.88.16.0/23 Deny Cloud
 154.88.20.0/22 Deny Cloud
 154.88.24.0/21 Deny Cloud
-154.89.200.0/21 Deny Cloud
 154.194.64.0/23 Deny Cloud
-154.197.92.0/24 Deny Cloud
 154.198.192.0/18 Deny Cloud
 154.202.32.0/19 Deny Cloud
 154.208.2.0/23 Deny Cloud
 154.208.4.0/22 Deny Cloud
 154.208.8.0/22 Deny Cloud
-154.212.1.0/24 Deny Cloud
 154.212.2.0/23 Deny Cloud
-154.212.4.0/24 Deny Cloud
 154.214.4.0/22 Deny Cloud
 154.214.8.0/21 Deny Cloud
-154.217.240.0/21 Deny Cloud
 156.224.16.0/23 Deny Cloud
 156.227.16.0/22 Deny Cloud
 156.229.8.0/21 Deny Cloud
@@ -20659,7 +20616,6 @@ Origin: MU
 156.235.2.0/23 Deny Cloud
 156.235.4.0/22 Deny Cloud
 156.235.8.0/21 Deny Cloud
-156.241.188.0/24 Deny Cloud
 156.243.2.0/23 Deny Cloud
 156.243.4.0/22 Deny Cloud
 156.243.8.0/21 Deny Cloud
@@ -20689,27 +20645,13 @@ Origin: SC
 202.91.34.0/23 Deny Cloud
 212.103.62.0/24 Deny Cloud
 Origin: SG
-103.138.194.0/23 Deny Cloud
-103.148.146.0/24 Deny Cloud
-103.175.166.0/23 Deny Cloud
-103.175.194.0/23 Deny Cloud
-103.229.50.0/24 Deny Cloud
-Origin: TW
-23.154.104.0/24 Deny Cloud
-23.162.24.0/24 Deny Cloud
 23.224.0.0/15 Deny Cloud
 23.226.176.0/21 Deny Cloud
 23.226.184.0/22 Deny Cloud
 23.226.188.0/23 Deny Cloud
 23.226.190.0/24 Deny Cloud
-38.103.161.0/24 Deny Cloud
-38.143.3.0/24 Deny Cloud
-38.143.10.0/23 Deny Cloud
-38.147.163.0/24 Deny Cloud
-38.147.165.0/24 Deny Cloud
 38.182.168.0/24 Deny Cloud
 38.182.179.0/24 Deny Cloud
-45.43.6.0/24 Deny Cloud
 45.43.9.0/24 Deny Cloud
 45.43.23.0/24 Deny Cloud
 67.220.90.0/23 Deny Cloud
@@ -20718,17 +20660,13 @@ Origin: TW
 68.168.22.0/24 Deny Cloud
 68.168.24.0/22 Deny Cloud
 68.168.28.0/24 Deny Cloud
+91.110.128.0/17 Deny Cloud
 103.72.80.0/23 Deny Cloud
 103.103.48.0/22 Deny Cloud
 103.135.32.0/22 Deny Cloud
-103.148.226.0/24 Deny Cloud
 104.194.212.0/24 Deny Cloud
 104.255.229.0/24 Deny Cloud
-107.163.96.0/19 Deny Cloud
 149.104.32.0/22 Deny Cloud
-149.104.56.0/21 Deny Cloud
-154.13.30.0/23 Deny Cloud
-154.38.100.0/22 Deny Cloud
 154.39.72.0/23 Deny Cloud
 154.55.64.0/20 Deny Cloud
 156.96.153.0/24 Deny Cloud
@@ -20739,29 +20677,24 @@ Origin: TW
 162.253.66.0/23 Deny Cloud
 172.247.0.0/16 Deny Cloud
 174.127.195.0/24 Deny Cloud
+178.98.0.0/16 Deny Cloud
+178.107.128.0/17 Deny Cloud
 192.133.80.0/23 Deny Cloud
 192.151.192.0/18 Deny Cloud
 192.155.176.0/20 Deny Cloud
 192.161.80.0/20 Deny Cloud
-192.250.196.0/23 Deny Cloud
-192.250.198.0/24 Deny Cloud
 198.12.12.0/22 Deny Cloud
 198.16.32.0/19 Deny Cloud
 199.83.48.0/22 Deny Cloud
-199.187.20.0/22 Deny Cloud
-206.119.40.0/22 Deny Cloud
+207.57.152.0/21 Deny Cloud
 208.81.164.0/22 Deny Cloud
 Origin: US
 37.77.82.0/23 Deny Cloud
 37.77.84.0/22 Deny Cloud
+74.113.236.0/23 Deny Cloud
+85.149.232.0/21 Deny Cloud
 103.143.178.0/23 Deny Cloud
 Origin: VG
-103.148.227.0/24 Deny Cloud
-Origin: XP
-45.221.108.0/22 Deny Cloud
-102.134.40.0/21 Deny Cloud
-102.134.60.0/22 Deny Cloud
-Origin: ZA
 Profile: Infrastructure/Transit;Webhosting
 Tag: CNSERVERS LLC
 
@@ -26131,12 +26064,11 @@ Profile: Webhosting
 Tag: Webline/WhiteLabel
 
 
-# ASN 34549 ("meerfarbig GmbH & Co. KG").
-# Stop Forum Spam (SFS) listings: 11.
-# Updated: 2025.10.26
+# ASNs 34549, 56382 ("meerfarbig GmbH & Co. KG", "vServer.site LTD").
+# Updated: 2026.12.04
 
-114.66.224.0/22 Deny Cloud
-Origin: CN
+185.133.208.0/24 Deny Cloud
+Origin: CH
 45.83.124.0/22 Deny Cloud
 45.83.144.0/22 Deny Cloud
 193.9.40.0/22 Deny Cloud
@@ -26144,6 +26076,8 @@ Origin: CZ
 5.1.64.0/19 Deny Cloud
 31.47.232.0/22 Deny Cloud
 31.47.236.0/23 Deny Cloud
+45.14.69.0/24 Deny Cloud
+45.152.124.0/22 Deny Cloud
 45.155.248.0/22 Deny Cloud
 80.77.16.0/20 Deny Cloud
 83.243.40.0/21 Deny Cloud
@@ -26156,7 +26090,10 @@ Origin: CZ
 185.90.163.0/24 Deny Cloud
 185.150.96.0/22 Deny Cloud
 185.220.149.0/24 Deny Cloud
-185.222.218.0/24 Deny Cloud
+185.244.27.0/24 Deny Cloud
+185.244.29.0/24 Deny Cloud
+185.244.30.0/23 Deny Cloud
+185.255.52.0/24 Deny Cloud
 193.17.221.0/24 Deny Cloud
 195.10.195.0/24 Deny Cloud
 Origin: DE
@@ -26164,19 +26101,14 @@ Origin: DE
 89.47.58.0/24 Deny Cloud
 185.131.52.0/24 Deny Cloud
 Origin: IN
-194.50.52.0/24 Deny Cloud
-Origin: IT
 85.254.80.0/22 Deny Cloud
 Origin: LV
 223.29.168.0/22 Deny Cloud
 Origin: NC
-31.133.84.0/22 Deny Cloud
-176.103.236.0/22 Deny Cloud
-Origin: UA
-104.255.223.0/24 Deny Cloud
+103.158.223.0/24 Deny Cloud
+Origin: NL
+194.50.19.0/24 Deny Cloud
 Origin: US
-102.177.140.0/24 Deny Cloud
-Origin: ZA
 Profile: Dedicated;Infrastructure/Transit;Webhosting
 Tag: meerfarbig
 
@@ -26314,9 +26246,39 @@ Tag: SPRINT S.A
 
 # ASN 55286 ("B2 Net Solutions Inc").
 # Webhosting and dedicated servers. HUGE levels of spam from here.
-# Stop Forum Spam (SFS) listings: 13,895.
-# Updated: 2026.01.07
+# Updated: 2026.12.04
 
+31.56.218.0/24 Deny Cloud
+Origin: AE
+67.217.254.0/23 Deny Cloud
+74.205.240.0/23 Deny Cloud
+161.115.224.0/21 Deny Cloud
+168.235.148.0/24 Deny Cloud
+173.209.232.0/23 Deny Cloud
+192.67.255.0/24 Deny Cloud
+195.184.232.0/23 Deny Cloud
+195.184.237.0/24 Deny Cloud
+209.46.2.0/23 Deny Cloud
+212.47.85.0/24 Deny Cloud
+Origin: CA
+93.152.46.0/23 Deny Cloud
+93.152.52.0/23 Deny Cloud
+93.152.76.0/23 Deny Cloud
+93.152.80.0/23 Deny Cloud
+93.152.84.0/23 Deny Cloud
+Origin: GB
+92.255.57.0/24 Deny Cloud
+185.7.214.0/24 Deny Cloud
+Origin: HK
+45.115.30.0/23 Deny Cloud
+Origin: IN
+89.30.178.0/24 Deny Cloud
+Origin: NL
+85.193.68.0/23 Deny Cloud
+109.238.87.0/24 Deny Cloud
+Origin: RU
+23.26.0.0/24 Deny Cloud
+23.227.156.0/22 Deny Cloud
 23.229.0.0/20 Deny Cloud
 23.229.16.0/24 Deny Cloud
 23.229.19.0/24 Deny Cloud
@@ -26335,6 +26297,7 @@ Tag: SPRINT S.A
 23.229.88.0/24 Deny Cloud
 23.229.90.0/24 Deny Cloud
 23.229.92.0/22 Deny Cloud
+23.229.96.0/24 Deny Cloud
 23.229.101.0/24 Deny Cloud
 23.229.107.0/24 Deny Cloud
 23.229.109.0/24 Deny Cloud
@@ -26363,17 +26326,44 @@ Tag: SPRINT S.A
 23.236.247.0/24 Deny Cloud
 23.236.249.0/24 Deny Cloud
 23.236.255.0/24 Deny Cloud
-67.217.254.0/23 Deny Cloud
+38.15.128.0/19 Deny Cloud
+38.154.0.0/17 Deny Cloud
+38.154.128.0/18 Deny Cloud
+38.154.192.0/21 Deny Cloud
+38.154.200.0/22 Deny Cloud
+38.154.204.0/23 Deny Cloud
+38.154.206.0/24 Deny Cloud
+38.154.209.0/24 Deny Cloud
+38.154.210.0/23 Deny Cloud
+38.154.212.0/22 Deny Cloud
+38.154.216.0/21 Deny Cloud
+38.154.224.0/22 Deny Cloud
+38.154.228.0/23 Deny Cloud
+38.154.232.0/21 Deny Cloud
+38.154.240.0/20 Deny Cloud
+66.93.9.0/24 Deny Cloud
+67.220.178.0/23 Deny Cloud
+68.167.72.0/23 Deny Cloud
+68.167.156.0/23 Deny Cloud
+68.209.48.0/20 Deny Cloud
 69.4.80.0/20 Deny Cloud
 69.58.0.0/21 Deny Cloud
 69.58.8.0/22 Deny Cloud
 69.58.12.0/23 Deny Cloud
 69.58.14.0/24 Deny Cloud
-72.57.96.0/24 Deny Cloud
+72.57.78.0/23 Deny Cloud
+72.57.80.0/20 Deny Cloud
+72.57.96.0/23 Deny Cloud
 72.57.102.0/23 Deny Cloud
 72.57.104.0/21 Deny Cloud
-74.205.240.0/23 Deny Cloud
-148.59.129.0/24 Deny Cloud
+92.71.9.0/24 Deny Cloud
+92.71.12.0/24 Deny Cloud
+92.71.23.0/24 Deny Cloud
+92.71.61.0/24 Deny Cloud
+100.43.128.0/18 Deny Cloud
+107.151.18.0/23 Deny Cloud
+107.151.20.0/22 Deny Cloud
+107.151.24.0/21 Deny Cloud
 152.232.0.0/20 Deny Cloud
 152.232.16.0/24 Deny Cloud
 152.232.21.0/24 Deny Cloud
@@ -26387,40 +26377,65 @@ Tag: SPRINT S.A
 152.232.76.0/23 Deny Cloud
 152.232.78.0/24 Deny Cloud
 152.232.80.0/20 Deny Cloud
-152.232.96.0/19 Deny Cloud
-152.232.130.0/24 Deny Cloud
-152.232.132.0/22 Deny Cloud
+152.232.96.0/20 Deny Cloud
+152.232.112.0/23 Deny Cloud
+152.232.114.0/24 Deny Cloud
+152.232.116.0/22 Deny Cloud
+152.232.120.0/21 Deny Cloud
+152.232.128.0/21 Deny Cloud
 152.232.136.0/23 Deny Cloud
 152.232.138.0/24 Deny Cloud
 152.232.140.0/22 Deny Cloud
 152.232.144.0/20 Deny Cloud
-152.232.160.0/21 Deny Cloud
-152.232.168.0/22 Deny Cloud
-152.232.174.0/23 Deny Cloud
-152.232.179.0/24 Deny Cloud
-152.232.180.0/24 Deny Cloud
-152.232.186.0/24 Deny Cloud
-152.232.188.0/22 Deny Cloud
+152.232.160.0/19 Deny Cloud
 152.232.192.0/19 Deny Cloud
 152.232.224.0/20 Deny Cloud
-161.115.224.0/21 Deny Cloud
-168.235.148.0/24 Deny Cloud
-173.209.232.0/23 Deny Cloud
-192.67.255.0/24 Deny Cloud
-192.157.51.0/24 Deny Cloud
+152.232.240.0/21 Deny Cloud
+154.12.160.0/21 Deny Cloud
+154.22.32.0/20 Deny Cloud
+154.22.48.0/22 Deny Cloud
+154.22.52.0/23 Deny Cloud
+154.22.54.0/24 Deny Cloud
+154.22.60.0/22 Deny Cloud
+155.117.120.0/24 Deny Cloud
+162.251.119.0/24 Deny Cloud
+166.1.227.0/24 Deny Cloud
+172.245.0.0/22 Deny Cloud
+172.245.48.0/23 Deny Cloud
+172.245.160.0/24 Deny Cloud
+172.245.164.0/23 Deny Cloud
+172.245.166.0/24 Deny Cloud
+172.245.172.0/24 Deny Cloud
+172.245.175.0/24 Deny Cloud
+172.245.188.0/24 Deny Cloud
+172.245.192.0/24 Deny Cloud
+172.245.198.0/24 Deny Cloud
+172.245.200.0/21 Deny Cloud
+173.225.170.0/23 Deny Cloud
+192.3.65.0/24 Deny Cloud
+192.3.66.0/24 Deny Cloud
+192.3.69.0/24 Deny Cloud
+192.3.71.0/24 Deny Cloud
+192.3.74.0/23 Deny Cloud
+192.3.77.0/24 Deny Cloud
+192.3.78.0/23 Deny Cloud
+192.3.200.0/24 Deny Cloud
+192.157.50.0/23 Deny Cloud
 192.157.52.0/22 Deny Cloud
 192.157.56.0/22 Deny Cloud
-192.186.128.0/19 Deny Cloud
-192.186.160.0/20 Deny Cloud
-192.186.176.0/21 Deny Cloud
-192.186.184.0/23 Deny Cloud
-192.186.186.0/24 Deny Cloud
-192.186.188.0/22 Deny Cloud
+192.186.128.0/18 Deny Cloud
 192.198.96.0/20 Deny Cloud
 192.198.112.0/21 Deny Cloud
 192.198.121.0/24 Deny Cloud
 192.198.122.0/23 Deny Cloud
 192.198.124.0/22 Deny Cloud
+192.210.128.0/22 Deny Cloud
+192.210.153.0/24 Deny Cloud
+192.210.156.0/22 Deny Cloud
+192.210.222.0/24 Deny Cloud
+192.210.224.0/23 Deny Cloud
+192.227.150.0/23 Deny Cloud
+192.227.156.0/23 Deny Cloud
 192.241.64.0/20 Deny Cloud
 192.241.80.0/22 Deny Cloud
 192.241.84.0/24 Deny Cloud
@@ -26431,20 +26446,20 @@ Tag: SPRINT S.A
 192.241.108.0/24 Deny Cloud
 192.241.110.0/23 Deny Cloud
 192.241.112.0/20 Deny Cloud
-195.184.232.0/23 Deny Cloud
-195.184.237.0/24 Deny Cloud
+194.77.219.0/24 Deny Cloud
 198.20.160.0/21 Deny Cloud
 198.20.168.0/24 Deny Cloud
 198.20.170.0/23 Deny Cloud
 198.20.172.0/22 Deny Cloud
 198.20.176.0/20 Deny Cloud
+198.23.162.0/23 Deny Cloud
+198.46.164.0/24 Deny Cloud
 198.154.80.0/21 Deny Cloud
 198.154.88.0/22 Deny Cloud
 198.154.92.0/23 Deny Cloud
 198.154.95.0/24 Deny Cloud
 198.245.64.0/20 Deny Cloud
-204.8.237.0/24 Deny Cloud
-209.46.2.0/23 Deny Cloud
+207.60.112.0/20 Deny Cloud
 209.127.0.0/19 Deny Cloud
 209.127.32.0/20 Deny Cloud
 209.127.48.0/24 Deny Cloud
@@ -26466,7 +26481,6 @@ Tag: SPRINT S.A
 209.127.148.0/23 Deny Cloud
 209.127.178.0/23 Deny Cloud
 209.127.180.0/22 Deny Cloud
-209.127.188.0/24 Deny Cloud
 209.127.191.0/24 Deny Cloud
 209.127.192.0/24 Deny Cloud
 209.127.194.0/24 Deny Cloud
@@ -26474,114 +26488,14 @@ Tag: SPRINT S.A
 209.127.242.0/23 Deny Cloud
 209.127.244.0/23 Deny Cloud
 209.127.252.0/23 Deny Cloud
-212.47.85.0/24 Deny Cloud
-Origin: CA
-89.144.53.0/24 Deny Cloud
-89.144.54.0/24 Deny Cloud
-Origin: DE
-45.115.30.0/23 Deny Cloud
-Origin: IN
-38.15.128.0/19 Deny Cloud
-38.62.224.0/19 Deny Cloud
-38.148.128.0/20 Deny Cloud
-38.152.20.0/23 Deny Cloud
-38.152.22.0/24 Deny Cloud
-38.152.24.0/23 Deny Cloud
-38.152.53.0/24 Deny Cloud
-38.152.54.0/23 Deny Cloud
-38.152.56.0/22 Deny Cloud
-38.152.80.0/22 Deny Cloud
-38.152.88.0/24 Deny Cloud
-38.152.90.0/23 Deny Cloud
-38.152.92.0/23 Deny Cloud
-38.152.192.0/23 Deny Cloud
-38.152.194.0/24 Deny Cloud
-38.152.220.0/23 Deny Cloud
-38.152.226.0/23 Deny Cloud
-38.152.249.0/24 Deny Cloud
-38.152.254.0/23 Deny Cloud
-38.153.0.0/22 Deny Cloud
-38.153.4.0/23 Deny Cloud
-38.153.27.0/24 Deny Cloud
-38.153.32.0/20 Deny Cloud
-38.153.64.0/19 Deny Cloud
-38.153.126.0/23 Deny Cloud
-38.153.132.0/22 Deny Cloud
-38.153.136.0/22 Deny Cloud
-38.153.142.0/23 Deny Cloud
-38.153.144.0/21 Deny Cloud
-38.153.152.0/22 Deny Cloud
-38.153.156.0/23 Deny Cloud
-38.153.232.0/21 Deny Cloud
-38.153.240.0/21 Deny Cloud
-38.154.0.0/22 Deny Cloud
-38.154.8.0/21 Deny Cloud
-38.154.16.0/20 Deny Cloud
-38.154.32.0/19 Deny Cloud
-38.154.64.0/18 Deny Cloud
-38.154.128.0/17 Deny Cloud
-38.170.0.0/18 Deny Cloud
-38.170.64.0/20 Deny Cloud
-38.170.80.0/21 Deny Cloud
-38.170.88.0/22 Deny Cloud
-38.170.92.0/23 Deny Cloud
-38.170.96.0/19 Deny Cloud
-38.170.128.0/20 Deny Cloud
-38.170.144.0/21 Deny Cloud
-38.170.152.0/22 Deny Cloud
-38.170.158.0/23 Deny Cloud
-38.170.160.0/19 Deny Cloud
-38.170.192.0/21 Deny Cloud
-38.170.200.0/23 Deny Cloud
-38.170.252.0/22 Deny Cloud
-66.93.9.0/24 Deny Cloud
-108.165.128.0/24 Deny Cloud
-108.165.228.0/24 Deny Cloud
-154.12.160.0/21 Deny Cloud
-154.13.96.0/19 Deny Cloud
-154.22.32.0/20 Deny Cloud
-154.22.48.0/22 Deny Cloud
-154.22.52.0/23 Deny Cloud
-154.22.54.0/24 Deny Cloud
-154.22.56.0/21 Deny Cloud
-154.30.192.0/19 Deny Cloud
-154.30.224.0/21 Deny Cloud
-154.30.232.0/22 Deny Cloud
-154.30.238.0/23 Deny Cloud
-154.30.240.0/20 Deny Cloud
-162.251.119.0/24 Deny Cloud
-166.1.227.0/24 Deny Cloud
-172.245.0.0/22 Deny Cloud
-172.245.48.0/23 Deny Cloud
-172.245.160.0/24 Deny Cloud
-172.245.164.0/23 Deny Cloud
-172.245.166.0/24 Deny Cloud
-172.245.172.0/24 Deny Cloud
-172.245.175.0/24 Deny Cloud
-172.245.188.0/24 Deny Cloud
-172.245.192.0/24 Deny Cloud
-172.245.198.0/24 Deny Cloud
-172.245.200.0/21 Deny Cloud
-173.225.170.0/23 Deny Cloud
-173.255.170.0/23 Deny Cloud
-192.3.65.0/24 Deny Cloud
-192.3.66.0/24 Deny Cloud
-192.3.69.0/24 Deny Cloud
-192.3.71.0/24 Deny Cloud
-192.3.74.0/23 Deny Cloud
-192.3.77.0/24 Deny Cloud
-192.3.78.0/23 Deny Cloud
-192.3.200.0/24 Deny Cloud
-192.210.128.0/22 Deny Cloud
-192.210.222.0/24 Deny Cloud
-192.210.224.0/23 Deny Cloud
-192.227.150.0/23 Deny Cloud
-192.227.156.0/23 Deny Cloud
-198.23.162.0/23 Deny Cloud
-198.46.164.0/24 Deny Cloud
-207.60.112.0/20 Deny Cloud
-209.127.70.0/24 Deny Cloud
-209.234.253.0/24 Deny Cloud
+209.205.193.0/24 Deny Cloud
+209.205.194.0/23 Deny Cloud
+209.205.198.0/24 Deny Cloud
+209.205.204.0/23 Deny Cloud
+209.205.213.0/24 Deny Cloud
+209.205.214.0/23 Deny Cloud
+209.205.216.0/24 Deny Cloud
+209.205.223.0/24 Deny Cloud
 Origin: US
 209.127.176.0/20 Deny Cloud
 Origin: XR
@@ -27671,8 +27585,7 @@ Tag: UK Dedicated Servers
 
 
 # ASN 30900 ("Sternforth Ltd").
-# Stop Forum Spam (SFS) listings: 30.
-# Updated: 2025.08.02
+# Updated: 2026.12.04
 
 185.176.128.0/22 Deny Cloud
 Origin: CA
@@ -27684,8 +27597,6 @@ Origin: CA
 82.23.202.0/24 Deny Cloud
 82.23.225.0/24 Deny Cloud
 82.23.238.0/24 Deny Cloud
-82.24.19.0/24 Deny Cloud
-82.24.33.0/24 Deny Cloud
 82.24.221.0/24 Deny Cloud
 82.24.237.0/24 Deny Cloud
 82.24.248.0/24 Deny Cloud
@@ -27699,26 +27610,19 @@ Origin: CA
 82.29.235.0/24 Deny Cloud
 82.29.247.0/24 Deny Cloud
 82.29.248.0/24 Deny Cloud
+188.220.23.0/24 Deny Cloud
 Origin: GB
 83.138.8.0/21 Deny Cloud
 185.108.128.0/22 Deny Cloud
+185.152.4.0/22 Deny Cloud
+194.8.48.0/24 Deny Cloud
+194.8.59.0/24 Deny Cloud
+194.9.174.0/24 Deny Cloud
 217.115.112.0/20 Deny Cloud
 Origin: IE
 77.47.213.0/24 Deny Cloud
 195.178.151.0/24 Deny Cloud
-195.178.156.0/24 Deny Cloud
 Origin: UA
-23.26.84.0/24 Deny Cloud
-23.26.209.0/24 Deny Cloud
-50.114.44.0/24 Deny Cloud
-50.114.106.0/24 Deny Cloud
-108.165.41.0/24 Deny Cloud
-108.165.49.0/24 Deny Cloud
-108.165.146.0/24 Deny Cloud
-108.165.204.0/24 Deny Cloud
-166.0.142.0/24 Deny Cloud
-166.0.225.0/24 Deny Cloud
-Origin: US
 Profile: Dedicated;Infrastructure/Transit;Webhosting
 Tag: Sternforth Ltd
 
@@ -29686,136 +29590,27 @@ Tag: Virtono Networks SRL
 
 
 # ASN 55081 ("24 SHELLS").
-# Stop Forum Spam (SFS) listings: 3,230.
-# Updated: 2025.08.01
+# Updated: 2026.12.04
 
+109.205.193.0/24 Deny Cloud
+Origin: AD
+94.74.187.0/24 Deny Cloud
+Origin: IR
 23.227.128.0/19 Deny Cloud
-23.229.7.0/24 Deny Cloud
-23.229.12.0/24 Deny Cloud
-23.229.18.0/23 Deny Cloud
-23.229.66.0/24 Deny Cloud
-23.229.78.0/24 Deny Cloud
-23.229.86.0/24 Deny Cloud
-23.229.110.0/24 Deny Cloud
-23.229.126.0/24 Deny Cloud
-23.236.143.0/24 Deny Cloud
-23.236.144.0/22 Deny Cloud
-23.236.162.0/24 Deny Cloud
-23.236.168.0/23 Deny Cloud
-23.236.170.0/24 Deny Cloud
-23.236.182.0/24 Deny Cloud
-23.236.196.0/24 Deny Cloud
-23.236.216.0/24 Deny Cloud
-23.236.222.0/24 Deny Cloud
-23.236.234.0/23 Deny Cloud
-23.236.247.0/24 Deny Cloud
-23.236.249.0/24 Deny Cloud
-23.236.255.0/24 Deny Cloud
-67.220.176.0/20 Deny Cloud
-69.58.9.0/24 Deny Cloud
-107.151.0.0/19 Deny Cloud
-142.79.52.0/22 Deny Cloud
-152.232.126.0/23 Deny Cloud
-152.232.136.0/21 Deny Cloud
-192.119.8.0/21 Deny Cloud
-192.186.176.0/24 Deny Cloud
-192.186.185.0/24 Deny Cloud
-192.186.186.0/24 Deny Cloud
-192.198.108.0/24 Deny Cloud
-192.198.117.0/24 Deny Cloud
-192.198.126.0/24 Deny Cloud
-192.241.94.0/24 Deny Cloud
-192.241.100.0/24 Deny Cloud
-192.241.102.0/24 Deny Cloud
-192.241.104.0/24 Deny Cloud
-192.241.116.0/24 Deny Cloud
-192.241.118.0/24 Deny Cloud
-192.241.124.0/23 Deny Cloud
-192.241.126.0/24 Deny Cloud
-198.20.169.0/24 Deny Cloud
-198.20.185.0/24 Deny Cloud
-198.20.191.0/24 Deny Cloud
-198.147.24.0/21 Deny Cloud
-198.154.88.0/23 Deny Cloud
-198.154.92.0/23 Deny Cloud
-198.245.77.0/24 Deny Cloud
-209.127.36.0/23 Deny Cloud
-209.127.48.0/24 Deny Cloud
-209.127.59.0/24 Deny Cloud
-209.127.112.0/23 Deny Cloud
-209.127.136.0/24 Deny Cloud
-209.127.144.0/23 Deny Cloud
-209.127.146.0/24 Deny Cloud
-209.127.148.0/23 Deny Cloud
-209.127.192.0/24 Deny Cloud
-209.127.228.0/23 Deny Cloud
-209.127.244.0/23 Deny Cloud
-209.205.192.0/19 Deny Cloud
-Origin: CA
-185.239.172.0/22 Deny Cloud
-Origin: GB
-45.115.30.0/23 Deny Cloud
-Origin: IN
-185.83.68.0/22 Deny Cloud
-Origin: MK
-62.100.211.0/24 Deny Cloud
-Origin: NL
-38.15.130.0/23 Deny Cloud
-38.15.136.0/21 Deny Cloud
-38.15.158.0/23 Deny Cloud
-38.62.240.0/20 Deny Cloud
-38.84.70.0/24 Deny Cloud
-38.87.35.0/24 Deny Cloud
-38.89.71.0/24 Deny Cloud
-38.143.104.0/23 Deny Cloud
-38.152.0.0/20 Deny Cloud
-38.152.32.0/20 Deny Cloud
-38.152.53.0/24 Deny Cloud
-38.152.201.0/24 Deny Cloud
-38.152.234.0/23 Deny Cloud
-38.152.248.0/24 Deny Cloud
-38.153.1.0/24 Deny Cloud
-38.153.6.0/24 Deny Cloud
-38.153.9.0/24 Deny Cloud
-38.153.61.0/24 Deny Cloud
-38.153.123.0/24 Deny Cloud
-38.153.124.0/22 Deny Cloud
-38.153.128.0/21 Deny Cloud
-38.153.136.0/22 Deny Cloud
-38.153.140.0/23 Deny Cloud
-38.154.4.0/22 Deny Cloud
-38.154.28.0/24 Deny Cloud
-38.154.32.0/24 Deny Cloud
-38.154.34.0/24 Deny Cloud
-38.154.142.0/24 Deny Cloud
-38.154.245.0/24 Deny Cloud
-38.154.246.0/23 Deny Cloud
-38.154.248.0/21 Deny Cloud
-38.170.157.0/24 Deny Cloud
-38.170.158.0/23 Deny Cloud
-38.170.160.0/19 Deny Cloud
-38.170.192.0/21 Deny Cloud
-38.170.200.0/23 Deny Cloud
 45.62.165.0/24 Deny Cloud
+67.220.176.0/20 Deny Cloud
+107.151.0.0/19 Deny Cloud
 108.175.160.0/20 Deny Cloud
-130.117.137.0/24 Deny Cloud
 139.177.146.0/24 Deny Cloud
-149.7.35.0/24 Deny Cloud
-154.13.96.0/20 Deny Cloud
-154.13.116.0/22 Deny Cloud
-154.13.120.0/21 Deny Cloud
-154.22.56.0/24 Deny Cloud
-154.30.210.0/24 Deny Cloud
-154.30.241.0/24 Deny Cloud
-154.30.242.0/23 Deny Cloud
-154.30.244.0/24 Deny Cloud
-154.30.255.0/24 Deny Cloud
-154.49.96.0/24 Deny Cloud
-154.49.100.0/23 Deny Cloud
-154.61.178.0/24 Deny Cloud
-154.62.182.0/24 Deny Cloud
-154.63.35.0/24 Deny Cloud
+155.117.162.0/24 Deny Cloud
+170.205.57.0/24 Deny Cloud
+192.119.8.0/21 Deny Cloud
+198.147.24.0/21 Deny Cloud
+209.177.79.0/24 Deny Cloud
+209.205.192.0/19 Deny Cloud
 Origin: US
+23.185.40.0/24 Deny Cloud
+Origin: XR
 Profile: Dedicated;Infrastructure/Transit;Webhosting
 Tag: 24 SHELLS
 
@@ -30694,50 +30489,26 @@ Tag: Server Plus Ltd
 # ASN 198605 ("AVAST Software s.r.o").
 # Brute-force, SSH, webapp, and WordPress attacks, scraping attempts, and spam
 # detected from here.
-# Stop Forum Spam (SFS) listings: 3,243.
-# Updated: 2025.08.01
+# Updated: 2026.12.04
 
 5.45.58.0/23 Deny Cloud
-5.45.61.0/24 Deny Cloud
-5.45.62.0/23 Deny Cloud
 31.14.73.0/24 Deny Cloud
-31.14.74.0/24 Deny Cloud
 37.156.187.0/24 Deny Cloud
 69.94.64.0/24 Deny Cloud
-69.94.68.0/24 Deny Cloud
 69.94.70.0/23 Deny Cloud
-69.94.72.0/22 Deny Cloud
-69.94.76.0/23 Deny Cloud
-77.234.40.0/22 Deny Cloud
-77.234.44.0/23 Deny Cloud
-77.234.46.0/24 Deny Cloud
+69.94.74.0/23 Deny Cloud
+77.234.40.0/24 Deny Cloud
 91.213.143.0/24 Deny Cloud
-185.51.229.0/24 Deny Cloud
-185.51.230.0/24 Deny Cloud
 185.189.92.0/24 Deny Cloud
 185.189.94.0/23 Deny Cloud
 195.74.76.0/24 Deny Cloud
 Origin: CZ
-5.62.16.0/22 Deny Cloud
-5.62.20.0/24 Deny Cloud
-5.62.25.0/24 Deny Cloud
-5.62.36.0/22 Deny Cloud
-5.62.40.0/21 Deny Cloud
-5.62.54.0/23 Deny Cloud
-5.62.56.0/23 Deny Cloud
-5.62.60.0/22 Deny Cloud
+5.62.36.0/23 Deny Cloud
+5.62.54.0/24 Deny Cloud
+5.62.60.0/23 Deny Cloud
 Origin: IE
-95.142.112.0/24 Deny Cloud
-95.142.115.0/24 Deny Cloud
-95.142.118.0/24 Deny Cloud
-95.142.121.0/24 Deny Cloud
-95.142.124.0/24 Deny Cloud
-95.142.127.0/24 Deny Cloud
-159.242.227.0/24 Deny Cloud
-159.242.234.0/24 Deny Cloud
-159.242.239.0/24 Deny Cloud
-Origin: SK
 166.98.8.0/24 Deny Cloud
+166.98.10.0/23 Deny Cloud
 Origin: US
 Profile: Commercial
 Tag: AVAST Software
@@ -36585,14 +36356,15 @@ Tag: IT-GRAD NL B.V
 # ASNs 4136, 11767, 17018, 20141, 26978, 29748, 40107, 40606, 40913, 46742,
 # 53907, 394968 ("Quality Technology Services, LLC").
 # Caught hitting honeypots. A regular source of brute-force and SSH attacks.
-# Updated: 2025.08.03
+# Updated: 2026.12.04
 
 191.96.90.0/24 Deny Cloud
 Origin: AE
 62.192.185.0/24 Deny Cloud
 62.192.186.0/24 Deny Cloud
 Origin: GB
-103.245.28.0/22 Deny Cloud
+103.245.28.0/23 Deny Cloud
+103.245.30.0/24 Deny Cloud
 Origin: HK
 91.221.233.0/24 Deny Cloud
 Origin: IR
@@ -36609,7 +36381,6 @@ Origin: LT
 66.197.64.0/19 Deny Cloud
 66.197.96.0/20 Deny Cloud
 66.197.112.0/24 Deny Cloud
-66.197.115.0/24 Deny Cloud
 66.197.116.0/22 Deny Cloud
 66.197.122.0/23 Deny Cloud
 66.234.9.0/24 Deny Cloud
@@ -36625,6 +36396,7 @@ Origin: LT
 139.177.136.0/22 Deny Cloud
 139.177.166.0/24 Deny Cloud
 139.177.170.0/24 Deny Cloud
+139.181.37.0/24 Deny Cloud
 147.183.1.0/24 Deny Cloud
 147.183.2.0/24 Deny Cloud
 147.183.4.0/24 Deny Cloud
@@ -36632,11 +36404,10 @@ Origin: LT
 147.183.20.0/24 Deny Cloud
 147.183.32.0/24 Deny Cloud
 147.183.34.0/24 Deny Cloud
+147.185.224.0/24 Deny Cloud
 148.59.151.0/24 Deny Cloud
 162.221.34.0/24 Deny Cloud
 162.221.38.0/23 Deny Cloud
-162.221.61.0/24 Deny Cloud
-162.221.62.0/24 Deny Cloud
 162.223.24.0/24 Deny Cloud
 162.253.104.0/23 Deny Cloud
 162.253.107.0/24 Deny Cloud
@@ -36653,41 +36424,49 @@ Origin: LT
 174.140.144.0/20 Deny Cloud
 192.30.249.0/24 Deny Cloud
 192.132.58.0/24 Deny Cloud
-192.156.245.0/24 Deny Cloud
 192.156.247.0/24 Deny Cloud
-192.159.83.0/24 Deny Cloud
-192.189.27.0/24 Deny Cloud
 199.101.138.0/23 Deny Cloud
 199.164.21.0/24 Deny Cloud
 199.164.28.0/24 Deny Cloud
 199.167.176.0/22 Deny Cloud
 199.175.44.0/22 Deny Cloud
 199.204.112.0/22 Deny Cloud
-204.128.252.0/24 Deny Cloud
 204.156.179.0/24 Deny Cloud
 204.193.128.0/19 Deny Cloud
 205.159.128.0/24 Deny Cloud
 205.234.0.0/19 Deny Cloud
-205.247.120.0/24 Deny Cloud
 206.83.192.0/19 Deny Cloud
 206.187.4.0/22 Deny Cloud
 206.187.8.0/21 Deny Cloud
 206.187.16.0/21 Deny Cloud
 206.187.96.0/20 Deny Cloud
-206.231.20.0/24 Deny Cloud
 207.7.154.0/24 Deny Cloud
 208.90.124.0/22 Deny Cloud
-208.93.152.0/22 Deny Cloud
-209.10.0.0/16 Deny Cloud
-209.11.0.0/18 Deny Cloud
-209.11.64.0/19 Deny Cloud
-209.11.96.0/20 Deny Cloud
+209.10.2.0/23 Deny Cloud
+209.10.13.0/24 Deny Cloud
+209.10.32.0/20 Deny Cloud
+209.10.48.0/22 Deny Cloud
+209.10.56.0/21 Deny Cloud
+209.10.64.0/18 Deny Cloud
+209.10.128.0/19 Deny Cloud
+209.10.176.0/21 Deny Cloud
+209.10.185.0/24 Deny Cloud
+209.10.186.0/23 Deny Cloud
+209.10.188.0/22 Deny Cloud
+209.10.192.0/21 Deny Cloud
+209.10.200.0/22 Deny Cloud
+209.10.208.0/20 Deny Cloud
+209.10.224.0/20 Deny Cloud
+209.10.240.0/21 Deny Cloud
+209.11.0.0/21 Deny Cloud
 209.11.112.0/21 Deny Cloud
 209.11.128.0/18 Deny Cloud
-209.11.192.0/19 Deny Cloud
-209.73.192.0/18 Deny Cloud
+209.11.200.0/21 Deny Cloud
+209.11.212.0/22 Deny Cloud
+209.73.208.0/20 Deny Cloud
 209.144.144.0/24 Deny Cloud
-209.208.128.0/17 Deny Cloud
+209.208.144.0/20 Deny Cloud
+209.208.192.0/18 Deny Cloud
 209.222.128.0/22 Deny Cloud
 209.222.132.0/23 Deny Cloud
 209.222.134.0/24 Deny Cloud
@@ -36703,6 +36482,7 @@ Origin: LT
 216.169.154.0/23 Deny Cloud
 Origin: US
 208.67.44.0/23 Deny Cloud
+208.93.152.0/22 Deny Cloud
 Origin: XR
 102.165.49.0/24 Deny Cloud
 154.16.15.0/24 Deny Cloud
@@ -37093,7 +36873,7 @@ Tag: Hosting technology LTD
 
 # ASN 265839 ("HOSTING.CL").
 # WordPress/XMLRPC attacks regularly detected from here.
-# Updated: 2025.08.02
+# Updated: 2025.08.02 / Checked: 2026.12.04
 
 45.236.167.0/24 Deny Cloud
 201.148.104.0/22 Deny Cloud
@@ -50108,15 +49888,17 @@ Tag: Oleksandrovich
 # ASNs 35530, 48031, 202656, 211736 ("Proline TM Ltd", "PE Ivanov Vitaliy
 # Sergeevich", "FOP Dmytro Nedilskyi").
 # Brute-force, SSH, and webapp attacks, hacking, and spam detected from here.
-# Updated: 2026.01.07
+# Updated: 2026.11.26
 
 2.56.136.0/24 Deny Cloud
 2.57.150.0/24 Deny Cloud
 2.59.212.0/24 Deny Cloud
+2.59.214.0/24 Deny Cloud
 31.58.229.0/24 Deny Cloud
 31.59.35.0/24 Deny Cloud
 45.82.83.0/24 Deny Cloud
 45.86.171.0/24 Deny Cloud
+45.89.231.0/24 Deny Cloud
 45.91.161.0/24 Deny Cloud
 45.131.44.0/24 Deny Cloud
 45.135.176.0/24 Deny Cloud
@@ -50131,7 +49913,7 @@ Tag: Oleksandrovich
 45.140.171.0/24 Deny Cloud
 45.140.173.0/24 Deny Cloud
 45.141.186.0/23 Deny Cloud
-45.141.198.0/23 Deny Cloud
+45.142.212.0/24 Deny Cloud
 45.143.141.0/24 Deny Cloud
 45.143.143.0/24 Deny Cloud
 45.145.162.0/24 Deny Cloud
@@ -50140,13 +49922,18 @@ Tag: Oleksandrovich
 45.147.246.0/24 Deny Cloud
 45.149.83.0/24 Deny Cloud
 45.149.133.0/24 Deny Cloud
+45.152.213.0/24 Deny Cloud
+45.152.214.0/24 Deny Cloud
 45.152.225.0/24 Deny Cloud
+45.153.53.0/24 Deny Cloud
+45.153.54.0/24 Deny Cloud
 45.154.162.0/24 Deny Cloud
 45.156.149.0/24 Deny Cloud
 45.156.150.0/24 Deny Cloud
-80.64.18.0/23 Deny Cloud
+80.64.19.0/24 Deny Cloud
 81.22.45.0/24 Deny Cloud
 85.202.166.0/23 Deny Cloud
+89.45.35.0/24 Deny Cloud
 91.191.186.0/24 Deny Cloud
 91.212.82.0/24 Deny Cloud
 91.213.29.0/24 Deny Cloud
@@ -50160,13 +49947,17 @@ Tag: Oleksandrovich
 92.249.13.0/24 Deny Cloud
 92.249.14.0/24 Deny Cloud
 93.113.255.0/24 Deny Cloud
+151.242.186.0/24 Deny Cloud
 176.101.59.0/24 Deny Cloud
 176.101.60.0/24 Deny Cloud
-179.61.248.0/24 Deny Cloud
+176.223.188.0/24 Deny Cloud
+185.235.247.0/24 Deny Cloud
 188.64.162.0/24 Deny Cloud
 193.8.164.0/24 Deny Cloud
 193.8.167.0/24 Deny Cloud
+193.8.171.0/24 Deny Cloud
 193.8.175.0/24 Deny Cloud
+193.9.126.0/24 Deny Cloud
 193.38.50.0/23 Deny Cloud
 193.142.253.0/24 Deny Cloud
 193.150.98.0/24 Deny Cloud
@@ -50175,16 +49966,17 @@ Tag: Oleksandrovich
 193.238.135.0/24 Deny Cloud
 194.32.228.0/24 Deny Cloud
 194.33.8.0/23 Deny Cloud
-194.55.103.0/24 Deny Cloud
+194.55.102.0/23 Deny Cloud
 194.55.104.0/24 Deny Cloud
 194.61.76.0/24 Deny Cloud
 194.61.233.0/24 Deny Cloud
 194.110.14.0/24 Deny Cloud
 194.147.84.0/23 Deny Cloud
 194.156.1.0/24 Deny Cloud
+194.156.27.0/24 Deny Cloud
 194.169.86.0/24 Deny Cloud
 194.169.162.0/24 Deny Cloud
-195.245.102.0/24 Deny Cloud
+195.245.102.0/23 Deny Cloud
 195.245.110.0/24 Deny Cloud
 213.5.131.0/24 Deny Cloud
 213.109.109.0/24 Deny Cloud
@@ -50195,51 +49987,41 @@ Origin: AE
 Origin: AT
 203.32.23.0/24 Deny Cloud
 Origin: AU
+175.29.40.0/22 Deny Cloud
+Origin: BD
 31.13.247.0/24 Deny Cloud
 45.128.97.0/24 Deny Cloud
 87.121.219.0/24 Deny Cloud
 Origin: BG
-185.4.222.0/24 Deny Cloud
-Origin: CA
+91.206.254.0/24 Deny Cloud
 93.88.207.0/24 Deny Cloud
 138.124.21.0/24 Deny Cloud
 138.124.22.0/23 Deny Cloud
 138.124.27.0/24 Deny Cloud
 146.19.139.0/24 Deny Cloud
 Origin: CH
+109.122.27.0/24 Deny Cloud
 195.133.37.0/24 Deny Cloud
-212.193.11.0/24 Deny Cloud
 Origin: CZ
-77.90.149.0/24 Deny Cloud
-77.90.152.0/24 Deny Cloud
-77.90.155.0/24 Deny Cloud
-77.90.167.0/24 Deny Cloud
-77.90.179.0/24 Deny Cloud
-77.90.180.0/23 Deny Cloud
 85.115.208.0/24 Deny Cloud
-91.206.254.0/24 Deny Cloud
 93.127.144.0/22 Deny Cloud
 95.169.165.0/24 Deny Cloud
 185.110.63.0/24 Deny Cloud
-213.209.135.0/24 Deny Cloud
 Origin: DE
 86.110.40.0/23 Deny Cloud
 Origin: EE
-185.251.230.0/24 Deny Cloud
-Origin: ES
 163.5.137.0/24 Deny Cloud
 Origin: FR
-88.210.63.0/24 Deny Cloud
-91.213.8.0/24 Deny Cloud
-194.15.114.0/24 Deny Cloud
-Origin: GB
 5.42.192.0/24 Deny Cloud
 5.42.195.0/24 Deny Cloud
 5.42.209.0/24 Deny Cloud
 5.42.210.0/24 Deny Cloud
+5.172.179.0/24 Deny Cloud
+31.40.201.0/24 Deny Cloud
 31.41.251.0/24 Deny Cloud
 31.41.252.0/24 Deny Cloud
 31.41.254.0/24 Deny Cloud
+37.72.128.0/24 Deny Cloud
 45.86.2.0/24 Deny Cloud
 45.87.126.0/24 Deny Cloud
 45.95.29.0/24 Deny Cloud
@@ -50248,7 +50030,10 @@ Origin: GB
 45.128.128.0/24 Deny Cloud
 45.151.29.0/24 Deny Cloud
 46.149.173.0/24 Deny Cloud
+46.174.196.0/24 Deny Cloud
+77.83.207.0/24 Deny Cloud
 83.138.54.0/24 Deny Cloud
+85.208.84.0/24 Deny Cloud
 88.151.8.0/24 Deny Cloud
 91.209.73.0/24 Deny Cloud
 91.212.103.0/24 Deny Cloud
@@ -50258,11 +50043,13 @@ Origin: GB
 91.246.62.0/24 Deny Cloud
 91.247.169.0/24 Deny Cloud
 91.247.170.0/24 Deny Cloud
+93.190.123.0/24 Deny Cloud
 94.154.190.0/24 Deny Cloud
 103.147.170.0/24 Deny Cloud
 103.148.141.0/24 Deny Cloud
 103.149.85.0/24 Deny Cloud
 103.152.175.0/24 Deny Cloud
+130.49.2.0/24 Deny Cloud
 130.49.4.0/23 Deny Cloud
 130.49.7.0/24 Deny Cloud
 130.49.13.0/24 Deny Cloud
@@ -50283,7 +50070,7 @@ Origin: GB
 130.49.48.0/23 Deny Cloud
 130.49.51.0/24 Deny Cloud
 130.49.54.0/23 Deny Cloud
-130.49.56.0/24 Deny Cloud
+130.49.56.0/23 Deny Cloud
 130.49.59.0/24 Deny Cloud
 130.49.60.0/24 Deny Cloud
 130.49.62.0/23 Deny Cloud
@@ -50293,6 +50080,7 @@ Origin: GB
 130.49.81.0/24 Deny Cloud
 130.49.82.0/23 Deny Cloud
 130.49.84.0/24 Deny Cloud
+130.49.87.0/24 Deny Cloud
 130.49.88.0/23 Deny Cloud
 130.49.90.0/24 Deny Cloud
 130.49.92.0/23 Deny Cloud
@@ -50310,13 +50098,11 @@ Origin: GB
 138.249.28.0/22 Deny Cloud
 138.249.36.0/24 Deny Cloud
 138.249.38.0/23 Deny Cloud
-138.249.44.0/23 Deny Cloud
-138.249.47.0/24 Deny Cloud
+138.249.44.0/22 Deny Cloud
 138.249.48.0/21 Deny Cloud
 138.249.57.0/24 Deny Cloud
 138.249.58.0/23 Deny Cloud
-138.249.60.0/23 Deny Cloud
-138.249.62.0/24 Deny Cloud
+138.249.60.0/22 Deny Cloud
 138.249.64.0/21 Deny Cloud
 138.249.72.0/23 Deny Cloud
 138.249.74.0/24 Deny Cloud
@@ -50328,6 +50114,18 @@ Origin: GB
 138.249.96.0/23 Deny Cloud
 138.249.99.0/24 Deny Cloud
 138.249.100.0/23 Deny Cloud
+138.249.114.0/24 Deny Cloud
+138.249.120.0/23 Deny Cloud
+138.249.122.0/24 Deny Cloud
+138.249.124.0/24 Deny Cloud
+138.249.150.0/24 Deny Cloud
+138.249.201.0/24 Deny Cloud
+138.249.214.0/24 Deny Cloud
+138.249.221.0/24 Deny Cloud
+138.249.232.0/24 Deny Cloud
+138.249.240.0/24 Deny Cloud
+138.249.247.0/24 Deny Cloud
+138.249.255.0/24 Deny Cloud
 155.212.33.0/24 Deny Cloud
 155.212.34.0/24 Deny Cloud
 155.212.40.0/24 Deny Cloud
@@ -50362,6 +50160,13 @@ Origin: GB
 155.212.122.0/23 Deny Cloud
 155.212.124.0/24 Deny Cloud
 155.212.126.0/24 Deny Cloud
+170.168.26.0/23 Deny Cloud
+170.168.41.0/24 Deny Cloud
+170.168.43.0/24 Deny Cloud
+170.168.48.0/24 Deny Cloud
+170.168.144.0/24 Deny Cloud
+170.168.146.0/24 Deny Cloud
+170.168.197.0/24 Deny Cloud
 170.168.205.0/24 Deny Cloud
 170.168.207.0/24 Deny Cloud
 170.168.212.0/23 Deny Cloud
@@ -50372,10 +50177,13 @@ Origin: GB
 170.168.238.0/23 Deny Cloud
 170.168.248.0/23 Deny Cloud
 176.116.15.0/24 Deny Cloud
+176.116.17.0/24 Deny Cloud
 176.126.96.0/24 Deny Cloud
+185.222.214.0/24 Deny Cloud
 185.225.190.0/24 Deny Cloud
 193.9.20.0/24 Deny Cloud
 193.28.178.0/24 Deny Cloud
+193.108.191.0/24 Deny Cloud
 193.187.105.0/24 Deny Cloud
 193.200.199.0/24 Deny Cloud
 193.201.10.0/24 Deny Cloud
@@ -50383,31 +50191,78 @@ Origin: GB
 194.55.170.0/24 Deny Cloud
 194.59.187.0/24 Deny Cloud
 194.59.246.0/24 Deny Cloud
+194.104.232.0/24 Deny Cloud
 195.96.159.0/24 Deny Cloud
+195.216.154.0/24 Deny Cloud
 212.18.120.0/24 Deny Cloud
+213.178.152.0/24 Deny Cloud
+217.8.117.0/24 Deny Cloud
 Origin: HK
 81.199.112.0/23 Deny Cloud
 Origin: IL
 78.136.254.0/24 Deny Cloud
 Origin: KG
+86.111.229.0/24 Deny Cloud
+86.111.230.0/23 Deny Cloud
+Origin: NL
+201.3.225.0/24 Deny Cloud
+201.4.74.0/24 Deny Cloud
+Origin: PL
+45.134.156.0/22 Deny Cloud
+46.174.104.0/21 Deny Cloud
+78.136.248.0/22 Deny Cloud
+78.136.252.0/23 Deny Cloud
+80.89.12.0/22 Deny Cloud
+88.204.40.0/21 Deny Cloud
+91.218.176.0/23 Deny Cloud
+91.218.178.0/24 Deny Cloud
+91.232.8.0/22 Deny Cloud
+109.197.16.0/24 Deny Cloud
+109.197.18.0/24 Deny Cloud
+158.46.144.0/22 Deny Cloud
+185.58.112.0/23 Deny Cloud
+185.71.146.0/23 Deny Cloud
+185.73.216.0/23 Deny Cloud
+185.79.136.0/23 Deny Cloud
+185.232.16.0/24 Deny Cloud
+185.232.18.0/23 Deny Cloud
+185.246.216.0/24 Deny Cloud
+194.165.50.0/24 Deny Cloud
+195.238.230.0/24 Deny Cloud
+213.170.222.0/24 Deny Cloud
+217.18.49.0/24 Deny Cloud
+Origin: RU
+31.216.57.0/24 Deny Cloud
+31.216.63.0/24 Deny Cloud
+37.221.81.0/24 Deny Cloud
+45.11.196.0/24 Deny Cloud
+45.15.239.0/24 Deny Cloud
+45.129.1.0/24 Deny Cloud
+45.132.39.0/24 Deny Cloud
+45.135.35.0/24 Deny Cloud
+45.138.7.0/24 Deny Cloud
+45.138.156.0/24 Deny Cloud
+45.138.212.0/24 Deny Cloud
+45.138.215.0/24 Deny Cloud
+45.140.65.0/24 Deny Cloud
+45.149.130.0/23 Deny Cloud
+45.152.118.0/23 Deny Cloud
 45.192.48.0/22 Deny Cloud
 45.192.54.0/23 Deny Cloud
-45.192.56.0/23 Deny Cloud
-45.192.58.0/24 Deny Cloud
-45.192.60.0/23 Deny Cloud
-45.192.62.0/24 Deny Cloud
+45.192.56.0/21 Deny Cloud
+45.195.101.0/24 Deny Cloud
+45.195.102.0/24 Deny Cloud
 45.195.160.0/24 Deny Cloud
-45.195.166.0/24 Deny Cloud
-45.195.169.0/24 Deny Cloud
-45.195.171.0/24 Deny Cloud
-45.195.172.0/23 Deny Cloud
+45.195.162.0/23 Deny Cloud
+45.195.164.0/22 Deny Cloud
+45.195.168.0/21 Deny Cloud
+45.195.176.0/24 Deny Cloud
 45.195.178.0/24 Deny Cloud
 45.195.180.0/24 Deny Cloud
 45.195.182.0/23 Deny Cloud
 45.195.184.0/23 Deny Cloud
 45.195.187.0/24 Deny Cloud
-45.195.188.0/24 Deny Cloud
-45.195.191.0/24 Deny Cloud
+45.195.188.0/22 Deny Cloud
 45.195.208.0/23 Deny Cloud
 45.199.135.0/24 Deny Cloud
 45.199.136.0/24 Deny Cloud
@@ -50433,40 +50288,17 @@ Origin: KG
 45.200.181.0/24 Deny Cloud
 45.200.182.0/23 Deny Cloud
 45.200.184.0/21 Deny Cloud
-Origin: MU
-86.111.229.0/24 Deny Cloud
-86.111.230.0/23 Deny Cloud
-Origin: NL
-45.134.156.0/22 Deny Cloud
-78.136.248.0/22 Deny Cloud
-78.136.252.0/23 Deny Cloud
-80.89.12.0/22 Deny Cloud
-88.204.40.0/21 Deny Cloud
-91.218.176.0/23 Deny Cloud
-91.218.178.0/24 Deny Cloud
-91.232.8.0/22 Deny Cloud
-92.63.197.0/24 Deny Cloud
-158.46.144.0/22 Deny Cloud
-185.71.146.0/23 Deny Cloud
-185.73.216.0/23 Deny Cloud
-185.156.73.0/24 Deny Cloud
-185.232.16.0/24 Deny Cloud
-213.170.222.0/24 Deny Cloud
-Origin: RU
-31.216.57.0/24 Deny Cloud
-31.216.63.0/24 Deny Cloud
-45.15.239.0/24 Deny Cloud
-45.129.1.0/24 Deny Cloud
-45.132.39.0/24 Deny Cloud
-45.135.35.0/24 Deny Cloud
-45.138.7.0/24 Deny Cloud
-45.138.156.0/24 Deny Cloud
-45.138.212.0/24 Deny Cloud
-45.138.215.0/24 Deny Cloud
-45.140.65.0/24 Deny Cloud
-45.149.130.0/23 Deny Cloud
-45.152.118.0/23 Deny Cloud
-62.192.136.0/22 Deny Cloud
+45.202.192.0/23 Deny Cloud
+45.202.213.0/24 Deny Cloud
+45.204.69.0/24 Deny Cloud
+45.207.2.0/23 Deny Cloud
+45.207.6.0/24 Deny Cloud
+45.207.148.0/24 Deny Cloud
+46.254.110.0/24 Deny Cloud
+62.192.136.0/24 Deny Cloud
+62.192.138.0/23 Deny Cloud
+62.233.34.0/24 Deny Cloud
+62.233.48.0/24 Deny Cloud
 77.87.120.0/24 Deny Cloud
 83.138.51.0/24 Deny Cloud
 83.138.52.0/24 Deny Cloud
@@ -50475,16 +50307,18 @@ Origin: RU
 84.246.86.0/23 Deny Cloud
 84.246.106.0/24 Deny Cloud
 84.246.109.0/24 Deny Cloud
-87.236.151.0/24 Deny Cloud
+87.236.150.0/23 Deny Cloud
 88.151.13.0/24 Deny Cloud
 88.151.15.0/24 Deny Cloud
 89.107.14.0/23 Deny Cloud
 89.248.70.0/24 Deny Cloud
 91.190.153.0/24 Deny Cloud
+91.199.189.0/24 Deny Cloud
 91.206.69.0/24 Deny Cloud
 91.220.198.0/24 Deny Cloud
 91.224.140.0/24 Deny Cloud
 91.237.104.0/23 Deny Cloud
+91.242.225.0/24 Deny Cloud
 91.242.240.0/24 Deny Cloud
 91.246.34.0/24 Deny Cloud
 91.246.48.0/24 Deny Cloud
@@ -50496,7 +50330,6 @@ Origin: RU
 91.247.166.0/23 Deny Cloud
 91.247.173.0/24 Deny Cloud
 91.247.183.0/24 Deny Cloud
-92.119.194.0/23 Deny Cloud
 93.157.104.0/24 Deny Cloud
 93.157.109.0/24 Deny Cloud
 103.163.53.0/24 Deny Cloud
@@ -50510,10 +50343,19 @@ Origin: RU
 109.107.148.0/24 Deny Cloud
 109.205.184.0/24 Deny Cloud
 109.205.188.0/24 Deny Cloud
+135.106.31.0/24 Deny Cloud
+135.106.35.0/24 Deny Cloud
+135.106.37.0/24 Deny Cloud
+135.106.46.0/24 Deny Cloud
+135.106.49.0/24 Deny Cloud
+135.106.50.0/24 Deny Cloud
+135.106.54.0/24 Deny Cloud
+135.106.57.0/24 Deny Cloud
+135.106.76.0/24 Deny Cloud
+135.106.80.0/24 Deny Cloud
+135.106.101.0/24 Deny Cloud
 135.106.111.0/24 Deny Cloud
-135.106.112.0/24 Deny Cloud
-135.106.114.0/23 Deny Cloud
-135.106.116.0/22 Deny Cloud
+135.106.112.0/21 Deny Cloud
 135.106.120.0/22 Deny Cloud
 135.106.124.0/23 Deny Cloud
 135.106.127.0/24 Deny Cloud
@@ -50522,11 +50364,10 @@ Origin: RU
 136.234.133.0/24 Deny Cloud
 136.234.134.0/24 Deny Cloud
 136.234.138.0/23 Deny Cloud
+136.234.147.0/24 Deny Cloud
 136.234.158.0/23 Deny Cloud
 136.234.160.0/23 Deny Cloud
 136.234.162.0/24 Deny Cloud
-136.234.175.0/24 Deny Cloud
-136.234.181.0/24 Deny Cloud
 136.234.182.0/23 Deny Cloud
 136.234.186.0/23 Deny Cloud
 136.234.188.0/22 Deny Cloud
@@ -50537,21 +50378,69 @@ Origin: RU
 136.234.221.0/24 Deny Cloud
 136.234.222.0/23 Deny Cloud
 136.234.224.0/23 Deny Cloud
+136.234.235.0/24 Deny Cloud
 136.234.244.0/24 Deny Cloud
 136.234.249.0/24 Deny Cloud
 136.234.250.0/24 Deny Cloud
 136.234.252.0/23 Deny Cloud
 136.234.255.0/24 Deny Cloud
+138.16.17.0/24 Deny Cloud
+138.16.38.0/23 Deny Cloud
+138.16.60.0/23 Deny Cloud
+138.16.70.0/24 Deny Cloud
+138.16.90.0/23 Deny Cloud
+138.16.105.0/24 Deny Cloud
+141.133.8.0/23 Deny Cloud
+141.133.11.0/24 Deny Cloud
+141.133.20.0/22 Deny Cloud
+141.133.24.0/21 Deny Cloud
+141.133.32.0/24 Deny Cloud
+141.133.36.0/22 Deny Cloud
+141.133.40.0/22 Deny Cloud
+141.133.86.0/23 Deny Cloud
+141.133.88.0/22 Deny Cloud
+141.133.92.0/23 Deny Cloud
+141.133.94.0/24 Deny Cloud
+141.133.97.0/24 Deny Cloud
+141.133.98.0/23 Deny Cloud
+141.133.100.0/22 Deny Cloud
+141.133.104.0/22 Deny Cloud
+141.133.108.0/23 Deny Cloud
+141.133.110.0/24 Deny Cloud
+141.133.118.0/24 Deny Cloud
+141.133.120.0/23 Deny Cloud
+152.234.162.0/24 Deny Cloud
+152.234.165.0/24 Deny Cloud
+152.234.166.0/24 Deny Cloud
+152.234.172.0/24 Deny Cloud
+153.80.2.0/24 Deny Cloud
+153.80.4.0/24 Deny Cloud
+153.80.6.0/23 Deny Cloud
+153.80.36.0/24 Deny Cloud
+153.80.40.0/24 Deny Cloud
+153.80.49.0/24 Deny Cloud
+153.80.70.0/24 Deny Cloud
+153.80.72.0/23 Deny Cloud
+153.80.79.0/24 Deny Cloud
+153.80.80.0/24 Deny Cloud
+153.80.88.0/24 Deny Cloud
+153.80.92.0/23 Deny Cloud
+153.80.111.0/24 Deny Cloud
+153.80.112.0/24 Deny Cloud
+153.80.122.0/24 Deny Cloud
 153.80.128.0/21 Deny Cloud
 153.80.139.0/24 Deny Cloud
 153.80.140.0/23 Deny Cloud
 153.80.149.0/24 Deny Cloud
+153.80.150.0/24 Deny Cloud
 153.80.159.0/24 Deny Cloud
 153.80.160.0/24 Deny Cloud
 153.80.164.0/22 Deny Cloud
 153.80.168.0/22 Deny Cloud
 154.92.12.0/23 Deny Cloud
 154.200.227.0/24 Deny Cloud
+154.210.237.0/24 Deny Cloud
+154.210.239.0/24 Deny Cloud
 154.213.6.0/23 Deny Cloud
 154.215.12.0/23 Deny Cloud
 154.216.1.0/24 Deny Cloud
@@ -50568,6 +50457,13 @@ Origin: RU
 154.219.24.0/24 Deny Cloud
 154.219.26.0/23 Deny Cloud
 154.219.28.0/23 Deny Cloud
+154.219.64.0/22 Deny Cloud
+154.219.68.0/23 Deny Cloud
+154.219.70.0/24 Deny Cloud
+154.219.76.0/22 Deny Cloud
+154.219.80.0/23 Deny Cloud
+154.219.82.0/24 Deny Cloud
+154.219.94.0/23 Deny Cloud
 154.219.192.0/24 Deny Cloud
 154.219.195.0/24 Deny Cloud
 154.219.196.0/24 Deny Cloud
@@ -50588,14 +50484,51 @@ Origin: RU
 154.222.192.0/19 Deny Cloud
 154.222.240.0/20 Deny Cloud
 154.223.80.0/23 Deny Cloud
+155.254.192.0/22 Deny Cloud
+156.233.9.0/24 Deny Cloud
+156.233.96.0/23 Deny Cloud
+156.233.106.0/24 Deny Cloud
+156.233.116.0/23 Deny Cloud
+156.233.127.0/24 Deny Cloud
 156.236.22.0/23 Deny Cloud
 156.236.105.0/24 Deny Cloud
 156.236.106.0/23 Deny Cloud
+156.238.24.0/22 Deny Cloud
+156.238.32.0/21 Deny Cloud
+156.238.180.0/24 Deny Cloud
+156.238.182.0/24 Deny Cloud
+156.239.132.0/24 Deny Cloud
+156.243.32.0/23 Deny Cloud
+156.243.80.0/24 Deny Cloud
+156.243.243.0/24 Deny Cloud
+156.243.248.0/23 Deny Cloud
+156.243.254.0/24 Deny Cloud
+156.246.23.0/24 Deny Cloud
+156.246.87.0/24 Deny Cloud
 156.246.128.0/20 Deny Cloud
 156.246.144.0/22 Deny Cloud
 156.246.148.0/23 Deny Cloud
-156.246.162.0/24 Deny Cloud
-156.246.165.0/24 Deny Cloud
+156.246.161.0/24 Deny Cloud
+156.246.162.0/23 Deny Cloud
+156.246.164.0/23 Deny Cloud
+156.246.174.0/23 Deny Cloud
+156.246.179.0/24 Deny Cloud
+156.246.180.0/22 Deny Cloud
+156.246.184.0/22 Deny Cloud
+156.246.188.0/23 Deny Cloud
+156.246.250.0/23 Deny Cloud
+156.246.252.0/22 Deny Cloud
+156.247.16.0/24 Deny Cloud
+156.247.19.0/24 Deny Cloud
+156.247.20.0/22 Deny Cloud
+156.248.6.0/23 Deny Cloud
+156.248.20.0/23 Deny Cloud
+156.248.23.0/24 Deny Cloud
+156.249.100.0/24 Deny Cloud
+156.249.102.0/23 Deny Cloud
+156.254.96.0/20 Deny Cloud
+157.22.69.0/24 Deny Cloud
+157.22.119.0/24 Deny Cloud
 176.53.134.0/23 Deny Cloud
 176.97.199.0/24 Deny Cloud
 176.97.203.0/24 Deny Cloud
@@ -50605,20 +50538,100 @@ Origin: RU
 176.116.2.0/23 Deny Cloud
 176.116.5.0/24 Deny Cloud
 176.116.9.0/24 Deny Cloud
+176.116.12.0/24 Deny Cloud
 176.116.20.0/24 Deny Cloud
 176.116.23.0/24 Deny Cloud
 176.126.109.0/24 Deny Cloud
 176.126.112.0/24 Deny Cloud
 176.126.115.0/24 Deny Cloud
+177.1.50.0/24 Deny Cloud
+177.1.53.0/24 Deny Cloud
+177.1.58.0/24 Deny Cloud
+177.177.144.0/24 Deny Cloud
+177.177.153.0/24 Deny Cloud
+177.177.166.0/24 Deny Cloud
+177.177.175.0/24 Deny Cloud
+177.177.191.0/24 Deny Cloud
+177.177.208.0/22 Deny Cloud
+177.177.214.0/24 Deny Cloud
+177.177.216.0/23 Deny Cloud
+177.177.218.0/24 Deny Cloud
+177.177.221.0/24 Deny Cloud
+177.177.222.0/24 Deny Cloud
+177.202.194.0/24 Deny Cloud
+177.202.197.0/24 Deny Cloud
+177.202.198.0/24 Deny Cloud
+177.202.202.0/24 Deny Cloud
+177.203.50.0/23 Deny Cloud
+177.203.52.0/22 Deny Cloud
+177.203.56.0/23 Deny Cloud
+177.203.60.0/22 Deny Cloud
 178.211.140.0/24 Deny Cloud
+179.66.176.0/23 Deny Cloud
+179.66.179.0/24 Deny Cloud
+179.66.180.0/24 Deny Cloud
+179.66.182.0/23 Deny Cloud
+179.66.188.0/24 Deny Cloud
+179.66.190.0/23 Deny Cloud
+179.66.212.0/24 Deny Cloud
+179.66.221.0/24 Deny Cloud
+179.66.231.0/24 Deny Cloud
+179.66.240.0/24 Deny Cloud
+179.66.246.0/24 Deny Cloud
+179.236.32.0/23 Deny Cloud
+179.236.35.0/24 Deny Cloud
+179.236.36.0/24 Deny Cloud
+179.236.38.0/23 Deny Cloud
+179.236.40.0/24 Deny Cloud
+179.236.43.0/24 Deny Cloud
+179.236.44.0/24 Deny Cloud
+179.236.46.0/23 Deny Cloud
+179.252.209.0/24 Deny Cloud
+179.252.211.0/24 Deny Cloud
+179.252.212.0/24 Deny Cloud
+179.252.214.0/23 Deny Cloud
+179.252.217.0/24 Deny Cloud
+179.252.218.0/24 Deny Cloud
+179.252.222.0/23 Deny Cloud
+179.255.177.0/24 Deny Cloud
+179.255.178.0/23 Deny Cloud
+179.255.181.0/24 Deny Cloud
+179.255.183.0/24 Deny Cloud
+185.147.126.0/24 Deny Cloud
+185.188.41.0/24 Deny Cloud
+186.240.178.0/24 Deny Cloud
+186.240.184.0/24 Deny Cloud
+186.240.187.0/24 Deny Cloud
+186.240.188.0/22 Deny Cloud
+187.5.224.0/20 Deny Cloud
+187.13.81.0/24 Deny Cloud
+187.13.86.0/24 Deny Cloud
+187.13.92.0/24 Deny Cloud
+187.13.101.0/24 Deny Cloud
+187.15.10.0/24 Deny Cloud
+187.15.14.0/24 Deny Cloud
+187.15.20.0/24 Deny Cloud
+187.15.29.0/24 Deny Cloud
+187.15.39.0/24 Deny Cloud
+187.15.62.0/24 Deny Cloud
+187.52.196.0/24 Deny Cloud
+187.52.201.0/24 Deny Cloud
+187.52.202.0/24 Deny Cloud
+187.126.34.0/24 Deny Cloud
+187.126.36.0/24 Deny Cloud
+187.126.42.0/24 Deny Cloud
 193.0.245.0/24 Deny Cloud
 193.0.246.0/24 Deny Cloud
 193.5.1.0/24 Deny Cloud
+193.5.28.0/24 Deny Cloud
+193.31.4.0/24 Deny Cloud
 193.33.67.0/24 Deny Cloud
 193.58.171.0/24 Deny Cloud
 193.58.178.0/24 Deny Cloud
+193.107.22.0/24 Deny Cloud
 193.160.219.0/24 Deny Cloud
 193.163.22.0/24 Deny Cloud
+193.187.97.0/24 Deny Cloud
 194.26.134.0/24 Deny Cloud
 194.26.216.0/24 Deny Cloud
 194.26.224.0/24 Deny Cloud
@@ -50626,12 +50639,31 @@ Origin: RU
 194.34.249.0/24 Deny Cloud
 194.34.251.0/24 Deny Cloud
 194.69.253.0/24 Deny Cloud
+194.104.228.0/24 Deny Cloud
 194.105.60.0/24 Deny Cloud
 194.107.92.0/24 Deny Cloud
 195.88.220.0/24 Deny Cloud
 195.96.144.0/24 Deny Cloud
 195.96.147.0/24 Deny Cloud
 195.96.154.0/23 Deny Cloud
+200.225.164.0/24 Deny Cloud
+200.225.169.0/24 Deny Cloud
+200.225.170.0/24 Deny Cloud
+200.225.173.0/24 Deny Cloud
+200.225.179.0/24 Deny Cloud
+200.225.181.0/24 Deny Cloud
+200.225.182.0/23 Deny Cloud
+200.225.185.0/24 Deny Cloud
+200.225.186.0/24 Deny Cloud
+200.225.188.0/24 Deny Cloud
+201.4.104.0/23 Deny Cloud
+201.4.106.0/24 Deny Cloud
+201.4.109.0/24 Deny Cloud
+201.4.115.0/24 Deny Cloud
+201.4.117.0/24 Deny Cloud
+201.4.118.0/23 Deny Cloud
+201.4.121.0/24 Deny Cloud
+201.4.122.0/24 Deny Cloud
 212.18.126.0/24 Deny Cloud
 212.52.25.0/24 Deny Cloud
 212.52.26.0/24 Deny Cloud
@@ -50644,10 +50676,16 @@ Origin: SC
 185.193.166.0/24 Deny Cloud
 Origin: TR
 46.203.99.0/24 Deny Cloud
+62.244.39.0/24 Deny Cloud
+62.244.41.0/24 Deny Cloud
+62.244.43.0/24 Deny Cloud
+62.244.46.0/23 Deny Cloud
+62.244.54.0/24 Deny Cloud
 85.209.122.0/24 Deny Cloud
 91.124.66.0/24 Deny Cloud
 91.207.60.0/24 Deny Cloud
 91.210.28.0/22 Deny Cloud
+91.213.8.0/24 Deny Cloud
 91.216.155.0/24 Deny Cloud
 91.217.91.0/24 Deny Cloud
 91.226.212.0/23 Deny Cloud
@@ -50655,37 +50693,32 @@ Origin: TR
 176.103.48.0/20 Deny Cloud
 176.111.44.0/24 Deny Cloud
 193.169.86.0/23 Deny Cloud
+193.193.197.0/24 Deny Cloud
+193.193.208.0/23 Deny Cloud
+193.193.211.0/24 Deny Cloud
+193.193.219.0/24 Deny Cloud
+193.193.220.0/24 Deny Cloud
 193.203.50.0/23 Deny Cloud
+194.15.114.0/24 Deny Cloud
 195.211.40.0/23 Deny Cloud
 Origin: UA
-23.26.142.0/24 Deny Cloud
 31.6.53.0/24 Deny Cloud
-45.140.7.0/24 Deny Cloud
-45.152.139.0/24 Deny Cloud
-77.83.20.0/22 Deny Cloud
-80.243.228.0/24 Deny Cloud
-84.252.66.0/23 Deny Cloud
-88.218.239.0/24 Deny Cloud
+45.38.62.0/24 Deny Cloud
+77.83.20.0/24 Deny Cloud
+84.252.67.0/24 Deny Cloud
 91.245.239.0/24 Deny Cloud
 95.214.80.0/23 Deny Cloud
 95.214.82.0/24 Deny Cloud
-95.214.92.0/24 Deny Cloud
-104.250.162.0/24 Deny Cloud
 166.0.216.0/24 Deny Cloud
 166.1.140.0/24 Deny Cloud
 166.1.229.0/24 Deny Cloud
 172.111.196.0/24 Deny Cloud
+176.113.42.0/23 Deny Cloud
 176.118.188.0/23 Deny Cloud
-185.177.76.0/23 Deny Cloud
-193.160.73.0/24 Deny Cloud
-194.28.156.0/24 Deny Cloud
-194.28.158.0/23 Deny Cloud
-194.104.5.0/24 Deny Cloud
-194.104.6.0/24 Deny Cloud
+194.28.159.0/24 Deny Cloud
 206.123.139.0/24 Deny Cloud
 206.123.158.0/24 Deny Cloud
 209.145.45.0/24 Deny Cloud
-212.69.132.0/24 Deny Cloud
 212.69.134.0/24 Deny Cloud
 Origin: US
 102.165.44.0/24 Deny Cloud
@@ -50750,18 +50783,14 @@ Tag: Sefroyek Pardaz Engineering
 
 # ASN 16262 ("Datacheap Ltd").
 # Brute-force, SSH attacks, hacking, and port scans detected from here.
-# Updated: 2025.08.04
+# Updated: 2026.12.04
 
 46.8.52.0/23 Deny Cloud
 46.8.153.0/24 Deny Cloud
-109.248.168.0/23 Deny Cloud
 Origin: CZ
 45.10.174.0/24 Deny Cloud
-45.81.33.0/24 Deny Cloud
 45.150.238.0/23 Deny Cloud
-Origin: GB
-185.245.42.0/24 Deny Cloud
-Origin: HK
+Origin: JP
 87.251.73.0/24 Deny Cloud
 192.162.240.0/21 Deny Cloud
 195.211.100.0/22 Deny Cloud
@@ -60875,7 +60904,7 @@ Tag: QuickMeg Inc
 # 213183, 216180 ("WHG Hosting Services Ltd").
 # Brute-force, SSH, RDP, WordPress/XMLRPC, and webapp attacks, port scans,
 # hacking, phishing, probing for vulnerabilities, and spam detected from here.
-# Updated: 2025.08.04
+# Updated: 2026.12.04
 
 179.61.137.0/24 Deny Cloud
 179.61.192.0/24 Deny Cloud
@@ -60891,33 +60920,69 @@ Tag: QuickMeg Inc
 191.101.50.0/24 Deny Cloud
 191.101.241.0/24 Deny Cloud
 Origin: AE
+185.74.16.0/23 Deny Cloud
+185.74.18.0/24 Deny Cloud
+190.8.176.0/22 Deny Cloud
+Origin: CO
+5.226.171.0/24 Deny Cloud
+Origin: ES
+65.98.5.0/24 Deny Cloud
+65.98.12.0/24 Deny Cloud
+65.98.19.0/24 Deny Cloud
+65.98.29.0/24 Deny Cloud
+65.98.32.0/24 Deny Cloud
+65.98.34.0/24 Deny Cloud
+65.98.48.0/24 Deny Cloud
+65.98.103.0/24 Deny Cloud
+65.98.108.0/24 Deny Cloud
+65.98.121.0/24 Deny Cloud
+65.98.127.0/24 Deny Cloud
 65.181.111.0/24 Deny Cloud
 65.181.112.0/23 Deny Cloud
 65.181.116.0/24 Deny Cloud
 65.181.118.0/24 Deny Cloud
 65.181.123.0/24 Deny Cloud
 65.181.124.0/23 Deny Cloud
+65.181.127.0/24 Deny Cloud
 69.57.172.0/24 Deny Cloud
+69.57.189.0/24 Deny Cloud
+69.72.136.0/24 Deny Cloud
+69.72.149.0/24 Deny Cloud
+69.72.244.0/24 Deny Cloud
 69.72.248.0/24 Deny Cloud
 77.95.113.0/24 Deny Cloud
+85.187.128.0/21 Deny Cloud
+85.187.140.0/22 Deny Cloud
+85.187.152.0/22 Deny Cloud
 88.135.73.0/24 Deny Cloud
 93.113.110.0/23 Deny Cloud
 93.114.86.0/23 Deny Cloud
 93.114.184.0/23 Deny Cloud
 93.114.234.0/23 Deny Cloud
 103.118.16.0/23 Deny Cloud
-103.138.188.0/24 Deny Cloud
+103.138.188.0/23 Deny Cloud
+114.129.152.0/22 Deny Cloud
 162.208.8.0/22 Deny Cloud
+170.39.76.0/24 Deny Cloud
 176.56.56.0/21 Deny Cloud
 185.17.180.0/22 Deny Cloud
+185.62.136.0/22 Deny Cloud
 185.65.40.0/22 Deny Cloud
-185.164.196.0/22 Deny Cloud
-185.181.252.0/24 Deny Cloud
+185.141.188.0/22 Deny Cloud
+185.143.44.0/22 Deny Cloud
+185.146.20.0/22 Deny Cloud
+185.149.112.0/22 Deny Cloud
+185.151.48.0/22 Deny Cloud
+185.160.65.0/24 Deny Cloud
+185.166.145.0/24 Deny Cloud
+185.181.252.0/22 Deny Cloud
 188.212.34.0/23 Deny Cloud
 190.92.168.0/21 Deny Cloud
 192.243.96.0/20 Deny Cloud
 192.250.224.0/20 Deny Cloud
 193.30.117.0/24 Deny Cloud
+194.39.122.0/23 Deny Cloud
+194.39.148.0/23 Deny Cloud
 194.42.98.0/23 Deny Cloud
 194.147.93.0/24 Deny Cloud
 194.147.94.0/23 Deny Cloud
@@ -60928,15 +60993,42 @@ Origin: AE
 199.175.48.0/21 Deny Cloud
 208.69.56.0/22 Deny Cloud
 208.88.4.0/22 Deny Cloud
-209.42.16.0/21 Deny Cloud
-209.42.24.0/23 Deny Cloud
+208.116.17.0/24 Deny Cloud
+208.116.19.0/24 Deny Cloud
+208.116.57.0/24 Deny Cloud
+209.42.16.0/20 Deny Cloud
+216.67.230.0/24 Deny Cloud
 Origin: GB
+45.120.148.0/22 Deny Cloud
+103.227.176.0/22 Deny Cloud
+Origin: SG
+67.209.112.0/20 Deny Cloud
+68.66.240.0/20 Deny Cloud
+69.48.138.0/23 Deny Cloud
+69.48.156.0/23 Deny Cloud
+69.48.172.0/22 Deny Cloud
+69.48.184.0/21 Deny Cloud
+75.127.2.0/24 Deny Cloud
+75.127.10.0/24 Deny Cloud
+103.204.128.0/22 Deny Cloud
 172.245.115.0/24 Deny Cloud
-184.170.144.0/24 Deny Cloud
+181.224.144.0/22 Deny Cloud
+181.224.148.0/24 Deny Cloud
+190.92.132.0/22 Deny Cloud
+190.92.136.0/22 Deny Cloud
+190.92.144.0/24 Deny Cloud
+190.92.180.0/22 Deny Cloud
+190.92.184.0/22 Deny Cloud
 192.3.201.0/24 Deny Cloud
 198.46.134.0/24 Deny Cloud
 198.144.188.0/24 Deny Cloud
+200.69.20.0/22 Deny Cloud
 208.116.56.0/24 Deny Cloud
+209.124.66.0/23 Deny Cloud
+209.124.68.0/23 Deny Cloud
+209.124.94.0/23 Deny Cloud
+216.137.180.0/22 Deny Cloud
+216.137.184.0/23 Deny Cloud
 Origin: US
 154.16.112.0/24 Deny Cloud
 154.16.114.0/23 Deny Cloud
@@ -62987,20 +63079,35 @@ Tag: IPGLOBE INTERNET LTDA
 
 # ASN 51396 ("Pfcloud UG").
 # Brute-force attacks, port scans, hacking, and spam detected from here.
-# Stop Forum Spam (SFS) listings: 16,932.
+# Stop Forum Spam (SFS) listings: 108.
 # Updated: 2025.10.30
 
-89.251.10.0/24 Deny Cloud
-Origin: AU
+31.57.37.0/24 Deny Cloud
+31.57.185.0/24 Deny Cloud
+94.183.174.0/24 Deny Cloud
+176.223.188.0/24 Deny Cloud
+217.60.197.0/24 Deny Cloud
+217.60.241.0/24 Deny Cloud
+217.60.250.0/24 Deny Cloud
+Origin: AE
+5.175.215.0/24 Deny Cloud
 45.135.193.0/24 Deny Cloud
 45.135.194.0/24 Deny Cloud
-45.153.34.0/24 Deny Cloud
-176.65.132.0/24 Deny Cloud
+176.65.134.0/24 Deny Cloud
 176.65.148.0/22 Deny Cloud
 Origin: DE
-45.156.87.0/24 Deny Cloud
+88.214.50.0/24 Deny Cloud
+138.249.125.0/24 Deny Cloud
+185.235.167.0/24 Deny Cloud
+Origin: HK
+185.197.182.0/24 Deny Cloud
+Origin: IL
 204.76.203.0/24 Deny Cloud
 Origin: NL
+45.144.212.0/24 Deny Cloud
+Origin: UA
+23.176.184.0/24 Deny Cloud
+Origin: US
 Profile: Dedicated;Infrastructure/Transit;Webhosting
 Tag: Pfcloud UG
 
@@ -71865,7 +71972,7 @@ Tag: Bucklog SARL
 # ASN 213194 ("Nechaev Dmitry Sergeevich").
 # Brute-force, RDP, and synflood attacks, port scans, and hacking detected from
 # here.
-# Updated: 2025.08.04
+# Updated: 2025.08.04 / Checked: 2026.12.04
 
 193.37.69.0/24 Deny Cloud
 Origin: RU
@@ -72250,83 +72357,96 @@ Tag: Proper Support LLP
 # ASN 400619 ("AROSSCLOUD INC").
 # Brute-force, SSH, and webapp attacks, port scans, hacking, and spam detected
 # from here.
-# Stop Forum Spam (SFS) listings: 3.
-# Updated: 2025.09.13
+# Updated: 2026.12.04
 
-103.14.100.0/22 Deny Cloud
-116.193.164.0/22 Deny Cloud
-Origin: CN
 14.192.4.0/22 Deny Cloud
 43.224.224.0/22 Deny Cloud
 83.229.40.0/21 Deny Cloud
-103.82.168.0/22 Deny Cloud
-103.90.172.0/24 Deny Cloud
 103.112.96.0/22 Deny Cloud
+103.138.12.0/24 Deny Cloud
 103.148.150.0/23 Deny Cloud
 103.179.242.0/23 Deny Cloud
-103.211.68.0/22 Deny Cloud
 103.215.76.0/22 Deny Cloud
-115.42.60.0/22 Deny Cloud
 116.213.40.0/22 Deny Cloud
-123.253.226.0/23 Deny Cloud
-160.202.44.0/22 Deny Cloud
-202.179.152.0/22 Deny Cloud
+162.4.40.0/23 Deny Cloud
+191.124.0.0/17 Deny Cloud
+191.124.128.0/18 Deny Cloud
+191.124.192.0/20 Deny Cloud
+191.124.208.0/21 Deny Cloud
+191.124.216.0/23 Deny Cloud
+191.124.224.0/21 Deny Cloud
+191.124.232.0/22 Deny Cloud
 203.91.72.0/21 Deny Cloud
 Origin: HK
-45.195.120.0/21 Deny Cloud
-45.204.4.0/22 Deny Cloud
-Origin: MU
 103.156.24.0/23 Deny Cloud
 161.248.86.0/23 Deny Cloud
 183.90.186.0/23 Deny Cloud
 Origin: MY
 102.204.220.0/23 Deny Cloud
 Origin: NG
+45.195.120.0/21 Deny Cloud
+45.204.4.0/22 Deny Cloud
 154.84.32.0/19 Deny Cloud
 154.89.144.0/22 Deny Cloud
 154.89.150.0/24 Deny Cloud
-154.89.152.0/21 Deny Cloud
+154.89.154.0/23 Deny Cloud
+154.89.156.0/24 Deny Cloud
+154.89.158.0/23 Deny Cloud
 154.89.160.0/19 Deny Cloud
-154.89.192.0/20 Deny Cloud
+154.89.192.0/23 Deny Cloud
+154.89.195.0/24 Deny Cloud
+154.89.196.0/22 Deny Cloud
+154.89.200.0/21 Deny Cloud
+154.91.56.0/21 Deny Cloud
 154.91.176.0/20 Deny Cloud
-154.193.192.0/19 Deny Cloud
-154.193.224.0/20 Deny Cloud
-154.202.117.0/24 Deny Cloud
 154.202.118.0/23 Deny Cloud
-154.202.120.0/21 Deny Cloud
 154.204.8.0/21 Deny Cloud
 154.204.128.0/18 Deny Cloud
-154.210.2.0/24 Deny Cloud
 154.210.16.0/20 Deny Cloud
 154.211.4.0/22 Deny Cloud
 154.213.64.0/20 Deny Cloud
-154.217.234.0/23 Deny Cloud
 154.217.236.0/22 Deny Cloud
-154.217.240.0/21 Deny Cloud
+154.217.240.0/20 Deny Cloud
 154.222.224.0/20 Deny Cloud
 156.224.20.0/22 Deny Cloud
 156.224.24.0/22 Deny Cloud
 156.224.30.0/24 Deny Cloud
 156.224.63.0/24 Deny Cloud
-156.235.104.0/21 Deny Cloud
-156.239.24.0/21 Deny Cloud
+156.235.108.0/22 Deny Cloud
 156.239.32.0/20 Deny Cloud
 156.239.48.0/22 Deny Cloud
-156.241.128.0/18 Deny Cloud
-156.254.0.0/19 Deny Cloud
+156.241.140.0/22 Deny Cloud
+156.241.144.0/20 Deny Cloud
+156.241.160.0/20 Deny Cloud
+156.241.176.0/21 Deny Cloud
+156.241.184.0/22 Deny Cloud
+156.254.0.0/22 Deny Cloud
+156.254.4.0/24 Deny Cloud
+156.254.8.0/21 Deny Cloud
+156.254.16.0/22 Deny Cloud
+156.254.22.0/23 Deny Cloud
+156.254.24.0/21 Deny Cloud
 Origin: SC
-23.132.132.0/24 Deny Cloud
-38.12.0.0/18 Deny Cloud
+23.153.36.0/24 Deny Cloud
 38.14.216.0/21 Deny Cloud
 38.14.224.0/21 Deny Cloud
 38.14.240.0/20 Deny Cloud
-38.38.248.0/23 Deny Cloud
-38.55.128.0/21 Deny Cloud
 38.55.144.0/21 Deny Cloud
 38.55.160.0/19 Deny Cloud
-38.55.192.0/18 Deny Cloud
-38.165.0.0/20 Deny Cloud
-38.165.32.0/19 Deny Cloud
+38.55.196.0/23 Deny Cloud
+38.55.200.0/21 Deny Cloud
+38.55.208.0/20 Deny Cloud
+38.55.224.0/20 Deny Cloud
+38.55.240.0/21 Deny Cloud
+38.55.248.0/22 Deny Cloud
+38.55.255.0/24 Deny Cloud
+179.199.192.0/18 Deny Cloud
+186.241.64.0/19 Deny Cloud
+186.241.96.0/21 Deny Cloud
+186.244.240.0/21 Deny Cloud
+186.244.248.0/23 Deny Cloud
+186.244.252.0/22 Deny Cloud
+204.115.200.0/23 Deny Cloud
 Origin: US
 Profile: Dedicated;Webhosting
 Tag: AROSSCLOUD INC
@@ -77056,6 +77176,18 @@ Tag: Julian Achter
 Origin: IR
 Profile: Restricted/Unidentifiable
 Tag: Patron Technology Persia Ltd
+
+
+# ASN 208286 ("Max tv SH. P. K").
+# Brute-force, SSH, and webapp attacks, port scans, and hacking detected from
+# here. Dead homepage.
+# Updated: 2026.11.26
+
+185.222.138.0/24 Deny Cloud
+193.176.125.0/24 Deny Cloud
+Origin: XK
+Profile: Restricted/Unidentifiable
+Tag: maxtv.cn
 
 
 # ---

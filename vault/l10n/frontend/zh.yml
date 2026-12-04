@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Chinese language data for the front-end (last modified: 2026.12.03).
+# This file: Chinese language data for the front-end (last modified: 2026.12.04).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -205,7 +205,7 @@ checkbox:
 config: !lazy
  abuseipdb: {"zh-Hans": "AbuseIPDB 模块的配置。", "zh-Hant": "AbuseIPDB 模組的設定。"}
  abuseipdb_api_key: &EnterAPIKey {"zh-Hans": "请在此处输入您的 API 密钥。", "zh-Hant": "請在此處輸入您的 API 金鑰。"}
- abuseipdb_build_profiles_from_usage_type: {"zh-Hans": "是否根据 API 返回的使用类型构建分类？ False（假）= 否。 True（真）= 是。 默认值 = True。", "zh-Hant": "是否根據 API 傳回的使用類型建構分類？ False（假）= 否。 True（真）= 是。 預設值 = True。"}
+ abuseipdb_build_profiles_from_usage_type: {"zh-Hans": "是否根据 API 返回的使用类型构建分类？ False（假） = 否。 True（真） = 是。 默认值 = True。", "zh-Hant": "是否根據 API 傳回的使用類型建構分類？ False（假） = 否。 True（真） = 是。 預設值 = True。"}
  abuseipdb_max_age_in_days: {"zh-Hans": "执行查询时考虑报告的最大天数（必须为 1 至 365 之间的数字）。 默认值 = 365。", "zh-Hant": "執行查詢時考慮報告的最大天數（必須為 1 至 365 之間的數字）。 預設值 = 365。"}
  abuseipdb_max_cs_for_captcha: {"zh-Hans": "提供验证码所允许的最大置信度分数（必须为 0 至 100 之间的数字）。 默认值 = 10。", "zh-Hant": "提供驗證碼所允許的最大信賴分數（必須為 0 至 100 之間的數字）。 預設值 = 10。"}
  abuseipdb_minimum_confidence_score: {"zh-Hans": "CIDRAM 阻止某个 IP 地址所需的最低置信度分数（必须为 0 至 100 之间的数字）。 默认值 = 50。", "zh-Hant": "CIDRAM 阻止某個 IP 位址所需的最低信賴分數（必須為 0 至 100 之間的數字）。 預設值 = 50。"}
@@ -309,7 +309,7 @@ config: !lazy
  frontend_theme: {"zh-Hans": "用于前端的主题。", "zh-Hant": "用於前端的主題。"}
  frontend_theme_mode: {"zh-Hans": "用于前端主题的模式。", "zh-Hant": "用於前端主題的模式。"}
  general: {"zh-Hans": "常规配置（任何不属于其他类别的核心配置）。", "zh-Hant": "一般設定（任何不屬於其他類別的核心設定）。"}
- general_allow_gethostbyaddr_lookup: {"zh-Hans": "当 UDP 不可用时，是否允许 gethostbyaddr 查询？ True（真）= 是【默认】；False（假）= 否。", "zh-Hant": "當 UDP 不可用時，是否允許 gethostbyaddr 查詢？ True（真）= 是【預設】；False（假）= 否。"}
+ general_allow_gethostbyaddr_lookup: {"zh-Hans": "当 UDP 不可用时，是否允许 gethostbyaddr 查询？ True（真） = 是【默认】； False（假） = 否。", "zh-Hant": "當 UDP 不可用時，是否允許 gethostbyaddr 查詢？ True（真） = 是【預設】； False（假） = 否。"}
  general_default_algo: {"zh-Hans": "定义今后所有密码和会话要使用的算法。", "zh-Hant": "定義今後所有密碼和工作階段要使用的演算法。"}
  general_default_dns: {"zh-Hans": "用于主机名查询的 DNS 服务器列表。 警告：除非您清楚自己在做什么，否则请勿更改此项！", "zh-Hant": "用於主機名稱查詢的 DNS 伺服器列表。 警告：除非您清楚自己在做什麼，否則請勿變更此項！"}
  general_default_timeout: {"zh-Hans": "用于外部请求的默认超时？ 默认 = 12 秒。", "zh-Hant": "用於外部請求的預設逾時？ 預設 = 12 秒。"}
@@ -323,14 +323,14 @@ config: !lazy
  general_emailaddr_display_style: {"zh-Hans": "您希望以何种方式向用户显示电子邮件地址？", "zh-Hant": "您希望以何種方式向使用者顯示電子郵件地址？"}
  general_fields: {"zh-Hans": "用于阻止事件（请求被阻止时）的字段控件。", "zh-Hant": "用於阻止事件（請求被阻止時）的欄位控制項。"}
  general_force_hostname_lookup:
-  zh-Hans: "强制进行主机名查询？ True（真）= 是；False（假）= 否【默认】。 主机名查询通常以“按需”方式执行，但可以对所有请求强制进行。 这样做可能有助于在日志文件中提供更详细的信息，但也可能对性能产生轻微的负面影响。"
-  zh-Hant: "強制進行主機名稱查詢？ True（真）= 是；False（假）= 否【預設】。 主機名稱查詢通常以「按需」方式執行，但可以對所有請求強制進行。 這樣做可能有助於在日誌檔案中提供更詳細的資訊，但也可能對效能產生輕微的負面影響。"
+  zh-Hans: "强制进行主机名查询？ True（真） = 是； False（假） = 否【默认】。 主机名查询通常以“按需”方式执行，但可以对所有请求强制进行。 这样做可能有助于在日志文件中提供更详细的信息，但也可能对性能产生轻微的负面影响。"
+  zh-Hant: "強制進行主機名稱查詢？ True（真） = 是； False（假） = 否【預設】。 主機名稱查詢通常以「按需」方式執行，但可以對所有請求強制進行。 這樣做可能有助於在日誌檔案中提供更詳細的資訊，但也可能對效能產生輕微的負面影響。"
  general_http_response_header_code: {"zh-Hans": "阻止请求时，CIDRAM 应发送哪个 HTTP 状态消息？", "zh-Hant": "阻止請求時，CIDRAM 應傳送哪個 HTTP 狀態訊息？"}
  general_ipaddr:
   zh-Hans: "在哪里可以找到连接请求的 IP 地址？（对于 Cloudflare 等服务有用）。 默认 = REMOTE_ADDR。 警告：除非您清楚自己在做什么，否则请勿更改此项！"
   zh-Hant: "在哪裡可以找到連線請求的 IP 位址？（對於 Cloudflare 等服務有用）。 預設 = REMOTE_ADDR。 警告：除非您清楚自己在做什麼，否則請勿變更此項！"
  general_lang: {"zh-Hans": "指定 CIDRAM 的默认语言。", "zh-Hant": "指定 CIDRAM 的預設語言。"}
- general_lang_override: {"zh-Hans": "尽可能根据 HTTP_ACCEPT_LANGUAGE 进行本地化？ True（真）= 是【默认】；False（假）= 否。", "zh-Hant": "盡可能根據 HTTP_ACCEPT_LANGUAGE 進行在地化？ True（真）= 是【預設】；False（假）= 否。"}
+ general_lang_override: {"zh-Hans": "尽可能根据 HTTP_ACCEPT_LANGUAGE 进行本地化？ True（真） = 是【默认】； False（假） = 否。", "zh-Hant": "盡可能根據 HTTP_ACCEPT_LANGUAGE 進行在地化？ True（真） = 是【預設】； False（假） = 否。"}
  general_numbers: {"zh-Hans": "您希望如何显示数字？请选择看起来最正确的示例。", "zh-Hant": "您希望如何顯示數字？請選擇看起來最正確的範例。"}
  general_request_proxy: {"zh-Hans": "如果您希望通过代理发送出站请求，请在此处指定该代理。 否则，请留空。", "zh-Hant": "如果您希望透過代理傳送出站請求，請在此處指定該代理。 否則，請留空。"}
  general_request_proxyauth:
@@ -356,11 +356,11 @@ config: !lazy
  ipapi_whitelisted_ccs: *ConfigWhitelistedCCs
  legal: "法律要求的配置。"
  legal_privacy_policy: {"zh-Hans": "要在任何生成的页面页脚中显示的相关隐私政策的地址。 请指定一个 URL，或留空以禁用。", "zh-Hant": "要在任何生成的頁面頁尾中顯示的相關隱私權政策的位址。 請指定一個 URL，或留空以停用。"}
- legal_pseudonymise_ip_addresses: {"zh-Hans": "记录日志时是否对 IP 地址进行假名化处理？ True（真）= 是【默认】；False（假）= 否。", "zh-Hant": "記錄日誌時是否對 IP 位址進行假名化處理？ True（真）= 是【預設】；False（假）= 否。"}
+ legal_pseudonymise_ip_addresses: {"zh-Hans": "记录日志时是否对 IP 地址进行假名化处理？ True（真） = 是【默认】； False（假） = 否。", "zh-Hant": "記錄日誌時是否對 IP 位址進行假名化處理？ True（真） = 是【預設】； False（假） = 否。"}
  logging: {"zh-Hans": "与日志相关的配置（不包含其他类别已涵盖的内容）。", "zh-Hant": "與日誌相關的設定（不包含其他類別已涵蓋的內容）。"}
  logging_apache_style_log: {"zh-Hans": "用于记录所有被阻止访问尝试的 Apache 风格文件。 请指定一个文件名，或留空以禁用。", "zh-Hant": "用於記錄所有被阻止存取嘗試的 Apache 風格檔案。 請指定一個檔案名稱，或留空以停用。"}
  logging_error_log: {"zh-Hans": "用于记录检测到的任何非致命错误的文件。 请指定一个文件名，或留空以禁用。", "zh-Hant": "用於記錄偵測到的任何非致命錯誤的檔案。 請指定一個檔案名稱，或留空以停用。"}
- logging_log_banned_ips: {"zh-Hans": "是否将被禁止的 IP 所发起的已阻止请求记入日志？ True（真）= 是【默认】；False（假）= 否。", "zh-Hant": "是否將被禁止的 IP 所發起的已阻止請求記入日誌？ True（真）= 是【預設】；False（假）= 否。"}
+ logging_log_banned_ips: {"zh-Hans": "是否将被禁止的 IP 所发起的已阻止请求记入日志？ True（真） = 是【默认】； False（假） = 否。", "zh-Hant": "是否將被禁止的 IP 所發起的已阻止請求記入日誌？ True（真） = 是【預設】； False（假） = 否。"}
  logging_log_rotation_action:
   zh-Hans: "日志轮转限制了任意时刻允许存在的日志文件数量。 当创建新的日志文件时，如果日志文件总数超过指定的限制，将执行指定的操作。 您可以在此处指定所需的操作。"
   zh-Hant: "日誌輪替限制了任意時刻允許存在的日誌檔案數量。 當建立新的日誌檔案時，如果日誌檔案總數超過指定的限制，將執行指定的操作。 您可以在此處指定所需的操作。"
@@ -368,8 +368,8 @@ config: !lazy
   zh-Hans: "日志轮转限制了任意时刻允许存在的日志文件数量。 当创建新的日志文件时，如果日志文件总数超过指定的限制，将执行指定的操作。 您可以在此处指定所需的限制。 值为 0 将禁用日志轮转。"
   zh-Hant: "日誌輪替限制了任意時刻允許存在的日誌檔案數量。 當建立新的日誌檔案時，如果日誌檔案總數超過指定的限制，將執行指定的操作。 您可以在此處指定所需的限制。 值為 0 將停用日誌輪替。"
  logging_log_sanitisation:
-  zh-Hans: "使用前端日志页面查看日志数据时，CIDRAM 会在显示之前对日志数据进行清理，以保护用户免受日志数据可能包含的 XSS 攻击及其他潜在威胁。 但默认情况下，记录日志期间不会进行清理。 这是为了确保日志数据准确保留，以便未来可能需要的启发式或取证分析。 但是，如果用户尝试使用外部工具读取日志数据，而该外部工具本身未执行清理流程，则用户可能会受到 XSS 攻击。 如有必要，可以使用此配置指令更改默认行为。 True（真）= 记录日志时清理数据（数据保留较不准确，但 XSS 风险较低）。 False（假）= 记录日志时不清理数据（数据保留更准确，但 XSS 风险较高）【默认】。"
-  zh-Hant: "使用前端日誌頁面檢視日誌資料時，CIDRAM 會在顯示之前對日誌資料進行清理，以保護使用者免受日誌資料可能包含的 XSS 攻擊及其他潛在威脅。 但預設情況下，記錄日誌期間不會進行清理。 這是為了確保日誌資料準確保留，以便未來可能需要的啟發式或鑑識分析。 但是，如果使用者嘗試使用外部工具讀取日誌資料，而該外部工具本身未執行清理流程，則使用者可能會受到 XSS 攻擊。 如有必要，可以使用此設定指令變更預設行為。 True（真）= 記錄日誌時清理資料（資料保留較不準確，但 XSS 風險較低）。 False（假）= 記錄日誌時不清理資料（資料保留更準確，但 XSS 風險較高）【預設】。"
+  zh-Hans: "使用前端日志页面查看日志数据时，CIDRAM 会在显示之前对日志数据进行清理，以保护用户免受日志数据可能包含的 XSS 攻击及其他潜在威胁。 但默认情况下，记录日志期间不会进行清理。 这是为了确保日志数据准确保留，以便未来可能需要的启发式或取证分析。 但是，如果用户尝试使用外部工具读取日志数据，而该外部工具本身未执行清理流程，则用户可能会受到 XSS 攻击。 如有必要，可以使用此配置指令更改默认行为。 True（真） = 记录日志时清理数据（数据保留较不准确，但 XSS 风险较低）。 False（假） = 记录日志时不清理数据（数据保留更准确，但 XSS 风险较高）【默认】。"
+  zh-Hant: "使用前端日誌頁面檢視日誌資料時，CIDRAM 會在顯示之前對日誌資料進行清理，以保護使用者免受日誌資料可能包含的 XSS 攻擊及其他潛在威脅。 但預設情況下，記錄日誌期間不會進行清理。 這是為了確保日誌資料準確保留，以便未來可能需要的啟發式或鑑識分析。 但是，如果使用者嘗試使用外部工具讀取日誌資料，而該外部工具本身未執行清理流程，則使用者可能會受到 XSS 攻擊。 如有必要，可以使用此設定指令變更預設行為。 True（真） = 記錄日誌時清理資料（資料保留較不準確，但 XSS 風險較低）。 False（假） = 記錄日誌時不清理資料（資料保留更準確，但 XSS 風險較高）【預設】。"
  logging_outbound_request_log: {"zh-Hans": "用于记录任何出站请求结果的文件。 请指定一个文件名，或留空以禁用。", "zh-Hant": "用於記錄任何出站請求結果的檔案。 請指定一個檔案名稱，或留空以停用。"}
  logging_report_log: {"zh-Hans": "用于记录发送至外部 API 的任何报告的文件。 请指定一个文件名，或留空以禁用。", "zh-Hant": "用於記錄傳送至外部 API 的任何報告的檔案。 請指定一個檔案名稱，或留空以停用。"}
  logging_serialised_log: {"zh-Hans": "用于记录所有被阻止访问尝试的序列化文件。 请指定一个文件名，或留空以禁用。", "zh-Hant": "用於記錄所有被阻止存取嘗試的序列化檔案。 請指定一個檔案名稱，或留空以停用。"}
@@ -422,8 +422,8 @@ config: !lazy
   zh-Hans: "追踪 IPv6 使用情况时使用的精度。 该值对应 CIDR 块大小。 设为 128 可获得最佳精度。 默认值 = 128。"
   zh-Hant: "追蹤 IPv6 使用情況時使用的精確度。 該值對應 CIDR 區塊大小。 設為 128 可獲得最佳精確度。 預設值 = 128。"
  rate_limiting_segregate:
-  zh-Hans: "不同域名和主机的配额应该分开还是共享？ True（真）= 配额将分开。 False（假）= 配额将共享【默认】。"
-  zh-Hant: "不同網域名稱和主機的配額應該分開還是共享？ True（真）= 配額將分開。 False（假）= 配額將共享【預設】。"
+  zh-Hans: "不同域名和主机的配额应该分开还是共享？ True（真） = 配额将分开。 False（假） = 配额将共享【默认】。"
+  zh-Hant: "不同網域名稱和主機的配額應該分開還是共享？ True（真） = 配額將分開。 False（假） = 配額將共享【預設】。"
  sfs: {"zh-Hans": "Stop Forum Spam 模块的配置。", "zh-Hant": "Stop Forum Spam 模組的設定。"}
  shodandb: {"zh-Hans": "ShodanDB（Shodan InternetDB）模块的配置。", "zh-Hant": "ShodanDB（Shodan InternetDB）模組的設定。"}
  shodandb_api_base:
@@ -466,7 +466,7 @@ config: !lazy
  signatures_default_tracktime: {"zh-Hans": "IP 地址应被追踪的时长。 默认值 = 7d0°0′0″（1 周）。", "zh-Hant": "IP 位址應被追蹤的時長。 預設值 = 7d0°0′0″（1 週）。"}
  signatures_infraction_limit: {"zh-Hans": "在某个 IP 被 IP 追踪禁止之前，允许其累积的最大违规次数。 默认值 = 10。", "zh-Hant": "在某個 IP 被 IP 追蹤禁止之前，允許其累積的最大違規次數。 預設值 = 10。"}
  signatures_shorthand: {"zh-Hans": "当请求与使用给定简写词的特征码匹配时，控制如何处理请求。", "zh-Hant": "當請求與使用給定簡寫詞的特徵碼匹配時，控制如何處理請求。"}
- signatures_tracking_override: {"zh-Hans": "是否允许模块覆盖追踪选项？ True（真）= 是【默认】；False（假）= 否。", "zh-Hant": "是否允許模組覆寫追蹤選項？ True（真）= 是【預設】；False（假）= 否。"}
+ signatures_tracking_override: {"zh-Hans": "是否允许模块覆盖追踪选项？ True（真） = 是【默认】； False（假） = 否。", "zh-Hant": "是否允許模組覆寫追蹤選項？ True（真） = 是【預設】； False（假） = 否。"}
  supplementary_cache_options: {"zh-Hans": "补充缓存选项。 注意：更改这些值可能会导致您被登出。", "zh-Hant": "補充快取選項。 注意：變更這些值可能會導致您被登出。"}
  supplementary_cache_options_enable_apcu: {"zh-Hans": "指定是否尝试使用 APCu 进行缓存。 默认值 = True。", "zh-Hant": "指定是否嘗試使用 APCu 進行快取。 預設值 = True。"}
  supplementary_cache_options_enable_memcached: {"zh-Hans": "指定是否尝试使用 Memcached 进行缓存。 默认值 = False。", "zh-Hant": "指定是否嘗試使用 Memcached 進行快取。 預設值 = False。"}

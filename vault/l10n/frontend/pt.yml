@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Portuguese language data for the front-end (last modified: 2026.12.03).
+# This file: Portuguese language data for the front-end (last modified: 2026.12.04).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -65,7 +65,9 @@ Extended Description: !lazy
   pt-BR: "Bloqueia os agentes do usuário associados a robôs indesejados e atividades nefastas."
   pt-PT: "Bloqueia os agentes do utilizador associados a robôs indesejados e atividades nefastas."
  BunnyCDN compatibility module: "Garante que o CIDRAM funcione corretamente em sites que operam atrás do BunnyCDN. Para sites que não operam por trás do BunnyCDN, este módulo não será necessário."
- Bypasses: "Os arquivos para bypass das assinaturas padrão normalmente incluído com o pacote principal."
+ Bypasses:
+  pt-BR: "Os arquivos para bypass das assinaturas padrão normalmente incluído com o pacote principal."
+  pt-PT: "Os ficheiros para bypass das assinaturas padrão normalmente incluído com o pacote principal."
  Chart.js: "Permite que o front-end gere gráficos de pizza.<br />{{Links.Chart.js}} está disponível através da licença {{Links.MIT}}."
  Cookie scanner module: "Fornece algumas proteções limitadas contra cookies perigosos."
  HTTP version checker module: "Possibilita o bloqueio de protocolos específicos e versões HTTP por meio da configuração CIDRAM."
@@ -222,14 +224,14 @@ config: !lazy
   pt-PT: "Inserido como HTML no início de todas as páginas do front-end. Isto pode ser útil caso queira incluir um logótipo do site, cabeçalho personalizado, scripts ou algo semelhante em todas estas páginas."
  frontend_enable_two_factor: "Esta diretiva determina se deve usar 2FA para contas front-end."
  frontend_frontend_log:
-  pt-BR: "Arquivo para registrar tentativas de login ao front-end. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
-  pt-PT: "Arquivo para registar tentativas de login ao front-end. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
+  pt-BR: "Um arquivo para registrar tentativas de login ao front-end. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
+  pt-PT: "Um ficheiro para registar tentativas de login ao front-end. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
  frontend_magnification: &MagnifDesc "Ampliação da fonte. Padrão = 1."
  frontend_max_login_attempts: "Número máximo de tentativas de login ao front-end. Padrão = 5."
  frontend_remotes: "Uma lista dos endereços usados pelo atualizador para buscar metadados de componentes. Isso pode precisar ser ajustado ao atualizar para uma nova versão principal, ou ao adquirir uma nova fonte para atualizações, mas em circunstâncias normais deve ser deixado de lado."
  frontend_signatures_update_event_log:
   pt-BR: "Um arquivo para registrar quando as assinaturas são atualizadas por meio do front-end. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
-  pt-PT: "Um arquivo para registar quando as assinaturas são atualizadas por meio do front-end. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
+  pt-PT: "Um ficheiro para registar quando as assinaturas são atualizadas por meio do front-end. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
  frontend_theme:
   pt-BR: "O tema a ser usado no front-end."
   pt-PT: "O tema a utilizar no front-end."
@@ -264,8 +266,8 @@ config: !lazy
   pt-PT: "Como prefere que o endereço de e-mail seja apresentado aos utilizadores?"
  general_fields: "Controles para os campos durante eventos de bloqueio (quando uma solicitação é bloqueada)."
  general_force_hostname_lookup:
-  pt-BR: "Forçar pesquisas de nome de anfitrião? True = Sim; False = Não [Padrão]. As pesquisas de nome de anfitrião normalmente são realizadas com base na necessidade, mas pode ser forçado para todos os solicitações. Isso pode ser útil como forma de fornecer informações mais detalhadas nos arquivos de log, mas também pode ter um efeito ligeiramente negativo sobre o desempenho."
-  pt-PT: "Forçar pesquisas de nome de anfitrião? True = Sim; False = Não [Padrão]. As pesquisas de nome de anfitrião normalmente são realizadas com base na necessidade, mas pode ser forçado para todos os solicitações. Isto pode ser útil como forma de fornecer informações mais detalhadas nos ficheiros de log, mas também pode ter um efeito ligeiramente negativo no desempenho."
+  pt-BR: "Forçar pesquisas de nome de anfitrião? True = Sim; False = Não [Padrão]. As pesquisas de nome de anfitrião normalmente são realizadas com base na necessidade, mas pode ser forçado para todos as solicitações. Isso pode ser útil como forma de fornecer informações mais detalhadas nos arquivos de log, mas também pode ter um efeito ligeiramente negativo sobre o desempenho."
+  pt-PT: "Forçar pesquisas de nome de anfitrião? True = Sim; False = Não [Padrão]. As pesquisas de nome de anfitrião normalmente são realizadas com base na necessidade, mas pode ser forçado para todos as solicitações. Isto pode ser útil como forma de fornecer informações mais detalhadas nos ficheiros de log, mas também pode ter um efeito ligeiramente negativo no desempenho."
  general_http_response_header_code:
   pt-BR: "Qual mensagem de status HTTP deve enviar o CIDRAM ao bloquear solicitações?"
   pt-PT: "Qual mensagem de estado HTTP deve enviar o CIDRAM ao bloquear solicitações?"
@@ -279,7 +281,7 @@ config: !lazy
  general_numbers: "Como você prefere que os números sejam exibidos? Selecione o exemplo que parece mais correto para você."
  general_request_proxy:
   pt-BR: "Se você quiser que solicitações de saída sejam enviadas por meio de um proxy, especifique esse proxy aqui. Caso contrário, deixe em branco."
-  pt-PT: "Se quiser que os solicitações de saída sejam enviados através de um proxy, especifique esse proxy aqui. Caso contrário, deixe em branco."
+  pt-PT: "Se quiser que as solicitações de saída sejam enviados através de um proxy, especifique esse proxy aqui. Caso contrário, deixe em branco."
  general_request_proxyauth:
   pt-BR: "Se estiver enviando solicitações de saída por meio de um proxy e se esse proxy exigir um nome de usuário e uma senha, especifique esse nome de usuário e senha aqui (por exemplo, <code>user:pass</code>). Caso contrário, deixe em branco."
   pt-PT: "Se estiver a enviar solicitações de saída por meio de um proxy e se esse proxy exigir um nome de utilizador e uma senha, especifique esse nome de utilizador e senha aqui (por exemplo, <code>user:pass</code>). Caso contrário, deixe em branco."
@@ -302,7 +304,7 @@ config: !lazy
  hcaptcha: "Configuração para hCaptcha (fornece uma maneira para os humanos recuperarem o acesso quando bloqueados)."
  hcaptcha_api: &CaptchaAPI "Qual API usar?"
  hcaptcha_expiry: &CaptchaExpiry "Número de horas para lembrar instâncias CAPTCHA. Padrão = 720 (1 mês)."
- hcaptcha_hcaptcha_log: &CaptchaLogFile {"pt-BR": "Registrar todas as tentativas de CAPTCHA? Se sim, especificar o nome a ser usado para o arquivo de log. Se não, deixe esta variável em branco.", "pt-PT": "Registar todas as tentativas de CAPTCHA? Se sim, especificar o nome a utilizar para o arquivo de log. Se não, deixe esta variável em branco."}
+ hcaptcha_hcaptcha_log: &CaptchaLogFile {"pt-BR": "Registrar todas as tentativas de CAPTCHA? Se sim, especificar o nome a ser usado para o arquivo de log. Se não, deixe esta variável em branco.", "pt-PT": "Registar todas as tentativas de CAPTCHA? Se sim, especificar o nome a utilizar para o ficheiro de log. Se não, deixe esta variável em branco."}
  hcaptcha_lockip: &CaptchaLockIP "Ligar CAPTCHA para IPs?"
  hcaptcha_lockuser: &CaptchaLockUser {"pt-BR": "Ligar CAPTCHA para os usuários?", "pt-PT": "Ligar CAPTCHA para os utilizadores?"}
  hcaptcha_nonblocked_status_code: &CaptchaNonblockedStatusCode {"pt-BR": "Qual código de status deve ser usado ao exibir CAPTCHAs para solicitações não bloqueadas?", "pt-PT": "Qual código de estado deve ser utilizado ao exibir CAPTCHAs para solicitações não bloqueados?"}
@@ -319,14 +321,16 @@ config: !lazy
  ipapi_whitelisted_ccs: *ConfigWhitelistedCCs
  legal: "Configuração para requisitos legais."
  legal_privacy_policy: "O endereço de uma política de privacidade relevante a ser exibida no rodapé de qualquer página gerada. Especifique um URL, ou deixe em branco para desabilitar."
- legal_pseudonymise_ip_addresses: "Pseudonimiza endereços IP ao escrever os arquivos de log? True = Sim [Padrão]; False = Não."
+ legal_pseudonymise_ip_addresses:
+  pt-BR: "Pseudonimiza endereços IP ao escrever os arquivos de log? True = Sim [Padrão]; False = Não."
+  pt-PT: "Pseudonimiza endereços IP ao escrever os ficheiros de log? True = Sim [Padrão]; False = Não."
  logging: "Configuração relacionada ao log (excluindo o que é aplicável a outras categorias)."
  logging_apache_style_log:
   pt-BR: "Um arquivo no estilo da Apache para registrar todas as tentativas de acesso bloqueadas. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
-  pt-PT: "Um arquivo ao estilo da Apache para registar todas as tentativas de acesso bloqueadas. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
+  pt-PT: "Um ficheiro ao estilo da Apache para registar todas as tentativas de acesso bloqueadas. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
  logging_error_log:
   pt-BR: "Um arquivo para registrar erros detectados que não são fatais. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
-  pt-PT: "Um arquivo para registar erros detetados que não são fatais. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
+  pt-PT: "Um ficheiro para registar erros detetados que não são fatais. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
  logging_log_banned_ips: "Incluir solicitações bloqueadas de IPs banidas nos arquivos de log? True = Sim [Padrão]; False = Não."
  logging_log_rotation_action: "A rotação de log limita o número de arquivos de log que devem existir a qualquer momento. Quando novos arquivos de log são criados, se o número total de arquivos de log exceder o limite especificado, a ação especificada será executada. Você pode especificar a ação desejada aqui."
  logging_log_rotation_limit: "A rotação de log limita o número de arquivos de log que devem existir a qualquer momento. Quando novos arquivos de log são criados, se o número total de arquivos de log exceder o limite especificado, a ação especificada será executada. Você pode especificar o limite desejado aqui. Um valor de 0 desativará a rotação de log."
@@ -335,23 +339,23 @@ config: !lazy
   pt-PT: "Ao usar o front-end página para os ficheiros de log para exibir dados de log, o CIDRAM sanitiza os dados de log antes de exibi-los, para proteger os utilizadores contra ataques XSS e outras ameaças potenciais que os dados de log podem conter. No entanto, por padrão, os dados não são sanitizados durante o registro. Isso é para assegurar que os dados de log sejam preservados com precisão, para auxiliar qualquer análise heurística ou forense que possa ser necessária no futuro. No entanto, no caso de um utilizador tentar ler dados de log utilizando ferramentas externas, e se essas ferramentas externas não realizarem o seu próprio processo de sanitização, o usuário pode estar exposto a ataques XSS. Se necessário, pode alterar o comportamento padrão utilizando esta directiva de configuração. True = Sanitize dados ao registrá-lo (os dados são preservados com menos precisão, mas o risco de XSS é menor). False = Não sanitize dados ao registrá-lo (os dados são preservados com mais precisão, mas o risco de XSS é maior) [Padrão]."
  logging_outbound_request_log:
   pt-BR: "Um arquivo para registrar os resultados de quaisquer solicitações de saída. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
-  pt-PT: "Um arquivo para registar os resultados de quaisquer solicitações de saída. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
+  pt-PT: "Um ficheiro para registar os resultados de quaisquer solicitações de saída. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
  logging_report_log:
   pt-BR: "Um arquivo para registrar quaisquer denúncias enviadas para APIs externas. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
-  pt-PT: "Um arquivo para registar quaisquer denúncias enviadas para APIs externas. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
+  pt-PT: "Um ficheiro para registar quaisquer denúncias enviadas para APIs externas. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
  logging_serialised_log:
   pt-BR: "Um arquivo serializado para registrar todas as tentativas de acesso bloqueadas. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
-  pt-PT: "Um arquivo serializado para registar todas as tentativas de acesso bloqueadas. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
+  pt-PT: "Um ficheiro serializado para registar todas as tentativas de acesso bloqueadas. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
  logging_standard_log:
   pt-BR: "Um arquivo legível por humanos para registrar todas as tentativas de acesso bloqueadas. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
-  pt-PT: "Um arquivo legível por humanos para registar todas as tentativas de acesso bloqueadas. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
+  pt-PT: "Um ficheiro legível por humanos para registar todas as tentativas de acesso bloqueadas. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
  logging_truncate: "Truncar arquivos de log quando atingem um determinado tamanho? Valor é o tamanho máximo em B/KB/MB/GB/TB que um arquivo de log pode crescer antes de ser truncado. O valor padrão de 0KB desativa o truncamento (arquivos de log podem crescer indefinidamente). Nota: Aplica-se a arquivos de log individuais! O tamanho dos arquivos de log não é considerado coletivamente."
  phpmailer: "Configuração para PHPMailer (usado para autenticação de dois fatores e para notificações por e-mail)."
  phpmailer_add_reply_to_address: "O endereço de resposta a ser citado ao enviar e-mail via SMTP."
  phpmailer_add_reply_to_name: "O nome da resposta a ser citado ao enviar e-mail via SMTP."
  phpmailer_event_log:
   pt-BR: "Um arquivo para registrar todos os eventos em relação ao PHPMailer. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
-  pt-PT: "Um arquivo para registar todos os eventos em relação ao PHPMailer. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
+  pt-PT: "Um ficheiro para registar todos os eventos em relação ao PHPMailer. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
  phpmailer_host:
   pt-BR: "O host SMTP a ser usado para e-mail de saída."
   pt-PT: "O host SMTP a utilizar para o e-mail de saída."
@@ -414,7 +418,7 @@ config: !lazy
  signatures: "Configuração para assinaturas, arquivos de assinatura, módulos, etc."
  signatures_conflict_response:
   pt-BR: "Quando há muitas tentativas simultâneas de acessar os mesmos recursos (por exemplo, solicitações simultâneas para vários processos PHP na mesma máquina para os mesmos recursos), algumas dessas tentativas podem falhar. No caso raro e improvável de isso afetar arquivos de assinatura ou módulos, o CIDRAM pode ser impedido de tomar uma decisão efetiva sobre a solicitação. Se isso acontecer, a solicitação deve ser bloqueada, e qual mensagem de status HTTP o CIDRAM deve enviar?"
-  pt-PT: "Quando existem muitas tentativas simultâneas de aceder aos mesmos recursos (por exemplo, solicitações simultâneos para vários processos PHP na mesma máquina para os mesmos recursos), algumas destas tentativas podem falhar. No caso raro e improvável de isto afetar ficheiros de assinatura ou módulos, o CIDRAM pode ser impedido de tomar uma decisão eficaz sobre o solicitação. Se isto acontecer, a solicitação deve ser bloqueado, e qual a mensagem de estado HTTP que o CIDRAM deve enviar?"
+  pt-PT: "Quando existem muitas tentativas simultâneas de aceder aos mesmos recursos (por exemplo, solicitações simultâneos para vários processos PHP na mesma máquina para os mesmos recursos), algumas destas tentativas podem falhar. No caso raro e improvável de isto afetar ficheiros de assinatura ou módulos, o CIDRAM pode ser impedido de tomar uma decisão eficaz sobre a solicitação. Se isto acontecer, a solicitação deve ser bloqueado, e qual a mensagem de estado HTTP que o CIDRAM deve enviar?"
  signatures_default_tracktime:
   pt-BR: "A duração pela qual os endereços IP devem ser monitorados. Padrão = 7d0°0′0″ (1 semana)."
   pt-PT: "A duração pela qual os endereços IP devem ser monitorizados. Padrão = 7d0°0′0″ (1 semana)."
@@ -502,8 +506,10 @@ field:
  Execution order: "Ordem de execução:"
  Expiry: "Expiração"
  False (False): "False (Falso)"
- File: "Arquivo"
- Filename: "Nome do arquivo:"
+ File: {"pt-BR": "Arquivo", "pt-PT": "Ficheiro"}
+ Filename:
+  pt-BR: "Nome do arquivo:"
+  pt-PT: "Nome do ficheiro:"
  Generate output as CIDRs: "Gerar saída como CIDRs"
  Generate output as netmasks: "Gerar saída como máscaras de rede"
  Immediately: "Imediatamente."
@@ -558,7 +564,7 @@ hints_cause_fp: "*!! Alta probabilidade de causar falsos positivos devido a %s."
 hints_cclookup: "** Requer funcionalidade de pesquisa de código de país (por exemplo, através do módulo IP-API ou BGPView)."
 hints_client_hints:
  pt-BR: "!! Esta é uma dica do cliente de baixa entropia. As dicas de cliente são uma tecnologia web nova e experimental que ainda não é amplamente suportada em todos os navegadores e principais clientes. <em>Ver: {{Links.MDN.Client hints}}.</em> Embora as dicas do cliente possam ser úteis para impressão digital, já que não são amplamente suportadas, sua presença nas solicitações não deve ser assumida nem confiável. (ou seja, bloquear com base na ausência é uma má ideia)."
- pt-PT: "!! Esta é uma dica do cliente de baixa entropia. As dicas de cliente são uma tecnologia web nova e experimental que ainda não é amplamente suportada em todos os navegadores e principais clientes. <em>Ver: {{Links.MDN.Client hints}}.</em> Embora as dicas do cliente possam ser úteis para a impressão digital, já que não são amplamente suportadas, a sua presença nos solicitações não deve ser assumida nem confiável. (i.e., bloquear com base na ausência é uma má ideia)."
+ pt-PT: "!! Esta é uma dica do cliente de baixa entropia. As dicas de cliente são uma tecnologia web nova e experimental que ainda não é amplamente suportada em todos os navegadores e principais clientes. <em>Ver: {{Links.MDN.Client hints}}.</em> Embora as dicas do cliente possam ser úteis para a impressão digital, já que não são amplamente suportadas, a sua presença nas solicitações não deve ser assumida nem confiável. (i.e., bloquear com base na ausência é uma má ideia)."
 hints_client_honour: "Independentemente de como instruímos o cliente, é importante lembrar que não temos controle sobre o que o cliente escolhe fazer, e não há garantia de que o cliente honrará nossas instruções."
 hints_default_dns:
  FAQ.: "<em><a href="{{Links.CIDRAM.Docs Base Path}}readme.pt.md\#o-que-posso-usar-para-default_dns" hreflang="pt">O que posso usar para "default_dns"?</a></em>"
@@ -572,7 +578,9 @@ hints_inspection:
  pt-BR: "* Destina-se apenas à depuração de regras auxiliares. Não exibido para usuários bloqueados."
  pt-PT: "* Destina-se apenas à depuração de regras auxiliares. Não exibido para utilizadores bloqueados."
 hints_ipv6_on_32bit: "Nota: As pesquisas de IPv6 podem não funcionar corretamente em alguns sistemas de 32 bits."
-hints_logging_datetime: "Dica útil: Você pode anexar informações de data/hora aos nomes dos arquivos de log usando espaços reservados de formato de hora. Os espaços reservados para formato de hora disponíveis são exibidos em {{Links.ConfigRef.time_format}}."
+hints_logging_datetime:
+ pt-BR: "Dica útil: Você pode anexar informações de data/hora aos nomes dos arquivos de log usando espaços reservados de formato de hora. Os espaços reservados para formato de hora disponíveis são exibidos em {{Links.ConfigRef.time_format}}."
+ pt-PT: "Dica útil: Pode anexar informações de data/hora aos nomes dos ficheiros de log utilizando espaços reservados de formato de hora. Os espaços reservados para formato de hora disponíveis são exibidos em {{Links.ConfigRef.time_format}}."
 hints_pdo_dsn:
  FAQ.: "<em><a href="{{Links.CIDRAM.Docs Base Path}}readme.pt.md\#user-content-HOW_TO_USE_PDO" hreflang="pt">O que é um "PDO DSN"? Como posso usar o PDO com o CIDRAM?</a></em>"
 hints_sensitive_pages: "Nota: O que constitui uma "página confidencial" é determinado por {{Links.ConfigRef.sensitive}}."
@@ -1257,7 +1265,7 @@ state_fixer_changed:
 state_fixer_seconds: "em %s segundos"
 state_sl_totals:
  pt-BR: "Totais (Assinaturas: %s – Seções de assinatura: %s – Arquivos de assinatura: %s – Etiquetas de seção único: %s)."
- pt-PT: "Totais (Assinaturas: %s – Secções de assinatura: %s – Arquivos de assinatura: %s – Etiquetas de secção único: %s)."
+ pt-PT: "Totais (Assinaturas: %s – Secções de assinatura: %s – Ficheiros de assinatura: %s – Etiquetas de secção único: %s)."
 state_tracking:
  - {"pt-BR": "Atualmente monitorando %s endereço IP.", "pt-PT": "Atualmente a monitorizar %s endereço IP."}
  - {"pt-BR": "Atualmente monitorando %s endereços IP.", "pt-PT": "Atualmente a monitorizar %s endereços IP."}
@@ -1325,7 +1333,7 @@ tip:
  Auxiliary Rules Priority: "Prioridade (altíssima➡(igual🔄equivalente)➡baixíssima):"
  Auxiliary Rules Webhooks:
   pt-BR: "Quando uma regra é desencadeada, o CIDRAM tentará notificar quaisquer webhooks conectados sobre o evento. Um webhook é uma URL capaz de receber dados POST e pode ser útil se houver um serviço externo, aplicativo, script, etc hospedado em uma rede totalmente diferente da CIDRAM, na qual você deseja manipular os dados gerados pela CIDRAM sobre a solicitação."
-  pt-PT: "Quando uma regra é desencadeada, o CIDRAM tentará notificar quaisquer webhooks conectados sobre o evento. Um webhook é um URL capaz de receber dados POST e pode ser útil se existir um serviço externo, aplicativo, script, etc alojado numa rede totalmente diferente da CIDRAM, na qual pretende manipular os dados gerados pela CIDRAM sobre o solicitação."
+  pt-PT: "Quando uma regra é desencadeada, o CIDRAM tentará notificar quaisquer webhooks conectados sobre o evento. Um webhook é um URL capaz de receber dados POST e pode ser útil se existir um serviço externo, aplicativo, script, etc alojado numa rede totalmente diferente da CIDRAM, na qual pretende manipular os dados gerados pela CIDRAM sobre a solicitação."
  Auxiliary Rules:
   pt-BR: "Você pode usar esta página para criar, deletar e modificar regras auxiliares para o CIDRAM."
   pt-PT: "Pode utilizar esta página para criar, deletar e modificar regras auxiliares para o CIDRAM."
@@ -1353,7 +1361,7 @@ tip:
   pt-PT: "Insira os agentes do utilizador aqui."
  File Manager:
   pt-BR: "O gerenciador de arquivos permite deletar, editar, carregar e descarregar arquivos. Use com cuidado (você poderia quebrar sua instalação com este)."
-  pt-PT: "O gerenciador de arquivos permite deletar, editar, carregar e descarregar ficheiros. Use com cuidado (poderia quebrar a sua instalação com este)."
+  pt-PT: "O gerenciador de ficheiros permite deletar, editar, carregar e descarregar ficheiros. Use com cuidado (poderia quebrar a sua instalação com este)."
  Greeting: "Olá, %s."
  Home: "Esta é a página principal do CIDRAM front-end. Selecione um link no menu de navegação à esquerda para continuar."
  How many infractions to incur: "Quantas infrações incorrer."
@@ -1406,16 +1414,16 @@ warning: !lazy
  Cookies: "Nota: CIDRAM usa um cookie para autenticar logins. Ao efetuar o login, você dá seu consentimento para que um cookie seja criado e armazenado pelo seu navegador."
  Editing PHP files:
   pt-BR: "Atenção: Algumas soluções de segurança de hospedagem na web são conhecidas por banir automaticamente endereços IP ao detectar tags PHP em solicitações (por exemplo, ao modificar arquivos PHP por meio de um navegador). O CIDRAM não tem como saber se seu serviço de hospedagem na web usa tal solução de segurança. Para evitar tais problemas, é recomendado não editar arquivos PHP dessa forma quando possível."
-  pt-PT: "Atenção: Algumas soluções de segurança de alojamento web são conhecidas por banir automaticamente os endereços IP ao detetar tags PHP em solicitações (por exemplo, ao modificar arquivos PHP por meio de um navegador). O CIDRAM não tem forma de saber se o seu serviço de alojamento web utiliza tal solução de segurança. Para evitar tais problemas, é recomendado não editar ficheiros PHP desta forma quando possível."
+  pt-PT: "Atenção: Algumas soluções de segurança de alojamento web são conhecidas por banir automaticamente os endereços IP ao detetar tags PHP em solicitações (por exemplo, ao modificar ficheiros PHP por meio de um navegador). O CIDRAM não tem forma de saber se o seu serviço de alojamento web utiliza tal solução de segurança. Para evitar tais problemas, é recomendado não editar ficheiros PHP desta forma quando possível."
  Extremely common passwords should be avoided: "Atenção: Senhas extremamente comuns devem ser evitadas."
  IP tests are disabled: "Atenção: Os testes de IP estão desabilitados! Os arquivos de assinatura não podem ser utilizados até que isso seja resolvido."
  JavaScript required: "Atenção: Algumas funcionalidades do front-end requerem JavaScript. Para garantir que todo o front-end se comporte conforme o esperado, é recomendável ativar o JavaScript."
  Likely to be overwritten:
   pt-BR: "Atenção: O arquivo que você está editando no momento pertence ao componente \"%s\". Quaisquer alterações feitas neste arquivo provavelmente serão sobrescritas na próxima vez que o componente for atualizado."
-  pt-PT: "Atenção: O arquivo que está a editar no momento pertence ao componente \"%s\". Quaisquer alterações feitas neste ficheiro provavelmente serão sobrescritas na próxima vez que o componente for atualizado."
+  pt-PT: "Atenção: O ficheiro que está a editar no momento pertence ao componente \"%s\". Quaisquer alterações feitas neste ficheiro provavelmente serão sobrescritas na próxima vez que o componente for atualizado."
  Likely to become corrupted:
   pt-BR: "Atenção: Bytes não UTF-8 foram detectados no arquivo que está sendo editado. O arquivo será provavelmente corrompido se editado usando esta funcionalidade específica."
-  pt-PT: "Atenção: Bytes não UTF-8 foram detetados no arquivo que está a ser editado. O ficheiro será provavelmente corrompido se editado utilizando esta funcionalidade específica."
+  pt-PT: "Atenção: Bytes não UTF-8 foram detetados no ficheiro que está a ser editado. O ficheiro será provavelmente corrompido se editado utilizando esta funcionalidade específica."
  Modules are disabled: "Atenção: Os módulos estão desabilitados! Os módulos não podem ser utilizados até que isso seja resolvido."
  No modules are active:
   pt-BR: "Atenção: Nenhum módulo está ativo! Os módulos podem ser ativados usando as páginas de configuração ou atualizações."

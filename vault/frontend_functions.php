@@ -8,7 +8,7 @@
  * License: GNU/GPLv2
  * @see LICENSE.txt
  *
- * This file: Front-end functions file (last modified: 2026.06.22).
+ * This file: Front-end functions file (last modified: 2026.12.08).
  */
 
 /**
@@ -1132,9 +1132,10 @@ $CIDRAM['Formatter'] = function (&$In, $BlockLink = '', $Current = '', $FieldSep
             $Parts[2] = array_unique($Parts[2]);
             foreach ($Parts[2] as $ThisPart) {
                 $ThisPartUnsafe = str_replace(['&gt;', '&lt;'], ['>', '<'], $ThisPart);
+                $CIDRAM['Demojibakefier']->Last = '';
                 $TestString = $CIDRAM['Demojibakefier']->guard($ThisPartUnsafe);
                 $Alternate = (
-                    $TestString !== $ThisPartUnsafe && $CIDRAM['Demojibakefier']->Last
+                    $TestString !== $ThisPartUnsafe && $CIDRAM['Demojibakefier']->Last !== ''
                 ) ? '<code dir="ltr">🔁' . $CIDRAM['Demojibakefier']->Last . '➡️UTF-8' . $FieldSeparator . '</code>' . str_replace(['<', '>'], ['&lt;', '&gt;'], $TestString) . "<br />\n" : '';
                 if (!$ThisPart || $ThisPart === $Current) {
                     $Section = str_replace(

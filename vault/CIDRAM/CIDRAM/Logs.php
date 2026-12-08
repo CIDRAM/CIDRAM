@@ -8,7 +8,7 @@
  * License: GNU/GPLv2
  * @see LICENSE.txt
  *
- * This file: Methods used by the logs page (last modified: 2026.07.19).
+ * This file: Methods used by the logs page (last modified: 2026.12.08).
  */
 
 namespace CIDRAM\CIDRAM;
@@ -107,6 +107,7 @@ trait Logs
                 $Parts[2] = \array_unique($Parts[2]);
                 foreach ($Parts[2] as $ThisPart) {
                     $ThisPartUnsafe = \str_replace(['&lt;', '&gt;', '&#34;'], ['<', '>', '"'], $ThisPart);
+                    $this->Demojibakefier->Last = '';
                     $TestString = $this->Demojibakefier->guard($ThisPartUnsafe);
                     $IPSVGs = ' ';
                     if ($this->expandIpv4($ThisPart, true) || $this->expandIpv6($ThisPart, true)) {
@@ -118,7 +119,7 @@ trait Logs
                         }
                     }
                     $Alternate = (
-                        $TestString !== $ThisPartUnsafe && $this->Demojibakefier->Last
+                        $TestString !== $ThisPartUnsafe && $this->Demojibakefier->Last !== ''
                     ) ? '<code dir="ltr">🔁' . $this->Demojibakefier->Last . '➡️UTF-8' . $FieldSeparator . '</code>' . \str_replace(['<', '>', '"'], ['&lt;', '&gt;', '&#34;'], $TestString) . "<br />\n" : '';
                     if ($ThisPart === '' || $ThisPart === $Current) {
                         if ($ThisPart === '') {

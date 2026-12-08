@@ -68,7 +68,7 @@ CIDRAM Core:
    Checksum: "4355335f70f532ab31b4fe22f3fee050b896d05150c1374bc68258ffc50a7215:20993"
 CIDRAM Front-End:
  Name: "CIDRAM Front-End"
- Version: "4.2.3"
+ Version: "4.2.4-DEV+263410"
  Dependencies:
   PHP: "^7.2|^8"
   CIDRAM Core: "Latest"
@@ -523,7 +523,7 @@ CIDRAM Front-End:
    Checksum: "26f836285ce79c947983569023b606cdedc19f6507ec17e03c7cbf722d022d4e:90923"
   CIDRAM/CIDRAM/Logs.php:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/CIDRAM/CIDRAM/Logs.php"
-   Checksum: "773b6b96a600f8a5816df70c54a6cd45ee3200362d5d17a68507cb3b395b19f1:24362"
+   Checksum: "73d7703c2307061775fbe069ccd23714dc75ec815d4c259a80aa346eb3b02cf1:24423"
   CIDRAM/CIDRAM/RangeTables.php:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/CIDRAM/CIDRAM/RangeTables.php"
    Checksum: "48d758fc28e7db0796a037b773b3de55b7a35cb8ad9c55b394c5b2ef37123098:39586"
@@ -601,23 +601,23 @@ CIDRAM Front-End:
    Checksum: "9e4cf3bbd72ec40566d32f7ef48a8cc63745636715e3c98f0d2b34f88cc0b291:31169"
 Common Classes Package:
  Name: "Common Classes Package"
- Version: "2.16.2"
+ Version: "2.16.3"
  Dependencies:
   PHP: "^7.2|^8"
- Release Notes For: ["2.14.1", "2.14.2", "2.15.0", "2.16.0", "2.16.1", "2.16.2"]
+ Release Notes For: ["2.14.1", "2.14.2", "2.15.0", "2.16.0", "2.16.1", "2.16.2", "2.16.3"]
  When Update Succeeds:
   - "foreach {Components.RemoteMeta.Common Classes Package.Release Notes For} as Key => Value if {Components.Meta.Common Classes Package.Version}<{Value}&&{Components.RemoteMeta.Common Classes Package.Version}>={Value} then queue message response.release_notes https://github.com/Maikuolan/Common/releases/tag/v{Value} Common Classes Package v{Value}"
  Uninstallable: false
  Files:
   Maikuolan/Common/Cache.php:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/Maikuolan/Common/Cache.php"
-   Checksum: "8c4408ddaa469ff5ec729262704b7ff096afb226a8a4cec293b15c7f6fd1a155:58061"
+   Checksum: "51fef89ae7e04caa0009595c5a2fce1ecb41ed25e228c47b595f6124f330a474:68202"
   Maikuolan/Common/CommonAbstract.php:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/Maikuolan/Common/CommonAbstract.php"
-   Checksum: "70adfa388104695a6f852a405edbacf4acffa1d30556d458719ab319a9ae40be:4115"
+   Checksum: "835fbc58ee2c81d34f45cb33ccfa28f363d452a0af8256b1ab69f8de142363a7:4268"
   Maikuolan/Common/ComplexStringHandler.php:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/Maikuolan/Common/ComplexStringHandler.php"
-   Checksum: "1f81d3a6731f6ed946916cfe94dd8b1880693c4dea1d776c580224e9e64942f6:6353"
+   Checksum: "f6a3252a733f23acb846723b08ed4d025de5c20c63a57818ad004de9dc7004f4:6349"
   Maikuolan/Common/Context.php:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/Maikuolan/Common/Context.php"
    Checksum: "36dfad7e0299f9aba500cc95efb05f5cd710bfe8862450f060d7e794d29bf5fb:691"
@@ -626,7 +626,7 @@ Common Classes Package:
    Checksum: "2c0dda1726826a8c8dc024b77f830c39832865894e2ff229ecbc605a5a800cd6:5162"
   Maikuolan/Common/Demojibakefier.php:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/Maikuolan/Common/Demojibakefier.php"
-   Checksum: "44e710a21eaf720355f614d8925b54434bde34d7f3c7a2a6cba0bf12608ef54c:30577"
+   Checksum: "ce80f087d6822407df378cffff5079106f7c7a8ca17f560a70cda4cdb6bbd70f:45822"
   Maikuolan/Common/Events.php:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/Maikuolan/Common/Events.php"
    Checksum: "ad9801ffc4f36e80b2e6248c8fb097a626961259044440219c737527ae3852d8:4070"
@@ -638,7 +638,7 @@ Common Classes Package:
    Checksum: "5e6d891d014c2c91f50a0532869efdab6104768e1c856e999bedf48ec494b88e:32825"
   Maikuolan/Common/LazyArray.php:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/Maikuolan/Common/LazyArray.php"
-   Checksum: "d889e8ac7648525ccb7b691c716dcb6157d42f0980b524f73f9401c9b061fb37:4760"
+   Checksum: "a6ec580300b3f1645bbe1ab6a975121ff8e624b91136211ad35cc76e3a7a5ddf:4756"
   Maikuolan/Common/Matrix.php:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/Maikuolan/Common/Matrix.php"
    Checksum: "6606ce7dd07e4a93b57d1b7719a6d4b6cdf61092bf2cdccdecf938f5e5e1c3df:9151"
@@ -653,7 +653,7 @@ Common Classes Package:
    Checksum: "b5d9f4506fe9290b52770a5c25f48fc7ece77852c46c8cdaa34842be0bef778e:28626"
   Maikuolan/Common/YAML.php:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/Maikuolan/Common/YAML.php"
-   Checksum: "d3a61a0078178d30acd1415e6e5a71afa03d9952b0a41b5c75b4c342320e571b:61106"
+   Checksum: "b03937b711dbcc6ef8d4b3aa02716a456f0306df13928dbb88db26ad0b9f6369:77274"
 IPv4:
  False Positive Risk: "Medium"
  Version: "2026.337.0"

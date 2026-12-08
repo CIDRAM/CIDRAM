@@ -1,6 +1,6 @@
 <?php
 /**
- * YAML handler (last modified: 2026.04.27).
+ * YAML handler (last modified: 2026.12.08).
  *
  * This file is a part of the "common classes package", utilised by a number of
  * packages and projects, including CIDRAM and phpMussel.
@@ -70,12 +70,22 @@ class YAML extends CommonAbstract implements \Countable
     /**
      * @var string Which PHP string functions tag coercion can leverage.
      */
-    public $AllowedStringTagsPattern = '~^(?:addslashes|bin2hex|hex2bin|html(?:_entity_decode|entities|specialchars(?:_decode)?)|lcfirst|nl2br|ord|quotemeta|str(?:_rot13|_shuffle|ip(?:_tags|c?slashes)|len|rev|tolower|toupper)|ucfirst|ucwords)$~';
+    public $AllowedStringTagsPattern = '~^(?:addslashes|bin2hex|hex2bin|html(?:_entity_decode|entities|specialchars(?:_decode)?)|lcfirst|nl2br|quotemeta|str(?:_rot13|_shuffle|ip(?:_tags|c?slashes)|len|rev|tolower|toupper)|ucfirst|ucwords)$~';
 
     /**
      * @var string Which numeric PHP functions tag coercion can leverage.
      */
-    public $AllowedNumericTagsPattern = '~^(?:a(?:bs|cosh?|sinh?|tanh?)|ceil|chr|cosh?|dec(?:bin|hex|oct)|deg2rad|exp(?:m1)?|floor|log1[0p]|rad2deg|round|sinh?|tanh?|sqrt)$~';
+    public $AllowedNumericTagsPattern = '~^(?:abs|ceil|floor|round)$~';
+
+    /**
+     * @var string Which integer PHP functions tag coercion can leverage.
+     */
+    public $AllowedIntegerTagsPattern = '~^dec(?:bin|hex|oct)$~';
+
+    /**
+     * @var string Which float PHP functions tag coercion can leverage.
+     */
+    public $AllowedFloatTagsPattern = '~^(?:a?(?:cos|sin|tan)h?|deg2rad|exp(?:m1)?|floor|log1[0p]|rad2deg|round|sqrt)$~';
 
     /**
      * @var int The depth at which flows will be rebuilt.
@@ -103,6 +113,22 @@ class YAML extends CommonAbstract implements \Countable
      *      !php/object.
      */
     public $AllowObjectSerialize = false;
+
+    /**
+     * @var array Anchors defined by block nodes, whose stored values are already resolved.
+     */
+    private $BlockAnchors = [];
+
+    /**
+     * @var string The name of an anchor awaiting the node of the last processed line.
+     */
+    private $LastAnchor = '';
+
+    /**
+     * @var bool Whether to resolve timestamps to DateTimeImmutable objects.
+     * @link https://yaml.org/type/timestamp.html
+     */
+    public $ResolveTimestamps = false;
 
     /**
      * @var bool Whether to render multi-line values.
@@ -133,6 +159,11 @@ class YAML extends CommonAbstract implements \Countable
      * @var string Whether to use chomping for the current multi-line block.
      */
     private $Chomp = '';
+
+    /**
+     * @var int Explicit indentation indicator of the current multi-line block (0 when there isn't one).
+     */
+    private $BlockIndent = 0;
 
     /**
      * @var array Used to determine which anchors have been reconstructed.
@@ -283,6 +314,9 @@ class YAML extends CommonAbstract implements \Countable
 
         $TabLen = 0;
         $SoL = 0;
+        $MayIndentlessSeq = false;
+        $InIndentlessSeq = false;
+        $ThisBlockAnchor = '';
 
         /** Continues until there aren't any new lines to process remaining. */
         while ($SoL !== false) {
@@ -295,8 +329,17 @@ class YAML extends CommonAbstract implements \Countable
             /** @var int|false Start position of the next line. */
             $SoL = ($EoL === false) ? false : $EoL + 1;
 
-            /** Strip comments and whitespace. */
-            if (!($ThisLine = \preg_replace(['/(?<!\\\\)#.*$/', '/\s+$/'], '', $ThisLine))) {
+            /**
+             * Strip comments and whitespace. The content of multi-line blocks
+             * is left as is (apart from trailing whitespace).
+             */
+            if ($this->MultiLine || $this->MultiLineFolded) {
+                $RawTab = \strspn($ThisLine, " \t");
+                $InBlockContent = $RawTab > $Depth && $RawTab < \strlen($ThisLine);
+            } else {
+                $InBlockContent = false;
+            }
+            if (!($ThisLine = \rtrim($InBlockContent ? $ThisLine : $this->stripComment($ThisLine)))) {
                 /** Line preservation for multi-line and folded blocks. .*/
                 if (($this->MultiLine || $this->MultiLineFolded) && \strlen($SendTo)) {
                     $SendTo .= "\n";
@@ -319,6 +362,28 @@ class YAML extends CommonAbstract implements \Countable
             }
 
             /**
+             * A block sequence may have the same indentation as its parent
+             * mapping key. It's gathered with one extra level of indentation.
+             * @link https://yaml.org/spec/1.2.2/#821-block-sequences
+             */
+            if ($MayIndentlessSeq || $InIndentlessSeq) {
+                $IsEntry = $ThisTab === $Depth && \preg_match('~^-(?:[ \t]|$)~', \substr($ThisLine, $ThisTab));
+                if ($MayIndentlessSeq) {
+                    $InIndentlessSeq = $IsEntry;
+                    $MayIndentlessSeq = false;
+                } elseif ($ThisTab <= $Depth) {
+                    $InIndentlessSeq = $IsEntry;
+                }
+                if ($InIndentlessSeq) {
+                    $ThisLine = ' ' . $ThisLine;
+                    $ThisTab++;
+                    if ($IsEntry) {
+                        $TabLen = $ThisTab;
+                    }
+                }
+            }
+
+            /**
              * Data indented further than the current depth can be gathered to
              * be processed recursively (e.g., sequences, multi-line data, etc).
              */
@@ -332,11 +397,11 @@ class YAML extends CommonAbstract implements \Countable
                     if ($SendTo) {
                         if ($this->MultiLine) {
                             $SendTo .= "\n";
-                        } elseif (\substr($ThisLine, $TabLen, 1) !== ' ' && \substr($SendTo, -1) !== ' ') {
+                        } elseif (\substr($ThisLine, $this->BlockIndent > 0 ? $Depth + $this->BlockIndent : $TabLen, 1) !== ' ' && \substr($SendTo, -1) !== ' ') {
                             $SendTo .= ' ';
                         }
                     }
-                    $SendTo .= \substr($ThisLine, $TabLen);
+                    $SendTo .= \substr($ThisLine, $this->BlockIndent > 0 ? $Depth + $this->BlockIndent : $TabLen);
                 }
                 continue;
             }
@@ -429,13 +494,48 @@ class YAML extends CommonAbstract implements \Countable
                 $SendTo = '';
             }
 
+            /** The node of any pending anchor is now complete. */
+            $this->setBlockAnchor($ThisBlockAnchor, $Key, $Arr);
+
+            if ($IsEntityEnd || $IsFlowSwitchEnd) {
+                continue;
+            }
+
+            /**
+             * A mapping beginning on the same line as a sequence entry, and
+             * continuing on further lines, is processed as a nested node.
+             */
+            $Nested = '';
+            if (
+                !$this->MultiLine &&
+                !$this->MultiLineFolded &&
+                \preg_match('~^([ \t]*-[ \t]+)((?:"[^"]*"|\'[^\']*\'|[^\s\[\]{}"\'&*!|>#?-][^#]*?):(?:[ \t].*)?)$~', $ThisLine, $Compact)
+            ) {
+                $Column = \strlen($Compact[1]);
+                $NextTab = ($SoL !== false && \preg_match('~\G(?:[ \t]*(?:#[^\n]*)?\n)*([ \t]*)[^ \t\n#]~', $In, $Next, 0, $SoL)) ? \strlen($Next[1]) : 0;
+                if ($NextTab > $ThisTab || \preg_match('~(?::|: +[\[{].*[\]}])$~', $Compact[2])) {
+                    $Nested = \str_repeat(' ', $Column) . $Compact[2] . "\n";
+                    $ThisLine = \substr($ThisLine, 0, $ThisTab) . '-';
+                }
+            }
+
             /** Process the current line of the data at the current depth. */
-            if (!$IsEntityEnd && !$IsFlowSwitchEnd && !$this->processLine($ThisLine, $ThisTab, $Key, $Value, $Arr)) {
+            if (!$this->processLine($ThisLine, $ThisTab, $Key, $Value, $Arr)) {
                 return false;
             }
 
             /** Needed for non-scalar coercion (sequences, merges, etc). */
             $ThisBlockTag = $this->LastResolvedTag;
+            $ThisBlockAnchor = $this->LastAnchor;
+
+            if ($Nested !== '') {
+                $SendTo = $Nested;
+                $TabLen = $Column;
+                continue;
+            }
+
+            /** Whether a block sequence at this same indentation may follow. */
+            $MayIndentlessSeq = !\preg_match('~^[ \t]*-(?:[ \t]|$)~', $ThisLine) && \preg_match('~:(?:[ \t]+![^ \t]+)?$~', $ThisLine);
         }
 
         $Success = true;
@@ -495,6 +595,8 @@ class YAML extends CommonAbstract implements \Countable
                 $Arr += $this->merge($MergeData);
             }
         }
+
+        $this->setBlockAnchor($ThisBlockAnchor, $Key, $Arr);
 
         /** Exit. */
         return $Success;
@@ -561,6 +663,61 @@ class YAML extends CommonAbstract implements \Countable
     }
 
     /**
+     * Get the scalar value of a node, which for a mapping with a "=" key is
+     * the value of that key.
+     * @link https://yaml.org/type/value.html
+     *
+     * @param mixed $Node The node.
+     * @return mixed The default value, or the node itself.
+     */
+    public function defaultValue($Node)
+    {
+        return \is_array($Node) && \array_key_exists('=', $Node) ? $Node['='] : $Node;
+    }
+
+    /**
+     * Convert a string to a timestamp if it matches the YAML timestamp type.
+     * @link https://yaml.org/type/timestamp.html
+     *
+     * @param string $In The string.
+     * @return \DateTimeImmutable|null The timestamp, or null if not a valid timestamp.
+     */
+    private function toTimestamp(string $In): ?\DateTimeImmutable
+    {
+        if (!\preg_match(
+            '~^(\d{4})-(\d\d?)-(\d\d?)(?:(?:[Tt]|[ \t]+)(\d\d?):(\d\d):(\d\d)(\.\d*)?(?:[ \t]*(Z|[-+]\d\d?(?::\d\d)?))?)?$~D',
+            $In,
+            $M
+        )) {
+            return null;
+        }
+
+        /** The relaxed month and day forms are only permitted with a time. */
+        if (!isset($M[4]) && \strlen($In) !== 10) {
+            return null;
+        }
+        $Hour = (int)($M[4] ?? 0);
+        $Minute = (int)($M[5] ?? 0);
+        $Second = (int)($M[6] ?? 0);
+        if (!\checkdate((int)$M[2], (int)$M[3], (int)$M[1]) || $Hour > 23 || $Minute > 59 || $Second > 59) {
+            return null;
+        }
+        $Zone = $M[8] ?? 'Z';
+        if ($Zone === 'Z') {
+            $Zone = '+00:00';
+        } else {
+            $Parts = \explode(':', \substr($Zone, 1));
+            $Zone = \sprintf('%s%02d:%02d', $Zone[0], $Parts[0], $Parts[1] ?? 0);
+        }
+        $Fraction = \str_pad(\substr($M[7] ?? '', 1, 6), 6, '0');
+        $Out = \DateTimeImmutable::createFromFormat(
+            'Y-m-d H:i:s.u P',
+            \sprintf('%04d-%02d-%02d %02d:%02d:%02d.%s %s', $M[1], $M[2], $M[3], $Hour, $Minute, $Second, $Fraction, $Zone)
+        );
+        return $Out === false ? null : $Out;
+    }
+
+    /**
      * Normalises the values defined by the processLine method.
      *
      * @param string $Value The value to be normalised.
@@ -591,16 +748,23 @@ class YAML extends CommonAbstract implements \Countable
             /** Check for anchors and populate if necessary. */
             $AnchorMatches = [];
             if (
-                \preg_match('~^&([\dA-Za-z]+) +(.*)$~', $Value, $AnchorMatches) &&
+                \preg_match('~^&([\dA-Za-z_.-]+) +(.*)$~', $Value, $AnchorMatches) &&
                 isset($AnchorMatches[1], $AnchorMatches[2])
             ) {
                 $Value = $AnchorMatches[2];
                 $this->Anchors[$AnchorMatches[1]] = $Value;
+                unset($this->BlockAnchors[$AnchorMatches[1]]);
             } elseif (
-                \preg_match('~^\*([\dA-Za-z]+)$~', $Value, $AnchorMatches) &&
-                isset($AnchorMatches[1], $this->Anchors[$AnchorMatches[1]])
+                \preg_match('~^\*([\dA-Za-z_.-]+)$~', $Value, $AnchorMatches) &&
+                \array_key_exists($AnchorMatches[1], $this->Anchors)
             ) {
                 $Value = $this->Anchors[$AnchorMatches[1]];
+                if (isset($this->BlockAnchors[$AnchorMatches[1]])) {
+                    if ($Tag !== '') {
+                        $Value = $this->coerce($Value, $EnforceScalar, $Tag);
+                    }
+                    return;
+                }
             }
 
             /** Check for inline variables. */
@@ -629,8 +793,8 @@ class YAML extends CommonAbstract implements \Countable
             ['`', '`', 1],
             ["\x91", "\x92", 1],
             ["\x93", "\x94", 1],
-            ["\xe2\x80\x98", "\xe2\x80\x99", 3],
-            ["\xe2\x80\x9c", "\xe2\x80\x9d", 3]
+            ["\xE2\x80\x98", "\xE2\x80\x99", 3],
+            ["\xE2\x80\x9C", "\xE2\x80\x9D", 3]
         ] as $Wrapper) {
             if (\substr($Value, 0, $Wrapper[2]) === $Wrapper[0] && \substr($Value, $ValueLen - $Wrapper[2]) === $Wrapper[1]) {
                 $Value = \substr($Value, $Wrapper[2], $ValueLen - ($Wrapper[2] * 2));
@@ -658,6 +822,11 @@ class YAML extends CommonAbstract implements \Countable
             return;
         }
 
+        if ($this->ResolveTimestamps && ($Time = $this->toTimestamp($Value)) !== null) {
+            $Value = $Time;
+            return;
+        }
+
         $ValueLow = \strtolower($Value);
         if ($ValueLow === 'true' || $ValueLow === 'on' || $ValueLow === 'y' || $ValueLow === 'yes' || $Value === '+') {
             $Value = true;
@@ -665,7 +834,7 @@ class YAML extends CommonAbstract implements \Countable
             $Value = false;
         } elseif ($ValueLow === 'null' || $Value === '~') {
             $Value = null;
-        } elseif ($ValueLow === '.inf') {
+        } elseif ($ValueLow === '.inf' || $ValueLow === '+.inf') {
             $Value = INF;
         } elseif ($ValueLow === '-.inf') {
             $Value = -INF;
@@ -673,15 +842,129 @@ class YAML extends CommonAbstract implements \Countable
             $Value = NAN;
         } elseif (\preg_match('~^0x[\dA-Fa-f]+$~', $Value)) {
             $Value = \hexdec(\str_replace('_', '', \substr($Value, 2)));
-        } elseif (\preg_match('~^0o[0-8]+$~', $Value)) {
+        } elseif (\preg_match('~^0o[0-7]+$~', $Value)) {
             $Value = \octdec(\str_replace('_', '', \substr($Value, 2)));
         } elseif (\preg_match('~^0b[01]+$~', $Value)) {
             $Value = \bindec(\str_replace('_', '', \substr($Value, 2)));
-        } elseif (\preg_match('~^\d+$~', $Value)) {
-            $Value = (int)\str_replace('_', '', $Value);
-        } elseif (\preg_match('~^(?:\d+\.\d+|\d+(?:\.\d+)?[Ee][-+]\d+)$~', $Value)) {
+        } elseif (\preg_match('~^[-+]?\d+$~', $Value)) {
+            $Value = (int)$Value;
+        } elseif (\preg_match('~^[-+]?(?:\d+\.\d+|\d+(?:\.\d+)?[Ee][-+]\d+)$~', $Value)) {
             $Value = (float)\str_replace('_', '', $Value);
         }
+    }
+
+    /**
+     * Populate an anchor belonging to a block node, once that node is complete.
+     *
+     * @param string $Name The anchor's name (reset by this method).
+     * @param string|int $Key The key of the node.
+     * @param array $Arr Where the node is stored.
+     * @return void
+     */
+    private function setBlockAnchor(string &$Name, $Key, array $Arr): void
+    {
+        if ($Name === '') {
+            return;
+        }
+        $this->Anchors[$Name] = $Arr[$Key] ?? null;
+        $this->BlockAnchors[$Name] = true;
+        $Name = '';
+    }
+
+    /**
+     * Strips a comment from a line. A "#" only begins a comment when it
+     * follows whitespace (or begins the line), and not when it's inside of a
+     * quoted scalar or key.
+     * @link https://yaml.org/spec/1.2.2/#69-comments
+     *
+     * @param string $Line The line.
+     * @return string The line without any comment.
+     */
+    private function stripComment(string $Line): string
+    {
+        if (\strpos($Line, '#') === false) {
+            return $Line;
+        }
+        $Len = \strlen($Line);
+        $Quote = '';
+        for ($Pos = 0; $Pos < $Len; $Pos++) {
+            $Chr = $Line[$Pos];
+            if ($Quote === '"') {
+                if ($Chr === '\\') {
+                    $Pos++;
+                } elseif ($Chr === '"') {
+                    $Quote = '';
+                }
+                continue;
+            }
+            if ($Quote === "'") {
+                if ($Chr === "'") {
+                    if ($Pos + 1 < $Len && $Line[$Pos + 1] === "'") {
+                        $Pos++;
+                    } else {
+                        $Quote = '';
+                    }
+                }
+                continue;
+            }
+            if ($Chr === '"' || $Chr === "'") {
+                /** Whether this quote begins a quoted scalar (and isn't, e.g., an apostrophe in a plain scalar). */
+                $Before = \rtrim(\substr($Line, 0, $Pos));
+                $Prev = \substr($Before, -1);
+                $Spaced = \strlen($Before) < $Pos;
+                if (
+                    $Before === '' ||
+                    $Prev === '[' || $Prev === '{' || $Prev === ',' ||
+                    ($Spaced && ($Prev === ':' || $Prev === '-' || $Prev === '?')) ||
+                    ($Spaced && \preg_match('~(?:^|[ \t])[!&][^ \t]*$~', $Before))
+                ) {
+                    $Quote = $Chr;
+                }
+                continue;
+            }
+            if ($Chr === '#' && ($Pos === 0 || $Line[$Pos - 1] === ' ' || $Line[$Pos - 1] === "\t")) {
+                return \substr($Line, 0, $Pos);
+            }
+        }
+        return $Line;
+    }
+
+    /**
+     * Finds the colon ending a quoted key (e.g., `"foo: bar": baz`), which
+     * can't be found by looking for the first ": ", because the key itself may
+     * contain ": ".
+     *
+     * @param string $Line The line.
+     * @param int $Start Where the key begins.
+     * @return int|null The position of the colon; Null if the line doesn't begin with a quoted key.
+     */
+    private function quotedKeyEnd(string $Line, int $Start): ?int
+    {
+        $Quote = \substr($Line, $Start, 1);
+        if ($Quote !== '"' && $Quote !== "'") {
+            return null;
+        }
+        $Len = \strlen($Line);
+        for ($Pos = $Start + 1; $Pos < $Len; $Pos++) {
+            $Chr = $Line[$Pos];
+            if ($Quote === '"' && $Chr === '\\') {
+                $Pos++;
+            } elseif ($Chr === $Quote) {
+                if ($Quote === "'" && $Pos + 1 < $Len && $Line[$Pos + 1] === "'") {
+                    $Pos++;
+                    continue;
+                }
+                $Pos++;
+                while ($Pos < $Len && ($Line[$Pos] === ' ' || $Line[$Pos] === "\t")) {
+                    $Pos++;
+                }
+                if ($Pos < $Len && $Line[$Pos] === ':' && ($Pos + 1 === $Len || $Line[$Pos + 1] === ' ' || $Line[$Pos + 1] === "\t")) {
+                    return $Pos;
+                }
+                return null;
+            }
+        }
+        return null;
     }
 
     /**
@@ -700,6 +983,21 @@ class YAML extends CommonAbstract implements \Countable
         $this->LastResolvedTag = '';
 
         $this->IsBlockSeqChild = false;
+
+        /** A quoted key may itself contain ": ". */
+        $QuotedKeyEnd = $this->quotedKeyEnd($ThisLine, $ThisTab);
+
+        /** Detach anchors belonging to nodes which begin on later lines. */
+        $this->LastAnchor = '';
+        if (\preg_match(
+            '~^([ \t]*(?:-|(?:- +)?(?:"[^"]*"|\'[^\']*\'|[^"\'\[{](?:(?!: ).)*?):))((?: +![^ ]+)?) +&([\dA-Za-z_.-]+)((?: +![^ ]+)?(?: +[|>][+-]?)?)$~',
+            $ThisLine,
+            $Detach
+        )) {
+            $this->LastAnchor = $Detach[3];
+            $ThisLine = $Detach[1] . $Detach[2] . $Detach[4];
+        }
+
         if ($ThisLine === '---') {
             $Key = '---';
             $Value = null;
@@ -708,7 +1006,7 @@ class YAML extends CommonAbstract implements \Countable
             $Key = '...';
             $Value = null;
             $Arr[$Key] = $Value;
-        } elseif ((\substr($ThisLine, -1) === ':' || \substr($ThisLine, -1) === '(') && \strpos($ThisLine, ': ') === false) {
+        } elseif ((\substr($ThisLine, -1) === ':' || \substr($ThisLine, -1) === '(') && ($QuotedKeyEnd === null ? \strpos($ThisLine, ': ') === false : $QuotedKeyEnd === \strlen($ThisLine) - 1)) {
             $Key = \substr($ThisLine, $ThisTab, -1);
             $this->normaliseValue($Key, true);
             if (!isset($Arr[$Key])) {
@@ -744,7 +1042,7 @@ class YAML extends CommonAbstract implements \Countable
             $Arr[] = $Value;
             $Key = $this->arrayKeyLast($Arr);
             $this->IsBlockSeqChild = true;
-        } elseif (($DelPos = \strpos($ThisLine, ': ')) !== false) {
+        } elseif (($DelPos = ($QuotedKeyEnd ?? \strpos($ThisLine, ': '))) !== false) {
             $Key = \substr($ThisLine, $ThisTab, $DelPos - $ThisTab);
             $InlineEntity = false;
             if (\substr($Key, 0, 1) === '[' && \substr($Key, -1) === ']') {
@@ -805,22 +1103,16 @@ class YAML extends CommonAbstract implements \Countable
         }
 
         /**
-         * Chomping.
+         * Chomping and indentation indicators.
          * @link https://yaml.org/spec/1.2.2/#8112-block-chomping-indicator
+         * @link https://yaml.org/spec/1.2.2/#8111-block-indentation-indicator
          */
-        if (\is_string($Value) && \strlen($Value) === 2) {
-            $Chomp = \substr($Value, -1);
-            if ($Chomp === '-') {
-                $this->Chomp = '-';
-                $Value = \substr($Value, 0, 1);
-            } elseif ($Chomp === '+') {
-                $this->Chomp = '+';
-                $Value = \substr($Value, 0, 1);
-            } else {
-                $this->Chomp = '';
-            }
-        } else {
-            $this->Chomp = '';
+        $this->Chomp = '';
+        $this->BlockIndent = 0;
+        if (\is_string($Value) && \preg_match('~^([|>])(?:([1-9])([+-])?|([+-])([1-9])?)$~', $Value, $Header)) {
+            $this->BlockIndent = (int)(($Header[2] ?? '') !== '' ? $Header[2] : ($Header[5] ?? 0));
+            $this->Chomp = ($Header[3] ?? '') !== '' ? $Header[3] : ($Header[4] ?? '');
+            $Value = $Header[1];
         }
 
         $this->MultiLine = ($Value === '|');
@@ -920,6 +1212,10 @@ class YAML extends CommonAbstract implements \Countable
                 $Value->trigger();
                 $Value = $Value->Data;
             }
+            if ($Value === []) {
+                $Out .= " []\n";
+                continue;
+            }
             if (\is_array($Value)) {
                 if ($Sequential && \key($Value) !== 0 && $Depth < $this->FlowRebuildDepth - 2) {
                     $Append = '';
@@ -937,7 +1233,8 @@ class YAML extends CommonAbstract implements \Countable
                 if ($this->Demojibakefier !== null && !$this->Demojibakefier->checkConformity($Value, 'UTF-8')) {
                     $ToAdd = '!!binary ' . $this->Quotes . \base64_encode($Value) . $this->Quotes;
                 } else {
-                    $HasHash = \strpos($Value, '#') !== false;
+                    /** Block styles can't preserve leading or trailing blanks. */
+                    $HasHash = \strpos($Value, '#') !== false || \preg_match('~^\s|[ \t](?:\n|$)~', $Value);
                     if (!$HasHash && \strpos($Value, "\n") !== false) {
                         if (\preg_match('~\n{2,}$~m', $Value)) {
                             $ToAdd = "|+\n" . $ThisDepth . $this->Indent;
@@ -945,7 +1242,7 @@ class YAML extends CommonAbstract implements \Countable
                             $ToAdd = "|\n" . $ThisDepth . $this->Indent;
                         }
                         $ToAdd .= \preg_replace('~\n(?=[^\n])~m', "\n" . $ThisDepth . $this->Indent, $Value);
-                    } elseif (!$HasHash && $this->FoldedAt > 0 && \strpos($Value, ' ') !== false && \strlen($Value) >= $this->FoldedAt) {
+                    } elseif (!$HasHash && \strpos($Value, '  ') === false && $this->FoldedAt > 0 && \strpos($Value, ' ') !== false && \strlen($Value) >= $this->FoldedAt) {
                         $ToAdd = ">\n" . $ThisDepth . $this->Indent . \wordwrap($Value, $this->FoldedAt, "\n" . $ThisDepth . $this->Indent);
                     } else {
                         $ToAdd = $this->Quotes . $this->escape($Value) . $this->Quotes;
@@ -1040,7 +1337,7 @@ class YAML extends CommonAbstract implements \Countable
      */
     private function unescape(string $Value = '', string $Style = '"'): string
     {
-        if ($Style === '"' || $Style === "\xe2\x80\x9c" || $Style === "\x91") {
+        if ($Style === '"' || $Style === "\xE2\x80\x9C" || $Style === "\x91") {
             \set_error_handler(function ($errno) {
                 return;
             });
@@ -1083,7 +1380,7 @@ class YAML extends CommonAbstract implements \Countable
             \restore_error_handler();
             return $Value;
         }
-        if ($Style === "'" || $Style === "\xe2\x80\x98" || $Style === "\x93") {
+        if ($Style === "'" || $Style === "\xE2\x80\x98" || $Style === "\x93") {
             return \str_replace(["''", '\#', '\\\\'], ["'", '#', '\\'], $Value);
         }
         return \str_replace(['\#', '\\\\'], ['#', '\\'], $Value);
@@ -1123,8 +1420,53 @@ class YAML extends CommonAbstract implements \Countable
             return null;
         }
 
+        /**
+         * A mapping used where a scalar is expected provides its "=" value.
+         * @link https://yaml.org/type/value.html
+         */
+        if (\in_array($Tag, ['!bool', '!float', '!int', '!str', '!timestamp'], true)) {
+            $Value = $this->defaultValue($Value);
+        }
+
+        /**
+         * @link https://yaml.org/type/timestamp.html
+         */
+        if ($Tag === '!timestamp') {
+            if (!$this->ResolveTimestamps || !\is_string($Value)) {
+                return $Value;
+            }
+            return $this->toTimestamp($Value) ?? $Value;
+        }
+
         /** Not executed for keys. */
         if (!$EnforceScalar) {
+            /**
+             * Pairs are a sequence of single-key mappings, so duplicate keys are preserved.
+             * @link https://yaml.org/type/pairs.html
+             */
+            if ($Tag === '!pairs') {
+                if (!\is_array($Value)) {
+                    return $Value;
+                }
+                $Arr = [];
+                $Sequential = \array_keys($Value) === \range(0, \count($Value) - 1);
+                foreach ($Value as $ThisKey => $ThisValue) {
+                    if (!$Sequential) {
+                        $Arr[] = [$ThisKey => $ThisValue];
+                        continue;
+                    }
+                    if (\is_string($ThisValue) && \strpos($ThisValue, ': ') !== false) {
+                        $this->normaliseValue($ThisValue);
+                        if (\is_string($ThisValue)) {
+                            $ThisValue = '{' . \trim($ThisValue) . '}';
+                            $this->normaliseValue($ThisValue);
+                        }
+                    }
+                    $Arr[] = $ThisValue;
+                }
+                return $Arr;
+            }
+
             /**
              * A "map" in YAML <-> An "associative array" in PHP.
              * Because PHP arrays always have an "order" (i.e., a key index), I
@@ -1183,7 +1525,13 @@ class YAML extends CommonAbstract implements \Countable
                     return [$Value => null];
                 }
                 $Arr = [];
-                foreach ($Value as $ThisValue) {
+                $IsList = \array_keys($Value) === \range(0, \count($Value) - 1);
+                foreach ($Value as $ThisKey => $ThisValue) {
+                    if ($ThisValue === null && !$IsList) {
+                        /** The members of a mapping with null values (e.g., "? a", "a:", or "{a, b}") are its keys. */
+                        $Arr[$ThisKey] = null;
+                        continue;
+                    }
                     if (!\is_scalar($ThisValue)) {
                         continue;
                     }
@@ -1291,7 +1639,7 @@ class YAML extends CommonAbstract implements \Countable
 
         /** PHP constants. */
         if ($Tag === 'php/const') {
-            return \is_string($Value) && $Value !== '' && \defined($Value) ? constant($Value) : $Value;
+            return \is_string($Value) && $Value !== '' && \defined($Value) ? \constant($Value) : $Value;
         }
 
         /** For extending with other scalar coercion. */
@@ -1313,7 +1661,7 @@ class YAML extends CommonAbstract implements \Countable
             if (\preg_match($this->AllowedStringTagsPattern, $Tag) && \function_exists($Tag)) {
                 /** Needed to ensure that older PHP versions are consistent with PHP 8.1's behaviour. */
                 if (\preg_match('~^(?:html(?:_entity_decode|entities|specialchars(?:_decode)?))$~', $Tag)) {
-                    return $Tag($Value, ENT_QUOTES | ENT_SUBSTITUTE | ENT_HTML401);
+                    return $Tag($Value, \ENT_QUOTES | \ENT_SUBSTITUTE | \ENT_HTML401);
                 }
 
                 /** Default function invocation. */
@@ -1322,8 +1670,15 @@ class YAML extends CommonAbstract implements \Countable
         }
 
         /** Permitted numeric PHP functions. */
-        if (\is_numeric($Value) && \preg_match($this->AllowedNumericTagsPattern, $Tag) && \function_exists($Tag)) {
-            return $Tag($Value);
+        if (\is_numeric($Value) && \function_exists($Tag)) {
+            if (\preg_match($this->AllowedNumericTagsPattern, $Tag)) {
+                $Value = \strpos($Value, '.') === false ? (int)$Value : (float)$Value;
+                return $Tag($Value);
+            } elseif (\preg_match($this->AllowedIntegerTagsPattern, $Tag)) {
+                return $Tag((int)$Value);
+            } elseif (\preg_match($this->AllowedFloatTagsPattern, $Tag)) {
+                return $Tag((float)$Value);
+            }
         }
 
         /** The specified tag isn't supported. Return the value verbatim. */
@@ -1371,9 +1726,14 @@ class YAML extends CommonAbstract implements \Countable
         /** Reset the array where we're processing the data. */
         $Arr = [];
 
+        /** Empty flow sequence. */
+        if ($Brace === '[' && \trim(\substr($In, 1, -1)) === '') {
+            return true;
+        }
+
         /** Flow sequence. */
         if ($Brace === '[') {
-            $Split = \explode(',', \substr($In, 1, -1));
+            $Split = $this->splitFlow(\substr($In, 1, -1));
             $Segment = '';
             $SequenceDepth = 0;
             $MappingDepth = 0;
@@ -1411,7 +1771,8 @@ class YAML extends CommonAbstract implements \Countable
 
         /** Flow mappings. */
         if ($Brace === '{') {
-            $Split = \explode(',', \substr($In, 1, -1));
+            $Key = '';
+            $Split = $this->splitFlow(\substr($In, 1, -1));
             $Segment = '';
             $SequenceDepth = 0;
             $MappingDepth = 0;
@@ -1440,8 +1801,10 @@ class YAML extends CommonAbstract implements \Countable
                             }
                         }
 
-                        /** Fail immediately if the mapping entry isn't valid. */
-                        return false;
+                        /** An entry without a value (e.g., in "{a, b}") has a null value. */
+                        $Key = \trim($Try);
+                        $Arr[$Key] = null;
+                        continue;
                     }
                     $Key = \trim(\substr($Try, 0, $CPos));
 
@@ -1472,8 +1835,15 @@ class YAML extends CommonAbstract implements \Countable
             $NewArr = [];
             foreach ($Arr as $Key => $Value) {
                 $this->normaliseValue($Key, true);
-                $this->normaliseValue($Value);
+                if ($Value !== null) {
+                    $this->normaliseValue($Value);
+                }
                 $NewArr[$Key] = $Value;
+            }
+            if (isset($NewArr['<<']) && \is_array($NewArr['<<'])) {
+                $MergeData = $NewArr['<<'];
+                unset($NewArr['<<']);
+                $NewArr += $this->merge($MergeData);
             }
             $Arr = $NewArr;
             return true;
@@ -1481,6 +1851,26 @@ class YAML extends CommonAbstract implements \Countable
 
         /** Unknown brace type used. Report failure. */
         return false;
+    }
+
+    /**
+     * Split a flow collection at its commas, ignoring commas within quotes.
+     *
+     * @param string $In The content of the flow collection.
+     * @return array The segments.
+     */
+    private function splitFlow(string $In): array
+    {
+        \preg_match_all('~(?:(?<=^|[\[{,:])\s*(?:"(?:[^"\\\\]|\\\\.)*"|\'(?:[^\']|\'\')*\')|[^,])*+(?=,|$)~sD', $In, $Matches, \PREG_OFFSET_CAPTURE);
+        $Out = [];
+        $Next = 0;
+        foreach ($Matches[0] as $Match) {
+            if ($Match[1] >= $Next) {
+                $Out[] = $Match[0];
+                $Next = $Match[1] + \strlen($Match[0]) + 1;
+            }
+        }
+        return $Out;
     }
 
     /**
@@ -1566,6 +1956,37 @@ class YAML extends CommonAbstract implements \Countable
     }
 
     /**
+     * Wrapper for ord.
+     *
+     * @param string $In Input.
+     * @return int Output.
+     */
+    private function ordTag($In)
+    {
+        if (\strlen($In) > 0) {
+            $In = \substr($In, 0, 1);
+        } else {
+            return 0;
+        }
+        return \ord($In);
+    }
+
+    /**
+     * Wrapper for chr.
+     *
+     * @param string $In Input.
+     * @return string Output.
+     */
+    private function chrTag($In)
+    {
+        $In = (int)$In;
+        if ($In < 0 || $In > 255) {
+            return '';
+        }
+        return \chr($In);
+    }
+
+    /**
      * Convert various scalars to strings.
      *
      * @param mixed $In The scalar.
@@ -1594,7 +2015,7 @@ class YAML extends CommonAbstract implements \Countable
             if (is_nan($In)) {
                 return '.nan';
             }
-            return $In;
+            return \var_export($In, true);
         }
         if (\is_int($In)) {
             return $In;
@@ -1604,6 +2025,11 @@ class YAML extends CommonAbstract implements \Countable
                 return '!!binary ' . $this->Quotes . \base64_encode($In) . $this->Quotes;
             }
             return $this->Quotes . $this->escape($In) . $this->Quotes;
+        }
+        if ($In instanceof \DateTimeInterface) {
+            $Time = \DateTimeImmutable::createFromFormat('U.u', $In->format('U.u'))->setTimezone(new \DateTimeZone('UTC'));
+            $Fraction = \rtrim($Time->format('u'), '0');
+            return '!!timestamp ' . $Time->format('Y-m-d\TH:i:s') . ($Fraction === '' ? '' : '.' . $Fraction) . 'Z';
         }
         if (\is_object($In)) {
             if ($this->AllowObjectSerialize) {

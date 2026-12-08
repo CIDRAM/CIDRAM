@@ -1,6 +1,6 @@
 <?php
 /**
- * Lazy process handler for arrays (last modified: 2026.03.17).
+ * Lazy process handler for arrays (last modified: 2026.11.29).
  *
  * This file is a part of the "common classes package", utilised by a number of
  * packages and projects, including CIDRAM and phpMussel.
@@ -84,7 +84,7 @@ class LazyArray extends CommonAbstract implements \ArrayAccess, \Countable, \Ite
     /**
      * Fetch an element.
      *
-     * Note: "ReturnTypeWillChange" applied due to that "mixed" as a return type
+     * Note: "ReturnTypeWillChange" applied because "mixed" as a return type
      * keyword was introduced only since PHP8, and Common Classes Package v2 is
      * supposed to be compatible with PHP7.2 onward. We can refactor the attribute
      * out and the return type keyword in for a future major version (e.g., CCPv3).

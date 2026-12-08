@@ -1,6 +1,6 @@
 <?php
 /**
- * Common abstract for the common classes package (last modified: 2026.11.09).
+ * Common abstract for the common classes package (last modified: 2026.11.27).
  *
  * This file is a part of the "common classes package", utilised by a number of
  * packages and projects, including CIDRAM and phpMussel.
@@ -20,7 +20,7 @@ abstract class CommonAbstract
      * @var string Common Classes Package tag/release version.
      * @link https://github.com/Maikuolan/Common/tags
      */
-    public const VERSION = '2.16.2';
+    public const VERSION = '2.16.3';
 
     /**
      * Traverse data path.
@@ -80,7 +80,8 @@ abstract class CommonAbstract
      */
     public function __debugInfo(): array
     {
-        $Properties = \get_object_vars($this);
+        /** Casting includes private properties declared by child classes. */
+        $Properties = (array)$this;
 
         /** Attributes available as of PHP >= 8. Properties returned as is for older PHP versions. */
         if (!\class_exists('\ReflectionProperty') || !\method_exists('\ReflectionProperty', 'getAttributes')) {
@@ -88,18 +89,18 @@ abstract class CommonAbstract
         }
 
         foreach ($Properties as $Property => &$Value) {
-            $Reflection = new \ReflectionProperty($this, $Property);
-            $Attributes = $Reflection->getAttributes();
-            foreach ($Attributes as $Attribute) {
-                $Name = $Attribute->getName();
-                if ($Name === 'Maikuolan\Common\Context') {
-                    $Arguments = $Attribute->getArguments();
-                    if (!empty($Arguments['Sensitive'])) {
-                        $Value = $Attribute->newInstance();
-                    }
+            /** Private and protected property names are prefixed by "\0Class\0" and "\0*\0". */
+            $Parts = \explode("\0", (string)$Property);
+            $Name = \end($Parts);
+            $Class = (\count($Parts) === 3 && $Parts[1] !== '*') ? $Parts[1] : $this;
+            $Reflection = new \ReflectionProperty($Class, $Name);
+            foreach ($Reflection->getAttributes(Context::class) as $Attribute) {
+                if (!empty($Attribute->getArguments()['Sensitive'])) {
+                    $Value = $Attribute->newInstance();
                 }
             }
         }
+        unset($Value);
         return $Properties;
     }
 }

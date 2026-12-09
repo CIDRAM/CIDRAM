@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Chinese (simplified) language data for CLI (last modified: 2026.11.30).
+# This file: Chinese (simplified) language data for CLI (last modified: 2026.12.09).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -24,7 +24,7 @@
 # requests, ask. I can help.
 ##/
 
-CLI_Bad_IP: " 指定的IP地址，“{IP}”，不是有效地址（IPv4/IPv6）！"
+CLI_Bad_IP: " 指定的 IP 地址，“{IP}”，不是有效地址（IPv4/IPv6）！"
 CLI_F_Finished: "特征码定影已完成。 %s变化取得通过%s操作（%s）。"
 CLI_F_Started: "特征码定影已开始（%s）。"
 CLI_H: |
@@ -35,8 +35,8 @@ CLI_H: |
  ---
  键：
  -h 显示此帮助信息。
- -c 检查如果一个IP地址被阻止由CIDRAM特征码文件。
- -g 生成CIDR从一个IP地址。
+ -c 检查如果一个IP 地址被阻止由CIDRAM特征码文件。
+ -g 生成CIDR从一个IP 地址。
  -v 验证特征码文件。
  -f 修复特征码文件。
  ---
@@ -48,8 +48,8 @@ CLI_H: |
  php.exe /cidram/loader.php -f signatures.dat
  php.exe /cidram/loader.php -v signatures.dat
  ---
-CLI_IP_Blocked: " 指定的IP地址，“{IP}”，是阻塞由一个或多特征码文件。"
-CLI_IP_Not_Blocked: " 指定的IP地址，“{IP}”，不是阻塞由任何特征码文件。"
+CLI_IP_Blocked: " 指定的 IP 地址，“{IP}”，是阻塞由一个或多特征码文件。"
+CLI_IP_Not_Blocked: " 指定的 IP 地址，“{IP}”，不是阻塞由任何特征码文件。"
 CLI_VF_Empty: "指定的特征码文件为空或不存在的。"
 CLI_VF_Level_0: "通知"
 CLI_VF_Level_1: "警告"
@@ -58,7 +58,7 @@ CLI_VF_Level_3: "致命错误"
 CLI_VL_CC: "线%s：控制字符检测；这可能表明腐败和应进行调查。"
 CLI_VL_Duplicated: "线%s：特征码“%s”是一个复制（%s计数）！"
 CLI_VL_Expiry: "线%s：到期标签不包含有效的ISO8601日期/时间！"
-CLI_VL_Invalid: "线%s：“%s”不是一个有效的IPv4或IPv6地址！"
+CLI_VL_Invalid: "线%s：“%s”不是一个有效的 IPv4或IPv6 地址！"
 CLI_VL_L120: "线%s：线路长度大于120字节；线路长度应限制在120字节为最佳可读性。"
 CLI_VL_Mergeable: "线%s和线%s是相同的，和因此，可合并。"
 CLI_VL_Missing: "线%s：【Function】失踪；特征码似乎是不完整。"

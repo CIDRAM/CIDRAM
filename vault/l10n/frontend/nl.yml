@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Dutch language data for the front-end (last modified: 2026.12.03).
+# This file: Dutch language data for the front-end (last modified: 2026.12.09).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -191,7 +191,7 @@ config: !lazy
  bobuam_reason_malformed: "De blokkeringsreden die wordt weergegeven wanneer een misvormd tekenreeks van de gebruikersagent wordt gedetecteerd."
  bobuam_reason_masquerade: "De blokkeringsreden die wordt weergegeven wanneer een gebruikersagent zich probeert voor te maskerades als iets anders."
  bobuam_safari: "Laagst toegestane versie van Safari's "Version"-token. Aanbevolen: {{BOBUAM Token.Safari}}."
- bobuam_token_difference_limit: "CAPTCHA's die worden aangeboden als reactie op een blokkering van de gebruiker vanwege een verouderde browser, vereisen naast alle andere voorwaarden ook dat de hoofdversie van de browser niet ouder is dan het hier vermelde nummer ten opzichte van de laagst toegestane versie. B.v., als de laagst toegestane versie is ingesteld op 10, en het hier opgegeven getal 2 is, moet de hoofdversie van de browser van de gebruiker minimaal 8 zijn om een ​​CAPTCHA te kunnen weergeven. Als deze waarde op 0 is ingesteld, is deze extra vereiste niet van toepassing."
+ bobuam_token_difference_limit: "CAPTCHA's die worden aangeboden als reactie op een blokkering van de gebruiker vanwege een verouderde browser, vereisen naast alle andere voorwaarden ook dat de hoofdversie van de browser niet ouder is dan het hier vermelde nummer ten opzichte van de laagst toegestane versie. B.v., als de laagst toegestane versie is ingesteld op 10, en het hier opgegeven getal 2 is, moet de hoofdversie van de browser van de gebruiker minimaal 8 zijn om een CAPTCHA te kunnen weergeven. Als deze waarde op 0 is ingesteld, is deze extra vereiste niet van toepassing."
  bobuam_what_to_block: "Wat moet er geblokkeerd worden?"
  bunnycdn: "Configuratie voor de BunnyCDN-compatibiliteitsmodule."
  bunnycdn_positive_action: "Welke actie moet CIDRAM uitvoeren wanneer het een verzoek van BunnyCDN tegenkomt? Standaard actie = Omzeil."
@@ -456,7 +456,7 @@ hints_cclookup: "** Vereist landcode-opzoekfunctionaliteit (b.v., via de IP-API-
 hints_client_hints: "!! Dit is een clienthint met een lage entropie. Clienthints zijn een nieuwe, experimentele webtechnologie die nog niet breed wordt ondersteund door alle browsers en grote clients. <em>Zien: {{Links.MDN.Client hints}}.</em> Clienthints kunnen nuttig zijn voor het nemen van vingerafdrukken, maar omdat ze niet breed worden ondersteund, er mag niet van worden uitgegaan of op vertrouwd dat ze aanwezig zullen zijn in verzoeken (d.w.z., blokkeren op basis van hun afwezigheid is een slecht idee)."
 hints_client_honour: "Het maakt niet uit hoe we de klant instrueren, het is belangrijk om te onthouden dat we uiteindelijk geen controle hebben over wat de klant kiest om te doen, en er is geen enkele garantie dat de klant onze instructies zal opvolgen."
 hints_default_dns:
- FAQ.: "<em><a href="{{Links.CIDRAM.Docs Base Path}}readme.nl.md\#wat-kan-ik-gebruiken-voor-default_dns" hreflang="nl-NL">Wat kan ik gebruiken voor "default_dns"?</a></em>"
+ FAQ.: "<em><a href="{{Links.CIDRAM.Docs Base Path}}readme.nl.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS" hreflang="nl-NL">Wat kan ik gebruiken voor "default_dns"?</a></em>"
 hints_duration:
  SI.: "Duur kan worden beschreven met behulp van het "International System of Units". B.v., <strong>1d2h3min4s</strong> of <strong>1d 2h 3min 4s</strong> voor één dag, twee uur, drie minuten, vier seconden, of <strong>5min</strong> voor slechts vijf minuten."
  Boogtijd.: "Duur kan worden beschreven met behulp van boogtijdnotatie. B.v., <strong>1d2°3′4″</strong> voor één dag, twee uur, drie minuten, vier seconden, of <strong>5″</strong> voor slechts vijf seconden."

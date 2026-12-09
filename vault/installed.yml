@@ -9,7 +9,7 @@ CIDRAM Core:
  Changelog: "https://github.com/CIDRAM/CIDRAM/blob/v4/Changelog.md"
  Release Notes For: ["4.0.0", "4.0.1", "4.1.0", "4.2.0", "4.2.1", "4.2.2", "4.2.3"]
  When Update Succeeds:
-  - "wpVer 4.8 7.1.5 4.2.3 7.2"
+  - "wpVer 4.8 7.2 4.2.3 7.2"
   - "foreach {Components.RemoteMeta.CIDRAM Core.Release Notes For} as Key => Value if {Components.Meta.CIDRAM Core.Version}<{Value}&&{Components.RemoteMeta.CIDRAM Core.Version}>={Value} then queue message response.release_notes https://github.com/CIDRAM/CIDRAM/releases/tag/v{Value} CIDRAM v{Value}"
   - "if {Components.Meta.CIDRAM Core.Version}<4.0.0-DEV&&{Components.RemoteMeta.CIDRAM Core.Version}>=4.0.0-DEV then set Configuration.captcha={Configuration.hcaptcha};executeMacro uninstall_no_longer_available;set Configuration.captcha.hcaptcha_secret="{Configuration.captcha.secret}";set Configuration.captcha.hcaptcha_sitekey="{Configuration.captcha.sitekey}";set Configuration.captcha.usemode.hcaptcha={Configuration.captcha.usemode};set Configuration.captcha.nonblocked_status_code.hcaptcha={Configuration.captcha.nonblocked_status_code};set Configuration.captcha.api.hcaptcha="{Configuration.captcha.api}";set Configuration.recaptcha="";set Configuration.hcaptcha="";set Configuration.general.http_response_header_code.default={Configuration.general.http_response_header_code};set Configuration.general.statistics={CIDRAM.Config Defaults.general.statistics.default};updateConfiguration"
   - "if {Components.Meta.CIDRAM Core.Version}<4.1.0-DEV+260440&&{Components.RemoteMeta.CIDRAM Core.Version}>=4.1.0-DEV+260440 then queue message <span dir="ltr" lang="en-AU">[CIDRAM Core 4.1.0-DEV+260440] UptimeRobot's default signature bypass has been replaced with full verification support. Pressing <span class="txtRd">↺ Reset</span> on <code class="s">verification➡other</code> at the configuration page and then update is recommended.</span>"
@@ -893,11 +893,11 @@ l10n/core/it:
    Checksum: "747075a88236e52b5f5b72c5af527b62fa1ed9cb88880d21d63a5390accb751c:8587"
 l10n/core/ja:
  Extended Description: "日本語ローカリゼーション"
- Version: "2026.316.0"
+ Version: "2026.342.0"
  Files:
   l10n/core/ja.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/core/ja.yml"
-   Checksum: "ddec8384335168ae1246d02cc3dc05df2d796a12e92bd09687903bb742095be1:9820"
+   Checksum: "3f04c4090fce726329aa3e3616823a7de03a7f48d7639674c6e0732532b45995:9817"
 l10n/core/ko:
  Extended Description: "한국어 현지화"
  Version: "2026.316.0"
@@ -1047,292 +1047,292 @@ l10n/core/zh:
    Checksum: "9f1c73b2a1aa6045ee9c00a6363c6f6cc85406b5ced1bf6994fe8ef0525fe8ec:13986"
 l10n/frontend/af:
  Extended Description: "Afrikaanse lokalisering"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/af.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/af.yml"
-   Checksum: "e98845c0c9ce1b164744e50cab7f9755d67aa42cdeb7e7d7501899c152bc3e8f:111982"
+   Checksum: "9cae7167525940946c8388a92012ffdf82cc9518c35b7f829673fa8bbf54135e:111989"
 l10n/frontend/ar:
  Extended Description: "التعريب العربي"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/ar.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/ar.yml"
-   Checksum: "798eee8c94dbaaba940d1301bd3da9e7f1d807f00233457da70659c2d0a67090:147639"
+   Checksum: "54f1cd8a82e8efd3e5398f6974f31ca2cd4d7ba8ef513763448b10f11d59d4c9:147622"
 l10n/frontend/bg:
  Extended Description: "Българска локализация"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/bg.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/bg.yml"
-   Checksum: "92ec78a6993fbf954559edc5eb785fd88e7f6d63dafc42e612afb12e6e9c740b:177495"
+   Checksum: "dbdb48c3aaa5b38d883843423d8479405e45aa9d4f8cc37aa70ef9401a67ec0a:177508"
 l10n/frontend/bn:
  Extended Description: "বাংলা স্থানীয়করণ"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/bn.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/bn.yml"
-   Checksum: "f7b4c366c013a47972fab70e728f17380b76f99ce0fac0ae84204871518ed571:222850"
+   Checksum: "004e429c53d1df82319775d5df9e7b3e17aa8890c261ad4a0dbdbf05d69278cd:222863"
 l10n/frontend/bs:
  Extended Description: "Bosanska lokalizacija"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/bs.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/bs.yml"
-   Checksum: "cf94ba7b33cb06c6418cb6712be439a33a1be27a9e028e18216c052492336940:111666"
+   Checksum: "3ba321543d459370a4848f5ab4494fb958497a471166bdf15cd5c3c25783892a:111679"
 l10n/frontend/ca:
  Extended Description: "Localització catalana"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/ca.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/ca.yml"
-   Checksum: "9b9eb98b9af39385ac7b3cee39c37c25b1bd7bf5f01a64fd7fcf94678f6d8ec4:118928"
+   Checksum: "a553eb617f758fa2f5c6a82a4a80dc1003aa03edce13375cc604babb1bedfcba:118941"
 l10n/frontend/cs:
  Extended Description: "Česká lokalizace"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/cs.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/cs.yml"
-   Checksum: "e012499f9a65e5a077f9bcb99c3c46415344943f218183e8485cd5219c7550dc:116061"
+   Checksum: "d2e8bfbb2a5a1b8b30ceb2926618bb384235ec77bfaae4461074e78d47884a4b:116074"
 l10n/frontend/de:
  Extended Description: "Deutsche Lokalisierung"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/de.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/de.yml"
-   Checksum: "f5a23521930cd02dec573dee768ab71cdd31303f4020a2b53f91ea3b539c6fbd:119299"
+   Checksum: "a1306da3f04bd288377a97e2c9683fb69f56f756ab886179d35e1cedb1638a67:119303"
 l10n/frontend/en:
  Extended Description: "English localisation"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Uninstallable: false
  Files:
   l10n/frontend/en.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/en.yml"
-   Checksum: "448bb9096accea892a0ec7311b0244cea810abad93686cf20eaad2b6492d8647:109720"
+   Checksum: "10e76bdc0643f4ce0960dfb3a94f2665864617f060ba15663f3cac4182b6fe0d:109734"
 l10n/frontend/es:
  Extended Description: "Localización en Español"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/es.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/es.yml"
-   Checksum: "4fdec7633db013add86bebaea758ae2e07c1e6462a50a029ba3c70fbc2789ce8:119190"
+   Checksum: "f7d9dbf062566d164661b8691f7f59d554ab385a89afc330e0faef708a47bd07:119201"
 l10n/frontend/fa:
  Extended Description: "بومی سازی در فارسی"
- Version: "2026.337.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/fa.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/fa.yml"
-   Checksum: "f716aa295e12d6a00b6e99db8da67224f2ae78a5e224114dabf9c26b1b8ff5c8:157300"
+   Checksum: "73b032112b4fcf1a60e55627962e11e4fdc1b07c05ecffa9b2dc1addee0575b2:157313"
 l10n/frontend/fr:
  Extended Description: "Localisation Française"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/fr.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/fr.yml"
-   Checksum: "01128ddb26848c206577d6d169f2e7d049b0cd76503a6f8f5a2332b55de8a7e7:128231"
+   Checksum: "abd0900f9237031e65a57a99c9afb97d8fad9a08a3a473f6e9f053c637ffa96b:128237"
 l10n/frontend/gl:
  Extended Description: "Localización galega"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/gl.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/gl.yml"
-   Checksum: "930bf8a1edf4da87c04c68b4bb10e91c3ccdcd2977af1a347d1afa8857018213:116687"
+   Checksum: "9263891160acc5dc3b7d6785957f5b99c607aa7812452f613e79eaf8cea662e1:116700"
 l10n/frontend/gu:
  Extended Description: "ગુજરાતી સ્થાનિકીકરણ"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/gu.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/gu.yml"
-   Checksum: "bbaf022b0b4530e31a23f79d7c5c37481c67be1a17ec31c74f8feed2ed3b0842:216624"
+   Checksum: "bacfe308ec8d03617ea4928ff8f0654e2d93d56fff3c39d57a837446a5a88211:216637"
 l10n/frontend/he:
  Extended Description: "לוקליזציה עברית"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/he.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/he.yml"
-   Checksum: "61f3a3f0858f442ff8a7638bf303ad8e193e0e0e2dca5deac000e9e7e1d3a059:130893"
+   Checksum: "e344962065ff93271271057713543163e8c554b95e58907fc5e7daefcb6bf750:130906"
 l10n/frontend/hi:
  Extended Description: "हिंदी भाषा स्थानीयकरण"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/hi.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/hi.yml"
-   Checksum: "eb0c4430f1e3db8155955fe9a7d29964ed088f0cacae7dea4f19b899c25aae29:222032"
+   Checksum: "b57e045d5d7889163c9eada8d7b8331b475fac603537ce5e103a0061bc0155b8:222045"
 l10n/frontend/hr:
  Extended Description: "Hrvatska lokalizacija"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/hr.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/hr.yml"
-   Checksum: "9fc0dba0c0557bf62c8993aa3dbfb9818f8e11caa6e50cb7a5a54ac08f18b97c:111575"
+   Checksum: "adf6a7b35c603c70c3d05cf6d7673f9fe55936d047bbdf9d152443fca05d6b63:111576"
 l10n/frontend/id:
  Extended Description: "Lokalisasi di Bahasa Indonesia"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/id.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/id.yml"
-   Checksum: "9c4a7157881da7ccc1e8b50440630694b26bf6f504dad7d53b61602e8fd5013b:111893"
+   Checksum: "6fef263f19494cff319a95103b1bec4ec9885454620bcd5b6f003b583cdf7ea8:111892"
 l10n/frontend/it:
  Extended Description: "Localizzazione Italiana"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/it.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/it.yml"
-   Checksum: "83bb42b77b5c36cf9955e20504b44fd8d8de2828a7055ca30802a22d9996f974:117164"
+   Checksum: "5a8fbff3711b571f0ddacf1d91acf2795fff5481bd338ea46d45bd80a6215702:117175"
 l10n/frontend/ja:
  Extended Description: "日本語ローカリゼーション"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/ja.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/ja.yml"
-   Checksum: "d48cb05d38d9bf4396c0b205f4f1b4badae2a5732bd8a7e89b74c1642b7d6d40:142469"
+   Checksum: "d2b2fe360abe70aae653f44a66f094c7219619c840c2e72abe8b2e2f783ebbab:142474"
 l10n/frontend/ko:
  Extended Description: "한국어 현지화"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/ko.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/ko.yml"
-   Checksum: "9b379f13780998c29f29b110066ec752eaf036f076179acff68dc49ce46c6d2f:118491"
+   Checksum: "b634b1123cc1d9da33a1ceb26681fb26e68075dd77eec432b3c8f1c307b1a9cf:118474"
 l10n/frontend/lv:
  Extended Description: "Latviešu lokalizācija"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/lv.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/lv.yml"
-   Checksum: "a61602a57d1773e8ee23ad8ab5acc60e5ebdaf40e5a71323fa8ba9bdfd883a51:115003"
+   Checksum: "634f0f2acdce79053cf5ef77e58e63af822ec9b87359366c07c138ef77de59f3:115016"
 l10n/frontend/ml:
  Extended Description: "മലയാളം പ്രാദേശികവൽക്കരണം"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/ml.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/ml.yml"
-   Checksum: "b9b244a89c2bb1da8615de22a7af357d9d20d5f2af8d11d821198f984707d41c:258562"
+   Checksum: "280ecdcff56a083a7b19f31681df13d0ac026ea1dde34dfb63561b605f2b8e97:258575"
 l10n/frontend/mr:
  Extended Description: "मराठी स्थानिकीकरण"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/mr.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/mr.yml"
-   Checksum: "ce61131f41f605240553de557daa83aec50c04f084554d81fc8b99796dbb34a6:220159"
+   Checksum: "f014ced12f5805201b950b11816c74fc1d8c1b1c52a3e9f655a5395a0b29c45e:220172"
 l10n/frontend/ms:
  Extended Description: "Penyetempatan Bahasa Melayu"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/ms.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/ms.yml"
-   Checksum: "1cd473966d89a1d129e6351a875bac67a92e23761ccd871950a7b267494f9463:112162"
+   Checksum: "9ee99c27d3734c25a23a8044ef8bf4618a6e8a2c3bc7db2793324982dbfa62d4:112161"
 l10n/frontend/nl:
  Extended Description: "Nederlandse lokalisatie"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/nl.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/nl.yml"
-   Checksum: "a2db7c7c37ab43176a22708d992799592a0e316266a7852380f390568a6ac7f3:115525"
+   Checksum: "a595219fdf668bfad6930fbdebb6841af89d71f4b170519b580691995c9b38de:115525"
 l10n/frontend/no:
  Extended Description: "Norsk lokalisering"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/no.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/no.yml"
-   Checksum: "4ee19f349a9fa9ceb33d12c20dd37fc98d4cdb33ecb9b9c660cdffe1577c6c3b:109268"
+   Checksum: "0644d6744fa4d2ffa81401739a163a7cb66dc39806a072f4e7181dad988344dd:109281"
 l10n/frontend/pa:
  Extended Description: "ਪੰਜਾਬੀ ਸਥਾਨਕਕਰਨ"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/pa.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/pa.yml"
-   Checksum: "39dd089fc2e51dc68c01b8618003e63e5149c83383e2051dcecbb9a4ea561eed:218232"
+   Checksum: "09ec6fad20169e508d9bdb8ab5f033cae3f30e77ae724e5b04999d41c237a638:218239"
 l10n/frontend/pl:
  Extended Description: "Polska lokalizacja"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/pl.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/pl.yml"
-   Checksum: "bb97bc3e3bfb69725ee9bf0bf1b8a97ddac240dac1cade4bc924dfa69d45f353:117486"
+   Checksum: "010cd2bfd90a9f644a02b14ef09857a2e700c0b4feabd706d0334c74feb81193:117499"
 l10n/frontend/pt:
  Extended Description: "Localização em português"
- Version: "2026.337.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/pt.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/pt.yml"
-   Checksum: "881d30d5bb341b77dbce0c8c6c85758d9bc048bb5db35f9c7012427fa117aa3d:160971"
+   Checksum: "4bc0bf21c519d1b78233875b9f6221fff2f8229189908cee8ec8a65861aeff50:160975"
 l10n/frontend/ro:
  Extended Description: "Localizare romaneasca"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/ro.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/ro.yml"
-   Checksum: "ea62f61270382144a6a4ba2eb7c836e2edd357ea0c3b8a76233a9688c617c010:120887"
+   Checksum: "ae96eafc4b416a907a85ccf54ee6fcfea3447c8bddd6adfa487e1eaa77fc4138:120900"
 l10n/frontend/ru:
  Extended Description: "Русском локализация"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/ru.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/ru.yml"
-   Checksum: "584ae33fdf8a2deb57aff96f4ab8adf4de041692b02983c87e6ebc04406d4413:177500"
+   Checksum: "18c3e431f3343c62f2c941df3552f29dcfe985daf93c6a6b3696846ab6b4e99e:177469"
 l10n/frontend/sr:
  Extended Description: "Српска локализација"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/sr.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/sr.yml"
-   Checksum: "19e76e0d3451ca34f7a23e52782becc0c95fd6357397ccde669e019e881c3725:170523"
+   Checksum: "fa2f55ce4a9ed61de61ac8ce57d00f76039a2bd366be3423ada29ec0dc79f4e7:170536"
 l10n/frontend/sv:
  Extended Description: "Svensk lokalisering"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/sv.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/sv.yml"
-   Checksum: "0b3c970a37542866b03639890d9a30d53460040e01ee953b7ddb53c76c1719f3:111356"
+   Checksum: "4acaedb8de5e69a10aaf7f6db3287a36291c0331452defcaf90a62bd48b63641:111369"
 l10n/frontend/ta:
  Extended Description: "தமிழ் உள்ளூர்மயமாக்கல்"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/ta.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/ta.yml"
-   Checksum: "f76baf5cd59dacb86b7f2d250c0863257065447461a937008adccdf9fd5fb83b:255017"
+   Checksum: "0bc4793c2dc6d7fea4d135a1a07f13a0e343a989c9d966cfa1b1ae1b465c9dbe:255012"
 l10n/frontend/th:
  Extended Description: "การแปลภาษาไทย"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/th.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/th.yml"
-   Checksum: "38405ac0e273de4af2fae8088cc715480af7704b1d5603e4ced489f47808e16d:201767"
+   Checksum: "587e36e5b6286e37922f89ff791410eaadc37e5cfd0d771a7dd52716be3d608e:201780"
 l10n/frontend/tr:
  Extended Description: "Türkçe yerelleştirme"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/tr.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/tr.yml"
-   Checksum: "d70af504653ae7f10c626d20b98f081aa143e9a52f0b8b0858033f2b6798e93d:116058"
+   Checksum: "317c4170f6da92289b39b5c3d6e9da73f70ae30e2791e18dd85537f183903681:116071"
 l10n/frontend/uk:
  Extended Description: "Локалізація Українською мовою"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/uk.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/uk.yml"
-   Checksum: "7dc4dd7c0ba918fa9f8c476ae307bfa414ba6a3681a2d21e55ed955924642b1f:170639"
+   Checksum: "23c0778f6fafc06bfc92192b7cc4017b4d318a77d2fa86bba2cb272b039a23a9:170646"
 l10n/frontend/ur:
  Extended Description: "اردو لوکلائزیشن"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/ur.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/ur.yml"
-   Checksum: "7f97b2f86432eaf5445134a3f49cf64a537719a2787284e88511211112ffc591:158407"
+   Checksum: "18593c4b1a0257802dba1d3c7c06707af0a627bc4677ef8d89c25449b8311e1b:158377"
 l10n/frontend/vi:
  Extended Description: "Bản địa hóa tiếng Việt"
- Version: "2026.336.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/vi.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/vi.yml"
-   Checksum: "c3959bbe2d378eedbe0a51d3044334f7368a5594ecad0b12bfa29406421914ac:133814"
+   Checksum: "77d2df19a8a0c73e1ad104541e9f54bda5b6d5a446171d3a3c340de417adffb7:133803"
 l10n/frontend/zh:
  Extended Description: "中文本地化"
- Version: "2026.337.0"
+ Version: "2026.342.0"
  Files:
   l10n/frontend/zh.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/zh.yml"
-   Checksum: "d8640680bdfb50a54c1980282e83b4090163b0bf0dfe8e04b362fd4555fb02f0:195473"
+   Checksum: "93dcb765629d69a03bcdc8fadaae05f6b35bf027d0cfdd85e8baacc113477a3b:195477"
 AbuseIPDB module:
  False Positive Risk: "Medium"
  Version: "2026.252.0"

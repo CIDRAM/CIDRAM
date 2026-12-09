@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Afrikaans language data for the front-end (last modified: 2026.12.03).
+# This file: Afrikaans language data for the front-end (last modified: 2026.12.09).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -96,7 +96,7 @@ Glossary: !lazy
    As jy vals positiewe teëkom, kyk eers na die opdateringsbladsy, en as enigiets as verouderd gemerk is, dateer dit op. Daarna, as die probleem steeds voortduur, kan jy die probleem by CIDRAM se probleemopsporingsprogram rapporteer.
   Handtekening: |
    In die konteks van CIDRAM verwys 'n handtekening ("signature" in Engels) na data, wat binne handtekeninglêers en modules gevind word, wat deur CIDRAM gebruik word om te bepaal of versoeke geblokkeer moet word.
-   In die geval van handtekeninglêers bestaan ​​'n handtekening tipies uit 'n CIDR, 'n opdrag wat die verlangde aksie verteenwoordig om te neem wanneer 'n versoek van 'n IP-adres wat aan daardie CIDR behoort teëgekom word, en in die geval dat 'n IP-adres geblokkeer word, die rede daarvoor. Hulle sal dikwels saamgevoeg word as afdelings, vergesel van kommentaar, opmaak, en ander metadata om addisionele konteks te verskaf.
+   In die geval van handtekeninglêers bestaan 'n handtekening tipies uit 'n CIDR, 'n opdrag wat die verlangde aksie verteenwoordig om te neem wanneer 'n versoek van 'n IP-adres wat aan daardie CIDR behoort teëgekom word, en in die geval dat 'n IP-adres geblokkeer word, die rede daarvoor. Hulle sal dikwels saamgevoeg word as afdelings, vergesel van kommentaar, opmaak, en ander metadata om addisionele konteks te verskaf.
    Voorbeeld van 'n handtekening uit die IPv4 bogons handtekeninglêer: {{Excerpts.Bogon signature}}
    In die geval van modules verwys 'n handtekening tipies na oproepe in die kode van modules na 'n spesifieke metode wat verantwoordelik is vir die blokkering van 'n versoek wanneer aan spesifieke voorwaardes voldoen word.
    Hipotetiese voorbeeld van 'n handtekening van 'n module: {{Excerpts.Module signature}}
@@ -455,7 +455,7 @@ hints_cclookup: "** Vereis landkode-opsoekfasiliteit (bv., via die IP-API of BGP
 hints_client_hints: "!! Dit is 'n lae-entropie kliëntwenk. Kliëntwenke is 'n nuwe, eksperimentele webtegnologie wat nog nie wyd deur alle blaaiers en groot kliënte ondersteun word nie. <em>Sien: {{Links.MDN.Client hints}}.</em> Alhoewel kliëntwenke nuttig kan wees vir vingerafdrukke, aangesien dit nie wyd ondersteun word nie, moet hul teenwoordigheid in versoeke nie veronderstel of staatgemaak word nie (dit wil sê, blokkering op grond van hul afwesigheid is 'n slegte idee)."
 hints_client_honour: "Ongeag hoe ons die kliënt opdrag gee, is dit belangrik om te onthou dat ons uiteindelik geen beheer het oor wat die kliënt kies om te doen nie, en daar is geen waarborg dat die kliënt ons instruksies sal nakom nie."
 hints_default_dns:
- Gereelde vrae.: "<em><a href="{{Links.CIDRAM.Docs Base Path}}readme.en.md\#what-can-i-use-for-default_dns" hreflang="en-AU">Wat kan ek gebruik vir "default_dns"?</a></em>"
+ Gereelde vrae.: "<em><a href="{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS" hreflang="en-AU">Wat kan ek gebruik vir "default_dns"?</a></em>"
 hints_duration:
  SI.: "Tydsduur kan beskryf word deur die "Internasionale Stelsel van Eenhede" te gebruik. Bv., <strong>1d2h3min4s</strong> of <strong>1d 2h 3min 4s</strong> vir een dag, twee uur, drie minute, vier sekondes, of <strong>5min</strong> vir net vyf minute."
  Boogtyd.: "Tydsduur kan beskryf word met behulp van boogtyd-notasie. Bv., <strong>1d2°3′4″</strong> vir een dag, twee uur, drie minute, vier sekondes, of <strong>5″</strong> vir net vyf sekondes."

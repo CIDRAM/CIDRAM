@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Chinese language data for the front-end (last modified: 2026.12.04).
+# This file: Chinese language data for the front-end (last modified: 2026.12.09).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -238,7 +238,7 @@ config: !lazy
  general_allow_gethostbyaddr_lookup: {"zh-Hans": "当 UDP 不可用时，是否允许 gethostbyaddr 查询？ True（真） = 是【默认】； False（假） = 否。", "zh-Hant": "當 UDP 不可用時，是否允許 gethostbyaddr 查詢？ True（真） = 是【預設】； False（假） = 否。"}
  general_ban_override:
   zh-Hans: "覆盖“http_response_header_code”当“infraction_limit”已被超过？ 200 = 不要覆盖【默认】。 其他值与“http_response_header_code”的可用值相同。"
-  zh-Hant: "覆蓋『http_response_header_code』當『infraction_limit』已被超過？ 200 = 不要覆蓋【預設】。 其他值與『http_response_header_code』的可用值相同。"
+  zh-Hant: "覆蓋「http_response_header_code」當「infraction_limit」已被超過？ 200 = 不要覆蓋【預設】。 其他值與「http_response_header_code」的可用值相同。"
  general_default_algo: {"zh-Hans": "定义今后所有密码和会话要使用的算法。", "zh-Hant": "定義今後所有密碼和工作階段要使用的演算法。"}
  general_default_dns: {"zh-Hans": "用于主机名查询的 DNS 服务器列表。 警告：除非您清楚自己在做什么，否则请勿更改此项！", "zh-Hant": "用於主機名稱查詢的 DNS 伺服器列表。 警告：除非您清楚自己在做什麼，否則請勿變更此項！"}
  general_default_timeout: {"zh-Hans": "用于外部请求的默认超时？ 默认 = 12 秒。", "zh-Hant": "用於外部請求的預設逾時？ 預設 = 12 秒。"}
@@ -277,7 +277,7 @@ config: !lazy
  general_timezone:
   zh-Hans: "用于指定要使用的时区（例如 Africa/Cairo、America/New_York、Asia/Tokyo、Australia/Perth、Europe/Berlin、Pacific/Guam 等）。 指定“SYSTEM”可让 PHP 自动为您处理。"
   zh-Hant: "用於指定要使用的時區（例如 Africa/Cairo、America/New_York、Asia/Tokyo、Australia/Perth、Europe/Berlin、Pacific/Guam 等）。 指定「SYSTEM」可讓 PHP 自動為您處理。"
- hcaptcha: {"zh-Hans": "HCaptcha的配置（为人们提供了一种在受阻时重新获得访问权限的方法）。", "zh-Hant": "HCaptcha的配置（為人們提供了一種在受阻時重新獲得訪問權限的方法）。"}
+ hcaptcha: {"zh-Hans": "HCaptcha 的配置（为人们提供了一种在受阻时重新获得访问权限的方法）。", "zh-Hant": "HCaptcha 的配置（為人們提供了一種在受阻時重新獲得存取權限的方法）。"}
  hcaptcha_api: &CaptchaAPI {"zh-Hans": "使用哪个API？", "zh-Hant": "使用哪個API？"}
  hcaptcha_expiry: &CaptchaExpiry {"zh-Hans": "记得验证码多少小时？ 默认 = 720 （1个月）。", "zh-Hant": "記得驗證碼多少小時？ 預設 = 720 （1個月）。"}
  hcaptcha_hcaptcha_log: &CaptchaLogFile {"zh-Hans": "记录所有的验证码的尝试？ 要做到这一点，指定一个文件名到使用。 如果不，离开这个变量为空白。", "zh-Hant": "記錄所有的驗證碼的嘗試？ 要做到這一點，指定一個檔案名稱到使用。 如果不，離開這個變量為空白。"}
@@ -338,7 +338,7 @@ config: !lazy
  projecthoneypot_max_age_in_days: {"zh-Hans": "执行查询时考虑报告的最大天数。 默认值 = 365。", "zh-Hant": "執行查詢時考慮報告的最大天數。 預設值 = 365。"}
  projecthoneypot_max_ts_for_captcha: {"zh-Hans": "为提供验证码所允许的最大威胁分数（必须为 1 至 100 之间的数字）。 默认值 = 10。", "zh-Hant": "為提供驗證碼所允許的最大威脅分數（必須為 1 至 100 之間的數字）。 預設值 = 10。"}
  projecthoneypot_minimum_threat_score: {"zh-Hans": "CIDRAM 阻止某个 IP 地址所需的最低威胁分数（必须为 1 至 100 之间的数字）。 默认值 = 10。", "zh-Hant": "CIDRAM 阻止某個 IP 位址所需的最低威脅分數（必須為 1 至 100 之間的數字）。 預設值 = 10。"}
- projecthoneypot_type_of_visitor: {"zh-Hans": "根据 Project Honeypot 判定的访问者类型，对其进行阻止或剖析。", "zh-Hant": "根據 Project Honeypot 判定的訪問者類型，對其進行阻止或剖析。"}
+ projecthoneypot_type_of_visitor: {"zh-Hans": "根据 Project Honeypot 判定的访问者类型，对其进行阻止或剖析。", "zh-Hant": "根據 Project Honeypot 判定的存取者類型，對其進行阻止或剖析。"}
  protocol: {"zh-Hans": "协议阻止模块的配置。", "zh-Hant": "協定阻止模組的設定。"}
  protocol_blocked: {"zh-Hans": "选定的协议将被阻止。", "zh-Hant": "選定的協定將被阻止。"}
  protocol_reason_message: {"zh-Hans": "阻止此类请求时显示的原因消息。", "zh-Hant": "阻止此類請求時顯示的原因訊息。"}
@@ -365,7 +365,7 @@ config: !lazy
  rate_limiting_segregate:
   zh-Hans: "不同域名和主机的配额应该分开还是共享？ True（真） = 配额将分开。 False（假） = 配额将共享【默认】。"
   zh-Hant: "不同網域名稱和主機的配額應該分開還是共享？ True（真） = 配額將分開。 False（假） = 配額將共享【預設】。"
- recaptcha: {"zh-Hans": "ReCAPTCHA的配置（为人们提供了一种在受阻时重新获得访问权限的方法）。", "zh-Hant": "ReCAPTCHA的配置（為人們提供了一種在受阻時重新獲得訪問權限的方法）。"}
+ recaptcha: {"zh-Hans": "ReCAPTCHA 的配置（为人们提供了一种在受阻时重新获得访问权限的方法）。", "zh-Hant": "ReCAPTCHA 的配置（為人們提供了一種在受阻時重新獲得存取權限的方法）。"}
  recaptcha_api: *CaptchaAPI
  recaptcha_expiry: *CaptchaExpiry
  recaptcha_lockip: *CaptchaLockIP
@@ -405,8 +405,8 @@ config: !lazy
  supplementary_cache_options_redis_port: {"zh-Hans": "Redis 端口值。 默认值 = “6379”。", "zh-Hant": "Redis 連接埠值。 預設值 = 「6379」。"}
  supplementary_cache_options_redis_timeout: {"zh-Hans": "Redis 超时值。 默认值 = “2.5”。", "zh-Hant": "Redis 逾時值。 預設值 = 「2.5」。"}
  template_data: {"zh-Hans": "模板和主题的配置。", "zh-Hant": "模板和主題的設定。"}
- template_data_block_event_title: {"zh-Hans": "为阻止事件显示的页面标题。", "zh-Hant": "為阻止事件顯示的頁面標題。"}
- template_data_captcha_title: {"zh-Hans": "为验证码请求显示的页面标题。", "zh-Hant": "為驗證碼請求顯示的頁面標題。"}
+ template_data_block_event_title: {"zh-Hans": "为阻止事件显示的页面标题。", "zh-Hant": "為阻止事件顯示的頁面標頭。"}
+ template_data_captcha_title: {"zh-Hans": "为验证码请求显示的页面标题。", "zh-Hant": "為驗證碼請求顯示的頁面標頭。"}
  template_data_css_url: {"zh-Hans": "自定义主题的 CSS 文件 URL。", "zh-Hant": "自訂主題的 CSS 檔案 URL。"}
  template_data_custom_footer: {"zh-Hans": "在所有“访问被拒绝”页面的最底部以 HTML 形式插入。 如果您想在所有此类页面中包含法律声明、联络链接、业务资讯或类似内容，这会很有用。", "zh-Hant": "在所有「存取被拒絕」頁面的最底部以 HTML 形式插入。 如果您想在所有此類頁面中包含法律聲明、聯絡連結、業務資訊或類似內容，這會很有用。"}
  template_data_custom_header: {"zh-Hans": "在所有“访问被拒绝”页面的最开头以 HTML 形式插入。 如果您想在所有此类页面中包含网站徽标、个性化页头、脚本或类似内容，这会很有用。", "zh-Hant": "在所有「存取被拒絕」頁面的最開頭以 HTML 形式插入。 如果您想在所有此類頁面中包含網站標誌、個人化頁首、指令碼或類似內容，這會很有用。"}
@@ -506,8 +506,8 @@ hints_client_hints:
  zh-Hant: "!! 這是一個低熵用戶端提示。用戶端提示是一項新的、實驗性的網路技術，目前尚未在所有瀏覽器和主要用戶端中獲得廣泛支援。 <em>參見：{{Links.MDN.Client hints}}。</em> 雖然用戶端提示對於指紋識別可能很有用，但由於其尚未獲得廣泛支援，因此不應假設或依賴請求中存在此類提示（換句話說，基於其不存在而阻止請求並非好做法）。"
 hints_client_honour: {"zh-Hans": "无论我们如何指示客户端，重要的是要记住，我们最终无法控制客户端选择做什么，而且无法保证客户端会遵守我们的指示。", "zh-Hant": "無論我們如何指示用戶端，重要的是要記住，我們最終無法控制用戶端選擇做什麼，而且無法保證用戶端會遵守我們的指示。"}
 hints_default_dns:
- zh-Hans: "<strong>常问问题。</strong> <em><a href="{{Links.CIDRAM.Docs Base Path}}readme.zh-Hans.md\#在default_dns中我可以使用什么" hreflang="zh-Hans">在“default_dns”中我可以使用什么？</a></em>"
- zh-Hant: "<strong>常問問題。</strong> <em><a href="{{Links.CIDRAM.Docs Base Path}}readme.zh-Hant.md\#在default_dns中我可以使用什麼" hreflang="zh-Hant">在「default_dns」中我可以使用什麼？</a></em>"
+ zh-Hans: "<strong>常问问题。</strong> <em><a href="{{Links.CIDRAM.Docs Base Path}}readme.zh-Hans.md\#在default_dns 中我可以使用什么" hreflang="zh-Hans">在“default_dns”中我可以使用什么？</a></em>"
+ zh-Hant: "<strong>常問問題。</strong> <em><a href="{{Links.CIDRAM.Docs Base Path}}readme.zh-Hant.md\#在default_dns 中我可以使用什麼" hreflang="zh-Hant">在「default_dns」中我可以使用什麼？</a></em>"
 hints_duration:
  zh-Hans: |
   <strong>SI。</strong> 可以使用“国际单位制”来描述持续时间。 例如，<strong>1d2h3min4s</strong> 或 <strong>1d 2h 3min 4s</strong> 表示一天、两小时、三分钟、四秒。 <strong>5min</strong> 表示仅五分钟。<br /><br />
@@ -1073,7 +1073,7 @@ msg_template_2fa:
   <p>此驗證碼將在 10 分鐘後過期。</p></center>
 notice_new_major_version:
  zh-Hans: "通知：%s 现已发布（您正在使用 %s）。 您已满足此版本的最低 PHP 要求。 <em>请参阅：<a href=\"{{Links.CIDRAM.Docs Base Path}}readme.zh-Hans.md\#10-从以前的主要版本升级\" hreflang=\"zh-Hans\"><span class=\"navicon link\"></span>从早期主要版本升级</a>。</em>"
- zh-Hant: "通知：%s 現已發佈（您正在使用 %s）。 您已滿足此版本的最低 PHP 要求。 <em>請參閱：<a href=\"{{Links.CIDRAM.Docs Base Path}}readme.zh-Hant.md\#10-從以前的主要版本升級\" hreflang=\"zh-Hant\"><span class=\"navicon link\"></span>從早期主要版本升級</a>。</em>"
+ zh-Hant: "通知：%s 現已發佈（您正在使用 %s）。 您已滿足此版本的最低 PHP 要求。 <em>請參閱：<a href=\"{{Links.CIDRAM.Docs Base Path}}readme.zh-Hant.md\#10-從先前的主要版本升級\" hreflang=\"zh-Hant\"><span class=\"navicon link\"></span>從早期主要版本升級</a>。</em>"
 operator_<: {"zh-Hans": "必须小于（数值比较）。", "zh-Hant": "必須小於（數值比較）。"}
 operator_=: {"zh-Hans": "必须完全匹配（直接字符串比较）。", "zh-Hant": "必須完全匹配（直接字串比較）。"}
 operator_>: {"zh-Hans": "必须大于（数值比较）。", "zh-Hant": "必須大於（數值比較）。"}
@@ -1257,8 +1257,8 @@ time_years_ago: "%s 年前"
 time_years_from_now: "%s 年后"
 tip:
  2FA Sent:
-  zh-Hans: "包含 2FA 验证码的电子邮件已发送到您的电子邮件地址。 请在下方确认该验证码，以取得前端的访问权限。 如果您未收到此电子邮件，请尝试登出，等待 10 分钟，然后再次登录，以接收包含新验证码的新邮件。"
-  zh-Hant: "包含 2FA 驗證碼的電子郵件已傳送到您的電子郵件地址。 請在下方確認該驗證碼，以取得前端的存取權限。 如果您未收到此電子郵件，請嘗試登出，等待 10 分鐘，然後再次登入，以接收包含新驗證碼的新郵件。"
+  zh-Hans: "包含 2FA 验证码的电子邮件已发送到您的电子邮件地址。 请在下方确认该验证码，以取得前端的访问权限。 如果您未收到此电子邮件，请尝试登出等待 10 分钟，然后再次登录，以接收包含新验证码的新邮件。"
+  zh-Hant: "包含 2FA 驗證碼的電子郵件已傳送到您的電子郵件地址。 請在下方確認該驗證碼，以取得前端的存取權限。 如果您未收到此電子郵件，請嘗試登出等待 10 分鐘，然後再次登入，以接收包含新驗證碼的新郵件。"
  Accounts: {"zh-Hans": "帐户页面允许您控制谁可以访问 CIDRAM 前端。", "zh-Hant": "帳戶頁面可讓您控制誰能存取 CIDRAM 前端。"}
  Actions menu:
   zh-Hans: "阻止使特征码计数 +1。 绕过从特征码计数中减去 1。 白名单将特征码计数设为 0 并终止处理，从而完全跳过所有后续规则。 灰名单将特征码计数设为 0，但不终止处理。 剖析不影响特征码计数，但当需要更复杂的逻辑来判断是否执行其他类型的操作时很有用，因为生成的剖析结果可以接入后续规则的条件。 处理完毕后，如果特征码计数为 1 或更大，则该请求将被阻止。"

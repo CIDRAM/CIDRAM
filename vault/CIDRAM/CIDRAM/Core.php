@@ -2293,7 +2293,7 @@ class Core
 
         /** Enqueue email trigger notification. */
         if (!empty($Flags['Email'])) {
-            if (isset($this->CIDRAM['Trigger notifications'])) {
+            if (!isset($this->CIDRAM['Trigger notifications'])) {
                 $this->CIDRAM['Trigger notifications'] = [];
             }
             $this->CIDRAM['Trigger notifications'][] = $Name;

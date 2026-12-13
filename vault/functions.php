@@ -8,7 +8,7 @@
  * License: GNU/GPLv2
  * @see LICENSE.txt
  *
- * This file: Functions file (last modified: 2026.11.27).
+ * This file: Functions file (last modified: 2026.12.13).
  */
 
 /** Autoloader for CIDRAM classes. */
@@ -406,19 +406,19 @@ $CIDRAM['CheckFactors'] = function (array $Files, array $Factors) use (&$CIDRAM)
                     $Signature = '';
                 } else {
                     $Signature = substr($Signature, $PosS + 1);
-                    if (preg_match('~ until (\d{4})[.-](\d\d)[.-](\d\d)$~i', $Signature, $EndParts)) {
+                    if (preg_match('~ *until (\d{4})[.-](\d\d)[.-](\d\d)$~i', $Signature, $EndParts)) {
                         $Until = mktime(0, 0, 0, (int)$EndParts[2], (int)$EndParts[3], (int)$EndParts[1]);
-                        if ($CIDRAM['Now'] > $Until) {
+                        if ($CIDRAM['Now'] >= $Until) {
                             continue;
                         }
-                        $Signature = preg_replace('~ until (\d{4})[.-](\d\d)[.-](\d\d)$~i', '', $Signature);
+                        $Signature = preg_replace('~ *until (\d{4})[.-](\d\d)[.-](\d\d)$~i', '', $Signature);
                     }
-                    if (preg_match('~ from (\d{4})[.-](\d\d)[.-](\d\d)$~i', $Signature, $EndParts)) {
+                    if (preg_match('~ *from (\d{4})[.-](\d\d)[.-](\d\d)$~i', $Signature, $EndParts)) {
                         $From = mktime(0, 0, 0, (int)$EndParts[2], (int)$EndParts[3], (int)$EndParts[1]);
                         if ($CIDRAM['Now'] < $From) {
                             continue;
                         }
-                        $Signature = preg_replace('~ from (\d{4})[.-](\d\d)[.-](\d\d)$~i', '', $Signature);
+                        $Signature = preg_replace('~ *from (\d{4})[.-](\d\d)[.-](\d\d)$~i', '', $Signature);
                     }
                 }
                 $RunExitCode = 0;

@@ -623,3 +623,6 @@
 #### Bugs fixed.
 - [2026.12.13]: Specifying a date range for an individual signature would fail if the signature didn't contain any `Param` value (e.g., for `Whitelist` and `Greylist` signatures), because the regular expression for capturing date ranges expected them to be preceded by a space (which wouldn't be the case without any `Param` value); Fixed by making the space optional (and as a side effect, date ranges can now be aesthetically spaced however you want).
 - [2026.12.13]: Inverted logic used at the guard for enqueue email trigger notification; Fixed.
+- [2026.12.13]: Specifying `Params` for a webhook via signature file YAML would cause a fatal error, due to an array being passed where a string was expected, and a string being passed where an array was expected; Fixed.
+- [2026.12.13]: Calling `manuallyTrigger` without first calling `initialiseCache` would cause a fatal error; Fixed.
+- [2026.12.13]: Text captured by auxiliary rule regular expressions was inserted into rule names and block reasons without being escaped, allowing request data to inject HTML into the block page and email notifications; Fixed.

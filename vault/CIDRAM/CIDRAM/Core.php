@@ -2168,7 +2168,11 @@ class Core
             if ($Operator === '≇' || $Operator === '≅') {
                 $Matches = [];
                 if (\preg_match($TestCase, $Actual, $Matches)) {
-                    $this->CIDRAM['Last aux regex matches'] = $Matches;
+                    /** Captured text comes from the request, so escape it before it can be used in output. */
+                    $this->CIDRAM['Last aux regex matches'] = \array_map(function (string $Match): string {
+                        return \htmlspecialchars($Match, \ENT_QUOTES | \ENT_SUBSTITUTE, 'UTF-8');
+                    }, $Matches);
+
                     $this->addInspectionEntry($Name, $SourceName . ' (' . $Actual . ') ' . $Operator . ' ' . $TestCase, $this->L10N->getString($Negate ? 'response.Not satisfied' : 'response.Satisfied'));
                     return true;
                 }

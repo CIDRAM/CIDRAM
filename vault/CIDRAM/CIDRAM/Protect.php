@@ -8,7 +8,7 @@
  * License: GNU/GPLv2
  * @see LICENSE.txt
  *
- * This file: Protect traits (last modified: 2026.05.28).
+ * This file: Protect traits (last modified: 2026.12.13).
  */
 
 namespace CIDRAM\CIDRAM;
@@ -603,10 +603,11 @@ trait Protect
                 $this->arrayify($this->CIDRAM['WebhookParams']);
 
                 /** Parse any relevant block information to our webhook params. */
-                $this->CIDRAM['WebhookParams'] = $this->parseVars(
-                    $this->CIDRAM['ParsedToWebhook'],
-                    $this->Configuration['Webhook']['Params']
-                );
+                foreach ($this->CIDRAM['WebhookParams'] as &$this->CIDRAM['WebhookVar']) {
+                    if (\is_scalar($this->CIDRAM['WebhookVar'])) {
+                        $this->CIDRAM['WebhookVar'] = $this->parseVars($this->BlockInfo, (string)$this->CIDRAM['WebhookVar']);
+                    }
+                }
             }
 
             /** Merge with block information. */
@@ -1141,6 +1142,7 @@ trait Protect
         if (!$this->Events->assigned('sendEmail')) {
             return;
         }
+        $this->initialiseCache();
         $NotificationQueue = $this->Cache->getEntry('NotificationQueue');
         if (!\is_array($NotificationQueue) || \count($NotificationQueue) === 0) {
             return;

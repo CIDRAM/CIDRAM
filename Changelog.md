@@ -593,3 +593,8 @@
 #### Other changes.
 - [2026.11.27]: Normalised casing for hex escapes.
 - *Plus all the regular signature updates.*
+
+### v3.12.4 (in development)
+
+#### Bugs fixed.
+- [2026.12.13]: Specifying a date range for an individual signature would fail if the signature didn't contain any `Param` value (e.g., for `Whitelist` and `Greylist` signatures), because the regular expression for capturing date ranges expected them to be preceded by a space (which wouldn't be the case without any `Param` value); Fixed by making the space optional (and as a side effect, date ranges can now be aesthetically spaced however you want).

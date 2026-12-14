@@ -382,6 +382,21 @@ config: !lazy
  verification_other: "Controls for verifying other kinds of requests where possible."
  verification_search_engines: "Controls for verifying requests from search engines."
  verification_social_media: "Controls for verifying requests from social media platforms."
+ vpndetection: "Configuration for the VPNDetection module (provides VPN, Tor, and private relay detection, as well as an ASN and country code lookup facility for CIDRAM)."
+ vpndetection_api_key: "Optional. Lookups work without an API key, but the VPN flag is only answered consistently with one (a free key is fine)."
+ vpndetection_block_hosting: "Block requests from hosting and datacenter networks? Answered only with a paid key. True = Yes; False = No [Default]."
+ vpndetection_block_relay: "Block requests from private relays such as iCloud Private Relay (mostly ordinary Safari users)? True = Yes; False = No [Default]."
+ vpndetection_block_tor: "Block requests from Tor relays? True = Yes [Default]; False = No."
+ vpndetection_block_vpn: "Block requests from VPNs? True = Yes [Default]; False = No."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "How long to cache a lookup result for when the VPN flag wasn't answered or the lookup failed. Default = 1 hour."
+ vpndetection_expire_good: "How long to cache a lookup result for when the VPN flag was answered. Default = 1 day."
+ vpndetection_lookup_strategy: "When should VPNDetection lookups be performed?"
+ vpndetection_options: "CAPTCHA options to apply when the module blocks a request."
+ vpndetection_timeout_rl: "How long to suspend lookups for after the lookup limit has been exceeded (HTTP 429) or the API key was refused. Default = 1 hour."
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "Are you sure you want to \"%s\"?"
  Delete: "Are you sure you want to delete \"%s\"?"

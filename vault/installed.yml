@@ -1103,12 +1103,12 @@ l10n/frontend/de:
    Checksum: "21d15c541881b8d0c44a4d3349142f7f33b96a9b2eb17ade77fe11b9b922742a:119300"
 l10n/frontend/en:
  Extended Description: "English localisation"
- Version: "2026.347.1"
+ Version: "2026.348.0"
  Uninstallable: false
  Files:
   l10n/frontend/en.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/en.yml"
-   Checksum: "8c400bc952876ab86910b3f7ed5e65e42830e917198ffd52fe852dcbae83426a:109118"
+   Checksum: "1f2d1cb88a40a4d9f792b28ec6a744c21eb54643f7a1eec6e6af3c9416d5626e:110702"
 l10n/frontend/es:
  Extended Description: "Localización en Español"
  Version: "2026.347.0"
@@ -1551,6 +1551,22 @@ Tor blocker module:
   modules/tor.php:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/modules/tor.php"
    Checksum: "e163ee403c9f2fd9beab24dc3a7b33caf8d18bcc69e7b4ca13e33afdb8e2c7a8:3293"
+   Used with: "modules"
+VPNDetection module:
+ False Positive Risk: "Low"
+ Version: "2026.348.0"
+ Dependencies:
+  PHP: "^7.2|^8"
+  CIDRAM Core: "^4.2.1"
+ When Install Succeeds: ["queue message response.please_check_config"]
+ Files:
+  imports/vpndetection.yml:
+   From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/imports/vpndetection.yml"
+   Checksum: "ebc6f46fd982f4c5edf52a4a54fa92bad5027b39786f324b1804e7e3da24c879:1535"
+   Used with: "imports"
+  modules/vpndetection.php:
+   From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/modules/vpndetection.php"
+   Checksum: "056f7533f520d8064b36894715e39d6720d7f9eef8588fbfadc6f869dd89446e:9198"
    Used with: "modules"
 BOBUAM:
  Extended Description: >

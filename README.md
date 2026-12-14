@@ -33,7 +33,7 @@ CIDRAM (Classless Inter-Domain Routing Access Manager) is a PHP script designed 
 - **[Italiano](https://github.com/CIDRAM/Docs/blob/v3.10.0/v2-and-earlier/readme.it.md)**
 - **[日本語](https://github.com/CIDRAM/Docs/blob/v3.10.0/v2-and-earlier/readme.ja.md)**
 - **[한국어](https://github.com/CIDRAM/Docs/blob/v3.10.0/v2-and-earlier/readme.ko.md)**
-- **[Nederlandse](https://github.com/CIDRAM/Docs/blob/v3.10.0/v2-and-earlier/readme.nl.md)**
+- **[Nederlands](https://github.com/CIDRAM/Docs/blob/v3.10.0/v2-and-earlier/readme.nl.md)**
 - **[Português](https://github.com/CIDRAM/Docs/blob/v3.10.0/v2-and-earlier/readme.pt.md)**
 - **[Русский](https://github.com/CIDRAM/Docs/blob/v3.10.0/v2-and-earlier/readme.ru.md)**
 - **[اردو](https://github.com/CIDRAM/Docs/blob/v3.10.0/v2-and-earlier/readme.ur.md)**
@@ -48,4 +48,4 @@ CIDRAM (Classless Inter-Domain Routing Access Manager) is a PHP script designed 
 ---
 
 
-Last Updated: 13 December 2026 (2026.12.13).
+Last Updated: 14 December 2026 (2026.12.14).

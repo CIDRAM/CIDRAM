@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: English language data for the front-end (last modified: 2026.12.09).
+# This file: English language data for the front-end (last modified: 2026.12.14).
 ##/
 
 Extended Description Bypasses: "The default signature bypass files normally included with the main package."
@@ -102,7 +102,7 @@ config_general_forbid_on_block: "Which HTTP status message should CIDRAM send wh
 config_general_force_hostname_lookup: "Force hostname lookups? True = Yes; False = No [Default]. Hostname lookups are normally performed on an "as needed" basis, but can be forced for all requests. Doing so may be useful as a means of providing more detailed information in the log files, but may also have a slightly negative effect on performance."
 config_general_frontend_log: "File for logging front-end login attempts. Specify a filename, or leave blank to disable."
 config_general_hide_version: "Hide version information from logs and page output? True = Yes; False = No [Default]."
-config_general_ipaddr: "Where to find the IP address of connecting requests? (Useful for services such as Cloudflare and the likes). Default = REMOTE_ADDR. WARNING: Don't change this unless you know what you're doing!"
+config_general_ipaddr: "Where to find the IP address of connecting requests? (Useful for services such as Cloudflare.) Default = REMOTE_ADDR. WARNING: Don't change this unless you know what you're doing!"
 config_general_lang: "Specify the default language for CIDRAM."
 config_general_lang_override: "Localise according to HTTP_ACCEPT_LANGUAGE whenever possible? True = Yes [Default]; False = No."
 config_general_log_banned_ips: "Include blocked requests from banned IPs in the log files? True = Yes [Default]; False = No."
@@ -428,7 +428,7 @@ label_fmgr_updates_metadata: "Component updates metadata"
 label_hide: "Hide"
 label_http_response_header_code_200: "200 OK\nDefault value. Least robust, but most user-friendly. Automated requests will most likely interpret this response as indication that the request was successful."
 label_http_response_header_code_403: "403 Forbidden\nMore robust, but less user-friendly. Recommended for most general circumstances."
-label_http_response_header_code_410: "410 Gone\nCould cause problems when resolving false positives, because some browsers will cache this status message and not send subsequent requests, even after having been unblocked. May be the most preferable in some contexts, for certain kinds of traffic."
+label_http_response_header_code_410: "410 Gone\nCould cause problems when resolving false positives, because some browsers will cache this status message and not send subsequent requests, even after having been unblocked. May be preferable in some contexts, for certain kinds of traffic."
 label_http_response_header_code_418: "418 I'm a teapot\nReferences an April Fools' joke ({{Links.RFC2324}}). Very unlikely to be understood by any client, bot, browser, or otherwise. Provided for amusement and convenience, but not generally recommended."
 label_http_response_header_code_429: "429 Too Many Requests\nRecommended for rate limiting, when dealing with DDoS attacks, and for flood prevention. Not recommended in other contexts."
 label_http_response_header_code_451: "451 Unavailable For Legal Reasons\nRecommended when blocking primarily for legal reasons. Not recommended in other contexts."

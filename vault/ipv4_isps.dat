@@ -1,8 +1,8 @@
 # IPv4 signatures file (dangerous and spammy ISPs).
 # Canonical link to the online version of this file: https://github.com/CIDRAM/CIDRAM/blob/v4/vault/signatures/ipv4_isps.dat
 
-# Version: 2026.343.0
-# Last modified: 2026.12.10
+# Version: 2026.348.0
+# Last modified: 2026.12.15
 
 # False positive risk (an approximate, rough estimate only):
 # Standard usage (i.e., used with standard CIDRAM features, default bypasses, etc): « [ ]Low [x]Medium [ ]High »
@@ -9719,13 +9719,13 @@ Tag: EPM Telecomunicaciones
 # ASN 27932 ("Redes y Telecomunicaciones").
 # Honduran multiplay provider. Brute-force attacks, hacking, and spam detected
 # from here. Listing just the affected ranges/addresses only.
-# Stop Forum Spam (SFS) listings: 5.
-# Updated: 2025.08.24
+# Updated: 2026.12.15
 
-200.52.144.160/30 Deny Attacks
-200.52.153.40/32 Deny Attacks
+200.52.144.161/32 Deny Attacks
+200.52.144.163/32 Deny Attacks
 200.52.153.46/32 Deny Attacks
 200.52.153.194/32 Deny Attacks
+200.52.153.204/32 Deny Attacks
 Origin: HN
 Profile: Multiplay;Webhosting
 Tag: Redes y Telecomunicaciones
@@ -12233,34 +12233,29 @@ Tag: Bangladesh University AS136618
 # Polish multiplay network. A *HUGE* source of spam! Brute-force, SSH,
 # WordPress/XMLRPC, and webapp attacks also detected from here.
 # Listing just the affected ranges/addresses only.
-# Stop Forum Spam (SFS) listings: 616.
-# Updated: 2025.08.30
+# Stop Forum Spam (SFS) listings: 33.
+# Updated: 2026.12.15
 
-37.47.134.0/32 Deny Attacks
-37.47.134.199/32 Deny Attacks
-37.47.134.210/32 Deny Spam
-37.47.134.230/32 Deny Attacks
-46.134.189.201/32 Deny Spam
-46.134.189.247/32 Deny Attacks
-79.163.147.37/32 Deny Attacks
-79.163.147.202/32 Deny Malware
-79.163.147.247/32 Deny Attacks
-79.191.108.238/32 Deny Attacks
-79.191.111.37/32 Deny Spam
-79.191.111.96/32 Deny Attacks
-79.191.241.68/32 Deny Spam
-80.48.31.37/32 Deny Spam
-80.53.128.126/32 Deny Attacks
-83.11.55.79/32 Deny Attacks
-83.11.55.124/32 Deny Attacks
-91.94.67.2/32 Deny Attacks
-188.47.121.32/32 Deny Attacks
-195.116.155.83/32 Deny Attacks
-195.116.155.109/32 Deny Attacks
-195.116.155.167/32 Deny Attacks
-195.116.155.169/32 Deny Attacks
-212.244.88.136/32 Deny Attacks
-212.244.120.0/24 Deny Attacks
+37.47.134.0/24 Deny Attacks
+46.134.189.0/24 Deny Attacks
+79.163.147.3/32 Deny Attacks
+79.163.147.18/32 Deny Attacks
+79.163.147.59/32 Deny Attacks
+79.191.108.38/32 Deny Attacks
+79.191.108.118/32 Deny Attacks
+79.191.108.176/32 Deny Attacks
+79.191.108.185/32 Deny Attacks
+79.191.111.133/32 Deny Attacks
+79.191.111.232/32 Deny Attacks
+79.191.111.247/32 Deny Attacks
+83.11.55.0/24 Deny Attacks
+91.94.67.0/24 Deny Attacks
+188.47.121.0/24 Deny Attacks
+195.116.155.0/24 Deny Attacks
+212.244.88.16/32 Deny Attacks
+212.244.88.103/32 Deny Attacks
+212.244.88.109/32 Deny Attacks
+212.244.88.142/32 Deny Attacks
 Origin: PL
 Profile: Domestic ISP;Mobile ISP;Multiplay;Webhosting
 Tag: Orange Polska Spolka Akcyjna
@@ -12900,17 +12895,12 @@ Tag: DFN
 # ASN 8280 ("SYNAPSECOM S.A. Provider of Telecommunications and Internet Services").
 # Greek multiplay network (webhosting; domestic ISP). A notable source of spam.
 # Listing just the affected ranges/addresses only.
-# Stop Forum Spam (SFS) listings: 20.
-# Updated: 2025.08.29
+# Updated: 2026.12.15
 
-151.236.29.7/32 Deny Attacks
-151.236.29.129/32 Deny Attacks
-151.236.29.181/32 Deny Attacks
-151.236.29.191/32 Deny Attacks
-151.236.29.234/32 Deny Attacks
+151.236.29.0/24 Deny Attacks
 Origin: AT
-78.108.38.82/32 Deny Attacks
-78.108.38.236/32 Deny Attacks
+78.108.38.16/32 Deny Attacks
+78.108.38.68/32 Deny Attacks
 Origin: GR
 192.71.166.0/24 Deny Attacks
 Origin: SE
@@ -14954,10 +14944,10 @@ Tag: Navega.com S.A
 # ASN 23243 ("COMCEL GUATEMALA S.A").
 # Guatemalan domestic ISP. Webapp attacks, hacking, and spam detected from
 # here. Listing just the affected ranges/addresses only.
-# Stop Forum Spam (SFS) listings: 16.
-# Updated: 2025.08.24
+# Stop Forum Spam (SFS) listings: 1.
+# Updated: 2026.12.15
 
-181.174.85.99/32 Deny Attacks
+181.174.85.109/32 Deny Attacks
 186.189.204.98/32 Deny Attacks
 Origin: GT
 Profile: Domestic ISP
@@ -14981,11 +14971,10 @@ Tag: Telefonica Celular S.A
 # ASN 25607 ("IBW Communications").
 # Nicaraguan domestic ISP. Port scans and significant spam detected from some
 # specific ranges here. Listing just the affected ranges/addresses only.
-# Stop Forum Spam (SFS) listings: 2.
-# Updated: 2025.08.24
+# Updated: 2026.12.15
 
 191.103.112.0/24 Deny Attacks
-200.85.169.149/32 Deny Attacks
+200.85.169.18/32 Deny Attacks
 Origin: NI
 Profile: Domestic ISP
 Tag: IBW Communications
@@ -15103,25 +15092,12 @@ Tag: Telecentro S.A
 # ASN 134732 ("Dot Internet").
 # Bangladesh domestic ISP. Brute-force and SQL injection attempts detected from
 # here. Listing just the affected ranges/addresses only.
-# Stop Forum Spam (SFS) listings: 161.
-# Updated: 2025.08.24
+# Updated: 2026.12.15
 
-45.248.148.194/32 Deny Spam
 45.248.151.0/24 Deny Attacks
-59.153.103.232/32 Deny Spam
-103.178.67.208/32 Deny Spam
 103.187.94.0/24 Deny Attacks
 103.198.139.0/24 Deny Attacks
-103.217.108.31/32 Deny Attacks
-103.217.108.35/32 Deny Attacks
-103.217.108.45/32 Deny Attacks
-103.217.108.76/32 Deny Attacks
-103.217.108.167/32 Deny Attacks
-103.217.109.23/32 Deny Attacks
-103.217.109.76/32 Deny Attacks
-103.217.109.161/32 Deny Attacks
-103.217.109.196/32 Deny Attacks
-103.217.110.0/23 Deny Attacks
+103.217.108.0/22 Deny Attacks
 Origin: BD
 Profile: Domestic ISP
 Tag: Dot Internet
@@ -15193,17 +15169,9 @@ Tag: Optix Pakistan
 # ASN 29314 ("VECTRA S.A").
 # Polish multiplay ISP. DDoS attacks, webapp attacks, hacking, and spam
 # detected from here. Listing just the affected ranges/addresses only.
-# Stop Forum Spam (SFS) listings: 96.
-# Updated: 2025.08.24
+# Updated: 2026.12.15
 
-31.11.172.174/32 Deny Attacks
-31.11.211.6/32 Deny Spam
-77.222.231.194/32 Deny Spam
-88.156.138.79/32 Deny Attacks
-88.156.138.88/32 Deny Attacks
-88.156.138.120/32 Deny Attacks
-88.156.138.185/32 Deny Attacks
-109.241.161.184/32 Deny Spam
+88.156.138.0/24 Deny Attacks
 178.235.176.0/20 Deny Attacks
 Origin: PL
 Profile: Domestic ISP;Multiplay
@@ -17023,11 +16991,10 @@ Tag: Silknet
 # Bulgarian mobile and internet provider. Brute-force, DDoS, SSH, and webapp
 # attacks, spam, and port scans detected from here.
 # Listing just the affected ranges/addresses only.
-# Stop Forum Spam (SFS) listings: 30 (AS8717), 20 (AS13124).
-# Updated: 2025.08.24
+# Stop Forum Spam (SFS) listings: 1 (AS13124).
+# Updated: 2026.12.15
 
-37.63.14.76/32 Deny Attacks
-37.63.14.253/32 Deny Attacks
+37.63.14.0/24 Deny Attacks
 37.63.18.0/24 Deny Attacks
 Origin: BG
 Profile: Domestic ISP;Mobile ISP;Multiplay
@@ -17527,22 +17494,6 @@ Profile: Mobile ISP
 Tag: Unitary enterprise A1
 
 
-# ASN 50835 ("EANCENTER TELECOM LLC").
-# Conflicting evidence about what this network *is* (German/Romanian broadband
-# provider? Brazilian marketing firm/agency? E-Commerce provider? I'm not
-# sure). In any case.. Brute-force, webapp attacks, and Drupal attacks, and
-# spam detected from here. Listing just the affected ranges/addresses only.
-# Stop Forum Spam (SFS) listings: 58.
-# Updated: 2025.08.23
-
-81.161.48.0/22 Deny Attacks
-91.246.192.0/22 Deny Attacks
-109.207.130.0/24 Deny Attacks
-Origin: RO
-Profile: Restricted/Unidentifiable
-Tag: Welt-Net/EANCENTER
-
-
 # ASN 29030 ("Sa Telecable").
 # Bulgarian cable TV and internet provider. Port scans, hacking, brute-force
 # attacks, and spam detected from here. Listing just the affected
@@ -17896,40 +17847,48 @@ Tag: Cablelink
 # Indonesian fibre provider. Brute-force, SMTP, and webapp attacks, port scans,
 # credential stuffing, hacking, and spam detected from here.
 # Listing just the affected ranges/addresses only.
-# Stop Forum Spam (SFS) listings: 157.
-# Updated: 2025.08.13
+# Updated: 2026.12.15
 
 101.128.68.0/24 Deny Attacks
-101.128.71.53/32 Deny Attacks
-101.128.71.86/32 Deny Attacks
+101.128.71.0/24 Deny Attacks
 101.128.72.0/24 Deny Attacks
-101.128.73.73/32 Deny Attacks
-101.128.75.52/32 Deny Attacks
-101.128.76.214/32 Deny Attacks
-101.128.78.202/32 Deny Attacks
+101.128.73.5/32 Deny Attacks
+101.128.73.15/32 Deny Attacks
+101.128.73.233/32 Deny Attacks
+101.128.75.113/32 Deny Attacks
+101.128.76.42/32 Deny Attacks
+101.128.76.199/32 Deny Attacks
+101.128.78.41/32 Deny Attacks
+101.128.78.49/32 Deny Attacks
+101.128.78.70/32 Deny Attacks
+101.128.78.185/32 Deny Attacks
 101.128.125.0/24 Deny Attacks
 101.128.126.0/24 Deny Attacks
-103.86.152.66/32 Deny Attacks
-103.86.158.114/32 Deny Attacks
-103.86.158.134/32 Deny Attacks
-103.86.158.242/32 Deny Attacks
-103.86.159.110/32 Deny Attacks
-103.86.160.99/32 Deny Attacks
-103.86.162.106/32 Deny Attacks
-103.86.163.108/32 Deny Attacks
+103.86.158.22/32 Deny Attacks
+103.86.158.29/32 Deny Attacks
+103.86.158.46/32 Deny Attacks
+103.86.159.42/32 Deny Attacks
+103.86.160.171/32 Deny Attacks
+103.86.162.108/32 Deny Attacks
+103.86.162.172/32 Deny Attacks
+103.86.162.202/32 Deny Attacks
+103.86.162.234/32 Deny Attacks
+103.86.163.122/32 Deny Attacks
 103.87.81.86/32 Deny Attacks
-103.87.87.3/32 Deny Attacks
-103.87.87.66/32 Deny Attacks
-103.87.87.106/32 Deny Attacks
-103.109.168.74/32 Deny Attacks
-103.109.168.195/32 Deny Attacks
-103.109.203.30/32 Deny Attacks
-103.109.203.225/32 Deny Attacks
-103.111.187.66/32 Deny Attacks
-103.114.111.50/32 Deny Attacks
-125.208.135.28/32 Deny Attacks
-125.208.135.53/32 Deny Attacks
-210.210.158.10/32 Deny Attacks
+103.87.81.219/32 Deny Attacks
+103.87.87.2/32 Deny Attacks
+103.87.87.46/32 Deny Attacks
+103.87.87.54/32 Deny Attacks
+103.109.168.138/32 Deny Attacks
+103.109.203.0/24 Deny Attacks
+103.111.187.21/32 Deny Attacks
+103.111.187.22/32 Deny Attacks
+103.114.111.106/32 Deny Attacks
+103.114.111.166/32 Deny Attacks
+103.114.111.232/32 Deny Attacks
+125.208.135.0/24 Deny Attacks
+210.210.158.147/32 Deny Attacks
+210.210.158.155/32 Deny Attacks
 Origin: ID
 Profile: Domestic ISP;Multiplay
 Tag: PT Cyberindo Aditama
@@ -18160,14 +18119,16 @@ Tag: Windstream
 # Indonesian domestic ISP. Brute-force, SSH, and webapp attacks, port scans,
 # hacking, and spam detected from here.
 # Listing just the affected ranges/addresses only.
-# Updated: 2025.08.24
+# Updated: 2026.12.15
 
-175.106.17.162/32 Deny Attacks
-175.106.17.231/32 Deny Attacks
+175.106.17.0/24 Deny Attacks
 175.106.18.251/32 Deny Attacks
+175.106.18.254/32 Deny Attacks
 175.106.19.30/32 Deny Attacks
-175.106.19.50/32 Deny Attacks
-175.106.19.115/32 Deny Attacks
+175.106.19.42/32 Deny Attacks
+175.106.19.72/32 Deny Attacks
+175.106.19.82/32 Deny Attacks
+175.106.19.114/32 Deny Attacks
 Origin: ID
 Profile: Domestic ISP
 Tag: AS131767
@@ -22221,19 +22182,6 @@ Profile: Domestic ISP;Infrastructure/Transit;Mobile ISP;Multiplay
 Tag: Nauka-Svyaz
 
 
-# ASN 137697 ("CHINATELECOM JiangSu YangZhou IDC networkdescr: YangZhou , Jiangsu Province, P.R.China").
-# Chinese domestic ISP. Brute-force, SSH attacks, port scans, hacking, and spam
-# detected from here. Listing just the affected ranges/addresses only.
-# Stop Forum Spam (SFS) listings: 3.
-# Updated: 2024.08.28 / Checked: 2025.08.21
-
-58.220.56.64/32 Deny Attacks
-58.220.56.66/32 Deny Attacks
-Origin: CN
-Profile: Domestic ISP
-Tag: JiangSu YangZhou
-
-
 # ASN 24444 ("Shandong Mobile Communication Company Limited").
 # Chinese mobile ISP. SQLi, webapp attacks, port scans, hacking, and spam
 # detected from here. Listing just the affected ranges/addresses only.
@@ -22302,9 +22250,9 @@ Tag: NEOTEL DOO
 # ASN 200780 ("APPLIWAVE SAS").
 # Brute-force, DDoS, SQLi, SSH, and webapp attacks, port scans, and hacking
 # detected from here. Listing just the affected ranges/addresses only.
-# Stop Forum Spam (SFS) listings: 1.
-# Updated: 2023.10.23 / Checked: 2025.08.10
+# Updated: 2026.12.15
 
+95.178.108.138/32 Deny Attacks
 95.178.108.189/32 Deny Attacks
 Origin: FR
 Profile: Domestic ISP;Infrastructure/Transit;Multiplay;Webhosting
@@ -22351,8 +22299,7 @@ Tag: Zess
 # ASN 150249 ("PT Atharva Telematika Persada").
 # Indonesian domestic ISP. Brute-force attacks and hacking detected from here.
 # Listing just the affected ranges/addresses only.
-# Stop Forum Spam (SFS) listings: 11.
-# Updated: 2023.11.22 / Checked: 2025.08.10
+# Updated: 2023.11.22 / Checked: 2026.12.15
 
 103.87.68.0/24 Deny Attacks
 Origin: ID
@@ -22776,8 +22723,7 @@ Tag: Nordic Telecom
 # Sicilian multiplay provider. Brute-force, SSH, and webapp attacks, hacking,
 # port scans, and spam detected from here.
 # Listing just the affected ranges/addresses only.
-# Stop Forum Spam (SFS) listings: 27.
-# Updated: 2025.08.24
+# Updated: 2025.08.24 / Checked: 2026.12.15
 
 141.11.24.0/24 Deny Attacks
 Origin: FR
@@ -23877,10 +23823,13 @@ Tag: JSC BALTICOM
 # ASN 137693 ("CHINATELECOM GUANGXI NANNING IDC").
 # Chinese domestic ISP. Brute-force, SSH, WordPress/XMLRPC, webapp attacks, and
 # spam detected from here. Listing just the affected ranges/addresses only.
-# Stop Forum Spam (SFS) listings: 1.
-# Updated: 2025.08.21
+# Updated: 2026.12.15
 
-124.226.222.0/24 Deny Attacks
+124.226.222.44/32 Deny Attacks
+124.226.222.117/32 Deny Attacks
+124.226.222.131/32 Deny Attacks
+124.226.222.132/32 Deny Attacks
+124.226.222.238/32 Deny Attacks
 Origin: CN
 Profile: Domestic ISP
 Tag: GUANGXI NANNING IDC
@@ -23890,13 +23839,9 @@ Tag: GUANGXI NANNING IDC
 # Chinese domestic ISP. Brute-force, SSH, and webapp attacks, port scans,
 # hacking, malware, and spam detected from here.
 # Listing just the affected ranges/addresses only.
-# Stop Forum Spam (SFS) listings: 26.
-# Updated: 2025.08.25
+# Updated: 2026.12.15
 
-36.103.167.181/32 Deny Attacks
-36.103.167.209/32 Deny Attacks
-203.33.203.148/32 Deny Attacks
-203.33.203.238/32 Deny Attacks
+36.103.167.176/32 Deny Attacks
 Origin: CN
 Profile: Domestic ISP
 Tag: CHINANET NINGXIA

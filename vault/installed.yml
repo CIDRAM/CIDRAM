@@ -1103,12 +1103,12 @@ l10n/frontend/de:
    Checksum: "21d15c541881b8d0c44a4d3349142f7f33b96a9b2eb17ade77fe11b9b922742a:119300"
 l10n/frontend/en:
  Extended Description: "English localisation"
- Version: "2026.347.1"
+ Version: "2026.348.0"
  Uninstallable: false
  Files:
   l10n/frontend/en.yml:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/l10n/frontend/en.yml"
-   Checksum: "8c400bc952876ab86910b3f7ed5e65e42830e917198ffd52fe852dcbae83426a:109118"
+   Checksum: "909b093b54d434fbb23ab5c651652e24ca418626ce8a4d0ade6d578f0980117b:112786"
 l10n/frontend/es:
  Extended Description: "Localización en Español"
  Version: "2026.347.0"
@@ -1452,6 +1452,22 @@ IP-API module:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/modules/ipapi.php"
    Checksum: "40b24d3a6b45bccde7f9ba341db9f81179059e78125e82a5905ef84bb5af0540:8073"
    Used with: "modules"
+IP2Location.io module:
+ False Positive Risk: "Low"
+ Version: "2026.349.0"
+ Dependencies:
+  PHP: "^7.2|^8"
+  CIDRAM Core: "^4.2.1"
+ When Install Succeeds: ["queue message response.please_check_config"]
+ Files:
+  imports/ip2locationio.yml:
+   From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/imports/ip2locationio.yml"
+   Checksum: "7e1ca5c3ed57c0e8208267829d9b38867f20546ebe3786a26f974596662ce3f7:1606"
+   Used with: "imports"
+  modules/ip2locationio.php:
+   From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/modules/ip2locationio.php"
+   Checksum: "6d64ffa921dc239ae8a403697f8ab6ebda11c5650d21953689354a07309bca79:10817"
+   Used with: "modules"
 Optional security extras module:
  False Positive Risk: "Medium"
  Version: "2026.275.0"
@@ -1551,6 +1567,22 @@ Tor blocker module:
   modules/tor.php:
    From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/modules/tor.php"
    Checksum: "e163ee403c9f2fd9beab24dc3a7b33caf8d18bcc69e7b4ca13e33afdb8e2c7a8:3293"
+   Used with: "modules"
+VPNDetection module:
+ False Positive Risk: "Low"
+ Version: "2026.348.0"
+ Dependencies:
+  PHP: "^7.2|^8"
+  CIDRAM Core: "^4.2.1"
+ When Install Succeeds: ["queue message response.please_check_config"]
+ Files:
+  imports/vpndetection.yml:
+   From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/imports/vpndetection.yml"
+   Checksum: "ebc6f46fd982f4c5edf52a4a54fa92bad5027b39786f324b1804e7e3da24c879:1535"
+   Used with: "imports"
+  modules/vpndetection.php:
+   From: "https://raw.githubusercontent.com/CIDRAM/CIDRAM/v4/vault/modules/vpndetection.php"
+   Checksum: "056f7533f520d8064b36894715e39d6720d7f9eef8588fbfadc6f869dd89446e:9198"
    Used with: "modules"
 BOBUAM:
  Extended Description: >

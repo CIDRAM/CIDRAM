@@ -1,0 +1,72 @@
+##\
+# This file is a part of the CIDRAM package.
+# Homepage: https://cidram.github.io/
+#
+# CIDRAM COPYRIGHT 2016 and beyond by Caleb Mazalevskis (Maikuolan).
+#
+# License: GNU/GPLv2
+# @see LICENSE.txt
+#
+# This file: VPNDetection defaults file (last modified: 2026.12.14).
+##/
+
+Config Defaults:
+ vpndetection:
+  api_key:
+   type: "string"
+   default: ""
+   See also:
+    Register - VPNDetection: "https://app.vpndetection.io/auth/signup"
+    link.Get API key: "https://app.vpndetection.io/"
+  block_vpn:
+   type: "bool"
+   default: true
+  block_tor:
+   type: "bool"
+   default: true
+  block_relay:
+   type: "bool"
+   default: false
+  block_hosting:
+   type: "bool"
+   default: false
+  blocked_asns:
+   type: "string"
+   default: ""
+  whitelisted_asns:
+   type: "string"
+   default: ""
+  blocked_ccs:
+   type: "string"
+   default: ""
+  whitelisted_ccs:
+   type: "string"
+   default: ""
+  lookup_strategy:
+   type: "int"
+   default: 2
+   choices:
+    1: "label.Every request"
+    2: "label.Requests for sensitive pages only"
+   style: "radio"
+   hints: "hints_sensitive_pages"
+  timeout_limit:
+   type: "int"
+   default: 12
+  timeout_rl:
+   type: "duration"
+   default: "1°0′0″"
+  options:
+   type: "checkbox"
+   default: ""
+   choices: *CaptchaChoicesForModules
+  expire_good:
+   type: "duration"
+   default: "1d0°0′0″"
+  expire_bad:
+   type: "duration"
+   default: "1°0′0″"
+Cache Prefetch:
+ VPNDetection-429: ""
+Problems:
+ - "if {CIDRAM.Cache Prefetch.VPNDetection-429}==1 then warn warning.API_Rate_Limited VPNDetection"

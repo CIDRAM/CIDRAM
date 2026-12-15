@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Defaults file (last modified: 2026.12.14).
+# This file: Defaults file (last modified: 2026.12.15).
 ##/
 
 Config Defaults:
@@ -206,9 +206,10 @@ Config Defaults:
     - "hints_asnlookup"
     - "hints_client_hints"
    required:
+    module/BGPView module: "BGPView module"
     module/IP-API module: "IP-API module"
     module/IP2Location.io module: "IP2Location.io module"
-    module/BGPView module: "BGPView module"
+    module/VPNDetection module: "VPNDetection module"
   timezone:
    type: "timezone"
    default: "SYSTEM"
@@ -924,9 +925,10 @@ Config Defaults:
     - "hints_asnlookup"
     - "hints_cause_fp iMessage"
    required:
+    module/BGPView module: "BGPView module"
     module/IP-API module: "IP-API module"
     module/IP2Location.io module: "IP2Location.io module"
-    module/BGPView module: "BGPView module"
+    module/VPNDetection module: "VPNDetection module"
   other:
    type: "checkbox"
    default: |
@@ -1491,6 +1493,7 @@ Links: !lazy
   PHPMailer: "<a href="https://github.com/PHPMailer/PHPMailer" dir="ltr" hreflang="en-US" rel="noopener noreferrer external" target="_blank">PHPMailer</a>"
  RFC2324: "<a href="https://tools.ietf.org/html/rfc2324" dir="ltr" hreflang="en-US" rel="noopener noreferrer external" target="_blank">RFC 2324</a>"
  SFS: "<a href="https://www.stopforumspam.com/" dir="ltr" rel="noopener noreferrer external" target="_blank">Stop Forum Spam</a>"
+ VPNDetection: "<a href="https://app.vpndetection.io/" dir="ltr" hreflang="en-US" rel="noopener noreferrer external" target="_blank">VPNDetection</a>"
  Website: "<a href="https://cidram.github.io/" hreflang="en-US" rel="noopener external"><span class="navicon link"></span>cidram.github.io</a>"
 Extra SVG Icons:
  IP Testing: "<span onclick="javascript:{document.getElementById('ipTestFormInput').value='%s';document.getElementById('ipTestForm').submit()}" title="{link.IP Testing}" class="translateIcon navicon test" tabindex="0" role="button"></span>"

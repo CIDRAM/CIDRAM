@@ -40,7 +40,7 @@ Abuse category: !lazy
  Webapp attacks: "Webapp attacks (probing for vulnerabilities or exploits, or attempting to exploit installed webapps, CMS, or e-commerce solutions, e.g., WordPress, Drupal, phpMyAdmin, etc)."
 Extended Description: !lazy
  AbuseIPDB module: "Blocks requests from IPs listed at AbuseIPDB."
- BGPView module: "Leverages the {{Links.BGPView}} API to provide an ASN and country code lookup facility for CIDRAM, enabling ASNs and countries to be blocked or whitelisted via the CIDRAM configuration, and providing a means for social networking verification to verify Facebook requests. (If you use this module, you won't need to use the IP-API module, as they serve the same purpose)."
+ BGPView module: "Leverages the {{Links.BGPView}} API to provide an ASN and country code lookup facility for CIDRAM, enabling ASNs and countries to be blocked or whitelisted via the CIDRAM configuration, and providing a means for social networking verification to verify Facebook requests. (If you use this module, you won't need to use the IP-API, IP2Location.io, or VPNDetection modules for ASN or country code lookups)."
  Bad TLDs blocker module: "Blocks hosts belonging to TLDs frequently used by spammers, hackers, and other nefarious entities."
  Bad hosts blocker module: "Blocks hosts frequently used by spammers, hackers, and other nefarious entities."
  Bot user agents module: "Blocks user agents associated with unwanted bots and nefarious activity."
@@ -48,8 +48,8 @@ Extended Description: !lazy
  Bypasses: "The default signature bypass files normally included with the main package."
  Cookie scanner module: "Provides some limited protections against dangerous cookies."
  HTTP version checker module: "Makes it possible to block specific protocols and HTTP versions through the CIDRAM configuration."
- IP-API module: "Leverages the {{Links.IP-API}} API to provide an ASN and country code lookup facility for CIDRAM, enabling ASNs and countries to be blocked or whitelisted via the CIDRAM configuration, and providing a means for social networking verification to verify Facebook requests. (If you use this module, you won't need to use the BGPView module, as they serve the same purpose)."
- IP2Location.io module: "Leverages the {{Links.IP2LocationIO}} API to provide proxy and Tor detection, as well as an ASN and country code lookup facility for CIDRAM, enabling proxies, Tor, ASNs and countries to be blocked or whitelisted via the CIDRAM configuration, and providing a means for social networking verification to verify Facebook requests. Works without an API key, and a free API key raises the lookup limit. (If you use this module, you won't need to use the IP-API or BGPView modules for ASN and country code lookups)."
+ IP-API module: "Leverages the {{Links.IP-API}} API to provide an ASN and country code lookup facility for CIDRAM, enabling ASNs and countries to be blocked or whitelisted via the CIDRAM configuration, and providing a means for social networking verification to verify Facebook requests. (If you use this module, you won't need to use the BGPView, IP2Location.io, or VPNDetection modules for ASN or country code lookups)."
+ IP2Location.io module: "Leverages the {{Links.IP2LocationIO}} API to provide proxy and Tor detection, as well as an ASN and country code lookup facility for CIDRAM, enabling proxies, Tor, ASNs and countries to be blocked or whitelisted via the CIDRAM configuration, and providing a means for social networking verification to verify Facebook requests. Works without an API key, and a free API key raises the lookup limit. (If you use this module, you won't need to use the BGPView, IP-API, or VPNDetection modules for ASN or country code lookups)."
  IPv4: &ExtDesCloud "Blocks unwanted cloud services and non-human endpoints."
  IPv4-Bogons: &ExtDesBogons "Blocks bogon/martian CIDRs."
  IPv4-ISPs: &ExtDesISPs "Blocks dangerous and spammy ISPs (includes multiplay networks, which may contain both human and non-human endpoints)."
@@ -71,6 +71,7 @@ Extended Description: !lazy
  ShodanDB module: "Looks up the IP address of the request against the Shodan InternetDB API."
  Stop Forum Spam module: "Protects registration and login pages against IPs listed by SFS."
  Tor blocker module: "Prohibits access from Tor exit nodes."
+ VPNDetection module: "Leverages the {{Links.VPNDetection}} API to provide an ASN and country code lookup facility for CIDRAM, enabling ASNs and countries to be blocked or whitelisted via the CIDRAM configuration, and providing a means for social networking verification to verify Facebook requests. (If you use this module, you won't need to use the BGPView, IP-API, or IP2Location.io modules for ASN or country code lookups)."
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -133,6 +134,7 @@ Name: !lazy
  ShodanDB module: "ShodanDB module."
  Stop Forum Spam module: "Stop Forum Spam module."
  Tor blocker module: "Tor blocker module."
+ VPNDetection module: "VPNDetection module."
 bobuam_hint_default_value: "When set to 0, the module will defer to the currently recommended value."
 checkbox:
  Allow single-hit bypasses: "Allow single-hit bypasses?"

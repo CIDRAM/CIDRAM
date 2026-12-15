@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: English language data for the front-end (last modified: 2026.12.14).
+# This file: English language data for the front-end (last modified: 2026.12.15).
 ##/
 
 Abuse category: !lazy
@@ -49,6 +49,7 @@ Extended Description: !lazy
  Cookie scanner module: "Provides some limited protections against dangerous cookies."
  HTTP version checker module: "Makes it possible to block specific protocols and HTTP versions through the CIDRAM configuration."
  IP-API module: "Leverages the {{Links.IP-API}} API to provide an ASN and country code lookup facility for CIDRAM, enabling ASNs and countries to be blocked or whitelisted via the CIDRAM configuration, and providing a means for social networking verification to verify Facebook requests. (If you use this module, you won't need to use the BGPView module, as they serve the same purpose)."
+ IP2Location.io module: "Leverages the {{Links.IP2LocationIO}} API to provide proxy and Tor detection, as well as an ASN and country code lookup facility for CIDRAM, enabling proxies, Tor, ASNs and countries to be blocked or whitelisted via the CIDRAM configuration, and providing a means for social networking verification to verify Facebook requests. Works without an API key, and a free API key raises the lookup limit. (If you use this module, you won't need to use the IP-API or BGPView modules for ASN and country code lookups)."
  IPv4: &ExtDesCloud "Blocks unwanted cloud services and non-human endpoints."
  IPv4-Bogons: &ExtDesBogons "Blocks bogon/martian CIDRs."
  IPv4-ISPs: &ExtDesISPs "Blocks dangerous and spammy ISPs (includes multiplay networks, which may contain both human and non-human endpoints)."
@@ -113,6 +114,7 @@ Name: !lazy
  Cookie scanner module: "Optional cookie scanner module."
  HTTP version checker module: "HTTP version checker module."
  IP-API module: "IP-API module."
+ IP2Location.io module: "IP2Location.io module."
  IPv4: "IPv4 (cloud and hosting services)."
  IPv4-Bogons: "IPv4 (bogons)."
  IPv4-ISPs: "IPv4 (spammy ISPs)."
@@ -269,6 +271,17 @@ config: !lazy
  general_time_format: "The date/time notation format used by CIDRAM. Additional options may be added upon request."
  general_time_offset: "Timezone offset in minutes."
  general_timezone: "This is used to specify the timezone to use (e.g., Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc). Specify "SYSTEM" to let PHP handle this for you automatically."
+ ip2locationio: "Configuration for the IP2Location.io module (provides proxy and Tor detection, as well as an ASN and country code lookup facility for CIDRAM)."
+ ip2locationio_api_key: "Optional. Lookups work without an API key, but are limited to 1,000 per day. A free API key raises the limit to 50,000 per month."
+ ip2locationio_block_data_center: "Block requests from hosting providers, data centers, and content delivery networks? Requires the Security plan. True = Yes; False = No [Default]."
+ ip2locationio_block_proxy: "Block requests from public proxies and web proxies? True = Yes [Default]; False = No. Without the Security plan, this also applies to everything else the API's combined proxy flag covers for your plan (Tor on the Free plan, plus VPNs on the Plus plan and above)."
+ ip2locationio_block_residential: "Block requests from residential proxies? Requires the Security plan. True = Yes; False = No [Default]."
+ ip2locationio_block_tor: "Block requests from Tor exit nodes? Requires the Security plan (on other plans, Tor is covered by the proxy setting). True = Yes [Default]; False = No."
+ ip2locationio_block_vpn: "Block requests from VPNs? Requires the Security plan (on the Plus plan and above, VPNs are covered by the proxy setting). True = Yes; False = No [Default]."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "Configuration for the IP-API module (provides an ASN and country code lookup facility for CIDRAM)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs

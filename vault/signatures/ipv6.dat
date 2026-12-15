@@ -1,8 +1,8 @@
 # IPv6 signatures file (unwanted cloud services and non-human endpoints).
 # Canonical link to the online version of this file: https://github.com/CIDRAM/CIDRAM/blob/v4/vault/signatures/ipv6.dat
 
-# Version: 2026.343.0
-# Last modified: 2026.12.10
+# Version: 2026.348.0
+# Last modified: 2026.12.15
 
 # False positive risk (an approximate, rough estimate only):
 # Standard usage (i.e., used with standard CIDRAM features, default bypasses, etc): « [x]Low [ ]Medium [ ]High »
@@ -1093,8 +1093,8 @@ Tag: WestHost, Inc
 
 
 # ASN 32097 ("WholeSale Internet, Inc").
-# Stop Forum Spam (SFS) listings: 220.
-# Updated: 2025.11.24
+# Stop Forum Spam (SFS) listings: 2.
+# Updated: 2026.12.15
 
 2001:4858::/32 Deny Cloud
 2602:2c5:3::/48 Deny Cloud
@@ -1104,6 +1104,7 @@ Tag: WestHost, Inc
 2602:fed3:4::/47 Deny Cloud
 2602:fed3:6::/48 Deny Cloud
 2602:fed3:8::/47 Deny Cloud
+2602:fed3:10::/48 Deny Cloud
 Origin: US
 Profile: Webhosting
 Tag: WholeSale Internet
@@ -7704,12 +7705,9 @@ Tag: Host Universal Pty Ltd
 
 
 # ASN 15083 ("Infolink Global Corporation").
-# Stop Forum Spam (SFS) listings: 18.
-# Updated: 2025.08.15
+# Updated: 2026.12.12
 
-2607:1680::/32 Deny Cloud
 2607:feb8::/32 Deny Cloud
-2a06:8e40::/29 Deny Cloud
 Origin: US
 Profile: Dedicated;Webhosting
 Tag: Infolink Global Corporation
@@ -8283,8 +8281,7 @@ Tag: Oracle Corporation
 
 # ASN 202448 ("MVPS LTD").
 # Mirai detected on this network.
-# Stop Forum Spam (SFS) listings: 8.
-# Updated: 2025.08.12
+# Updated: 2025.08.12 / Checked: 2026.12.12
 
 2a05:8280::/32 Deny Cloud
 2a09:cd40::/30 Deny Cloud
@@ -8651,17 +8648,6 @@ Tag: Blacknight
 Origin: US
 Profile: Dedicated;Infrastructure/Transit;Webhosting
 Tag: GigeNET
-
-
-# ASN 208951 ("IT-GRAD NL B.V").
-# Cloud provider. Port scans and spam detected from here.
-# Stop Forum Spam (SFS) listings: 9.
-# Updated: 2019.11.19 / Checked: 2025.08.12
-
-2a0e:b80::/29 Deny Cloud
-Origin: NL
-Profile: Dedicated;Infrastructure/Transit;Tor endpoints here
-Tag: IT-GRAD NL B.V
 
 
 # ASNs 4136, 11767, 17018, 20141, 26978, 29748, 40107, 40606, 40913, 46742,
@@ -9854,11 +9840,13 @@ Tag: CDN77
 # ASNs 131386, 131423 ("Long Van System Solution JSC", "Branch of Long Van
 # System Solution JSC - Hanoi").
 # Brute-force, WordPress/XMLRPC attacks, and spam detected from here.
-# Stop Forum Spam (SFS) listings: 292 (AS131386), 9 (AS131423).
-# Updated: 2025.09.20
+# Updated: 2026.12.12
 
 2403:bf40::/48 Deny Cloud
 2403:bf40:2::/48 Deny Cloud
+2403:bf40:6::/48 Deny Cloud
+2403:bf40:100::/42 Deny Cloud
+2403:bf40:240::/42 Deny Cloud
 Origin: VN
 Profile: Infrastructure/Transit
 Tag: Long Van
@@ -9894,15 +9882,12 @@ Tag: eSecureData
 # ASNs 21396, 31708 ("NetConnex Broadband Ltd", "Coreix Ltd").
 # Data center and webhosting provider. IPs from their networks caught trying to
 # hack WordPress sites, brute-force logins, perform XMLRPC attacks, etc.
-# Stop Forum Spam (SFS) listings: 1 (AS21396), 34 (AS31708).
-# Updated: 2025.08.10
+# Updated: 2026.12.12
 
 2a05:98c0::/29 Deny Cloud
 Origin: DK
-2a00:d680::/32 Deny Cloud
 2a01:c0::/32 Deny Cloud
 2a02:68::/29 Deny Cloud
-2a04:fcc0::/29 Deny Cloud
 2a05:8440::/29 Deny Cloud
 2a13:f040::/48 Deny Cloud
 Origin: GB
@@ -11138,39 +11123,27 @@ Tag: BOHO BEACH CLUB S.A
 
 # ASN 62563 ("GLOBALTELEHOST Corp").
 # Dedicated webhosting provider; Spam and port scans detected from here.
-# Stop Forum Spam (SFS) listings: 126.
-# Updated: 2025.08.12
+# Stop Forum Spam (SFS) listings: 2.
+# Updated: 2026.12.12
 
 2602:fec3::/39 Deny Cloud
 2602:fec3:200::/40 Deny Cloud
 2a11:840:58::/48 Deny Cloud
 Origin: CA
-2607:a140:900::/40 Deny Cloud
-2607:a140:a00::/40 Deny Cloud
-2607:a140:1000::/40 Deny Cloud
-Origin: US
+2a14:dc81:2000::/36 Deny Cloud
+Origin: CZ
 Profile: Dedicated;Webhosting
 Tag: GLOBALTELEHOST Corp
 
 
 # ASN 60404 ("The Infrastructure Group B.V").
 # Server farm with significant tor endpoints and a significant source of spam.
-# Stop Forum Spam (SFS) listings: 1,211.
-# Updated: 2025.08.12
+# Stop Forum Spam (SFS) listings: 11.
+# Updated: 2026.12.12
 
-2a0c:b642:1a01::/48 Deny Cloud
-Origin: BE
-2a06:e881:6200::/48 Deny Cloud
-2a0c:9a40:808e::/48 Deny Cloud
-Origin: CH
-2a0f:5707:ab2c::/48 Deny Cloud
-Origin: DE
-2a0b:8bc0:2:86b:ffff:ffff:ffff:fff0/128 Deny Cloud
-Origin: ES
 2a01:6340::/29 Deny Cloud
 2a04:52c0::/32 Deny Cloud
 2a0b:b600:1000::/38 Deny Cloud
-2a0e:fd45:40f8::/48 Deny Cloud
 2a0f:6bc0::/29 Deny Cloud
 Origin: NL
 Profile: Infrastructure/Transit;Tor endpoints here;Webhosting
@@ -11179,9 +11152,12 @@ Tag: The Infrastructure Group B.V
 
 # ASNs 199524, 202422 ("G-Core Labs S.A").
 # Server farm with significant tor endpoints and a significant source of spam.
-# Stop Forum Spam (SFS) listings: 8,335 (AS199524), 473 (AS202422).
-# Updated: 2025.08.10
+# Stop Forum Spam (SFS) listings: 10 (AS199524).
+# Updated: 2026.12.12
 
+2001:7f8::/64 Deny Cloud
+2402:5060::/48 Deny Cloud
+Origin: HK
 2a03:90c0:10::/44 Deny Cloud
 2a03:90c0:20::/43 Deny Cloud
 2a03:90c0:40::/42 Deny Cloud
@@ -11191,51 +11167,55 @@ Tag: The Infrastructure Group B.V
 2a03:90c0:1d0::/44 Deny Cloud
 2a03:90c0:1e0::/43 Deny Cloud
 2a03:90c0:210::/44 Deny Cloud
-2a03:90c0:220::/43 Deny Cloud
+2a03:90c0:220::/44 Deny Cloud
 2a03:90c0:240::/42 Deny Cloud
 2a03:90c0:280::/43 Deny Cloud
 2a03:90c0:2a0::/44 Deny Cloud
 2a03:90c0:2c0::/42 Deny Cloud
-2a03:90c0:300::/44 Deny Cloud
-2a03:90c0:320::/43 Deny Cloud
-2a03:90c0:340::/42 Deny Cloud
-2a03:90c0:380::/42 Deny Cloud
-2a03:90c0:3e0::/43 Deny Cloud
+2a03:90c0:300::/40 Deny Cloud
 2a03:90c0:400::/44 Deny Cloud
 2a03:90c0:420::/43 Deny Cloud
-2a03:90c0:440::/42 Deny Cloud
+2a03:90c0:450::/48 Deny Cloud
+2a03:90c0:460::/44 Deny Cloud
 2a03:90c0:480::/41 Deny Cloud
-2a03:90c0:500::/41 Deny Cloud
+2a03:90c0:500::/42 Deny Cloud
+2a03:90c0:540::/43 Deny Cloud
+2a03:90c0:560::/44 Deny Cloud
 2a03:90c0:590::/44 Deny Cloud
 2a03:90c0:5a0::/43 Deny Cloud
 2a03:90c0:5c0::/42 Deny Cloud
 2a03:90c0:610::/44 Deny Cloud
 2a03:90c0:640::/44 Deny Cloud
-2a03:90c0:660::/43 Deny Cloud
+2a03:90c0:660::/44 Deny Cloud
 2a03:90c0:690::/44 Deny Cloud
-2a03:90c0:6a0::/43 Deny Cloud
+2a03:90c0:6a0::/44 Deny Cloud
 2a03:90c0:6c0::/42 Deny Cloud
 2a03:90c0:700::/42 Deny Cloud
 2a03:90c0:740::/43 Deny Cloud
 2a03:90c0:770::/44 Deny Cloud
 2a03:90c0:780::/43 Deny Cloud
+2a03:90c0:7c0::/44 Deny Cloud
+2a03:90c0:7e0::/44 Deny Cloud
+2a03:90c0:820::/44 Deny Cloud
+2a03:90c0:8880::/47 Deny Cloud
+2a03:90c0:8882::/48 Deny Cloud
 2a03:90c0:8885::/48 Deny Cloud
 2a03:90c0:8886::/48 Deny Cloud
-2a03:90c0:8888::/46 Deny Cloud
-2a03:90c0:888c::/48 Deny Cloud
-2a03:90c0:888e::/47 Deny Cloud
+2a03:90c0:8888::/45 Deny Cloud
 2a03:90c0:9990::/47 Deny Cloud
 2a03:90c0:9992::/48 Deny Cloud
 2a03:90c0:9994::/46 Deny Cloud
 2a03:90c0:9998::/45 Deny Cloud
+2a03:90c0:ffe0::/43 Deny Cloud
 Origin: LU
+2606:4700:7000::/48 Deny Cloud
+Origin: US
 Profile: Content Delivery Network;Infrastructure/Transit;Tor endpoints here;Webhosting
 Tag: G-Core Labs S.A
 
 
 # ASN 57271 ("BitWeb LLC").
-# Stop Forum Spam (SFS) listings: 7.
-# Updated: 2025.08.12
+# Updated: 2025.08.12 / Checked: 2026.12.12
 
 2a01:48a0:4001::/48 Deny Cloud
 Origin: RU
@@ -11366,23 +11346,20 @@ Tag: UCLOUD
 
 # ASN 206804 ("EstNOC OY").
 # VPS provider. Brute-force and hack attempts detected from here.
-# Stop Forum Spam (SFS) listings: 6,405.
-# Updated: 2025.08.19
+# Stop Forum Spam (SFS) listings: 1.
+# Updated: 2026.12.12
 
 2401:eaa0:1::/48 Deny Cloud
+2a0e:4940:1::/48 Deny Cloud
+2a0e:4940:2::/47 Deny Cloud
+2a0e:4940:4::/48 Deny Cloud
+2a0e:4940:6::/48 Deny Cloud
 Origin: EE
-2001:1548:206::/48 Deny Cloud
-Origin: GR
 2a01:1b8:5::/48 Deny Cloud
 Origin: SE
+2604:ea80:6200::/40 Deny Cloud
+2604:ea80:6600::/40 Deny Cloud
 2a03:efc0:2100::/40 Deny Cloud
-2a06:a000:1e0::/47 Deny Cloud
-2a06:a000:1e2::/48 Deny Cloud
-2a06:a000:1e4::/47 Deny Cloud
-2a06:a000:1e6::/48 Deny Cloud
-2a06:a000:1e8::/46 Deny Cloud
-2a06:a000:1ec::/48 Deny Cloud
-2a06:a000:1ee::/48 Deny Cloud
 2a0b:b87:ffd7::/48 Deny Cloud
 Origin: US
 Profile: Dedicated;Tor endpoints here;Webhosting
@@ -12587,10 +12564,8 @@ Tag: INVITE Systems SRL
 
 
 # ASNs 6681, 208566 ("GIVEME CLOUD SP Z O O").
-# Cloud computing provider. Synflood, Slowloris, and Ping of Death attacks
-# detected from here.
-# Stop Forum Spam (SFS) listings: 1 (AS208566).
-# Updated: 2021.11.21 / Checked: 2025.08.14
+# Synflood, Slowloris, and Ping of Death attacks detected from here.
+# Updated: 2021.11.21 / Checked: 2026.12.12
 
 2a0e:41c0::/29 Deny Cloud
 Origin: PL
@@ -14590,26 +14565,29 @@ Tag: GWY IT PTY LTD
 
 # ASN 149020 ("WebHorizon Internet Services").
 # SSH and webapp attacks, port scans, and hacking detected from here.
-# Stop Forum Spam (SFS) listings: 1,667.
-# Updated: 2025.08.15
+# Updated: 2026.12.12
 
 2a0b:4e07:100::/40 Deny Cloud
 Origin: IL
 2401:4520:1000::/36 Deny Cloud
-2401:4520:2000::/36 Deny Cloud
+2401:4520:2000::/35 Deny Cloud
+2401:4520:4000::/36 Deny Cloud
 Origin: IN
+2602:fa08:20:4300::/56 Deny Cloud
+2602:fa08:20:5700::/56 Deny Cloud
+Origin: NL
 2403:cfc0:1120::/44 Deny Cloud
 Origin: SG
+2a05:dfc1:4000::/40 Deny Cloud
+2a05:dfc1:4200::/40 Deny Cloud
+2a0a:6040:9500::/40 Deny Cloud
+2a0a:6040:9600::/39 Deny Cloud
+Origin: US
 2602:fa08:3::/48 Deny Cloud
 2602:fa08:5::/48 Deny Cloud
 2602:fa08:20::/44 Deny Cloud
 2602:fa08:50::/44 Deny Cloud
-2a05:dfc1:4000::/40 Deny Cloud
-2a05:dfc1:4200::/40 Deny Cloud
-2a05:dfc1:4400::/40 Deny Cloud
-2a0a:6040:9500::/40 Deny Cloud
-2a0a:6040:9600::/39 Deny Cloud
-Origin: US
+Origin: XR
 Profile: Webhosting
 Tag: WebHorizon
 
@@ -14722,13 +14700,12 @@ Profile: Webhosting
 Tag: EuroByte LLC
 
 
-# ASNs 63734, 149132, 202602 ("GREENCLOUD LIMITED LIABILITY COMPANY", "365 Online Technology Joint Stock Company").
-# VPS and IT consultancy firm. Brute-force, WordPress/XMLRPC, and webapp
-# attacks, hacking, port scans, and spam detected from here.
-# Stop Forum Spam (SFS) listings: 2 (AS63734), 118 (AS149132), 14 (AS202602).
-# Updated: 2025.08.19
+# ASNs 63734, 202602 ("GREENCLOUD LIMITED LIABILITY COMPANY", "Greencloud LLC").
+# Brute-force, WordPress/XMLRPC, and webapp attacks, hacking, port scans, and
+# spam detected from here.
+# Stop Forum Spam (SFS) listings: 2 (AS202602).
+# Updated: 2026.12.12
 
-2401:8260::/48 Deny Cloud
 2404:fbc0::/48 Deny Cloud
 2a0c:b847:ffff::/48 Deny Cloud
 Origin: VN
@@ -15603,14 +15580,27 @@ Tag: Goodnet LLC
 # ASN 399486 ("12651980 CANADA INC").
 # Searching for vulnerabilities, brute-force, SMTP, SSH, WordPress, and webapp
 # attacks, port scans, hacking, and spam detected from here.
-# Stop Forum Spam (SFS) listings: 323.
-# Updated: 2025.08.17
+# Updated: 2026.12.12
 
 2a0f:b240:c::/48 Deny Cloud
+2a0f:b240:20::/48 Deny Cloud
+2a0f:b240:22::/48 Deny Cloud
+2a0f:b240:26::/48 Deny Cloud
+2a0f:b240:28::/47 Deny Cloud
+2a0f:b240:1400::/48 Deny Cloud
+2a0f:b240:1402::/48 Deny Cloud
+2a0f:b240:1408::/47 Deny Cloud
+2a0f:b240:1410::/48 Deny Cloud
+2a0f:b240:1417::/48 Deny Cloud
+2a0f:b240:1418::/48 Deny Cloud
 Origin: CA
+2a0b:ac00::/30 Deny Cloud
+2a0f:63c0::/29 Deny Cloud
 2a0f:85c1:3d9::/48 Deny Cloud
-Origin: GB
+2a13:c3c4::/30 Deny Cloud
+Origin: LT
 2001:550:601::/48 Deny Cloud
+2a0f:e3c0::/29 Deny Cloud
 Origin: US
 Profile: Dedicated;Frequent changes;Infrastructure/Transit;Webhosting
 Tag: Virtuo.host
@@ -19609,11 +19599,14 @@ Tag: Fourplex Telecom LLC
 # ASN 58087 ("Florian Kolb").
 # Brute-force, SSH, telnet, WordPress/XMLRPC, and webapp attacks, phishing,
 # port scans, and spam detected from here.
-# Stop Forum Spam (SFS) listings: 1,053.
-# Updated: 2025.08.11
+# Stop Forum Spam (SFS) listings: 16.
+# Updated: 2026.12.12
 
 2a0e:97c0:3e3::/48 Deny Cloud
-2a0e:97c0:710::/44 Deny Cloud
+2a0e:97c0:711::/48 Deny Cloud
+2a0e:97c0:712::/47 Deny Cloud
+2a0e:97c0:714::/47 Deny Cloud
+2a0e:97c0:716::/48 Deny Cloud
 Origin: CH
 Profile: Dedicated;Infrastructure/Transit;Webhosting
 Tag: Florian Kolb
@@ -19622,8 +19615,7 @@ Tag: Florian Kolb
 # ASN 201446 ("Soluciones web on line s.l").
 # Brute-force, SSH, WordPress/XMLRPC, and webapp attacks, hacking, and spam
 # detected from here.
-# Stop Forum Spam (SFS) listings: 40.
-# Updated: 2025.08.17
+# Updated: 2025.08.17 / Checked: 2026.12.12
 
 2a03:f6c0::/52 Deny Cloud
 Origin: ES
@@ -19654,10 +19646,9 @@ Tag: INTERDIGI
 
 # ASN 214640 ("Hostup AB").
 # WordPress/XMLRPC, webapp attacks, hacking, and spam detected from here.
-# Stop Forum Spam (SFS) listings: 3.
-# Updated: 2025.08.31
+# Updated: 2026.12.15
 
-2a13:7c80::/31 Deny Cloud
+2a13:7c80::/30 Deny Cloud
 Origin: SE
 Profile: Webhosting
 Tag: Hostup AB
@@ -20857,6 +20848,22 @@ Origin: SG
 Origin: US
 Profile: Dedicated;Infrastructure/Transit
 Tag: BAGE CLOUD LLC
+
+
+# ASN 26286 ("MysticDev LLC").
+# Brute-force, WordPress/XMLRPC, webapp, FTP, and honeypot attacks, port scans,
+# hacking, and spam detected from here.
+# Updated: 2026.12.15
+
+2602:f661::/40 Deny Cloud
+2602:f689:10::/44 Deny Cloud
+2602:f992:f6::/48 Deny Cloud
+2602:f992:f8::/48 Deny Cloud
+2602:fbdf::/48 Deny Cloud
+2602:fccf::/37 Deny Cloud
+Origin: US
+Profile: Dedicated;Infrastructure/Transit;Tor endpoints here
+Tag: MysticDev LLC
 
 
 # ---

@@ -626,7 +626,9 @@
 - [2026.12.13]: Specifying `Params` for a webhook via signature file YAML would cause a fatal error, due to an array being passed where a string was expected, and a string being passed where an array was expected; Fixed.
 - [2026.12.13]: Calling `manuallyTrigger` without first calling `initialiseCache` would cause a fatal error; Fixed.
 - [2026.12.13]: Text captured by auxiliary rule regular expressions was inserted into rule names and block reasons without being escaped, allowing request data to inject HTML into the block page and email notifications; Fixed.
+- [2026.12.15]: At the updates page, extended description strings containing dots didn't parse properly because the dots weren't escaped; Fixed.
 
 #### Other changes.
 - [2026.12.14]: Added a new module for VPNDetection (#692).
 - [2026.12.15]: Added a new module for IP2Location.io (#692).
+- *Plus all the regular signature updates.*

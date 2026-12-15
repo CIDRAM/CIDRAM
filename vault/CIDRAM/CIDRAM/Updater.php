@@ -8,7 +8,7 @@
  * License: GNU/GPLv2
  * @see LICENSE.txt
  *
- * This file: Methods for updating CIDRAM components (last modified: 2026.04.24).
+ * This file: Methods for updating CIDRAM components (last modified: 2026.12.15).
  */
 
 namespace CIDRAM\CIDRAM;
@@ -380,7 +380,7 @@ trait Updater
      */
     private function prepareExtendedDescription(array &$Arr, string $Key = ''): void
     {
-        $Key = 'Extended Description.' . $Key;
+        $Key = 'Extended Description.' . \str_replace(['\\', '.'], ['\\\\', '\\.'], $Key);
         if (($Try = $this->L10N->getString($Key)) !== '') {
             $Arr['Extended Description'] = $Try;
         } elseif (!isset($Arr['Extended Description'])) {

@@ -7,21 +7,21 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Hindi language data for the front-end (last modified: 2026.12.14).
+# This file: Hindi language data for the front-end (last modified: 2026.12.16).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
 # content is likely to change as the features and functionality supported by
-# the project change, it doesn't make sense for me to spend money for
+# the project change, it doesn't make sense for me to spend money on
 # translations. Because I'm the sole author/developer/maintainer for the
 # project and I'm not a polyglot, any translations I produce are very likely to
-# contain errors. Sorry, but realistically, that won't ever change. If you find
-# any such errors/typos/mistakes/etc., your assistance to correct them would be
-# very much appreciated. Pull requests are invited and encouraged. Otherwise,
-# if you find these errors too much to handle, just stick with the original
-# English source. If a translation is irredeemably incomprehensible, let me
-# know which, and I can delete it. If you're not sure how to perform pull
-# requests, ask. I can help.
+# contain errors. Unfortunately, that isn't likely to change. If you find any
+# such errors, your help in correcting them would be very much appreciated.
+# Pull requests are invited and encouraged. Otherwise, if you find these errors
+# too difficult to work with, please refer to the original English source. If a
+# translation is incomprehensible beyond repair, let me know which, and I can
+# delete it. If you're not sure how to create a pull request, please ask; I can
+# help.
 ##/
 
 Abuse category: !lazy
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "वेबऐप पर हमला (इंस्टॉल किए गए वेबऐप, CMS, या ई-कॉमर्स समाधानों, जैसे WordPress, Drupal, phpMyAdmin, आदि, के विरुद्ध उपयोग करने के लिए कमजोरियों या कारनामों की तलाश करना)।"
 Extended Description: !lazy
  AbuseIPDB module: "AbuseIPDB पर सूचीबद्ध IP से अनुरोध अवरुद्ध करता है।"
- BGPView module: "CIDRAM के लिए ASN और देश कोड लुकअप सुविधा प्रदान करने के लिए {{Links.BGPView}} का उपयोग करता है। यह ASN और देशों को CIDRAM कॉन्फ़िगरेशन के माध्यम से अवरुद्ध या श्वेतसूची में सक्षम बनाता है, और Facebook अनुरोधों को सत्यापित करने के लिए सामाजिक नेटवर्किंग सत्यापन के लिए एक साधन प्रदान करता है। (यदि आप इस मॉड्यूल का उपयोग करते हैं, तो आपको IP-API मॉड्यूल का उपयोग करने की आवश्यकता नहीं होगी, क्योंकि वे एक ही उद्देश्य को पूरा करते हैं)।"
+ BGPView module: "CIDRAM के लिए ASN और देश कोड लुकअप सुविधा प्रदान करने के लिए {{Links.BGPView}} का उपयोग करता है। यह ASN और देशों को CIDRAM कॉन्फ़िगरेशन के माध्यम से अवरुद्ध या श्वेतसूची में सक्षम बनाता है, और Facebook अनुरोधों को सत्यापित करने के लिए सामाजिक नेटवर्किंग सत्यापन के लिए एक साधन प्रदान करता है। यदि आप इस मॉड्यूल का उपयोग करते हैं, तो आपको ASN या कंट्री कोड लुकअप के लिए IP-API, IP2Location.io, या VPNDetection मॉड्यूल का उपयोग करने की आवश्यकता नहीं होगी।"
  Bad TLDs blocker module: "यह ब्लॉक TLD के स्वामित्व वाली होस्ट करता है, अक्सर स्पैमर, हैकर्स, और अन्य नेफ़ायस संस्थाओं द्वारा उपयोग किया जाता है।"
  Bad hosts blocker module: "यह ब्लॉक होस्ट करता है, अक्सर स्पैमर, हैकर्स, और अन्य नेफ़ायस संस्थाओं द्वारा उपयोग किया जाता है।"
  Bot user agents module: "अवांछित बॉट और घृणित गतिविधि से जुड़े उपयोगकर्ता एजेंट ब्लॉक।"
@@ -60,7 +60,7 @@ Extended Description: !lazy
  Bypasses: "डिफ़ॉल्ट हस्ताक्षर बाईपास फाइलों को सामान्यतः मुख्य पैकेज के साथ शामिल किया गया था।"
  Cookie scanner module: "खतरनाक कुकीज़ के विरुद्ध कुछ सीमित सुरक्षा प्रदान करता है।"
  HTTP version checker module: "CIDRAM कॉन्फ़िगरेशन के माध्यम से विशिष्ट प्रोटोकॉल और HTTP संस्करणों को अवरुद्ध करना संभव बनाता है।"
- IP-API module: "CIDRAM के लिए ASN और देश कोड लुकअप सुविधा प्रदान करने के लिए {{Links.IP-API}} का उपयोग करता है। यह ASN और देशों को CIDRAM कॉन्फ़िगरेशन के माध्यम से अवरुद्ध या श्वेतसूची में सक्षम बनाता है, और Facebook अनुरोधों को सत्यापित करने के लिए सामाजिक नेटवर्किंग सत्यापन के लिए एक साधन प्रदान करता है। (यदि आप इस मॉड्यूल का उपयोग करते हैं, तो आपको BGPView मॉड्यूल का उपयोग करने की आवश्यकता नहीं होगी, क्योंकि वे एक ही उद्देश्य को पूरा करते हैं)।"
+ IP-API module: "CIDRAM के लिए ASN और देश कोड लुकअप सुविधा प्रदान करने के लिए {{Links.IP-API}} का उपयोग करता है। यह ASN और देशों को CIDRAM कॉन्फ़िगरेशन के माध्यम से अवरुद्ध या श्वेतसूची में सक्षम बनाता है, और Facebook अनुरोधों को सत्यापित करने के लिए सामाजिक नेटवर्किंग सत्यापन के लिए एक साधन प्रदान करता है। यदि आप इस मॉड्यूल का उपयोग करते हैं, तो आपको ASN या कंट्री कोड लुकअप के लिए BGPView, IP2Location.io, या VPNDetection मॉड्यूल का उपयोग करने की आवश्यकता नहीं होगी।"
  IPv4: &ExtDesCloud "अवांछित क्लाउड सेवाओं और गैर-मानव एंडपॉइंट्स को अवरुद्ध करता है।"
  IPv4-Bogons: &ExtDesBogons "CIDR के लिए बोगोन/मार्टिन को अवरुद्ध करता।"
  IPv4-ISPs: &ExtDesISPs "खतरनाक और स्पैम ISP अवरुद्ध करता है (मल्टीप्ले नेटवर्क शामिल हैं, जिसमें मानव और गैर-मानव दोनों एंडपॉइंट शामिल हो सकते हैं)।"
@@ -120,6 +120,7 @@ Name: !lazy
  Cookie scanner module: "वैकल्पिक कुकी स्कैनर मॉड्यूल।"
  HTTP version checker module: "HTTP संस्करण चेकर मॉड्यूल।"
  IP-API module: "IP-API मॉड्यूल।"
+ IP2Location.io module: "IP2Location.io मॉड्यूल।"
  IPv4: "IPv4 (क्लाउड और होस्टिंग सेवाएँ)।"
  IPv4-Bogons: "IPv4 (बोगोन)।"
  IPv4-ISPs: "IPv4 (स्पैम ISP)।"
@@ -138,6 +139,7 @@ Name: !lazy
  ShodanDB module: "ShodanDB मॉड्यूल।"
  Stop Forum Spam module: "Stop Forum Spam मॉड्यूल।"
  Tor blocker module: "टोर ब्लॉकर मॉड्यूल।"
+ VPNDetection module: "VPNDetection मॉड्यूल।"
 bobuam_hint_default_value: "0 पर सेट होने पर, मॉड्यूल वर्तमान में अनुशंसित मान का उपयोग करता है।"
 checkbox:
  Allow single-hit bypasses: "सिंगल-हिट बाईपास की अनुमति दें?"
@@ -159,7 +161,7 @@ checkbox:
  Should this field appear on the access denied page: "क्या यह फ़ील्ड "पहुँच अस्वीकृत" पृष्ठ पर दिखाई देनी चाहिए?"
  Suppress Cloudflare Turnstile: "Cloudflare Turnstile का दमन"
  Suppress Friendly Captcha: "Friendly Captcha का दमन"
- Suppress hCaptcha: "HCaptcha का दमन"
+ Suppress hCaptcha: "hCaptcha का दमन"
  Test as sensitive request: "संवेदनशील अनुरोध के रूप में परीक्षण करें"
  Untrack positives: "सकारात्मक अनट्रैक करें?"
  When blocked, suppress output template: "अवरुद्ध होने पर, आउटपुट टेम्पलेट का दमन।"

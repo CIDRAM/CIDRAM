@@ -7,21 +7,21 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Serbian language data for the front-end (last modified: 2026.12.14).
+# This file: Serbian language data for the front-end (last modified: 2026.12.16).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
 # content is likely to change as the features and functionality supported by
-# the project change, it doesn't make sense for me to spend money for
+# the project change, it doesn't make sense for me to spend money on
 # translations. Because I'm the sole author/developer/maintainer for the
 # project and I'm not a polyglot, any translations I produce are very likely to
-# contain errors. Sorry, but realistically, that won't ever change. If you find
-# any such errors/typos/mistakes/etc., your assistance to correct them would be
-# very much appreciated. Pull requests are invited and encouraged. Otherwise,
-# if you find these errors too much to handle, just stick with the original
-# English source. If a translation is irredeemably incomprehensible, let me
-# know which, and I can delete it. If you're not sure how to perform pull
-# requests, ask. I can help.
+# contain errors. Unfortunately, that isn't likely to change. If you find any
+# such errors, your help in correcting them would be very much appreciated.
+# Pull requests are invited and encouraged. Otherwise, if you find these errors
+# too difficult to work with, please refer to the original English source. If a
+# translation is incomprehensible beyond repair, let me know which, and I can
+# delete it. If you're not sure how to create a pull request, please ask; I can
+# help.
 ##/
 
 Abuse category: !lazy
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "Напади на веб апликације (испитивање рањивости или експлоатације, или покушај експлоатације инсталираних веб апликација, ЦМС-а, или решења за е-трговину, нпр., ВордПресс, Друпал, пхпМиАдмин, итд)."
 Extended Description: !lazy
  AbuseIPDB module: "Блокира захтеве са ИП адреса наведених на АбусеИПДБ."
- BGPView module: "Користи {{Links.BGPView}} АПИ да обезбеди могућност тражења АСН-а и кода земље за ЦИДРАМ, омогућавајући АСН-овима и земљама да буду блокирани или стављени на белу листу преко конфигурације ЦИДРАМ-а, и обезбеђујући средства за верификацију друштвених мрежа ради верификације Фацебоок захтева. (Ако користите овај модул, нећете морати да користите ИП-АПИ модул, јер они служе истој сврси)."
+ BGPView module: "Користи {{Links.BGPView}} АПИ да обезбеди могућност тражења АСН-а и кода земље за ЦИДРАМ, омогућавајући АСН-овима и земљама да буду блокирани или стављени на белу листу преко конфигурације ЦИДРАМ-а, и обезбеђујући средства за верификацију друштвених мрежа ради верификације Фацебоок захтева. Ако користите овај модул, нећете морати да користите модуле ИП-АПИ, IP2Location.io или VPNDetection за провере АСН-а или кода земље."
  Bad TLDs blocker module: "Блокира хостове који припадају ТЛД-овима које често користе спамери, хакери, и други подли ентитети."
  Bad hosts blocker module: "Блокира хостове које често користе спамери, хакери, и други подли ентитети."
  Bot user agents module: "Блокира корисничке агенте повезане са нежељеним ботовима и злобним активностима."
@@ -60,7 +60,7 @@ Extended Description: !lazy
  Bypasses: "Стандардне датотеке за заобилажење потписа су обично укључене у главни пакет."
  Cookie scanner module: "Пружа ограничену заштиту од опасних колачића."
  HTTP version checker module: "Омогућава блокирање одређених протокола и ХТТП верзија преко ЦИДРАМ конфигурације."
- IP-API module: "Користи {{Links.IP-API}} АПИ да обезбеди могућност тражења АСН-а и кода земље за ЦИДРАМ, омогућавајући АСН-овима и земљама да буду блокирани или стављени на белу листу преко конфигурације ЦИДРАМ-а, и обезбеђујући средства за верификацију друштвених мрежа ради верификације Фацебоок захтева. (Ако користите овај модул, нећете морати да користите БГПВиев модул, јер они служе истој сврси)."
+ IP-API module: "Користи {{Links.IP-API}} АПИ да обезбеди могућност тражења АСН-а и кода земље за ЦИДРАМ, омогућавајући АСН-овима и земљама да буду блокирани или стављени на белу листу преко конфигурације ЦИДРАМ-а, и обезбеђујући средства за верификацију друштвених мрежа ради верификације Фацебоок захтева. Ако користите овај модул, неће вам бити потребно да користите модуле БГПВиев, IP2Location.io или VPNDetection за провере АСН-а или кода земље."
  IPv4: &ExtDesCloud "Блокира нежељене услуге у облаку и крајње тачке које нису људи."
  IPv4-Bogons: &ExtDesBogons "Блокира богон/марсовске ЦИДР-ове."
  IPv4-ISPs: &ExtDesISPs "Блокира оне ИСП-ове за које се сматра да су опасни или склони нежељеној пошти (укључује мреже мултиплаи, које могу да садрже и људске и нељудске крајње тачке)."
@@ -121,6 +121,7 @@ Name: !lazy
  Cookie scanner module: "Необавезна модул скенера колачића."
  HTTP version checker module: "Модул за проверу ХТТП верзије."
  IP-API module: "ИП-АПИ модул."
+ IP2Location.io module: "IP2Location.io модул."
  IPv4: "IPv4 (услуге облака и хостинга)."
  IPv4-Bogons: "IPv4 (богони)."
  IPv4-ISPs: "IPv4 (ИСП-ови склони слању нежељене поште)."
@@ -139,6 +140,7 @@ Name: !lazy
  ShodanDB module: "ШоданДБ модул."
  Stop Forum Spam module: "Стоп Форум Спам модул."
  Tor blocker module: "Тор блокер модул."
+ VPNDetection module: "VPNDetection модул."
 bobuam_hint_default_value: "Када се постави на 0, модул ће користити тренутно препоручену вредност."
 checkbox:
  Allow single-hit bypasses: "Дозволити заобилажења једним поготком?"

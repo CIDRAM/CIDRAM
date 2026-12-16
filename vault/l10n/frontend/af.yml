@@ -7,21 +7,21 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Afrikaans language data for the front-end (last modified: 2026.12.14).
+# This file: Afrikaans language data for the front-end (last modified: 2026.12.16).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
 # content is likely to change as the features and functionality supported by
-# the project change, it doesn't make sense for me to spend money for
+# the project change, it doesn't make sense for me to spend money on
 # translations. Because I'm the sole author/developer/maintainer for the
 # project and I'm not a polyglot, any translations I produce are very likely to
-# contain errors. Sorry, but realistically, that won't ever change. If you find
-# any such errors/typos/mistakes/etc., your assistance to correct them would be
-# very much appreciated. Pull requests are invited and encouraged. Otherwise,
-# if you find these errors too much to handle, just stick with the original
-# English source. If a translation is irredeemably incomprehensible, let me
-# know which, and I can delete it. If you're not sure how to perform pull
-# requests, ask. I can help.
+# contain errors. Unfortunately, that isn't likely to change. If you find any
+# such errors, your help in correcting them would be very much appreciated.
+# Pull requests are invited and encouraged. Otherwise, if you find these errors
+# too difficult to work with, please refer to the original English source. If a
+# translation is incomprehensible beyond repair, let me know which, and I can
+# delete it. If you're not sure how to create a pull request, please ask; I can
+# help.
 ##/
 
 Abuse category: !lazy
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "Webapp aanvalle (ondersoek vir kwesbaarhede of uitbuiting, of probeer om geïnstalleerde webtoepassings, CMS, of e-handelsoplossings te ontgin, bv., WordPress, Drupal, phpMyAdmin, ens)."
 Extended Description: !lazy
  AbuseIPDB module: "Blokkeer versoeke van IP's wat by AbuseIPDB gelys word."
- BGPView module: "Gebruik die {{Links.BGPView}}-API om 'n ASN en landkode opsoekfasiliteit vir CIDRAM te verskaf, wat dit moontlik maak om ASN'e en lande via die CIDRAM-konfigurasie geblokkeer of gewitlys te word, en die verskaffing van 'n manier om versoeke van Facebook en ander sosiale versoeke te verifieer. (As jy hierdie module gebruik, hoef jy nie die IP-API-module te gebruik nie, aangesien dit dieselfde doel dien)."
+ BGPView module: "Gebruik die {{Links.BGPView}}-API om 'n ASN en landkode opsoekfasiliteit vir CIDRAM te verskaf, wat dit moontlik maak om ASN'e en lande via die CIDRAM-konfigurasie geblokkeer of gewitlys te word, en die verskaffing van 'n manier om versoeke van Facebook en ander sosiale versoeke te verifieer. As jy hierdie module gebruik, hoef jy nie die IP-API-, IP2Location.io- of VPNDetection-modules te gebruik vir ASN- of landkode-opsoeke nie."
  Bad TLDs blocker module: "Blokkeer gashere wat aan TLD's behoort wat gereeld deur spammers, kuberkrakers, en ander onheilspellende entiteite gebruik word."
  Bad hosts blocker module: "Blokkeer gashere wat gereeld deur spammers, kuberkrakers, en ander onheilspellende entiteite gebruik word."
  Bot user agents module: "Blokkeer gebruikersagente wat verband hou met ongewenste bots en onheilspellende aktiwiteite."
@@ -60,7 +60,7 @@ Extended Description: !lazy
  Bypasses: "Die verstek handtekening omleiding lêers wat gewoonlik by die hoofpakket ingesluit is."
  Cookie scanner module: "Bied beperkte beskerming teen gevaarlike koekies."
  HTTP version checker module: "Maak dit moontlik om spesifieke protokolle en HTTP-weergawes te blokkeer deur die CIDRAM-konfigurasie."
- IP-API module: "Gebruik die {{Links.IP-API}}-API om 'n ASN en landkode opsoekfasiliteit vir CIDRAM te verskaf, wat dit moontlik maak om ASN'e en lande via die CIDRAM-konfigurasie geblokkeer of gewitlys te word, en die verskaffing van 'n manier om versoeke van Facebook en ander sosiale versoeke te verifieer. (As jy hierdie module gebruik, hoef jy nie die BGPView-module te gebruik nie, aangesien dit dieselfde doel dien)."
+ IP-API module: "Gebruik die {{Links.IP-API}}-API om 'n ASN en landkode opsoekfasiliteit vir CIDRAM te verskaf, wat dit moontlik maak om ASN'e en lande via die CIDRAM-konfigurasie geblokkeer of gewitlys te word, en die verskaffing van 'n manier om versoeke van Facebook en ander sosiale versoeke te verifieer. As jy hierdie module gebruik, hoef jy nie die BGPView-, IP2Location.io- of VPNDetection-modules te gebruik vir ASN- of landkode-opsoeke nie."
  IPv4: &ExtDesCloud "Blokkeer ongewenste wolkdienste en nie-menslike eindpunte."
  IPv4-Bogons: &ExtDesBogons "Blokkeer bogon/mars CIDR's."
  IPv4-ISPs: &ExtDesISPs "Blokkeer gevaarlike en spamagtige ISP's (sluit multispeler-netwerke in, wat beide menslike en nie-menslike eindpunte kan bevat)."
@@ -120,6 +120,7 @@ Name: !lazy
  Cookie scanner module: "Opsionele koekie skandeerder module."
  HTTP version checker module: "HTTP weergawe kontroleerder module."
  IP-API module: "IP-API module."
+ IP2Location.io module: "IP2Location.io module."
  IPv4: "IPv4 (wolk en gasheerdienste)."
  IPv4-Bogons: "IPv4 (bogons)."
  IPv4-ISPs: "IPv4 (spamagtige ISP's)."
@@ -138,6 +139,7 @@ Name: !lazy
  ShodanDB module: "ShodanDB module."
  Stop Forum Spam module: "Stop Forum Spam module."
  Tor blocker module: "Tor-blokker module."
+ VPNDetection module: "VPNDetection module."
 bobuam_hint_default_value: "Wanneer dit op 0 gestel is, sal die module uitstel na die tans aanbevole waarde."
 checkbox:
  Allow single-hit bypasses: "Laat enkeltreffer-omleidings toe?"

@@ -7,21 +7,21 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Farsi language data for the front (last modified: 2026.12.14).
+# This file: Farsi language data for the front (last modified: 2026.12.16).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
 # content is likely to change as the features and functionality supported by
-# the project change, it doesn't make sense for me to spend money for
+# the project change, it doesn't make sense for me to spend money on
 # translations. Because I'm the sole author/developer/maintainer for the
 # project and I'm not a polyglot, any translations I produce are very likely to
-# contain errors. Sorry, but realistically, that won't ever change. If you find
-# any such errors/typos/mistakes/etc., your assistance to correct them would be
-# very much appreciated. Pull requests are invited and encouraged. Otherwise,
-# if you find these errors too much to handle, just stick with the original
-# English source. If a translation is irredeemably incomprehensible, let me
-# know which, and I can delete it. If you're not sure how to perform pull
-# requests, ask. I can help.
+# contain errors. Unfortunately, that isn't likely to change. If you find any
+# such errors, your help in correcting them would be very much appreciated.
+# Pull requests are invited and encouraged. Otherwise, if you find these errors
+# too difficult to work with, please refer to the original English source. If a
+# translation is incomprehensible beyond repair, let me know which, and I can
+# delete it. If you're not sure how to create a pull request, please ask; I can
+# help.
 ##/
 
 Abuse category: !lazy
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "حملات وب اپلیکیشن (بررسی آسیب‌پذیری‌ها یا سوء استفاده‌ها، یا تلاش برای سوء استفاده از برنامه‌های وب نصب شده، CMS یا راه‌حل‌های تجارت الکترونیک، به عنوان مثال، وردپرس، دروپال، phpMyAdmin و غیره)."
 Extended Description: !lazy
  AbuseIPDB module: "درخواست های IP های فهرست شده در AbuseIPDB را مسدود می‌کند."
- BGPView module: "از API {{Links.BGPView}} برای ارائه تسهیلات جستجوی ASN و کد کشور برای CIDRAM استفاده می‌کند، این امکان را می دهد که ASN ها و کشورها از طریق پیکربندی CIDRAM مسدود یا در لیست سفید قرار گیرند و ابزاری برای تأیید شبکه های اجتماعی برای تأیید درخواست های فیس بوک فراهم شود. (اگر از این ماژول استفاده می‌کنید، نیازی به استفاده از ماژول IP-API نخواهید داشت، زیرا هدف آنها یکسان است)."
+ BGPView module: "از API {{Links.BGPView}} برای ارائه تسهیلات جستجوی ASN و کد کشور برای CIDRAM استفاده می‌کند، این امکان را می دهد که ASN ها و کشورها از طریق پیکربندی CIDRAM مسدود یا در لیست سفید قرار گیرند و ابزاری برای تأیید شبکه های اجتماعی برای تأیید درخواست های فیس بوک فراهم شود. اگر از این ماژول استفاده کنید، برای جستجوی ASN یا کد کشور، نیازی به استفاده از ماژول‌های IP-API،‏ IP2Location.io یا VPNDetection نخواهید داشت."
  Bad TLDs blocker module: "میزبان‌های متعلق به TLD‌ها را که اغلب توسط اسپمرها، هکرها و دیگر نهادهای شرور استفاده می‌شوند مسدود می‌کند."
  Bad hosts blocker module: "هاست هایی را که اغلب توسط اسپمرها، هکرها و دیگر نهادهای شرور استفاده می شوند مسدود می‌کند."
  Bot user agents module: "عوامل کاربر مرتبط با ربات های ناخواسته و فعالیت های شرور را مسدود می‌کند."
@@ -60,7 +60,7 @@ Extended Description: !lazy
  Bypasses: "فایل‌های دور زدن امضای پیش‌فرض معمولاً با بسته اصلی ارائه می‌شوند."
  Cookie scanner module: "محافظت های محدودی در برابر کوکی های خطرناک ارائه می دهد."
  HTTP version checker module: "مسدود کردن پروتکل‌های خاص و نسخه‌های HTTP را از طریق پیکربندی CIDRAM ممکن می‌سازد."
- IP-API module: "از API {{Links.IP-API}} برای ارائه تسهیلات جستجوی ASN و کد کشور برای CIDRAM استفاده می‌کند، این امکان را می دهد که ASN ها و کشورها از طریق پیکربندی CIDRAM مسدود یا در لیست سفید قرار گیرند و ابزاری برای تأیید شبکه های اجتماعی برای تأیید درخواست های فیس بوک فراهم شود. (اگر از این ماژول استفاده می‌کنید، نیازی به استفاده از ماژول BGPView نخواهید داشت، زیرا هدف آنها یکسان است)."
+ IP-API module: "از API {{Links.IP-API}} برای ارائه تسهیلات جستجوی ASN و کد کشور برای CIDRAM استفاده می‌کند، این امکان را می دهد که ASN ها و کشورها از طریق پیکربندی CIDRAM مسدود یا در لیست سفید قرار گیرند و ابزاری برای تأیید شبکه های اجتماعی برای تأیید درخواست های فیس بوک فراهم شود. اگر از این ماژول استفاده کنید، برای جستجوی ASN یا کد کشور، دیگر نیازی به استفاده از ماژول‌های BGPView، IP2Location.io یا VPNDetection نخواهید داشت."
  IPv4: &ExtDesCloud "خدمات ابری ناخواسته و نقاط پایانی غیر انسانی را مسدود می‌کند."
  IPv4-Bogons: &ExtDesBogons "CIDR های بوگون/مریخی را مسدود می‌کند."
  IPv4-ISPs: &ExtDesISPs "ISP های خطرناک و اسپم را مسدود می‌کند (شامل شبکه‌هایی می‌شود که ممکن است حاوی نقاط پایانی انسانی و غیر انسانی باشند)."
@@ -120,6 +120,7 @@ Name: !lazy
  Cookie scanner module: "ماژول اسکنر کوکی اختیاری."
  HTTP version checker module: "ماژول بررسی نسخه HTTP."
  IP-API module: "ماژول IP-API."
+ IP2Location.io module: "ماژول IP2Location.io."
  IPv4: "IPv4 (خدمات ابری و هاستینگ)."
  IPv4-Bogons: "IPv4 (بوگون ها)."
  IPv4-ISPs: "IPv4 (ISP های اسپم)."
@@ -138,6 +139,7 @@ Name: !lazy
  ShodanDB module: "ماژول ShodanDB."
  Stop Forum Spam module: "ماژول Stop Forum Spam."
  Tor blocker module: "ماژول مسدود کننده Tor."
+ VPNDetection module: "ماژول VPNDetection."
 bobuam_hint_default_value: "وقتی روی 0 تنظیم شود، ماژول از عدد پیشنهادی فعلی استفاده می‌کند."
 checkbox:
  Allow single-hit bypasses: "دور زدن تک ضربه مجاز است؟"
@@ -159,7 +161,7 @@ checkbox:
  Should this field appear on the access denied page: "آیا این فیلد باید در صفحه «دسترسی ممنوع» ظاهر شود؟"
  Suppress Cloudflare Turnstile: "Cloudflare Turnstile را سرکوب کنید"
  Suppress Friendly Captcha: "Friendly Captcha را سرکوب کنید"
- Suppress hCaptcha: "HCaptcha را سرکوب کنید"
+ Suppress hCaptcha: "hCaptcha را سرکوب کنید"
  Test as sensitive request: "تست به عنوان درخواست حساس"
  Untrack positives: "ردیابی موارد مثبت متوقف شود؟"
  When blocked, suppress output template: "وقتی مسدود شد، الگوی خروجی را سرکوب کنید."

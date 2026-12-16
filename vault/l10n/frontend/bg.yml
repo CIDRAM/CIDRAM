@@ -7,21 +7,21 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Bulgarian language data for the front-end (last modified: 2026.12.14).
+# This file: Bulgarian language data for the front-end (last modified: 2026.12.16).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
 # content is likely to change as the features and functionality supported by
-# the project change, it doesn't make sense for me to spend money for
+# the project change, it doesn't make sense for me to spend money on
 # translations. Because I'm the sole author/developer/maintainer for the
 # project and I'm not a polyglot, any translations I produce are very likely to
-# contain errors. Sorry, but realistically, that won't ever change. If you find
-# any such errors/typos/mistakes/etc., your assistance to correct them would be
-# very much appreciated. Pull requests are invited and encouraged. Otherwise,
-# if you find these errors too much to handle, just stick with the original
-# English source. If a translation is irredeemably incomprehensible, let me
-# know which, and I can delete it. If you're not sure how to perform pull
-# requests, ask. I can help.
+# contain errors. Unfortunately, that isn't likely to change. If you find any
+# such errors, your help in correcting them would be very much appreciated.
+# Pull requests are invited and encouraged. Otherwise, if you find these errors
+# too difficult to work with, please refer to the original English source. If a
+# translation is incomprehensible beyond repair, let me know which, and I can
+# delete it. If you're not sure how to create a pull request, please ask; I can
+# help.
 ##/
 
 Abuse category: !lazy
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "Атаки на уеб приложения (сондиране за уязвимости или експлойти за използване срещу инсталирани уеб приложения, CMS, или решения за електронна търговия, напр., WordPress, Drupal, phpMyAdmin, и т.н)."
 Extended Description: !lazy
  AbuseIPDB module: "Блокира заявки от IP адреси, изброени в AbuseIPDB."
- BGPView module: "Използва {{Links.BGPView}} API, за да предостави средство за търсене на ASN и код на държава за CIDRAM, позволявайки ASN и държави да бъдат блокирани или включени в белия списък чрез конфигурацията на CIDRAM и предоставя средство за проверка на социалните мрежи за проверка на заявки във Facebook. (Ако използвате този модул, няма да е необходимо да използвате IP-API модула, тъй като те служат за същата цел)."
+ BGPView module: "Използва {{Links.BGPView}} API, за да предостави средство за търсене на ASN и код на държава за CIDRAM, позволявайки ASN и държави да бъдат блокирани или включени в белия списък чрез конфигурацията на CIDRAM и предоставя средство за проверка на социалните мрежи за проверка на заявки във Facebook. Ако използвате този модул, няма да е необходимо да използвате модулите IP-API, IP2Location.io или VPNDetection за справки относно ASN или код на държава."
  Bad TLDs blocker module: "Блокира хостове, принадлежащи към TLD, често използвани от спамъри, хакери и други нечестиви субекти."
  Bad hosts blocker module: "Блокира хостове, често използвани от спамери, хакери и други нечестиви субекти."
  Bot user agents module: "Блокира потребителски агенти, свързани с нежелани ботове и нечестиви субекти."
@@ -60,7 +60,7 @@ Extended Description: !lazy
  Bypasses: "Стандартните файлове за заобикаляне на сигнатура, обикновено включени в основния пакет."
  Cookie scanner module: "Предоставя някои ограничени защити срещу опасни бисквитки."
  HTTP version checker module: "Дава възможност за блокиране на конкретни протоколи и HTTP версии чрез конфигурацията на CIDRAM."
- IP-API module: "Използва {{Links.IP-API}} API, за да предостави средство за търсене на ASN и код на държава за CIDRAM, позволявайки ASN и държави да бъдат блокирани или включени в белия списък чрез конфигурацията на CIDRAM и предоставя средство за проверка на социалните мрежи за проверка на заявки във Facebook. (Ако използвате този модул, няма да е необходимо да използвате BGPView модула, тъй като те служат за същата цел)."
+ IP-API module: "Използва {{Links.IP-API}} API, за да предостави средство за търсене на ASN и код на държава за CIDRAM, позволявайки ASN и държави да бъдат блокирани или включени в белия списък чрез конфигурацията на CIDRAM и предоставя средство за проверка на социалните мрежи за проверка на заявки във Facebook. Ако използвате този модул, няма да е необходимо да използвате модулите BGPView, IP2Location.io или VPNDetection за справки относно ASN или код на държава."
  IPv4: &ExtDesCloud "Блокира нежелани облачни услуги и нечовешки крайни точки."
  IPv4-Bogons: &ExtDesBogons "Блокира богон/марсиански CIDR."
  IPv4-ISPs: &ExtDesISPs "Блокира опасни и спам интернет доставчици (включва мрежи, които могат да съдържат както човешки, така и нечовешки крайни точки)."
@@ -119,6 +119,7 @@ Name: !lazy
  Cookie scanner module: "Допълнителен модул за скенер на бисквитки."
  HTTP version checker module: "Модул за проверка на HTTP версии."
  IP-API module: "IP-API модул."
+ IP2Location.io module: "IP2Location.io модул."
  IPv4: "IPv4 (облачни и хостинг услуги)."
  IPv4-Bogons: "IPv4 (богони)."
  IPv4-ISPs: "IPv4 (спам интернет доставчици)."
@@ -137,6 +138,7 @@ Name: !lazy
  ShodanDB module: "ShodanDB модул."
  Stop Forum Spam module: "Stop Forum Spam модул."
  Tor blocker module: "Модул за блокиране на Tor."
+ VPNDetection module: "VPNDetection модул."
 bobuam_hint_default_value: "Когато е зададен на 0, модулът ще отложи текущата препоръчителна стойност."
 checkbox:
  Allow single-hit bypasses: "Разрешаване на заобикаляне с един удар?"

@@ -7,21 +7,21 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Korean language data for the front-end (last modified: 2026.12.14).
+# This file: Korean language data for the front-end (last modified: 2026.12.16).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
 # content is likely to change as the features and functionality supported by
-# the project change, it doesn't make sense for me to spend money for
+# the project change, it doesn't make sense for me to spend money on
 # translations. Because I'm the sole author/developer/maintainer for the
 # project and I'm not a polyglot, any translations I produce are very likely to
-# contain errors. Sorry, but realistically, that won't ever change. If you find
-# any such errors/typos/mistakes/etc., your assistance to correct them would be
-# very much appreciated. Pull requests are invited and encouraged. Otherwise,
-# if you find these errors too much to handle, just stick with the original
-# English source. If a translation is irredeemably incomprehensible, let me
-# know which, and I can delete it. If you're not sure how to perform pull
-# requests, ask. I can help.
+# contain errors. Unfortunately, that isn't likely to change. If you find any
+# such errors, your help in correcting them would be very much appreciated.
+# Pull requests are invited and encouraged. Otherwise, if you find these errors
+# too difficult to work with, please refer to the original English source. If a
+# translation is incomprehensible beyond repair, let me know which, and I can
+# delete it. If you're not sure how to create a pull request, please ask; I can
+# help.
 ##/
 
 Abuse category: !lazy
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "웹앱 공격 (취약점이나 악용을 조사하거나 설치된 웹앱, CMS «예: WordPress, Drupal, phpMyAdmin, 등등», 또는 전자상거래 솔루션을 악용하려는 시도)."
 Extended Description: !lazy
  AbuseIPDB module: "AbuseIPDB에 나열된 IP의 요청을 차단합니다."
- BGPView module: "{{Links.BGPView}} API를 활용하여 CIDRAM에 대한 ASN 및 국가 코드 조회 기능 제공. CIDRAM 구성을 통해 ASN 및 국가를 차단 또는 허용 할 수 있습니다. Facebook 요청을 확인하기 위한 소셜 네트워킹 확인 수단 제공. (이 모듈을 사용하는 경우, 동일한 용도로 사용되므로, IP-API 모듈을 사용할 필요가 없습니다)."
+ BGPView module: "{{Links.BGPView}} API를 활용하여 CIDRAM에 대한 ASN 및 국가 코드 조회 기능 제공. CIDRAM 구성을 통해 ASN 및 국가를 차단 또는 허용 할 수 있습니다. Facebook 요청을 확인하기 위한 소셜 네트워킹 확인 수단 제공. 이 모듈을 사용하면 ASN이나 국가 코드 조회를 위해 IP-API, IP2Location.io 또는 VPNDetection 모듈을 사용할 필요가 없습니다."
  Bad TLDs blocker module: "스팸 발송자, 해커 및 기타 사기꾼이 자주 사용하는 TLD에 속한 호스트를 차단합니다."
  Bad hosts blocker module: "스패머, 해커 및 기타 사기꾼이 자주 사용하는 호스트를 차단합니다."
  Bot user agents module: "원치 않는 봇과 관련없는 사용자 에이전트를 차단합니다."
@@ -60,7 +60,7 @@ Extended Description: !lazy
  Bypasses: "기본 서명 우회 일반적으로 기본 패키지에 포함되어 있습니다."
  Cookie scanner module: "위험한 쿠키에 대해 제한된 보호 기능을 제공합니다."
  HTTP version checker module: "CIDRAM 구성을 통해 특정 프로토콜 및 HTTP 버전을 차단할 수 있습니다."
- IP-API module: "{{Links.IP-API}} API를 활용하여 CIDRAM에 대한 ASN 및 국가 코드 조회 기능 제공. CIDRAM 구성을 통해 ASN 및 국가를 차단 또는 허용 할 수 있습니다. Facebook 요청을 확인하기 위한 소셜 네트워킹 확인 수단 제공. (이 모듈을 사용하는 경우, 동일한 용도로 사용되므로, BGPView 모듈을 사용할 필요가 없습니다)."
+ IP-API module: "{{Links.IP-API}} API를 활용하여 CIDRAM에 대한 ASN 및 국가 코드 조회 기능 제공. CIDRAM 구성을 통해 ASN 및 국가를 차단 또는 허용 할 수 있습니다. Facebook 요청을 확인하기 위한 소셜 네트워킹 확인 수단 제공. 이 모듈을 사용하면 ASN이나 국가 코드 조회를 위해 BGPView, IP2Location.io 또는 VPNDetection 모듈을 사용할 필요가 없습니다."
  IPv4: &ExtDesCloud "불필요한 클라우드 서비스와 非人의 끝점을 차단합니다."
  IPv4-Bogons: &ExtDesBogons "보곤 CIDR을 차단합니다."
  IPv4-ISPs: &ExtDesISPs "스팸 발송자를 가진 위험한 ISP를 차단합니다 (멀티 플레이 네트워크가 포함됩니다. 사람과 사람이 아닌 끝점을 모두 포함 할 수 있습니다)."
@@ -122,6 +122,7 @@ Name: !lazy
  Cookie scanner module: "선택적 쿠키 스캐너 모듈."
  HTTP version checker module: "HTTP 버전 검사기 모듈."
  IP-API module: "IP-API 모듈."
+ IP2Location.io module: "IP2Location.io 모듈."
  IPv4: "IPv4 (클라우드 및 호스팅 서비스)."
  IPv4-Bogons: "IPv4 (보곤)."
  IPv4-ISPs: "IPv4 (스패머을 가진 위험한 ISP)."
@@ -140,6 +141,7 @@ Name: !lazy
  ShodanDB module: "ShodanDB 모듈."
  Stop Forum Spam module: "Stop Forum Spam 모듈."
  Tor blocker module: "Tor 차단제 모듈."
+ VPNDetection module: "VPNDetection 모듈."
 bobuam_hint_default_value: "0으로 설정하면, 모듈은 현재 권장값을 사용합니다."
 checkbox:
  Allow single-hit bypasses: "단일 히트 바이 패스를 허용하시겠습니까?"
@@ -161,7 +163,7 @@ checkbox:
  Should this field appear on the access denied page: "이 필드가 "액세스 거부" 페이지에 나타나야 합니까?"
  Suppress Cloudflare Turnstile: "Cloudflare Turnstile 억제"
  Suppress Friendly Captcha: "Friendly Captcha 억제"
- Suppress hCaptcha: "HCaptcha 억제"
+ Suppress hCaptcha: "hCaptcha 억제"
  Test as sensitive request: "민감한 요청으로 테스트"
  Untrack positives: "포지티브를 추적 해제하시겠습니까?"
  When blocked, suppress output template: "차단되면, 출력 템플릿을 억제합니다."

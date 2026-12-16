@@ -7,21 +7,21 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Portuguese language data for the front-end (last modified: 2026.12.14).
+# This file: Portuguese language data for the front-end (last modified: 2026.12.16).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
 # content is likely to change as the features and functionality supported by
-# the project change, it doesn't make sense for me to spend money for
+# the project change, it doesn't make sense for me to spend money on
 # translations. Because I'm the sole author/developer/maintainer for the
 # project and I'm not a polyglot, any translations I produce are very likely to
-# contain errors. Sorry, but realistically, that won't ever change. If you find
-# any such errors/typos/mistakes/etc., your assistance to correct them would be
-# very much appreciated. Pull requests are invited and encouraged. Otherwise,
-# if you find these errors too much to handle, just stick with the original
-# English source. If a translation is irredeemably incomprehensible, let me
-# know which, and I can delete it. If you're not sure how to perform pull
-# requests, ask. I can help.
+# contain errors. Unfortunately, that isn't likely to change. If you find any
+# such errors, your help in correcting them would be very much appreciated.
+# Pull requests are invited and encouraged. Otherwise, if you find these errors
+# too difficult to work with, please refer to the original English source. If a
+# translation is incomprehensible beyond repair, let me know which, and I can
+# delete it. If you're not sure how to create a pull request, please ask; I can
+# help.
 ##/
 
 Abuse category: !lazy
@@ -57,8 +57,8 @@ Abuse category: !lazy
 Extended Description: !lazy
  AbuseIPDB module: "Bloqueia solicitações de IPs listados no AbuseIPDB."
  BGPView module:
-  pt-BR: "Aproveita a API {{Links.BGPView}} para fornecer funcionalidade de pesquisa para ASNs e códigos de país para o CIDRAM, permitindo que ASNs e países sejam bloqueados ou incluídos na lista branca por meio da configuração da CIDRAM, e fornecer um meio de verificação de rede social para verificar solicitações do Facebook. (Se você usar este módulo, não precisará usar o módulo IP-API, pois eles têm a mesma propósito)."
-  pt-PT: "Aproveita a API {{Links.BGPView}} para fornecer funcionalidade de pesquisa para ASNs e códigos de país para o CIDRAM, a permitir que ASNs e países sejam bloqueados ou incluídos na lista branca por meio da configuração da CIDRAM, e fornecer um meio de verificação de rede social para verificar solicitações do Facebook. (Se utilizar este módulo, não terá de utilizar o módulo IP-API, pois têm a mesma finalidade)."
+  pt-BR: "Aproveita a API {{Links.BGPView}} para fornecer funcionalidade de pesquisa para ASNs e códigos de país para o CIDRAM, permitindo que ASNs e países sejam bloqueados ou incluídos na lista branca por meio da configuração da CIDRAM, e fornecer um meio de verificação de rede social para verificar solicitações do Facebook. Se você usar este módulo, não precisará recorrer aos módulos IP-API, IP2Location.io ou VPNDetection para consultas de ASN ou de código de país."
+  pt-PT: "Aproveita a API {{Links.BGPView}} para fornecer funcionalidade de pesquisa para ASNs e códigos de país para o CIDRAM, a permitir que ASNs e países sejam bloqueados ou incluídos na lista branca por meio da configuração da CIDRAM, e fornecer um meio de verificação de rede social para verificar solicitações do Facebook. Se utilizar este módulo, não precisará de recorrer aos módulos IP-API, IP2Location.io ou VPNDetection para consultas de ASN ou de código de país."
  Bad TLDs blocker module: "Bloqueia hosts pertencentes a ISPs freqüentemente usados por spammers, hackers e outras entidades nefastas."
  Bad hosts blocker module: "Bloqueia hosts frequentemente usados por spammers, hackers e outras entidades nefastas."
  Bot user agents module:
@@ -71,8 +71,8 @@ Extended Description: !lazy
  Cookie scanner module: "Fornece algumas proteções limitadas contra cookies perigosos."
  HTTP version checker module: "Possibilita o bloqueio de protocolos específicos e versões HTTP por meio da configuração CIDRAM."
  IP-API module:
-  pt-BR: "Aproveita a API {{Links.IP-API}} para fornecer funcionalidade de pesquisa para ASNs e códigos de país para o CIDRAM, permitindo que ASNs e países sejam bloqueados ou incluídos na lista branca por meio da configuração da CIDRAM, e fornecer um meio de verificação de rede social para verificar solicitações do Facebook. (Se você usar este módulo, não precisará usar o módulo BGPView, pois eles têm a mesma propósito)."
-  pt-PT: "Aproveita a API {{Links.IP-API}} para fornecer funcionalidade de pesquisa para ASNs e códigos de país para o CIDRAM, a permitir que ASNs e países sejam bloqueados ou incluídos na lista branca por meio da configuração da CIDRAM, e fornecer um meio de verificação de rede social para verificar solicitações do Facebook. (Se utilizar este módulo, não terá de utilizar o módulo BGPView, pois têm a mesma finalidade)."
+  pt-BR: "Aproveita a API {{Links.IP-API}} para fornecer funcionalidade de pesquisa para ASNs e códigos de país para o CIDRAM, permitindo que ASNs e países sejam bloqueados ou incluídos na lista branca por meio da configuração da CIDRAM, e fornecer um meio de verificação de rede social para verificar solicitações do Facebook. Se você usar este módulo, não precisará recorrer aos módulos BGPView, IP2Location.io ou VPNDetection para consultas de ASN ou de código de país."
+  pt-PT: "Aproveita a API {{Links.IP-API}} para fornecer funcionalidade de pesquisa para ASNs e códigos de país para o CIDRAM, a permitir que ASNs e países sejam bloqueados ou incluídos na lista branca por meio da configuração da CIDRAM, e fornecer um meio de verificação de rede social para verificar solicitações do Facebook. Se utilizar este módulo, não precisará de recorrer aos módulos BGPView, IP2Location.io ou VPNDetection para consultas de ASN ou de código de país."
  IPv4: &ExtDesCloud "Bloqueia serviços em nuvem indesejados e pontos de extremidade não-humanos."
  IPv4-Bogons: &ExtDesBogons "Bloqueia bogon/marciano CIDRs."
  IPv4-ISPs: &ExtDesISPs "Bloqueia ISPs perigosos e propensos a spam (inclui redes multijogos, que podem conter endpoints humanos e não humanos)."
@@ -130,8 +130,8 @@ Glossary: !lazy
     No caso de módulos, uma assinatura normalmente refere-se a chamadas no código dos módulos para um método específico responsável por bloquear uma solicitação quando determinadas condições são atendidas.
     Um exemplo hipotético de uma assinatura de um módulo: {{Excerpts.Module signature}}
    pt-PT: |
-    No contexto do CIDRAM, uma assinatura ("signature" em inglês) refere-se a dados, encontrados em arquivos de assinatura e módulos, utilizados pelo CIDRAM para determinar se as solicitações devem ser bloqueadas.
-    No caso dos arquivos de assinatura, uma assinatura consiste normalmente num CIDR, um comando que representa a ação desejada a ser tomada quando é encontrado um solicitação de um endereço IP pertencente a esse CIDR e, no caso de um endereço IP ser bloqueado, o motivo do bloqueio. As assinaturas são geralmente agrupadas em secções, acompanhadas de comentários, marcações, e outros metadados para fornecer contexto adicional.
+    No contexto do CIDRAM, uma assinatura ("signature" em inglês) refere-se a dados, encontrados em ficheiros de assinatura e módulos, utilizados pelo CIDRAM para determinar se as solicitações devem ser bloqueadas.
+    No caso dos ficheiros de assinatura, uma assinatura consiste normalmente num CIDR, um comando que representa a ação desejada a ser tomada quando é encontrado um solicitação de um endereço IP pertencente a esse CIDR e, no caso de um endereço IP ser bloqueado, o motivo do bloqueio. As assinaturas são geralmente agrupadas em secções, acompanhadas de comentários, marcações, e outros metadados para fornecer contexto adicional.
     Um exemplo de assinatura do ficheiro de assinatura de bogon IPv4: {{Excerpts.Bogon signature}}
     No caso dos módulos, uma assinatura refere-se normalmente a chamadas no código dos módulos para um método específico responsável por bloquear um solicitação quando determinadas condições são satisfeitas.
     Um exemplo hipotético de uma assinatura de um módulo: {{Excerpts.Module signature}}
@@ -160,6 +160,7 @@ Name: !lazy
  Cookie scanner module: "Módulo opcional para análise de cookies."
  HTTP version checker module: "Módulo verificador de versão HTTP."
  IP-API module: "Módulo IP-API."
+ IP2Location.io module: "Módulo IP2Location.io."
  IPv4: "IPv4 (serviços de nuvem e hospedagem)."
  IPv4-Bogons: "IPv4 (bogon)."
  IPv4-ISPs: "IPv4 (ISPs que enviam spam)."
@@ -178,6 +179,7 @@ Name: !lazy
  ShodanDB module: "Módulo ShodanDB."
  Stop Forum Spam module: "Módulo Stop Forum Spam."
  Tor blocker module: "Módulo bloqueador do Tor."
+ VPNDetection module: "Módulo VPNDetection."
 bobuam_hint_default_value: "Quando definido como 0, o módulo adiará para o valor atualmente recomendado."
 checkbox:
  Allow single-hit bypasses: "Permitir bypasses de acerto único?"
@@ -273,8 +275,8 @@ config: !lazy
  components: "Configuração para ativação e desativação dos componentes utilizados pelo CIDRAM. Normalmente preenchido pela página de atualizações, mas também pode ser gerenciado aqui para um controle mais preciso e para componentes personalizados não reconhecidos pela página de atualizações."
  components_events: "Manipuladores de eventos. Normalmente usado para modificar a maneira como o CIDRAM se comporta internamente ou para fornecer funcionalidade adicional."
  components_imports: "Importações. Normalmente usado para fornecer informações de configuração de um componente ao CIDRAM."
- components_ipv4: "Arquivos de assinaturas IPv4."
- components_ipv6: "Arquivos de assinaturas IPv6."
+ components_ipv4: {"pt-BR": "Arquivos de assinaturas IPv4.", "pt-PT": "Ficheiros de assinaturas IPv4."}
+ components_ipv6: {"pt-BR": "Arquivos de assinaturas IPv6.", "pt-PT": "Ficheiros de assinaturas IPv6."}
  components_modules: "Módulos."
  experimental: "Instável/Experimental!"
  extras: "Configuração para o módulo de extras de segurança opcionais."
@@ -612,9 +614,9 @@ field:
  True (True): "True (Verdadeiro)"
  Uninstall: "Desinstalar"
  Update all: "Atualizar tudo"
- Update signature files: "Atualizar arquivos de assinaturas"
+ Update signature files: {"pt-BR": "Atualizar arquivos de assinaturas", "pt-PT": "Atualizar ficheiros de assinaturas"}
  Update: "Atualizar"
- Upload new file: "Carregar um novo arquivo"
+ Upload new file: {"pt-BR": "Carregar um novo arquivo", "pt-PT": "Carregar um novo ficheiro"}
  Use system default timezone: "Usar o fuso horário padrão do sistema."
  Username: {"pt-BR": "Nome de usuário", "pt-PT": "Nome de utilizador"}
  Verified search engine and social media requests:
@@ -624,8 +626,12 @@ field:
  Verify: "Verifique isso"
  Whitelisted requests: "Solicitações marcadas como na lista branca"
  Your version: {"pt-BR": "Sua versão", "pt-PT": "A sua versão"}
- log_rotation_archive: "Primeiramente arquivar, e então deletar os arquivos de log mais antigos, até o limite não seja mais excedido."
- log_rotation_delete: "Deletar os arquivos de log mais antigos, até o limite não seja mais excedido."
+ log_rotation_archive:
+  pt-BR: "Primeiramente arquivar, e então deletar os arquivos de log mais antigos, até o limite não seja mais excedido."
+  pt-PT: "Primeiramente arquivar, e depois deletar os ficheiros de log mais antigos, até o limite já não ser excedido."
+ log_rotation_delete:
+  pt-BR: "Deletar os arquivos de log mais antigos, até o limite não seja mais excedido."
+  pt-PT: "Deletar os ficheiros de log mais antigos, até o limite já não ser excedido."
  size:
   Size: "Tamanho"
   Total size: "Tamanho total:"
@@ -747,11 +753,11 @@ info_cli: !lazy
    --no-ov     Evita outra verificação.
    --no-aux    Evita testes contra regras auxiliares.
   pt-PT: |
-   Por padrão, os IPs são testados contras todos os arquivos de assinatura, todos
+   Por padrão, os IPs são testados contras todos os ficheiros de assinatura, todos
    os módulos, todas as regras auxiliares, bem como a verificação de media social
    e mecanismo de pesquisa.
    --no-ban    Evita a verificação se foi banido.
-   --no-sig    Evita testes contra os arquivos de assinatura.
+   --no-sig    Evita testes contra os ficheiros de assinatura.
    --no-mod    Evita testes contra os módulos.
    --no-sev    Evita a verificação do mecanismo de pesquisa.
    --no-smv    Evita a verificação de media social.
@@ -767,28 +773,46 @@ info_cli: !lazy
    IPv4/IPv6 são ambos suportados. A entrada multilinha é possível para todas as
    operações do modo CLI (por exemplo, para testar vários endereços IP numa única
    operação) utilizando aspas, como segue:
- or_depending_o: |
-  Ou, dependendo se você prefere encadear do primeiro ao último, ou do último ao
-  primeiro:
+ or_depending_o:
+  pt-BR: |
+   Ou, dependendo se você prefere encadear do primeiro ao último, ou do último ao
+   primeiro:
+  pt-PT: |
+   Ou, dependendo se prefere encadear do primeiro ao último, ou do último ao
+   primeiro:
  or_to_aggregat: "Ou, para agregá-los como máscaras de rede:"
- or_using_comma: "Ou, usando vírgulas em vez de multilinhas (faz exatamente a mesma coisa):"
- the_signature_: "O fixador de assinatura também pode ser usado via CLI:"
+ or_using_comma:
+  pt-BR: "Ou, usando vírgulas em vez de multilinhas (faz exatamente a mesma coisa):"
+  pt-PT: "Ou, utilizando vírgulas em vez de multilinhas (faz exatamente a mesma coisa):"
+ the_signature_:
+  pt-BR: "O fixador de assinatura também pode ser usado via CLI:"
+  pt-PT: "O fixador de assinaturas também pode ser utilizado através da CLI:"
  to_calculate_c: "Para calcular CIDRs de um endereço IP:"
  to_test_whethe: "Para testar se um endereço IP está bloqueado pelo CIDRAM:"
  to_quit_type_q: "Para sair, digite "q", "quit", ou "exit", e pressione enter."
- you_can_also_a: "Você também pode agregar IPs e CIDRs:"
+ you_can_also_a:
+  pt-BR: "Você também pode agregar IPs e CIDRs:"
+  pt-PT: "Também pode agregar IPs e CIDRs:"
  you_can_also_c:
   pt-BR: |
    Você também pode encadear comandos juntos (o exemplo lê alguns arquivos,
    agrega seu conteúdo, e grava os dados agregados em output.dat):
   pt-PT: |
-   Você também pode encadear comandos juntos (o exemplo lê alguns arquivos,
-   agrega o seu conteúdo, e grava os dados agregados em output.dat):
- you_can_also_r: "Você também pode ler a partir de arquivos:"
- you_can_also_u: |
-  Você também pode usar vírgulas se quiser (isso é tratado da mesma forma que
-  usar várias linhas, mas você não precisará usar aspas, e não misturar os dois):
- you_can_also_w: "Você também pode gravar em arquivos:"
+   Também pode encadear comandos juntos (o exemplo lê alguns ficheiros, agrega
+   o seu conteúdo, e grava os dados agregados em output.dat):
+ you_can_also_r:
+  pt-BR: "Você também pode ler a partir de arquivos:"
+  pt-PT: "Também pode ler a partir de ficheiros:"
+ you_can_also_u:
+  pt-BR: |
+   Você também pode usar vírgulas se quiser (isso é tratado da mesma forma que
+   usar várias linhas, mas você não precisará usar aspas, e não misturar os dois):
+  pt-PT: |
+   Também pode utilizar vírgulas se quiser (isto é tratado da mesma forma que
+   utilizar várias linhas, mas não terá de utilizar aspas, e não misturar os dois):
+ you_can_also_w:
+  pt-BR: "Você também pode gravar em arquivos:"
+  pt-PT: "Também pode gravar em ficheiros:"
  you_can_print_:
   pt-BR: "Você pode imprimir dados na tela (às vezes útil ao encadear comandos):"
   pt-PT: "Pode imprimir dados no ecrã (por vezes útil ao encadear comandos):"
@@ -1574,7 +1598,9 @@ warning: !lazy
   pt-BR: "Atenção: Algumas soluções de segurança de hospedagem na web são conhecidas por banir automaticamente endereços IP ao detectar tags PHP em solicitações (por exemplo, ao modificar arquivos PHP por meio de um navegador). O CIDRAM não tem como saber se seu serviço de hospedagem na web usa tal solução de segurança. Para evitar tais problemas, é recomendado não editar arquivos PHP dessa forma quando possível."
   pt-PT: "Atenção: Algumas soluções de segurança de alojamento web são conhecidas por banir automaticamente os endereços IP ao detetar tags PHP em solicitações (por exemplo, ao modificar ficheiros PHP por meio de um navegador). O CIDRAM não tem forma de saber se o seu serviço de alojamento web utiliza tal solução de segurança. Para evitar tais problemas, é recomendado não editar ficheiros PHP desta forma quando possível."
  Extremely common passwords should be avoided: "Atenção: Senhas extremamente comuns devem ser evitadas."
- IP tests are disabled: "Atenção: Os testes de IP estão desabilitados! Os arquivos de assinatura não podem ser utilizados até que isso seja resolvido."
+ IP tests are disabled:
+  pt-BR: "Atenção: Os testes de IP estão desabilitados! Os arquivos de assinatura não podem ser usados até que isso seja resolvido."
+  pt-PT: "Atenção: Os testes de IP estão desabilitados! Os ficheiros de assinatura não podem ser utilizados até que tal seja resolvido."
  JavaScript required: "Atenção: Algumas funcionalidades do front-end requerem JavaScript. Para garantir que todo o front-end se comporte conforme o esperado, é recomendável ativar o JavaScript."
  Likely to be overwritten:
   pt-BR: "Atenção: O arquivo que você está editando no momento pertence ao componente \"%s\". Quaisquer alterações feitas neste arquivo provavelmente serão sobrescritas na próxima vez que o componente for atualizado."
@@ -1582,7 +1608,9 @@ warning: !lazy
  Likely to become corrupted:
   pt-BR: "Atenção: Bytes não UTF-8 foram detectados no arquivo que está sendo editado. O arquivo será provavelmente corrompido se editado usando esta funcionalidade específica."
   pt-PT: "Atenção: Bytes não UTF-8 foram detetados no ficheiro que está a ser editado. O ficheiro será provavelmente corrompido se editado utilizando esta funcionalidade específica."
- Modules are disabled: "Atenção: Os módulos estão desabilitados! Os módulos não podem ser utilizados até que isso seja resolvido."
+ Modules are disabled:
+  pt-BR: "Atenção: Os módulos estão desabilitados! Os módulos não podem ser usados ​​até que isso seja resolvido."
+  pt-PT: "Atenção: Os módulos estão desabilitados! Os módulos não podem ser utilizados até que tal seja resolvido."
  No modules are active:
   pt-BR: "Atenção: Nenhum módulo está ativo! Os módulos podem ser ativados usando as páginas de configuração ou atualizações."
   pt-PT: "Atenção: Nenhum módulo está ativo! Os módulos podem ser ativados utilizando as páginas de configuração ou atualizações."

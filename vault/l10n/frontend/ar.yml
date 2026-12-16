@@ -7,21 +7,21 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Arabic language data for the front-end (last modified: 2026.12.14).
+# This file: Arabic language data for the front-end (last modified: 2026.12.16).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
 # content is likely to change as the features and functionality supported by
-# the project change, it doesn't make sense for me to spend money for
+# the project change, it doesn't make sense for me to spend money on
 # translations. Because I'm the sole author/developer/maintainer for the
 # project and I'm not a polyglot, any translations I produce are very likely to
-# contain errors. Sorry, but realistically, that won't ever change. If you find
-# any such errors/typos/mistakes/etc., your assistance to correct them would be
-# very much appreciated. Pull requests are invited and encouraged. Otherwise,
-# if you find these errors too much to handle, just stick with the original
-# English source. If a translation is irredeemably incomprehensible, let me
-# know which, and I can delete it. If you're not sure how to perform pull
-# requests, ask. I can help.
+# contain errors. Unfortunately, that isn't likely to change. If you find any
+# such errors, your help in correcting them would be very much appreciated.
+# Pull requests are invited and encouraged. Otherwise, if you find these errors
+# too difficult to work with, please refer to the original English source. If a
+# translation is incomprehensible beyond repair, let me know which, and I can
+# delete it. If you're not sure how to create a pull request, please ask; I can
+# help.
 ##/
 
 Abuse category: !lazy
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "هجمات تطبيق الويب (البحث عن نقاط الضعف أو الاستغلال، أو محاولة استغلال تطبيقات الويب، أو CMS، أو حلول التجارة الإلكترونية المثبتة، على سبيل المثال، WordPress، Drupal، phpMyAdmin، إلخ)."
 Extended Description: !lazy
  AbuseIPDB module: "بحظر الطلبات من عناوين IP المدرجة في AbuseIPDB."
- BGPView module: "يستخدم {{Links.BGPView}} لتوفير ASN ومنشأة البحث عن رمز البلد لـ CIDRAM، وبالتالي تمكين ASN والبلدان من حظرها أو إدراجها في القائمة البيضاء عبر تكوين CIDRAM، وتوفير وسيلة للتحقق من الشبكات الاجتماعية للتحقق من طلبات Facebook. (إذا كنت تستخدم هذه الوحدة، فلن تحتاج إلى استخدام وحدة IP-API، لأنها تخدم نفس الغرض)."
+ BGPView module: "يستخدم {{Links.BGPView}} لتوفير ASN ومنشأة البحث عن رمز البلد لـ CIDRAM، وبالتالي تمكين ASN والبلدان من حظرها أو إدراجها في القائمة البيضاء عبر تكوين CIDRAM، وتوفير وسيلة للتحقق من الشبكات الاجتماعية للتحقق من طلبات Facebook. إذا استخدمت هذه الوحدة، فلن تحتاج إلى استخدام وحدات IP-API أو IP2Location.io أو VPNDetection لإجراء عمليات البحث عن رقم النظام المستقل أو رمز البلد."
  Bad TLDs blocker module: "كتل المضيفين التي تنتمي إلى TLD، التي يتم استخدامها بشكل متكرر من قبل مرسلي المحتوى غير المرغوب فيه والمتسللين والكيانات الشائنة الأخرى."
  Bad hosts blocker module: "كتل المضيفات التي يتم استخدامها بشكل متكرر من قبل مرسلي المحتوى غير المرغوب فيه والمتسللين والكيانات الشائنة الأخرى."
  Bot user agents module: "حظر وكلاء المستخدمين المرتبطين ببرامج الروبوت غير المرغوب فيها والنشاط الشنيع."
@@ -60,7 +60,7 @@ Extended Description: !lazy
  Bypasses: "ملفات الالتفافية التوقيع القياسية المدرجة عادة مع الحزمة الرئيسية."
  Cookie scanner module: "يوفر بعض الحماية المحدودة ضد ملفات تعريف الارتباط الخطيرة."
  HTTP version checker module: "يجعل من الممكن حظر بروتوكولات معينة وإصدارات HTTP من خلال تكوين CIDRAM."
- IP-API module: "يستخدم {{Links.IP-API}} لتوفير ASN ومنشأة البحث عن رمز البلد لـ CIDRAM، وبالتالي تمكين ASN والبلدان من حظرها أو إدراجها في القائمة البيضاء عبر تكوين CIDRAM، وتوفير وسيلة للتحقق من الشبكات الاجتماعية للتحقق من طلبات Facebook. (إذا كنت تستخدم هذه الوحدة، فلن تحتاج إلى استخدام وحدة BGPView، لأنها تخدم نفس الغرض)."
+ IP-API module: "يستخدم {{Links.IP-API}} لتوفير ASN ومنشأة البحث عن رمز البلد لـ CIDRAM، وبالتالي تمكين ASN والبلدان من حظرها أو إدراجها في القائمة البيضاء عبر تكوين CIDRAM، وتوفير وسيلة للتحقق من الشبكات الاجتماعية للتحقق من طلبات Facebook. إذا استخدمت هذه الوحدة البرمجية، فلن تحتاج إلى استخدام وحدات BGPView أو IP2Location.io أو VPNDetection لإجراء عمليات البحث عن رقم النظام المستقل أو رمز البلد."
  IPv4: &ExtDesCloud "بحجبه نقاط الوصول غير البشرية و الخدمات السحابية غير المرغوب فيها."
  IPv4-Bogons: &ExtDesBogons "بحجبه bogon/المريخ CIDRs."
  IPv4-ISPs: &ExtDesISPs "بحجبه مزودي خدمات الإنترنت خطيرة ومزعجة (يتضمن شبكات "multiplay"، والتي قد تحتوي على نقاط نهاية بشرية وغير بشرية)."
@@ -122,6 +122,7 @@ Name: !lazy
  Cookie scanner module: "كوكي الماسح الضوئي."
  HTTP version checker module: "المكون مدقق إصدار HTTP."
  IP-API module: "IP-API المكون."
+ IP2Location.io module: "IP2Location.io المكون."
  IPv4: "IPv4 (السحابة واستضافة الخدمات)."
  IPv4-Bogons: "IPv4 (bogons)."
  IPv4-ISPs: "IPv4 (مزودي خدمات الإنترنت الذين يرسلون رسائل غير مرغوب فيها)."
@@ -140,6 +141,7 @@ Name: !lazy
  ShodanDB module: "ShodanDB المكون."
  Stop Forum Spam module: "Stop Forum Spam المكون."
  Tor blocker module: "المكون مانع Tor."
+ VPNDetection module: "VPNDetection المكون."
 bobuam_hint_default_value: "عند التعيين على 0، تستخدم الوحدة الرقم الموصى به حاليًا."
 checkbox:
  Allow single-hit bypasses: "السماح بتجاوز ضربة واحدة؟"

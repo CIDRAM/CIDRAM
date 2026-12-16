@@ -7,21 +7,21 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Czech language data for the front-end (last modified: 2026.12.14).
+# This file: Czech language data for the front-end (last modified: 2026.12.16).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
 # content is likely to change as the features and functionality supported by
-# the project change, it doesn't make sense for me to spend money for
+# the project change, it doesn't make sense for me to spend money on
 # translations. Because I'm the sole author/developer/maintainer for the
 # project and I'm not a polyglot, any translations I produce are very likely to
-# contain errors. Sorry, but realistically, that won't ever change. If you find
-# any such errors/typos/mistakes/etc., your assistance to correct them would be
-# very much appreciated. Pull requests are invited and encouraged. Otherwise,
-# if you find these errors too much to handle, just stick with the original
-# English source. If a translation is irredeemably incomprehensible, let me
-# know which, and I can delete it. If you're not sure how to perform pull
-# requests, ask. I can help.
+# contain errors. Unfortunately, that isn't likely to change. If you find any
+# such errors, your help in correcting them would be very much appreciated.
+# Pull requests are invited and encouraged. Otherwise, if you find these errors
+# too difficult to work with, please refer to the original English source. If a
+# translation is incomprehensible beyond repair, let me know which, and I can
+# delete it. If you're not sure how to create a pull request, please ask; I can
+# help.
 ##/
 
 Abuse category: !lazy
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "Útoky na webové aplikace (hledání zranitelností nebo zneužití, nebo pokus o zneužití nainstalovaných webových aplikací, CMS, nebo řešení elektronického obchodu, např., WordPress, Drupal, phpMyAdmin, atd)."
 Extended Description: !lazy
  AbuseIPDB module: "Blokuje požadavky z IP adres uvedených na AbuseIPDB."
- BGPView module: "Využívá {{Links.BGPView}} API k poskytování zařízení pro vyhledávání ASN a kódu země pro CIDRAM, umožňující blokování nebo whitelistaci ASN a zemí prostřednictvím konfigurace CIDRAM a poskytuje prostředky pro ověření sociálních sítí pro ověření požadavků Facebooku. (Pokud použijete tento modul, nebudete muset používat modul IP-API, protože slouží stejnému účelu)."
+ BGPView module: "Využívá {{Links.BGPView}} API k poskytování zařízení pro vyhledávání ASN a kódu země pro CIDRAM, umožňující blokování nebo whitelistaci ASN a zemí prostřednictvím konfigurace CIDRAM a poskytuje prostředky pro ověření sociálních sítí pro ověření požadavků Facebooku. Pokud použijete tento modul, nebudete muset využívat moduly IP-API, IP2Location.io ani VPNDetection pro vyhledávání ASN nebo kódů zemí."
  Bad TLDs blocker module: "Blokuje hostitele patřící k TLD, které často používají spameři, hackeři, a další nebezpečné entity."
  Bad hosts blocker module: "Blokuje hostitele často používané spammery, hackery, a dalšími zločinnými entitami."
  Bot user agents module: "Blokuje uživatelské agenty spojené s nežádoucími roboty a hanebnou činností."
@@ -60,7 +60,7 @@ Extended Description: !lazy
  Bypasses: "Soubory pro standardní bypassace podpisů jsou běžně součástí hlavního balíčku."
  Cookie scanner module: "Poskytuje určitou omezenou ochranu před nebezpečnými soubory cookie."
  HTTP version checker module: "Umožňuje blokovat konkrétní protokoly a verze HTTP prostřednictvím konfigurace CIDRAM."
- IP-API module: "Využívá {{Links.IP-API}} API k poskytování zařízení pro vyhledávání ASN a kódu země pro CIDRAM, umožňující blokování nebo whitelistaci ASN a zemí prostřednictvím konfigurace CIDRAM a poskytuje prostředky pro ověření sociálních sítí pro ověření požadavků Facebooku. (Pokud použijete tento modul, nebudete muset používat modul BGPView, protože slouží stejnému účelu)."
+ IP-API module: "Využívá {{Links.IP-API}} API k poskytování zařízení pro vyhledávání ASN a kódu země pro CIDRAM, umožňující blokování nebo whitelistaci ASN a zemí prostřednictvím konfigurace CIDRAM a poskytuje prostředky pro ověření sociálních sítí pro ověření požadavků Facebooku. Pokud použijete tento modul, nebudete muset využívat moduly BGPView, IP2Location.io ani VPNDetection pro vyhledávání ASN nebo kódů zemí."
  IPv4: &ExtDesCloud "Blokuje nežádoucí cloudové služby a jiné koncové body."
  IPv4-Bogons: &ExtDesBogons "Blokuje bogony/marťanské CIDR."
  IPv4-ISPs: &ExtDesISPs "Blokuje nebezpečné a spamové ISP (zahrnuje multiplayerové sítě, které mohou obsahovat lidské i nelidské koncové body)."
@@ -121,6 +121,7 @@ Name: !lazy
  Cookie scanner module: "Volitelný modul skeneru souborů cookie."
  HTTP version checker module: "Modul kontroly verze HTTP."
  IP-API module: "Modul IP-API."
+ IP2Location.io module: "Modul IP2Location.io."
  IPv4: "IPv4 (cloudové a hostingové služby)."
  IPv4-Bogons: "IPv4 (bogony)."
  IPv4-ISPs: "IPv4 (spamové ISP)."
@@ -139,6 +140,7 @@ Name: !lazy
  ShodanDB module: "Modul ShodanDB."
  Stop Forum Spam module: "Modul Stop Forum Spam."
  Tor blocker module: "Modul blokování Tor."
+ VPNDetection module: "Modul VPNDetection."
 bobuam_hint_default_value: "Při nastavení na 0 se modul odloží na aktuálně doporučenou hodnotu."
 checkbox:
  Allow single-hit bypasses: "Povolit bypassace s jedním zásahem?"

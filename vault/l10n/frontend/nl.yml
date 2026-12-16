@@ -12,16 +12,16 @@
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
 # content is likely to change as the features and functionality supported by
-# the project change, it doesn't make sense for me to spend money for
+# the project change, it doesn't make sense for me to spend money on
 # translations. Because I'm the sole author/developer/maintainer for the
 # project and I'm not a polyglot, any translations I produce are very likely to
-# contain errors. Sorry, but realistically, that won't ever change. If you find
-# any such errors/typos/mistakes/etc., your assistance to correct them would be
-# very much appreciated. Pull requests are invited and encouraged. Otherwise,
-# if you find these errors too much to handle, just stick with the original
-# English source. If a translation is irredeemably incomprehensible, let me
-# know which, and I can delete it. If you're not sure how to perform pull
-# requests, ask. I can help.
+# contain errors. Unfortunately, that isn't likely to change. If you find any
+# such errors, your help in correcting them would be very much appreciated.
+# Pull requests are invited and encouraged. Otherwise, if you find these errors
+# too difficult to work with, please refer to the original English source. If a
+# translation is incomprehensible beyond repair, let me know which, and I can
+# delete it. If you're not sure how to create a pull request, please ask; I can
+# help.
 ##/
 
 Abuse category: !lazy
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "Webapp-aanvallen (zoeken naar kwetsbaarheden of exploits, of proberen geïnstalleerde webapps, CMS, of e-commerceoplossingen te misbruiken, bijv. WordPress, Drupal, phpMyAdmin, enz.)."
 Extended Description: !lazy
  AbuseIPDB module: "Blokkeert verzoeken van IP's die worden vermeld op AbuseIPDB."
- BGPView module: "Maakt gebruik van de {{Links.BGPView}} API om ASN en landcode op te zoeken voor CIDRAM, waardoor ASN's en landen kunnen worden geblokkeerd of op de witte lijst kunnen worden gezet via de CIDRAM-configuratie, en het verschaffen van een middel voor sociale netwerkverificatie om Facebook-verzoeken te verifiëren. (Als u deze module gebruikt, hoeft u de IP-API-module niet te gebruiken, omdat deze hetzelfde doel dienen)."
+ BGPView module: "Maakt gebruik van de {{Links.BGPView}} API om ASN en landcode op te zoeken voor CIDRAM, waardoor ASN's en landen kunnen worden geblokkeerd of op de witte lijst kunnen worden gezet via de CIDRAM-configuratie, en het verschaffen van een middel voor sociale netwerkverificatie om Facebook-verzoeken te verifiëren. Als u deze module gebruikt, hoef u de modules IP-API, IP2Location.io of VPNDetection niet te gebruiken voor het opzoeken van ASN of landcodes."
  Bad TLDs blocker module: "Blokkeert hosts van TLD's die vaak worden gebruikt door spammers, hackers en andere kwaadwillige entiteiten."
  Bad hosts blocker module: "Blokkeert hosts die vaak worden gebruikt door spammers, hackers en andere kwaadwillige entiteiten."
  Bot user agents module: "Blokkeert gebruikersagenten die zijn gekoppeld aan ongewenste bots en schadelijke activiteiten."
@@ -60,7 +60,7 @@ Extended Description: !lazy
  Bypasses: "De standaard signature bypasses normaal opgenomen met de primaire pakket."
  Cookie scanner module: "Biedt een beperkte bescherming tegen gevaarlijke cookies."
  HTTP version checker module: "Maakt het mogelijk om specifieke protocollen en HTTP-versies te blokkeren via de CIDRAM-configuratie."
- IP-API module: "Maakt gebruik van de {{Links.IP-API}} API om ASN en landcode op te zoeken voor CIDRAM, waardoor ASN's en landen kunnen worden geblokkeerd of op de witte lijst kunnen worden gezet via de CIDRAM-configuratie, en het verschaffen van een middel voor sociale netwerkverificatie om Facebook-verzoeken te verifiëren. (Als u deze module gebruikt, hoeft u de BGPVIew-module niet te gebruiken, omdat deze hetzelfde doel dienen)."
+ IP-API module: "Maakt gebruik van de {{Links.IP-API}} API om ASN en landcode op te zoeken voor CIDRAM, waardoor ASN's en landen kunnen worden geblokkeerd of op de witte lijst kunnen worden gezet via de CIDRAM-configuratie, en het verschaffen van een middel voor sociale netwerkverificatie om Facebook-verzoeken te verifiëren. Als u deze module gebruikt, hoef u de modules BGPView, IP2Location.io of VPNDetection niet te gebruiken voor het opzoeken van ASN of landcodes."
  IPv4: &ExtDesCloud "Blokkeert ongewenste cloud-diensten en niet-menselijke eindpunten."
  IPv4-Bogons: &ExtDesBogons "Blokkeert bogon/martian CIDR's."
  IPv4-ISPs: &ExtDesISPs "Blokkeert gevaarlijk en spammy ISP's (omvat multiplay-netwerken, die zowel menselijke als niet-menselijke eindpunten kunnen bevatten)."
@@ -122,6 +122,7 @@ Name: !lazy
  Cookie scanner module: "Optionele cookie-scanner module."
  HTTP version checker module: "HTTP versie controle module."
  IP-API module: "IP-API module."
+ IP2Location.io module: "IP2Location.io module."
  IPv4: "IPv4 (cloud en hosting diensten)."
  IPv4-Bogons: "IPv4 (bogons)."
  IPv4-ISPs: "IPv4 (spammy ISP's)."
@@ -140,6 +141,7 @@ Name: !lazy
  ShodanDB module: "ShodanDB module."
  Stop Forum Spam module: "Stop Forum Spam module."
  Tor blocker module: "Tor blokkermodule."
+ VPNDetection module: "VPNDetection module."
 bobuam_hint_default_value: "Indien ingesteld op 0, de module gebruikt de huidige aanbevolen waarde."
 checkbox:
  Allow single-hit bypasses: "Enkele-treffer bypasses toestaan?"

@@ -7,21 +7,21 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Turkish language data for the front-end (last modified: 2026.12.14).
+# This file: Turkish language data for the front-end (last modified: 2026.12.16).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
 # content is likely to change as the features and functionality supported by
-# the project change, it doesn't make sense for me to spend money for
+# the project change, it doesn't make sense for me to spend money on
 # translations. Because I'm the sole author/developer/maintainer for the
 # project and I'm not a polyglot, any translations I produce are very likely to
-# contain errors. Sorry, but realistically, that won't ever change. If you find
-# any such errors/typos/mistakes/etc., your assistance to correct them would be
-# very much appreciated. Pull requests are invited and encouraged. Otherwise,
-# if you find these errors too much to handle, just stick with the original
-# English source. If a translation is irredeemably incomprehensible, let me
-# know which, and I can delete it. If you're not sure how to perform pull
-# requests, ask. I can help.
+# contain errors. Unfortunately, that isn't likely to change. If you find any
+# such errors, your help in correcting them would be very much appreciated.
+# Pull requests are invited and encouraged. Otherwise, if you find these errors
+# too difficult to work with, please refer to the original English source. If a
+# translation is incomprehensible beyond repair, let me know which, and I can
+# delete it. If you're not sure how to create a pull request, please ask; I can
+# help.
 ##/
 
 Abuse category: !lazy
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "Web uygulaması saldırıları (yüklü web uygulamalarına, CMS'ye, veya e-ticaret çözümlerine karşı kullanılacak güvenlik açıklarını veya istismarları araştırmak, örneğin, WordPress, Drupal, phpMyAdmin, vb)."
 Extended Description: !lazy
  AbuseIPDB module: "AbuseIPDB'de listelenen IP'lerden gelen istekleri engeller."
- BGPView module: "CIDRAM için ASN ve ülke kodu arama olanağı sağlamak için {{Links.BGPView}} API'den yararlanır, ASN'lerin ve ülkelerin CIDRAM yapılandırması aracılığıyla engellenmesini veya beyaz listeye eklenmesini sağlamak, ve Facebook isteklerini doğrulamak için sosyal ağ doğrulaması için bir araç sağlamak. (Bu modülü kullanırsanız, aynı amaca hizmet ettikleri için IP-API modülünü kullanmanıza gerek kalmaz)."
+ BGPView module: "CIDRAM için ASN ve ülke kodu arama olanağı sağlamak için {{Links.BGPView}} API'den yararlanır, ASN'lerin ve ülkelerin CIDRAM yapılandırması aracılığıyla engellenmesini veya beyaz listeye eklenmesini sağlamak, ve Facebook isteklerini doğrulamak için sosyal ağ doğrulaması için bir araç sağlamak. Bu modülü kullanırsanız, ASN veya ülke kodu sorgulamaları için IP-API, IP2Location.io ya da VPNDetection modüllerini kullanmanıza gerek kalmayacaktır."
  Bad TLDs blocker module: "Spam gönderenler, bilgisayar korsanları ve diğer haince varlıklar tarafından sıkça TLD'lere ait kullanılan ana bilgisayarları engeller."
  Bad hosts blocker module: "Spam gönderenler, bilgisayar korsanları ve diğer haince varlıklar tarafından sıkça kullanılan ana bilgisayarları engeller."
  Bot user agents module: "İstenmeyen botlar ve nefret dolu faaliyetlerle ilişkili kullanıcı aracılarını engeller."
@@ -60,7 +60,7 @@ Extended Description: !lazy
  Bypasses: "Varsayılan imza bypass'lar, normalde ana paketle birlikte verilir."
  Cookie scanner module: "Tehlikeli çerezlere karşı bazı sınırlı koruma sağlar."
  HTTP version checker module: "CIDRAM yapılandırması aracılığıyla belirli protokolleri ve HTTP sürümlerini engellemeyi mümkün kılar."
- IP-API module: "CIDRAM için ASN ve ülke kodu arama olanağı sağlamak için {{Links.IP-API}} API'den yararlanır, ASN'lerin ve ülkelerin CIDRAM yapılandırması aracılığıyla engellenmesini veya beyaz listeye eklenmesini sağlamak, ve Facebook isteklerini doğrulamak için sosyal ağ doğrulaması için bir araç sağlamak. (Bu modülü kullanırsanız, aynı amaca hizmet ettikleri için BGPView modülünü kullanmanıza gerek kalmaz)."
+ IP-API module: "CIDRAM için ASN ve ülke kodu arama olanağı sağlamak için {{Links.IP-API}} API'den yararlanır, ASN'lerin ve ülkelerin CIDRAM yapılandırması aracılığıyla engellenmesini veya beyaz listeye eklenmesini sağlamak, ve Facebook isteklerini doğrulamak için sosyal ağ doğrulaması için bir araç sağlamak. Bu modülü kullanırsanız, ASN veya ülke kodu sorgulamaları için BGPView, IP2Location.io ya da VPNDetection modüllerini kullanmanıza gerek kalmayacaktır."
  IPv4: &ExtDesCloud "İstenmeyen bulut servislerini ve insan olmayan uç noktaları engeller."
  IPv4-Bogons: &ExtDesBogons "Bogon/martian CIDR'leri engeller."
  IPv4-ISPs: &ExtDesISPs "Tehlikeli ve spam yapan ISS'leri engeller (çoklu hizmet ağları içerir; bunlar insan ve ayrıca insan dışı uç noktaları içerebilir)."
@@ -122,6 +122,7 @@ Name: !lazy
  Cookie scanner module: "İsteğe bağlı çerez tarayıcı modülü."
  HTTP version checker module: "HTTP sürüm kontrol modülü."
  IP-API module: "IP-API modülü."
+ IP2Location.io module: "IP2Location.io modülü."
  IPv4: "IPv4 (bulut ve barındırma servisleri)."
  IPv4-Bogons: "IPv4 (bogon'leri)."
  IPv4-ISPs: "IPv4 (spam gönderen ISS'ler)."
@@ -140,6 +141,7 @@ Name: !lazy
  ShodanDB module: "ShodanDB modülü."
  Stop Forum Spam module: "Stop Forum Spam modülü."
  Tor blocker module: "Tor engelleyici modülü."
+ VPNDetection module: "VPNDetection modülü."
 bobuam_hint_default_value: "0'a ayarlandığında, modül şu anda önerilen değeri kullanır."
 checkbox:
  Allow single-hit bypasses: "Tek vuruşlu bypasslara izin verilsin mi?"
@@ -161,7 +163,7 @@ checkbox:
  Should this field appear on the access denied page: "Bu alan "erişim reddedildi" sayfasında görünmeli mi?"
  Suppress Cloudflare Turnstile: "Cloudflare Turnstile'yı bastır"
  Suppress Friendly Captcha: "Friendly Captcha'yı bastır"
- Suppress hCaptcha: "HCaptcha'yı bastır"
+ Suppress hCaptcha: "hCaptcha'yı bastır"
  Test as sensitive request: "Hassas istek olarak test et"
  Untrack positives: "Pozitifler için izleme durdurulsun mu?"
  When blocked, suppress output template: "Engellendiğinde, çıktı şablonunu bastırmak."

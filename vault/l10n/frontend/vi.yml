@@ -7,21 +7,21 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Vietnamese language data for the front-end (last modified: 2026.12.14).
+# This file: Vietnamese language data for the front-end (last modified: 2026.12.16).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
 # content is likely to change as the features and functionality supported by
-# the project change, it doesn't make sense for me to spend money for
+# the project change, it doesn't make sense for me to spend money on
 # translations. Because I'm the sole author/developer/maintainer for the
 # project and I'm not a polyglot, any translations I produce are very likely to
-# contain errors. Sorry, but realistically, that won't ever change. If you find
-# any such errors/typos/mistakes/etc., your assistance to correct them would be
-# very much appreciated. Pull requests are invited and encouraged. Otherwise,
-# if you find these errors too much to handle, just stick with the original
-# English source. If a translation is irredeemably incomprehensible, let me
-# know which, and I can delete it. If you're not sure how to perform pull
-# requests, ask. I can help.
+# contain errors. Unfortunately, that isn't likely to change. If you find any
+# such errors, your help in correcting them would be very much appreciated.
+# Pull requests are invited and encouraged. Otherwise, if you find these errors
+# too difficult to work with, please refer to the original English source. If a
+# translation is incomprehensible beyond repair, let me know which, and I can
+# delete it. If you're not sure how to create a pull request, please ask; I can
+# help.
 ##/
 
 Abuse category: !lazy
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "Tấn công ứng dụng web (thăm dò các lỗ hổng hoặc cách khai thác, hoặc cố gắng khai thác các ứng dụng web, CMS, hoặc giải pháp thương mại điện tử đã cài đặt, ví dụ, WordPress, Drupal, phpMyAdmin, vv)."
 Extended Description: !lazy
  AbuseIPDB module: "Chặn các yêu cầu từ IP được liệt kê tại AbuseIPDB."
- BGPView module: "Tận dụng API {{Links.BGPView}} để cung cấp phương tiện tra cứu mã quốc gia và ASN cho CIDRAM, cho phép các ASN và quốc gia bị chặn hay đưa vào danh sách trắng thông qua cấu hình CIDRAM, và cung cấp một phương tiện để xác minh mạng xã hội để xác minh các yêu cầu của Facebook. (Nếu bạn sử dụng mô-đun này, bạn sẽ không cần sử dụng mô-đun IP-API, vì chúng phục vụ cùng một mục đích)."
+ BGPView module: "Tận dụng API {{Links.BGPView}} để cung cấp phương tiện tra cứu mã quốc gia và ASN cho CIDRAM, cho phép các ASN và quốc gia bị chặn hay đưa vào danh sách trắng thông qua cấu hình CIDRAM, và cung cấp một phương tiện để xác minh mạng xã hội để xác minh các yêu cầu của Facebook. Nếu sử dụng mô-đun này, bạn sẽ không cần dùng đến các mô-đun IP-API, IP2Location.io hay VPNDetection để tra cứu mã ASN hoặc mã quốc gia."
  Bad TLDs blocker module: "Chặn các máy chủ web của các TLD mà thường được sử dụng bởi các chương trình thư rác, hacker và thực thể bất chính khác."
  Bad hosts blocker module: "Chặn các máy chủ web mà thường được sử dụng bởi các chương trình thư rác, hacker và thực thể bất chính khác."
  Bot user agents module: "Chặn các đại lý người dùng liên quan đến các chương trình không mong muốn và hoạt động bất chính."
@@ -60,7 +60,7 @@ Extended Description: !lazy
  Bypasses: "Các tập tin đường tránh chữ ký mặc định thường bao gồm với gói thầu chính."
  Cookie scanner module: "Cung cấp một số bảo vệ hạn chế đối với cookie nguy hiểm."
  HTTP version checker module: "Bạn có thể chặn các giao thức và phiên bản HTTP cụ thể thông qua cấu hình CIDRAM."
- IP-API module: "Tận dụng API {{Links.IP-API}} để cung cấp phương tiện tra cứu mã quốc gia và ASN cho CIDRAM, cho phép các ASN và quốc gia bị chặn hay đưa vào danh sách trắng thông qua cấu hình CIDRAM, và cung cấp một phương tiện để xác minh mạng xã hội để xác minh các yêu cầu của Facebook. (Nếu bạn sử dụng mô-đun này, bạn sẽ không cần sử dụng mô-đun BGPView, vì chúng phục vụ cùng một mục đích)."
+ IP-API module: "Tận dụng API {{Links.IP-API}} để cung cấp phương tiện tra cứu mã quốc gia và ASN cho CIDRAM, cho phép các ASN và quốc gia bị chặn hay đưa vào danh sách trắng thông qua cấu hình CIDRAM, và cung cấp một phương tiện để xác minh mạng xã hội để xác minh các yêu cầu của Facebook. Nếu sử dụng mô-đun này, bạn sẽ không cần dùng đến các mô-đun BGPView, IP2Location.io hay VPNDetection để tra cứu mã ASN hoặc mã quốc gia."
  IPv4: &ExtDesCloud "Chặn dịch vụ điện toán đám mây không mong muốn và thiết bị đầu cuối không phải con người."
  IPv4-Bogons: &ExtDesBogons "Chặn các CIDR bogon/martian."
  IPv4-ISPs: &ExtDesISPs "Chặn ISP nguy hiểm và gửi thư rác (bao gồm các mạng nhiều chơi, có thể chứa cả điểm cuối của con người và không con người)."
@@ -121,6 +121,7 @@ Name: !lazy
  Cookie scanner module: "Mô-đun tùy chọn cho cookie quét."
  HTTP version checker module: "Mô-đun kiểm tra phiên bản HTTP."
  IP-API module: "Mô-đun IP-API."
+ IP2Location.io module: "Mô-đun IP2Location.io."
  IPv4: "IPv4 (dịch vụ đám mây và lưu trữ)."
  IPv4-Bogons: "IPv4 (bogon)."
  IPv4-ISPs: "IPv4 (ISP chứa người gửi thư rác)."
@@ -139,6 +140,7 @@ Name: !lazy
  ShodanDB module: "Mô-đun ShodanDB."
  Stop Forum Spam module: "Mô-đun Stop Forum Spam."
  Tor blocker module: "Mô-đun cho chặn Tor."
+ VPNDetection module: "Mô-đun VPNDetection."
 bobuam_hint_default_value: "Khi được đặt thành 0, mô-đun sẽ sử dụng giá trị được khuyến nghị hiện tại."
 checkbox:
  Allow single-hit bypasses: "Cho phép đường tránh một cú đánh?"

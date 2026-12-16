@@ -7,21 +7,21 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Swedish language data for the front-end (last modified: 2026.12.14).
+# This file: Swedish language data for the front-end (last modified: 2026.12.16).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
 # content is likely to change as the features and functionality supported by
-# the project change, it doesn't make sense for me to spend money for
+# the project change, it doesn't make sense for me to spend money on
 # translations. Because I'm the sole author/developer/maintainer for the
 # project and I'm not a polyglot, any translations I produce are very likely to
-# contain errors. Sorry, but realistically, that won't ever change. If you find
-# any such errors/typos/mistakes/etc., your assistance to correct them would be
-# very much appreciated. Pull requests are invited and encouraged. Otherwise,
-# if you find these errors too much to handle, just stick with the original
-# English source. If a translation is irredeemably incomprehensible, let me
-# know which, and I can delete it. If you're not sure how to perform pull
-# requests, ask. I can help.
+# contain errors. Unfortunately, that isn't likely to change. If you find any
+# such errors, your help in correcting them would be very much appreciated.
+# Pull requests are invited and encouraged. Otherwise, if you find these errors
+# too difficult to work with, please refer to the original English source. If a
+# translation is incomprehensible beyond repair, let me know which, and I can
+# delete it. If you're not sure how to create a pull request, please ask; I can
+# help.
 ##/
 
 Abuse category: !lazy
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "Webapp attacker (söka efter sårbarheter eller utnyttjande, eller försöka utnyttja installerade webbappar, CMS, eller e-handelslösningar, t.ex., WordPress, Drupal, phpMyAdmin, osv)."
 Extended Description: !lazy
  AbuseIPDB module: "Blockerar förfrågningar från IP-adresser som listas på AbuseIPDB."
- BGPView module: "Utnyttjar {{Links.BGPView}} API för att tillhandahålla sökfunktioner för ASNer och landskoder för CIDRAM, så att ASNer och länder kan blockeras eller listas med vitlista via CIDRAM-konfigurationen, och tillhandahålla ett sätt för verifiering av socialt nätverk för att verifiera Facebook-förfrågningar. (Om du använder den här modulen, du inte behöver använda IP-API-modulen, eftersom de tjänar samma syfte)."
+ BGPView module: "Utnyttjar {{Links.BGPView}} API för att tillhandahålla sökfunktioner för ASNer och landskoder för CIDRAM, så att ASNer och länder kan blockeras eller listas med vitlista via CIDRAM-konfigurationen, och tillhandahålla ett sätt för verifiering av socialt nätverk för att verifiera Facebook-förfrågningar. Om du använder den här modulen behöver du inte använda modulerna IP-API, IP2Location.io eller VPNDetection för uppslag av ASN eller landskod."
  Bad TLDs blocker module: "Blockerar värdar som tillhör toppdomäner som ofta används av spammare, hackare och andra skändlig enheter."
  Bad hosts blocker module: "Blockar värdar som ofta används av spammare, hackare och andra skändlig enheter."
  Bot user agents module: "Blockerar användaragenter associerade med oönskade bots och nöjesaktivitet."
@@ -60,7 +60,7 @@ Extended Description: !lazy
  Bypasses: "Standard-signatur-bypass-filer som normalt ingår i huvudpaketet."
  Cookie scanner module: "Ger vissa begränsade skydd mot farliga kakor."
  HTTP version checker module: "Gör det möjligt att blockera specifika protokoll och HTTP-versioner genom CIDRAM-konfigurationen."
- IP-API module: "Utnyttjar {{Links.IP-API}} API för att tillhandahålla sökfunktioner för ASNer och landskoder för CIDRAM, så att ASNer och länder kan blockeras eller listas med vitlista via CIDRAM-konfigurationen, och tillhandahålla ett sätt för verifiering av socialt nätverk för att verifiera Facebook-förfrågningar. (Om du använder den här modulen, du inte behöver använda BGPView-modulen, eftersom de tjänar samma syfte)."
+ IP-API module: "Utnyttjar {{Links.IP-API}} API för att tillhandahålla sökfunktioner för ASNer och landskoder för CIDRAM, så att ASNer och länder kan blockeras eller listas med vitlista via CIDRAM-konfigurationen, och tillhandahålla ett sätt för verifiering av socialt nätverk för att verifiera Facebook-förfrågningar. Om du använder den här modulen behöver du inte använda modulerna BGPView, IP2Location.io eller VPNDetection för uppslag av ASN eller landskod."
  IPv4: &ExtDesCloud "Blockerar oönskade molntjänster och icke-mänskliga ändpunkter."
  IPv4-Bogons: &ExtDesBogons "Blockerar bogon/martian CIDRer."
  IPv4-ISPs: &ExtDesISPs "Blockerar farliga och spammiga internetleverantörer (inkluderar multiplay-nätverk, som kan innehålla både mänskliga och icke-mänskliga slutpunkter)."
@@ -121,6 +121,7 @@ Name: !lazy
  Cookie scanner module: "Valfri cookieskannermodul."
  HTTP version checker module: "HTTP-versionskontrollmodul."
  IP-API module: "IP-API modul."
+ IP2Location.io module: "IP2Location.io modul."
  IPv4: "IPv4 (molntjänster och värdtjänster)."
  IPv4-Bogons: "IPv4 (bogons)."
  IPv4-ISPs: "IPv4 (spammiga internetleverantörer)."
@@ -139,6 +140,7 @@ Name: !lazy
  ShodanDB module: "ShodanDB-modul."
  Stop Forum Spam module: "Stop Forum Spam modul."
  Tor blocker module: "Tor blockeringsmodul."
+ VPNDetection module: "VPNDetection modul."
 bobuam_hint_default_value: "När den är inställd på 0, modulen använder det aktuella rekommenderade värdet."
 checkbox:
  Allow single-hit bypasses: "Tillåta singel-hit bypasser?"

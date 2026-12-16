@@ -7,21 +7,21 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Chinese language data for the front-end (last modified: 2026.12.14).
+# This file: Chinese language data for the front-end (last modified: 2026.12.16).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
 # content is likely to change as the features and functionality supported by
-# the project change, it doesn't make sense for me to spend money for
+# the project change, it doesn't make sense for me to spend money on
 # translations. Because I'm the sole author/developer/maintainer for the
 # project and I'm not a polyglot, any translations I produce are very likely to
-# contain errors. Sorry, but realistically, that won't ever change. If you find
-# any such errors/typos/mistakes/etc., your assistance to correct them would be
-# very much appreciated. Pull requests are invited and encouraged. Otherwise,
-# if you find these errors too much to handle, just stick with the original
-# English source. If a translation is irredeemably incomprehensible, let me
-# know which, and I can delete it. If you're not sure how to perform pull
-# requests, ask. I can help.
+# contain errors. Unfortunately, that isn't likely to change. If you find any
+# such errors, your help in correcting them would be very much appreciated.
+# Pull requests are invited and encouraged. Otherwise, if you find these errors
+# too difficult to work with, please refer to the original English source. If a
+# translation is incomprehensible beyond repair, let me know which, and I can
+# delete it. If you're not sure how to create a pull request, please ask; I can
+# help.
 ##/
 
 Abuse category: !lazy
@@ -53,8 +53,8 @@ Abuse category: !lazy
 Extended Description: !lazy
  AbuseIPDB module: {"zh-Hans": "阻止来自 AbuseIPDB 所列 IP 地址的请求。", "zh-Hant": "阻止來自 AbuseIPDB 所列 IP 位址的請求。"}
  BGPView module:
-  zh-Hans: "利用 {{Links.BGPView}} API 为 CIDRAM 提供 ASN 和国家/地区代码查找功能，允许通过 CIDRAM 配置阻止或白名单 ASN 和国家/地区，并提供一种社交媒体验证手段，用于验证 Facebook 请求。（如果使用此模块，则无需使用 IP-API 模块，因为二者用途相同）。"
-  zh-Hant: "利用 {{Links.BGPView}} API 為 CIDRAM 提供 ASN 和國家/地區代碼查找功能，允許透過 CIDRAM 設定阻止或白名單 ASN 和國家/地區，並提供一種社交媒體驗證手段，用於驗證 Facebook 請求。（如果使用此模組，則無需使用 IP-API 模組，因為兩者用途相同）。"
+  zh-Hans: "利用 {{Links.BGPView}} API 为 CIDRAM 提供 ASN 和国家/地区代码查找功能，允许通过 CIDRAM 配置阻止或白名单 ASN 和国家/地区，并提供一种社交媒体验证手段，用于验证 Facebook 请求。 如果使用此模块，您便无需再借助 IP-API、IP2Location.io 或 VPNDetection 模块来进行 ASN 或国家代码查询。"
+  zh-Hant: "利用 {{Links.BGPView}} API 為 CIDRAM 提供 ASN 和國家/地區代碼查找功能，允許透過 CIDRAM 設定阻止或白名單 ASN 和國家/地區，並提供一種社交媒體驗證手段，用於驗證 Facebook 請求。 若使用此模組，您便無需再使用 BGPView、IP2Location.io 或 VPNDetection 模組來查詢 ASN 或國家代碼。"
  Bad TLDs blocker module: {"zh-Hans": "阻止属于垃圾邮件发送者、黑客及其他恶意实体常用 TLD 的主机。", "zh-Hant": "阻止屬於垃圾郵件寄件者、駭客及其他惡意實體常用 TLD 的主機。"}
  Bad hosts blocker module: {"zh-Hans": "阻止垃圾邮件发送者、黑客及其他恶意实体经常使用的主机。", "zh-Hant": "阻止垃圾郵件寄件者、駭客及其他惡意實體經常使用的主機。"}
  Bot user agents module: {"zh-Hans": "阻止与不需要的机器人及恶意活动相关联的用户代理。", "zh-Hant": "阻止與不需要的機器人及惡意活動相關聯的使用者代理。"}
@@ -65,8 +65,8 @@ Extended Description: !lazy
  Cookie scanner module: {"zh-Hans": "针对危险 Cookie 提供一些有限的防护。", "zh-Hant": "針對危險 Cookie 提供一些有限的防護。"}
  HTTP version checker module: {"zh-Hans": "可通过 CIDRAM 配置阻止特定的协议和 HTTP 版本。", "zh-Hant": "可透過 CIDRAM 設定阻止特定的協定和 HTTP 版本。"}
  IP-API module:
-  zh-Hans: "利用 {{Links.IP-API}} API 为 CIDRAM 提供 ASN 和国家/地区代码查找功能，允许通过 CIDRAM 配置阻止或白名单 ASN 和国家/地区，并提供一种社交媒体验证手段，用于验证 Facebook 请求。（如果使用此模块，则无需使用 BGPView 模块，因为二者用途相同）。"
-  zh-Hant: "利用 {{Links.IP-API}} API 為 CIDRAM 提供 ASN 和國家/地區代碼查找功能，允許透過 CIDRAM 設定阻止或白名單 ASN 和國家/地區，並提供一種社交媒體驗證手段，用於驗證 Facebook 請求。（如果使用此模組，則無需使用 BGPView 模組，因為兩者用途相同）。"
+  zh-Hans: "利用 {{Links.IP-API}} API 为 CIDRAM 提供 ASN 和国家/地区代码查找功能，允许通过 CIDRAM 配置阻止或白名单 ASN 和国家/地区，并提供一种社交媒体验证手段，用于验证 Facebook 请求。 如果使用此模块，您便无需再借助 IP-API、IP2Location.io 或 VPNDetection 模块来进行 ASN 或国家代码查询。"
+  zh-Hant: "利用 {{Links.IP-API}} API 為 CIDRAM 提供 ASN 和國家/地區代碼查找功能，允許透過 CIDRAM 設定阻止或白名單 ASN 和國家/地區，並提供一種社交媒體驗證手段，用於驗證 Facebook 請求。 若使用此模組，您便無需再使用 BGPView、IP2Location.io 或 VPNDetection 模組來查詢 ASN 或國家代碼。"
  IPv4: &ExtDesCloud {"zh-Hans": "阻止不需要的云服务和非人类访问端点。", "zh-Hant": "阻止不需要的雲端服務和非人類存取端點。"}
  IPv4-Bogons: &ExtDesBogons {"zh-Hans": "阻止 bogon/火星 CIDR。", "zh-Hant": "阻止 bogon/火星 CIDR。"}
  IPv4-ISPs: &ExtDesISPs {"zh-Hans": "阻止危险和容易发送垃圾邮件的 ISP（包括多业务网络，可能同时包含人类和非人类端点）。", "zh-Hant": "阻止危險和容易傳送垃圾郵件的 ISP（包括多業務網路，可能同時包含人類和非人類端點）。"}
@@ -159,6 +159,7 @@ Name: !lazy
  Cookie scanner module: {"zh-Hans": "可选 Cookie 扫描器模块。", "zh-Hant": "可選 Cookie 掃描器模組。"}
  HTTP version checker module: {"zh-Hans": "HTTP 版本检查器模块。", "zh-Hant": "HTTP 版本檢查器模組。"}
  IP-API module: {"zh-Hans": "IP-API 模块。", "zh-Hant": "IP-API 模組。"}
+ IP2Location.io module: {"zh-Hans": "IP2Location.io 模块。", "zh-Hant": "IP2Location.io 模組。"}
  IPv4: {"zh-Hans": "IPv4（云和托管服务）。", "zh-Hant": "IPv4（雲端和託管服務）。"}
  IPv4-Bogons: "IPv4（bogon）。"
  IPv4-ISPs: {"zh-Hans": "IPv4（垃圾邮件 ISP）。", "zh-Hant": "IPv4（垃圾郵件 ISP）。"}
@@ -177,6 +178,7 @@ Name: !lazy
  ShodanDB module: {"zh-Hans": "ShodanDB 模块。", "zh-Hant": "ShodanDB 模組。"}
  Stop Forum Spam module: {"zh-Hans": "Stop Forum Spam 模块。", "zh-Hant": "Stop Forum Spam 模組。"}
  Tor blocker module: {"zh-Hans": "Tor 阻止模块。", "zh-Hant": "Tor 阻止模組。"}
+ VPNDetection module: {"zh-Hans": "VPNDetection 模块。", "zh-Hant": "VPNDetection 模組。"}
 bobuam_hint_default_value: {"zh-Hans": "当设为 0 时，模块将采用当前推荐值。", "zh-Hant": "當設為 0 時，模組將採用目前推薦值。"}
 checkbox:
  Allow single-hit bypasses: {"zh-Hans": "允许单次命中绕过？", "zh-Hant": "允許單次命中繞過？"}

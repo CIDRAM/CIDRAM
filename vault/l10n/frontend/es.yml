@@ -7,21 +7,21 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Spanish language data for the front-end (last modified: 2026.12.14).
+# This file: Spanish language data for the front-end (last modified: 2026.12.16).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
 # content is likely to change as the features and functionality supported by
-# the project change, it doesn't make sense for me to spend money for
+# the project change, it doesn't make sense for me to spend money on
 # translations. Because I'm the sole author/developer/maintainer for the
 # project and I'm not a polyglot, any translations I produce are very likely to
-# contain errors. Sorry, but realistically, that won't ever change. If you find
-# any such errors/typos/mistakes/etc., your assistance to correct them would be
-# very much appreciated. Pull requests are invited and encouraged. Otherwise,
-# if you find these errors too much to handle, just stick with the original
-# English source. If a translation is irredeemably incomprehensible, let me
-# know which, and I can delete it. If you're not sure how to perform pull
-# requests, ask. I can help.
+# contain errors. Unfortunately, that isn't likely to change. If you find any
+# such errors, your help in correcting them would be very much appreciated.
+# Pull requests are invited and encouraged. Otherwise, if you find these errors
+# too difficult to work with, please refer to the original English source. If a
+# translation is incomprehensible beyond repair, let me know which, and I can
+# delete it. If you're not sure how to create a pull request, please ask; I can
+# help.
 ##/
 
 Abuse category: !lazy
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "Ataques a aplicaciones web (buscar vulnerabilidades o exploits, o intentar explotar aplicaciones web, CMS, o soluciones de comercio electrónico instalados, por ejemplo, WordPress, Drupal, phpMyAdmin, etc)."
 Extended Description: !lazy
  AbuseIPDB module: "Bloquea las solicitudes de los IP listados en AbuseIPDB."
- BGPView module: "Aprovecha la {{Links.BGPView}} API para proporcionar un servicio para buscar códigos de país y ASN para CIDRAM, permitiendo que los ASN y los países se bloqueen o incluyan en la lista blanca a través de la configuración CIDRAM, y proporcionando un medio para la verificación de redes sociales para verificar las solicitudes de Facebook. (Si usa este módulo, no necesitará usar el módulo IP-API, ya que tienen el mismo propósito)."
+ BGPView module: "Aprovecha la {{Links.BGPView}} API para proporcionar un servicio para buscar códigos de país y ASN para CIDRAM, permitiendo que los ASN y los países se bloqueen o incluyan en la lista blanca a través de la configuración CIDRAM, y proporcionando un medio para la verificación de redes sociales para verificar las solicitudes de Facebook. Si utilizas este módulo, no necesitarás emplear los módulos IP-API, IP2Location.io o VPNDetection para realizar consultas de ASN o de código de país."
  Bad TLDs blocker module: "Bloquea los hosts que pertenecen a los TLD utilizados con frecuencia por los spammers, los hackers y otras entidades nefastas."
  Bad hosts blocker module: "Bloquea los hosts utilizados con frecuencia por spammers, hackers y otras entidades nefastas."
  Bot user agents module: "Bloquea los agentes de usuario asociados con bots no deseados y actividad infame."
@@ -60,7 +60,8 @@ Extended Description: !lazy
  Bypasses: "Los archivos para bypass de firmas estándar normalmente se incluyen con el paquete principal."
  Cookie scanner module: "Proporciona algunas protecciones limitadas contra cookies peligrosas."
  HTTP version checker module: "Lo hace posible bloquear protocolos específicos y versiones HTTP a través de la configuración de CIDRAM."
- IP-API module: "Aprovecha la {{Links.IP-API}} API para proporcionar un servicio para buscar códigos de país y ASN para CIDRAM, permitiendo que los ASN y los países se bloqueen o incluyan en la lista blanca a través de la configuración CIDRAM, y proporcionando un medio para la verificación de redes sociales para verificar las solicitudes de Facebook. (Si usa este módulo, no necesitará usar el módulo BGPView, ya que tienen el mismo propósito)."
+ IP-API module: "Aprovecha la {{Links.IP-API}} API para proporcionar un servicio para buscar códigos de país y ASN para CIDRAM, permitiendo que los ASN y los países se bloqueen o incluyan en la lista blanca a través de la configuración CIDRAM, y proporcionando un medio para la verificación de redes sociales para verificar las solicitudes de Facebook. Si utilizas este módulo, no necesitarás emplear los módulos BGPView, IP2Location.io o VPNDetection para realizar consultas de ASN o de códigos de país."
+ IP2Location.io module: "Utiliza la {{Links.IP2LocationIO}} API para ofrecer detección de proxies y Tor, así como una función de consulta de ASN y código de país para CIDRAM; esto permite bloquear o incluir en listas blancas proxies, nodos de Tor, ASN y países a través de la configuración de CIDRAM, además de proporcionar un mecanismo de verificación para redes sociales, destinado a validar las solicitudes provenientes de Facebook. Funciona sin una clave API, y una clave API gratuita aumenta el límite de consultas. Si utilizas este módulo, no necesitarás emplear los módulos BGPView, IP-API o VPNDetection para realizar consultas de ASN o de códigos de país."
  IPv4: &ExtDesCloud "Bloquea los servicios en la nube no deseados y puntos finales no humanos."
  IPv4-Bogons: &ExtDesBogons "Bloquea bogon/marciano CIDRs."
  IPv4-ISPs: &ExtDesISPs "Bloquea ISPs peligroso y propenso a spam (incluye redes multiplay, que pueden contener puntos finales humanos y no humanos)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "Consulta la dirección IP de la solicitud en la API Shodan InternetDB."
  Stop Forum Spam module: "Protege las páginas de registro y de inicio de sesión de las IP listadas por SFS."
  Tor blocker module: "Prohíbe el acceso desde los nodos de salida Tor."
+ VPNDetection module: "Aprovecha la {{Links.VPNDetection}} API para proporcionar un servicio para buscar códigos de país y ASN para CIDRAM, permitiendo que los ASN y los países se bloqueen o incluyan en la lista blanca a través de la configuración CIDRAM, y proporcionando un medio para la verificación de redes sociales para verificar las solicitudes de Facebook. Si utilizas este módulo, no necesitarás emplear los módulos BGPView, IP-API o IP2Location.io para realizar consultas de ASN o de códigos de país."
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -122,6 +124,7 @@ Name: !lazy
  Cookie scanner module: "Escáner de cookies módulo opcional."
  HTTP version checker module: "Módulo comprobador de versiones HTTP."
  IP-API module: "Módulo IP-API."
+ IP2Location.io module: "Módulo IP2Location.io."
  IPv4: "IPv4 (servicios de cloud y hosting)."
  IPv4-Bogons: "IPv4 (bogons)."
  IPv4-ISPs: "IPv4 (ISPs de spam)."
@@ -140,6 +143,7 @@ Name: !lazy
  ShodanDB module: "Módulo ShodanDB."
  Stop Forum Spam module: "Módulo Stop Forum Spam."
  Tor blocker module: "Módulo bloqueador de Tor."
+ VPNDetection module: "Módulo VPNDetection."
 bobuam_hint_default_value: "Cuando se establece en 0, el módulo deferirá al valor recomendado actualmente."
 checkbox:
  Allow single-hit bypasses: "¿Permitir bypasses de un solo golpe?"

@@ -7,21 +7,21 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Malay language data for the front-end (last modified: 2026.12.14).
+# This file: Malay language data for the front-end (last modified: 2026.12.16).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
 # content is likely to change as the features and functionality supported by
-# the project change, it doesn't make sense for me to spend money for
+# the project change, it doesn't make sense for me to spend money on
 # translations. Because I'm the sole author/developer/maintainer for the
 # project and I'm not a polyglot, any translations I produce are very likely to
-# contain errors. Sorry, but realistically, that won't ever change. If you find
-# any such errors/typos/mistakes/etc., your assistance to correct them would be
-# very much appreciated. Pull requests are invited and encouraged. Otherwise,
-# if you find these errors too much to handle, just stick with the original
-# English source. If a translation is irredeemably incomprehensible, let me
-# know which, and I can delete it. If you're not sure how to perform pull
-# requests, ask. I can help.
+# contain errors. Unfortunately, that isn't likely to change. If you find any
+# such errors, your help in correcting them would be very much appreciated.
+# Pull requests are invited and encouraged. Otherwise, if you find these errors
+# too difficult to work with, please refer to the original English source. If a
+# translation is incomprehensible beyond repair, let me know which, and I can
+# delete it. If you're not sure how to create a pull request, please ask; I can
+# help.
 ##/
 
 Abuse category: !lazy
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "Serangan aplikasi web (meneliti kelemahan atau eksploitasi, atau cuba mengeksploitasi aplikasi web, CMS, atau penyelesaian e-dagang yang dipasang, cth., WordPress, Drupal, phpMyAdmin, dsb)."
 Extended Description: !lazy
  AbuseIPDB module: "Menyekat permintaan daripada IP yang disenaraikan oleh AbuseIPDB."
- BGPView module: "Memanfaatkan {{Links.BGPView}} API untuk menyediakan kemudahan carian ASN dan kod negara untuk CIDRAM, membolehkan ASN dan negara untuk disekat atau disenarai putih melalui konfigurasi CIDRAM, dan menyediakan cara untuk pengesahan rangkaian sosial untuk mengesahkan permintaan Facebook. (Jika anda menggunakan modul ini, anda tidak perlu menggunakan modul IP-API, kerana mereka mempunyai tujuan yang sama)."
+ BGPView module: "Memanfaatkan {{Links.BGPView}} API untuk menyediakan kemudahan carian ASN dan kod negara untuk CIDRAM, membolehkan ASN dan negara untuk disekat atau disenarai putih melalui konfigurasi CIDRAM, dan menyediakan cara untuk pengesahan rangkaian sosial untuk mengesahkan permintaan Facebook. Jika anda menggunakan modul ini, anda tidak perlu menggunakan modul IP-API, IP2Location.io, atau VPNDetection untuk carian ASN atau kod negara."
  Bad TLDs blocker module: "Menyekat hos kepunyaan TLD yang kerap digunakan oleh penghantar spam, penggodam, dan entiti jahat lain."
  Bad hosts blocker module: "Menyekat hos yang kerap digunakan oleh penghantar spam, penggodam, dan entiti jahat lain."
  Bot user agents module: "Menyekat ejen pengguna yang dikaitkan dengan bot yang tidak diingini dan aktiviti jahat."
@@ -60,7 +60,7 @@ Extended Description: !lazy
  Bypasses: "Fail untuk pintasan tandatangan standard yang biasanya disertakan dengan pakej utama."
  Cookie scanner module: "Menyediakan beberapa perlindungan terhad terhadap kuki berbahaya."
  HTTP version checker module: "Memungkinkan untuk menyekat protokol tertentu dan versi HTTP melalui konfigurasi CIDRAM."
- IP-API module: "Memanfaatkan {{Links.IP-API}} API untuk menyediakan kemudahan carian ASN dan kod negara untuk CIDRAM, membolehkan ASN dan negara untuk disekat atau disenarai putih melalui konfigurasi CIDRAM, dan menyediakan cara untuk pengesahan rangkaian sosial untuk mengesahkan permintaan Facebook. (Jika anda menggunakan modul ini, anda tidak perlu menggunakan modul BGPView, kerana mereka mempunyai tujuan yang sama)."
+ IP-API module: "Memanfaatkan {{Links.IP-API}} API untuk menyediakan kemudahan carian ASN dan kod negara untuk CIDRAM, membolehkan ASN dan negara untuk disekat atau disenarai putih melalui konfigurasi CIDRAM, dan menyediakan cara untuk pengesahan rangkaian sosial untuk mengesahkan permintaan Facebook. Jika anda menggunakan modul ini, anda tidak perlu menggunakan modul BGPView, IP2Location.io, atau VPNDetection untuk carian ASN atau kod negara."
  IPv4: &ExtDesCloud "Menyekat perkhidmatan awan yang tidak diingini dan titik akhir bukan manusia."
  IPv4-Bogons: &ExtDesBogons "Menyekat CIDR bogon/martian."
  IPv4-ISPs: &ExtDesISPs "Menyekat ISP yang berbahaya dan terdedah kepada spam (termasuk rangkaian berbilang-permainan, yang mungkin mengandungi titik akhir manusia dan bukan manusia)."
@@ -119,6 +119,7 @@ Name: !lazy
  Cookie scanner module: "Modul pengimbas kuki pilihan."
  HTTP version checker module: "Modul penyemak versi HTTP."
  IP-API module: "Modul IP-API."
+ IP2Location.io module: "Modul IP2Location.io."
  IPv4: "IPv4 (perkhidmatan awan dan pengehosan)."
  IPv4-Bogons: "IPv4 (bogon)."
  IPv4-ISPs: "IPv4 (ISP yang menghantar spam)."
@@ -137,6 +138,7 @@ Name: !lazy
  ShodanDB module: "Modul ShodanDB."
  Stop Forum Spam module: "Modul Stop Forum Spam."
  Tor blocker module: "Modul penyekat Tor."
+ VPNDetection module: "Modul VPNDetection."
 bobuam_hint_default_value: "Apabila ditetapkan kepada 0, modul akan menggunakan nilai yang disyorkan pada masa ini."
 checkbox:
  Allow single-hit bypasses: "Benarkan pintasan satu pukulan?"

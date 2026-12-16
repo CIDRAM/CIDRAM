@@ -7,21 +7,21 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Hebrew language data for the front-end (last modified: 2026.12.14).
+# This file: Hebrew language data for the front-end (last modified: 2026.12.16).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
 # content is likely to change as the features and functionality supported by
-# the project change, it doesn't make sense for me to spend money for
+# the project change, it doesn't make sense for me to spend money on
 # translations. Because I'm the sole author/developer/maintainer for the
 # project and I'm not a polyglot, any translations I produce are very likely to
-# contain errors. Sorry, but realistically, that won't ever change. If you find
-# any such errors/typos/mistakes/etc., your assistance to correct them would be
-# very much appreciated. Pull requests are invited and encouraged. Otherwise,
-# if you find these errors too much to handle, just stick with the original
-# English source. If a translation is irredeemably incomprehensible, let me
-# know which, and I can delete it. If you're not sure how to perform pull
-# requests, ask. I can help.
+# contain errors. Unfortunately, that isn't likely to change. If you find any
+# such errors, your help in correcting them would be very much appreciated.
+# Pull requests are invited and encouraged. Otherwise, if you find these errors
+# too difficult to work with, please refer to the original English source. If a
+# translation is incomprehensible beyond repair, let me know which, and I can
+# delete it. If you're not sure how to create a pull request, please ask; I can
+# help.
 ##/
 
 Abuse category: !lazy
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "התקפות של אפליקציות אינטרנט (חיפוש אחר פגיעויות או ניצול, או ניסיון לנצל אפליקציות אינטרנט, CMS, או פתרונות מסחר אלקטרוני מותקנים, למשל., WordPress, Drupal, phpMyAdmin, וכו')."
 Extended Description: !lazy
  AbuseIPDB module: "חוסם בקשות מכתובות IP הרשומות ב-AbuseIPDB."
- BGPView module: "מנף את ה-{{Links.BGPView}} API כדי לספק מתקן חיפוש ASN וקוד מדינה עבור CIDRAM, המאפשרת חסימה או אישור של ASN ומדינות באמצעות תצורת CIDRAM, ומספקת אמצעי לאימות רשתות חברתיות לאימות בקשות של פייסבוק. (אם אתה משתמש במודול זה, לא תצטרך להשתמש במודול IP-API, מכיוון שהם משרתים את אותה מטרה)."
+ BGPView module: "מנף את ה-{{Links.BGPView}} API כדי לספק מתקן חיפוש ASN וקוד מדינה עבור CIDRAM, המאפשרת חסימה או אישור של ASN ומדינות באמצעות תצורת CIDRAM, ומספקת אמצעי לאימות רשתות חברתיות לאימות בקשות של פייסבוק. אם תשתמש במודול זה, לא תצטרך להשתמש במודולים IP-API‏, IP2Location.io או VPNDetection לצורך ביצוע בדיקות של ASN או קוד מדינה."
  Bad TLDs blocker module: "חוסם מארחים השייכים ל-TLD בשימוש תכוף על ידי שולחי ספאם, האקרים, וגורמים מרושעים אחרים."
  Bad hosts blocker module: "חוסם מארחים בשימוש תכוף על ידי שולחי ספאם, האקרים, וגורמים מרושעים אחרים."
  Bot user agents module: "חוסם סוכני משתמשים הקשורים לבוטים לא רצויים ולפעילות מרושעת."
@@ -60,7 +60,7 @@ Extended Description: !lazy
  Bypasses: "החתימה הסטנדרטית עוקפת קבצים הנכללים בדרך כלל בחבילה הראשית."
  Cookie scanner module: "מספק כמה הגנות מוגבלות מפני קוקיות מסוכנות."
  HTTP version checker module: "מאפשר לחסום פרוטוקולים ספציפיים וגרסאות HTTP באמצעות תצורת CIDRAM."
- IP-API module: "מנף את ה-{{Links.IP-API}} API כדי לספק מתקן חיפוש ASN וקוד מדינה עבור CIDRAM, המאפשרת חסימה או אישור של ASN ומדינות באמצעות תצורת CIDRAM, ומספקת אמצעי לאימות רשתות חברתיות לאימות בקשות של פייסבוק. (אם אתה משתמש במודול זה, לא תצטרך להשתמש במודול BGPView, מכיוון שהם משרתים את אותה מטרה)."
+ IP-API module: "מנף את ה-{{Links.IP-API}} API כדי לספק מתקן חיפוש ASN וקוד מדינה עבור CIDRAM, המאפשרת חסימה או אישור של ASN ומדינות באמצעות תצורת CIDRAM, ומספקת אמצעי לאימות רשתות חברתיות לאימות בקשות של פייסבוק. אם תשתמש במודול זה, לא תצטרך להשתמש במודולים BGPView‏, IP2Location.io או VPNDetection לצורך ביצוע בדיקות של ASN או קוד מדינה."
  IPv4: &ExtDesCloud "חוסם שירותי ענן לא רצויים ונקודות קצה לא אנושיות."
  IPv4-Bogons: &ExtDesBogons "חוסם בוגון/מאדים CIDR."
  IPv4-ISPs: &ExtDesISPs "חוסם ספקי אינטרנט מסוכנים וספאמיים (כולל רשתות מולטיפליי, שעשויות להכיל נקודות קצה אנושיות ולא אנושיות כאחד)."
@@ -120,6 +120,7 @@ Name: !lazy
  Cookie scanner module: "מודול סורק קוקיות אופציונלי."
  HTTP version checker module: "מודול בודק גרסאות HTTP."
  IP-API module: "מודול IP-API."
+ IP2Location.io module: "מודול IP2Location.io."
  IPv4: "IPv4 (שירותי ענן ואירוח)."
  IPv4-Bogons: "IPv4 (בוגונים)."
  IPv4-ISPs: "IPv4 (ספקי אינטרנט ספאמיים)."
@@ -138,6 +139,7 @@ Name: !lazy
  ShodanDB module: "מודול ShodanDB."
  Stop Forum Spam module: "מודול Stop Forum Spam."
  Tor blocker module: "מודול חוסם Tor."
+ VPNDetection module: "מודול VPNDetection."
 bobuam_hint_default_value: "כאשר הוא מוגדר ל-0, המודול משתמש בערך המומלץ כעת."
 checkbox:
  Allow single-hit bypasses: "לאפשר מעקפים של מכה אחת?"

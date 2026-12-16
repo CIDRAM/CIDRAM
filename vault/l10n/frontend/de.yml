@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: German language data for the front-end (last modified: 2026.12.15).
+# This file: German language data for the front-end (last modified: 2026.12.16).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -84,21 +84,21 @@ Glossary: !lazy
  Entries:
   CIDR: |
    „CIDR“ ist ein Akronym für „Classless Inter-Domain Routing“, daher stammt auch das „CIDR“ in „CIDRAM“, wobei „CIDRAM“ ein Akronym für „Classless Inter-Domain Routing Access Manager“ ist.
-   Im Kontext von CIDRAM bezieht sich „CIDR“ (oder „CIDRs“) speziell auf Subnetze die in CIDR-Notation ausgedrückt werden.
+   Im Kontext von CIDRAM bezieht sich „CIDR“ (oder „CIDRs“) speziell auf Subnetze, die in CIDR-Notation ausgedrückt werden.
   Falsch-Positiv: |
-   Wenn ein Test durchgeführt wird, wenn das Testergebnis „positiv“ ist, obwohl „negativ“ erwartet wurde (oder hätte sein sollen), spricht man von einem „Falsch-Positiv“. <em>Englisch: „false positive“. Or alternatively: „false positive error“; „false alarm“.</em>
-   Verwandte Begriffe sind „Richtig-Positiv“, „Richtig-Negativ“, und „Falsch-Negativ“. <em>Englisch: „true positive“, „true negative“, „false negative“.</em> Wenn sowohl das tatsächliche als auch das erwartete Testergebnis „positiv“ sind, spricht man von einem „Richtig-Positiv“. Wenn sowohl das tatsächliche als auch das erwartete Testergebnis „negativ“ sind, spricht man von einem „Richtig-Negativ“. Ein „Richtig-Positiv“ oder ein „Richtig-Negativ“ wird als „korrekte Schlussfolgerung“ betrachtet.
+   Wenn bei einem Test das Testergebnis „positiv“ ist, obwohl „negativ“ erwartet wurde (oder hätte sein sollen), spricht man von einem „Falsch-Positiv“. <em>Englisch: „false positive“. Alternativ: „false positive error“; „false alarm“.</em>
+   Verwandte Begriffe sind „Richtig-Positiv“, „Richtig-Negativ“ und „Falsch-Negativ“. <em>Englisch: „true positive“, „true negative“, „false negative“.</em> Wenn sowohl das tatsächliche als auch das erwartete Testergebnis „positiv“ sind, spricht man von einem „Richtig-Positiv“. Wenn sowohl das tatsächliche als auch das erwartete Testergebnis „negativ“ sind, spricht man von einem „Richtig-Negativ“. Ein „Richtig-Positiv“ oder ein „Richtig-Negativ“ wird als „korrekte Schlussfolgerung“ betrachtet.
    Das Gegenteil eines „Falsch-Positiv“ ist ein „Falsch-Negativ“. Wenn das Testergebnis „negativ“ ist, obwohl „positiv“ erwartet wurde (oder hätte sein sollen), spricht man von einem „Falsch-Negativ“.
-   Im Kontext von CIDRAM beziehen sich diese Begriffe typischerweise darauf, wenn CIDRAM etwas blockiert was es nicht blockieren sollte, oder wenn es etwas nicht blockiert was es sollte. Wenn CIDRAM eine Anfrage blockiert die nicht hätte blockiert werden sollen (z. B. aufgrund fehlerhafter, veralteter, oder unrichtig Signaturen), oder wenn es dies aus den falschen Gründen tut, spricht man von einem „Falsch-Positiv“. Wenn CIDRAM kann eine Anfrage nicht blockieren die hätte blockiert werden sollen (z. B. aufgrund unvorhergesehener Bedrohungen, fehlender Signaturen, fehlerhafter Module, oder Mängel im Prozess), spricht man von einem „Falsch-Negativ“ (aber typischerweise als „verpasste Erkennung“ bezeichnet wird). <em>Englisch: „missed detection“.</em>
+   Im Kontext von CIDRAM beziehen sich diese Begriffe typischerweise darauf, dass CIDRAM etwas blockiert, was es nicht blockieren sollte, oder etwas nicht blockiert, was es blockieren sollte. Wenn CIDRAM eine Anfrage blockiert, die nicht hätte blockiert werden sollen (z. B. aufgrund fehlerhafter, veralteter oder unrichtiger Signaturen), oder wenn es dies aus den falschen Gründen tut, spricht man von einem „Falsch-Positiv“. Wenn CIDRAM eine Anfrage nicht blockiert, die hätte blockiert werden sollen (z. B. aufgrund unvorhergesehener Bedrohungen, fehlender Signaturen, fehlerhafter Module oder Mängel im Prozess), spricht man von einem „Falsch-Negativ“ (typischerweise aber als „verpasste Erkennung“ bezeichnet). <em>Englisch: „missed detection“.</em>
    | | Die Anfrage sollte NICHT blockiert werden | Die Anfrage SOLLTE blockiert werden |
    | Die Anfrage wurde NICHT blockiert | Richtig-Negativ (korrekte Schlussfolgerung) | Verpasste Erkennung (oder Falsch-Negativ) |
    | Die Anfrage wurde blockiert | Falsch-Positiv | Richtig-Positiv (korrekte Schlussfolgerung) |
-   Sollten Sie auf Falscher-Positiver stoßen, überprüfen Sie zuerst die Seite mit den Aktualisierungen und aktualisieren Sie alle als veraltet markierten Komponenten. Sollte das Problem danach immer noch bestehen, können Sie es im Issue-Tracker von CIDRAM melden.
+   Sollten Sie auf Falsch-Positive stoßen, überprüfen Sie zuerst die Seite mit den Aktualisierungen und aktualisieren Sie alle als veraltet markierten Komponenten. Sollte das Problem danach immer noch bestehen, können Sie es im Issue-Tracker von CIDRAM melden.
   Signatur: |
-   Im Kontext von CIDRAM bezeichnet der Begriff „Signatur“ auf Daten die sich in Signaturdateien und modulen befinden, und von CIDRAM verwendet werden um zu bestimmen, ob Anfragen blockiert werden sollen.
-   In Signaturdateien besteht eine Signatur typischerweise aus einem CIDR-Block, einem Befehl der die gewünschte Aktion bei einer Anfrage von einer IP-Adresse innerhalb dieses CIDR-Blocks beschreibt, und im Falle einer Blockierung der IP-Adresse, dem Grund dafür. Sie werden oft zu Sektionen zusammengefasst und durch Kommentare, Markup, und weitere Metadaten ergänzt um zusätzlichen Kontext zu liefern.
+   Im Kontext von CIDRAM bezeichnet der Begriff „Signatur“ Daten, die sich in Signaturdateien und Modulen befinden und von CIDRAM verwendet werden, um zu bestimmen, ob Anfragen blockiert werden sollen.
+   In Signaturdateien besteht eine Signatur typischerweise aus einem CIDR-Block, einem Befehl, der die gewünschte Aktion bei einer Anfrage von einer IP-Adresse innerhalb dieses CIDR-Blocks beschreibt, und, im Falle einer Blockierung der IP-Adresse, dem Grund dafür. Sie werden oft zu Sektionen zusammengefasst und durch Kommentare, Markup und weitere Metadaten ergänzt, um zusätzlichen Kontext zu liefern.
    Ein Beispiel für eine Signatur aus der IPv4-Bogons-Signaturdatei: {{Excerpts.Bogon signature}}
-   In Modulen bezieht sich eine Signatur typischerweise auf Aufrufe im Code von Modulen an eine bestimmte Methode, die für das Blockieren einer Anfrage wenn bestimmte Bedingungen erfüllt sind zuständig ist.
+   In Modulen bezieht sich eine Signatur typischerweise auf Aufrufe im Code von Modulen an eine bestimmte Methode, die für das Blockieren einer Anfrage zuständig ist, wenn bestimmte Bedingungen erfüllt sind.
    Ein hypothetisches Beispiel für eine Signatur eines Moduls: {{Excerpts.Module signature}}
  Indexes:
   CIDR: "cidr"
@@ -114,10 +114,10 @@ Name: !lazy
  AbuseIPDB module: "AbuseIPDB-Modul."
  BGPView module: "BGPView-Modul."
  BOBUAM: "Bot oder Browser Benutzeragenten-Modul (BOBUAM)."
- Bad TLDs blocker module: "Schlechte TLDs Blocker-Modul."
- Bad hosts blocker module: "Schlechte Hosts Blocker-Modul."
+ Bad TLDs blocker module: "Blocker-Modul für schlechte TLDs."
+ Bad hosts blocker module: "Blocker-Modul für schlechte Hosts."
  Bot user agents module: "Bot-Benutzeragenten-Modul."
- BunnyCDN compatibility module: "BunnyCDN Kompatibilitätsmodul."
+ BunnyCDN compatibility module: "BunnyCDN-Kompatibilitätsmodul."
  Bypasses: "Standard-Signatur-Bypässe."
  Cookie scanner module: "Optionales Cookie-Scanner-Modul."
  HTTP version checker module: "HTTP-Versionsprüf-Modul."
@@ -135,7 +135,7 @@ Name: !lazy
  Optional security extras module: "Optionales Sicherheits-Extras-Modul."
  Project Honeypot module: "Project Honeypot-Modul."
  Protocol blocker module: "Protokoll-Blocker-Modul."
- Quic cloud compatibility module: "Quic cloud Kompatibilitätsmodul."
+ Quic cloud compatibility module: "Quic.cloud-Kompatibilitätsmodul."
  Referrer spam module: "Referrer-Spam-Modul."
  ShodanDB module: "ShodanDB-Modul."
  Stop Forum Spam module: "Stop Forum Spam Modul."

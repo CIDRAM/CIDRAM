@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: German language data for the front-end (last modified: 2026.12.14).
+# This file: German language data for the front-end (last modified: 2026.12.15).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -25,8 +25,8 @@
 ##/
 
 Abuse category: !lazy
- Bad web bot: "Schlecht Webbot (Scraping nach E-Mail-Adressen und Inhalten, Crawler die die robots.txt nicht berücksichtigen, übermäßige Anfragen, Benutzeragenten-Spoofing, u.s.w.)."
- Brute-force attacks: "Brute-Force-Angriffe (Credential-Brute-Force-Angriffe auf Webseiten-Logins, SMTP, RDP, u.s.w.)."
+ Bad web bot: "Schlecht Webbot (Scraping nach E-Mail-Adressen und Inhalten, Crawler die die robots.txt nicht berücksichtigen, übermäßige Anfragen, Benutzeragenten-Spoofing, usw.)."
+ Brute-force attacks: "Brute-Force-Angriffe (Credential-Brute-Force-Angriffe auf Webseiten-Logins, SMTP, RDP, usw.)."
  Categories (at least one is required): "Kategorien (mindestens eine ist erforderlich)"
  CMS blog comment spam: "CMS-Blog-Kommentar-Spam."
  Conjunctive category: "Konjunktivkategorie (Verwendung in Kombination mit anderen, spezifischeren Kategorien)."
@@ -34,7 +34,7 @@ Abuse category: !lazy
  DNS compromise: "DNS-Kompromiss (Ändern von DNS-Einträgen, was zu einer fehlerhaften Umleitung führt)."
  DNS poisoning: "DNS-Vergiftung."
  Email sender spoofing: "E-Mail-Absender-Spoofing."
- Email spam: "E-Mail-Spam (Spam-E-Mail-Inhalte, infizierte Anhänge, Phishing-E-Mails, u.s.w.)."
+ Email spam: "E-Mail-Spam (Spam-E-Mail-Inhalte, infizierte Anhänge, Phishing-E-Mails, usw.)."
  Exploited host: "Ausgenutzter Host (der Host ist wahrscheinlich mit Malware infiziert und wird für andere Angriffe oder zum Hosten schädlicher Inhalte verwendet)."
  FTP brute-force attacks: "FTP-Brute-Force-Angriffe."
  Fraudulent VoIP: "Betrügerisches VoIP."
@@ -49,7 +49,7 @@ Abuse category: !lazy
  SSH abuse: "SSH-Missbrauch."
  VPN IP: "VPN-IP."
  Web spam: "Web-Spam (Kommentar-/Forum-Spam, HTTP-Referrer-Spam, oder anderer CMS-Spam)."
- Webapp attacks: "Webapp-Angriffe (die Suche nach Schwachstellen oder Exploits, oder der Versuch die installierte Webapps, CMS, oder E-Commerce-Lösungen auszunutzen, z.B., WordPress, Drupal, phpMyAdmin, u.s.w.)."
+ Webapp attacks: "Webapp-Angriffe (die Suche nach Schwachstellen oder Exploits, oder der Versuch die installierte Webapps, CMS, oder E-Commerce-Lösungen auszunutzen, z. B. WordPress, Drupal, phpMyAdmin, usw.)."
 Extended Description: !lazy
  AbuseIPDB module: "Blockiert Anfragen von IPs, die bei AbuseIPDB aufgelistet sind."
  BGPView module: "Nutzt die {{Links.BGPView}}-API, um ASN-Suchfunktionalität und Ländercode-Suchfunktionalität für CIDRAM bereitzustellen, um ASNer und Länder über die CIDRAM-Konfiguration zu blockieren oder in die Whitelist aufzulisten werden, und Bereitstellung eines Mittels zur Social-Media-Verifizierung um Facebook-Anfragen zu überprüfen. (Wenn Sie dieses Modul verwenden, müssen Sie das IP-API-Modul nicht verwenden, da sie demselben Zweck dienen)."
@@ -74,7 +74,7 @@ Extended Description: !lazy
  Optional security extras module: "Bietet einige begrenzte Schutzmaßnahmen gegen verschiedene Angriffsvektoren häufig in Anfragen verwendet."
  PHPMailer: "Erforderlich für die Verwendung von Funktionen zum Senden von E-Mails.<br />{{Links.PHPMailer.PHPMailer}} ist über die {{Links.PHPMailer.License}}-Lizenz verfügbar."
  Project Honeypot module: "Blockiert Anfragen von IPs, die bei Project Honeypot aufgelistet sind."
- Protocol blocker module: "Bietet die Möglichkeit bestimmte Anfrageprotokolle über die Konfiguration zu blockieren (z.B., HTTP/0.9, HTTP/1.1, SPDY/3.0, u.s.w.)."
+ Protocol blocker module: "Bietet die Möglichkeit bestimmte Anfrageprotokolle über die Konfiguration zu blockieren (z. B. HTTP/0.9, HTTP/1.1, SPDY/3.0, usw.)."
  Quic cloud compatibility module: "Hilft dabei sicherzustellen dass CIDRAM auf Websites die hinter Quic cloud betrieben werden korrekt funktioniert. Für Websites die nicht hinter Quic cloud laufen, dieses Modul wird nicht erforderlich."
  Referrer spam module: "Das Blockieren auf der Basis von Referrer-Spam bietet im Allgemeinen keinen bedeutenden Sicherheitsvorteil, jedoch in einigen Fällen kann dies für einige Benutzer hilfreich sein, um weitere Informationen zur Anfragen zu sammeln und um sie zu melden."
  ShodanDB module: "Überprüft die IP-Adresse der Anfrage über die Shodan InternetDB-API."
@@ -89,7 +89,7 @@ Glossary: !lazy
    Wenn ein Test durchgeführt wird, wenn das Testergebnis „positiv“ ist, obwohl „negativ“ erwartet wurde (oder hätte sein sollen), spricht man von einem „Falsch-Positiv“. <em>Englisch: „false positive“. Or alternatively: „false positive error“; „false alarm“.</em>
    Verwandte Begriffe sind „Richtig-Positiv“, „Richtig-Negativ“, und „Falsch-Negativ“. <em>Englisch: „true positive“, „true negative“, „false negative“.</em> Wenn sowohl das tatsächliche als auch das erwartete Testergebnis „positiv“ sind, spricht man von einem „Richtig-Positiv“. Wenn sowohl das tatsächliche als auch das erwartete Testergebnis „negativ“ sind, spricht man von einem „Richtig-Negativ“. Ein „Richtig-Positiv“ oder ein „Richtig-Negativ“ wird als „korrekte Schlussfolgerung“ betrachtet.
    Das Gegenteil eines „Falsch-Positiv“ ist ein „Falsch-Negativ“. Wenn das Testergebnis „negativ“ ist, obwohl „positiv“ erwartet wurde (oder hätte sein sollen), spricht man von einem „Falsch-Negativ“.
-   Im Kontext von CIDRAM beziehen sich diese Begriffe typischerweise darauf, wenn CIDRAM etwas blockiert was es nicht blockieren sollte, oder wenn es etwas nicht blockiert was es sollte. Wenn CIDRAM eine Anfrage blockiert die nicht hätte blockiert werden sollen (z.B., aufgrund fehlerhafter, veralteter, oder unrichtig Signaturen), oder wenn es dies aus den falschen Gründen tut, spricht man von einem „Falsch-Positiv“. Wenn CIDRAM kann eine Anfrage nicht blockieren die hätte blockiert werden sollen (z.B., aufgrund unvorhergesehener Bedrohungen, fehlender Signaturen, fehlerhafter Module, oder Mängel im Prozess), spricht man von einem „Falsch-Negativ“ (aber typischerweise als „verpasste Erkennung“ bezeichnet wird). <em>Englisch: „missed detection“.</em>
+   Im Kontext von CIDRAM beziehen sich diese Begriffe typischerweise darauf, wenn CIDRAM etwas blockiert was es nicht blockieren sollte, oder wenn es etwas nicht blockiert was es sollte. Wenn CIDRAM eine Anfrage blockiert die nicht hätte blockiert werden sollen (z. B. aufgrund fehlerhafter, veralteter, oder unrichtig Signaturen), oder wenn es dies aus den falschen Gründen tut, spricht man von einem „Falsch-Positiv“. Wenn CIDRAM kann eine Anfrage nicht blockieren die hätte blockiert werden sollen (z. B. aufgrund unvorhergesehener Bedrohungen, fehlender Signaturen, fehlerhafter Module, oder Mängel im Prozess), spricht man von einem „Falsch-Negativ“ (aber typischerweise als „verpasste Erkennung“ bezeichnet wird). <em>Englisch: „missed detection“.</em>
    | | Die Anfrage sollte NICHT blockiert werden | Die Anfrage SOLLTE blockiert werden |
    | Die Anfrage wurde NICHT blockiert | Richtig-Negativ (korrekte Schlussfolgerung) | Verpasste Erkennung (oder Falsch-Negativ) |
    | Die Anfrage wurde blockiert | Falsch-Positiv | Richtig-Positiv (korrekte Schlussfolgerung) |
@@ -126,12 +126,12 @@ Name: !lazy
  IPv4-Bogons: "IPv4 (Bogon CIDRs)."
  IPv4-ISPs: "IPv4 (ISPs, die Spam senden)."
  IPv4-Nonblocking: "Nicht blockierende IPv4-Signaturen."
- IPv4-Other: "IPv4 (Proxies, VPNs, u.s.w.)."
+ IPv4-Other: "IPv4 (Proxies, VPNs, usw.)."
  IPv6: "IPv6 (Cloud- und Hosting-Dienste)."
  IPv6-Bogons: "IPv6 (Bogon CIDRs)."
  IPv6-ISPs: "IPv6 (ISPs, die Spam senden)."
  IPv6-Nonblocking: "Nicht blockierende IPv6-Signaturen."
- IPv6-Other: "IPv6 (Proxies, VPNs, u.s.w.)."
+ IPv6-Other: "IPv6 (Proxies, VPNs, usw.)."
  Optional security extras module: "Optionales Sicherheits-Extras-Modul."
  Project Honeypot module: "Project Honeypot-Modul."
  Protocol blocker module: "Protokoll-Blocker-Modul."
@@ -144,26 +144,26 @@ bobuam_hint_default_value: "Wenn auf 0 gesetzt, wird das Modul auf den aktuell e
 checkbox:
  Allow single-hit bypasses: "Single-Hit-Bypass zulassen?"
  Apply CAPTCHA options: "CAPTCHA-Optionen anwenden."
- Attempt to verify: "Versuchen zu verifizieren?"
- Block it: "Blockieren es."
+ Attempt to verify: "Verifizierung versuchen?"
+ Block it: "Blockieren."
  Block negatives: "Negative blockieren?"
  Block non-verified requests: "Nicht verifizierte Anfragen blockieren?"
  Blocked negatives: "Blockierte Negative"
  Blocked non-verified: "Blockierte nicht verifizierte"
  Delete orphaned values: "Löschen verwaiste Werte."
  Enable this stage: "Diese Phase aktivieren?"
- Log any errors generated during this stage: "Alle Fehler generierte in dieser Phase protokollieren?"
- Omit this field when it_s empty: "Soll dieses Feld wenn es ist leer weggelassen werden?"
- Profile it: "Profilieren es."
+ Log any errors generated during this stage: "Alle in dieser Phase erzeugten Fehler protokollieren?"
+ Omit this field when it_s empty: "Soll dieses Feld weggelassen werden, wenn es leer ist?"
+ Profile it: "Profilieren."
  Report it: "Berichten es."
- Should infractions generated during this stage count towards IP tracking: "Zählen Verstöße generierte in dieser Phase zum IP-Tracking?"
+ Should infractions generated during this stage count towards IP tracking: "Zählen in dieser Phase erzeugte Verstöße zum IP-Tracking?"
  Should this field appear in log entries: "Soll dieses Feld in Protokolleinträgen erscheinen?"
  Should this field appear on the access denied page: "Soll dieses Feld auf der „Zugriff verweigert“-Seite erscheinen?"
  Suppress Cloudflare Turnstile: "Cloudflare Turnstile unterdrücken"
  Suppress Friendly Captcha: "Friendly Captcha unterdrücken"
- Suppress hCaptcha: "HCaptcha unterdrücken"
+ Suppress hCaptcha: "hCaptcha unterdrücken"
  Test as sensitive request: "Als vertrauliche Anfrage testen"
- Untrack positives: "Beenden das Tracking für Positive?"
+ Untrack positives: "Tracking für Positive beenden?"
  When blocked, suppress output template: "Wenn blockiert, Ausgabevorlage unterdrücken."
 config: !lazy
  abuseipdb: "Konfiguration für das AbuseIPDB-Modul."
@@ -191,30 +191,30 @@ config: !lazy
  bobuam_reason_malformed: "Der Blockierungsgrund der angezeigt wird wenn eine missgebildet Benutzeragent erkannt wird."
  bobuam_reason_masquerade: "Der Blockierungsgrund der angezeigt wird wenn ein Benutzeragent versucht als etwas anderes zu maskieren."
  bobuam_safari: "Niedrigste zulässige Version des „Version“-Tokens von Safari. Empfohlen: {{BOBUAM Token.Safari}}."
- bobuam_token_difference_limit: "Wenn ein Benutzer aufgrund eines veralteten Browsers blockiert wird und CAPTCHAs sollen angeboten werden, muss zusätzlich zu allen anderen Anforderungen auch gelten, dass die Hauptversion des Browsers nicht weiter von der niedrigsten zulässigen Version entfernt sein darf als die hier angegebene Zahl. Wenn beispielsweise die niedrigste zulässige Version auf 10 festgelegt ist, und die hier angegebene Zahl 2 lautet, müsste die Hauptversion des Browsers des Benutzers mindestens 8 sein damit ihm ein CAPTCHA angeboten wird. Wenn der Wert auf 0 gesetzt ist, gilt diese zusätzliche Anforderung nicht."
+ bobuam_token_difference_limit: "Wenn ein Benutzer aufgrund eines veralteten Browsers blockiert wird und CAPTCHAs sollen angeboten werden, muss zusätzlich zu allen anderen Anforderungen auch gelten, dass die Hauptversion des Browsers nicht weiter von der niedrigsten zulässigen Version entfernt sein darf als die hier angegebene Zahl. Wenn beispielsweise die niedrigste zulässige Version auf 10 festgelegt ist, und die hier angegebene Zahl 2 lautet, müsste die Hauptversion des Browsers des Benutzers mindestens 8 sein damit ihm ein CAPTCHA angeboten wird. Wenn der Wert auf 0 gesetzt ist, gilt diese zusätzliche Anfrage nicht."
  bobuam_what_to_block: "Was soll blockiert werden?"
  bunnycdn: "Konfiguration für das BunnyCDN-Kompatibilitätsmodul."
  bunnycdn_positive_action: "Welche Aktion soll CIDRAM ausführen wenn es auf eine Anfrage von BunnyCDN trifft? Standardaktion = Bypass."
  bypasses: "Die Konfiguration für die Standard-Signatur-Bypässe."
- bypasses_used: "Welche Bypässe sollten verwendet werden?"
- captcha: "Konfiguration für CAPTCHAs (bietet eine Möglichkeit für Menschen den Zugang wiederherzustellen, wenn sie blockiert sind)."
+ bypasses_used: "Welche Bypässe sollen verwendet werden?"
+ captcha: "Konfiguration für CAPTCHAs (bietet Menschen eine Möglichkeit, den Zugang wiederherzustellen, wenn sie blockiert sind)."
  captcha_api: "Welche API soll verwendet werden?"
- captcha_expiry: "Anzahl der Stunden an die sich CAPTCHA-Instanzen erinnern sollten. Standardeinstellung = 720 (1 Monat)."
+ captcha_expiry: "Anzahl der Stunden, für die sich CAPTCHA-Instanzen erinnern sollen. Standardeinstellung = 720 (1 Monat)."
  captcha_friendly_apikey: &FriendlyCred "Wenn Sie Friendly Captcha mit CIDRAM verwenden möchten, müssen Sie hier einen Wert eingeben. Andernfalls können Sie ihn ignorieren."
  captcha_friendly_sitekey: *FriendlyCred
  captcha_hcaptcha_secret: &HCaptchaCred "Wenn Sie hCaptcha mit CIDRAM verwenden möchten, müssen Sie hier einen Wert eingeben. Andernfalls können Sie ihn ignorieren."
  captcha_hcaptcha_sitekey: *HCaptchaCred
  captcha_lockto: "Woran CAPTCHAs gebunden werden sollen."
- captcha_log: "Protokollieren Sie alle CAPTCHA versucht? Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
- captcha_messages: "Nachrichten die neben CAPTCHAs angezeigt werden sollen."
- captcha_nonblocked_status_code: "Welcher Statuscode sollte verwendet werden, wenn nicht-blockierte CAPTCHAs Anforderungen angezeigt werden?"
+ captcha_log: "Alle CAPTCHA-Versuche protokollieren? Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
+ captcha_messages: "Nachrichten, die neben CAPTCHAs angezeigt werden sollen."
+ captcha_nonblocked_status_code: "Welcher Statuscode sollte verwendet werden, wenn CAPTCHAs bei nicht blockierten Anfragen angezeigt werden?"
  captcha_signature_limit: "Maximal zulässige Anzahl von Signaturen, bevor das CAPTCHA-Angebot zurückgezogen wird. Standardeinstellung = 1."
  captcha_turnstile_secret: &TurnstileCred "Wenn Sie Cloudflare Turnstile mit CIDRAM verwenden möchten, müssen Sie hier einen Wert eingeben. Andernfalls können Sie ihn ignorieren."
  captcha_turnstile_sitekey: *TurnstileCred
  captcha_usemode: "Wann sollten CAPTCHAs angeboten werden? Hier können Sie für jeden unterstützten Anbieter das gewünschte Verhalten festlegen."
- components: "Konfiguration zur Aktivierung und Deaktivierung der von CIDRAM verwendeten Komponenten. Wird normalerweise von der Update-Seite ausgefüllt, aber kann auch von hier aus verwaltet werden, um eine genauere Kontrolle zu haben und für benutzerdefinierte Komponenten die von der Update-Seite nicht erkannt werden."
- components_events: "Ereignishandler. Wird normalerweise verwendet um das interne Verhalten von CIDRAM zu ändern oder um zusätzliche Funktionen bereitzustellen."
- components_imports: "Importe. Wird normalerweise verwendet um die Konfigurationsinformationen einer Komponente an CIDRAM zu liefern."
+ components: "Konfiguration zur Aktivierung und Deaktivierung der von CIDRAM verwendeten Komponenten. Wird normalerweise von der Update-Seite ausgefüllt, kann aber auch von hier aus verwaltet werden, für eine genauere Kontrolle und für benutzerdefinierte Komponenten, die von der Update-Seite nicht erkannt werden."
+ components_events: "Ereignishandler. Wird normalerweise verwendet, um das interne Verhalten von CIDRAM zu ändern oder um zusätzliche Funktionen bereitzustellen."
+ components_imports: "Importe. Wird normalerweise verwendet, um die Konfigurationsinformationen einer Komponente an CIDRAM zu liefern."
  components_ipv4: "IPv4-Signaturdateien."
  components_ipv6: "IPv6-Signaturdateien."
  components_modules: "Module."
@@ -226,66 +226,66 @@ config: !lazy
  extras_signatures_query: "Signaturen basierend auf Anfrageabfragen."
  extras_signatures_raw: "Signaturen basierend auf der Roheingabe des Anfrage."
  extras_signatures_ruri: "Signaturen basierend auf rekonstruierten URIs."
- frontend: "Konfiguration für das Front-End."
- frontend_custom_footer: "Als HTML ganz am Unten aller Frontend-Seiten eingefügt. Dies kann nützlich sein, wenn Sie auf allen solchen Seiten einen rechtlichen Hinweis, einen Kontaktlink, Geschäftsinformationen, oder ähnliches einfügen möchten."
- frontend_custom_header: "Als HTML ganz am Anfang aller Frontend-Seiten eingefügt. Dies kann nützlich sein, wenn Sie auf allen solchen Seiten ein Website-Logo, einen personalisierten Header, Skripte, oder ähnliches einfügen möchten."
+ frontend: "Konfiguration für das Frontend."
+ frontend_custom_footer: "Wird als HTML ganz unten in alle Frontend-Seiten eingefügt. Dies kann nützlich sein, wenn Sie auf allen solchen Seiten einen rechtlichen Hinweis, einen Kontaktlink, Geschäftsinformationen oder Ähnliches einfügen möchten."
+ frontend_custom_header: "Wird als HTML ganz am Anfang aller Frontend-Seiten eingefügt. Dies kann nützlich sein, wenn Sie auf allen solchen Seiten ein Website-Logo, einen personalisierten Header, Skripte oder Ähnliches einfügen möchten."
  frontend_enable_two_factor: "Diese Direktive bestimmt, ob 2FA für Frontend-Konten verwendet werden soll."
- frontend_frontend_log: "Datei für die Protokollierung von Frontend Anmelde-Versuchen. Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
+ frontend_frontend_log: "Datei für die Protokollierung von Frontend-Anmeldeversuchen. Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
  frontend_magnification: &MagnifDesc "Schriftvergrößerung. Standardeinstellung = 1."
- frontend_max_login_attempts: "Maximale Anzahl der Versucht zum Anmelden (Frontend). Standardeinstellung = 5."
- frontend_remotes: "Eine Liste der Adressen an denen der Updater Komponenten-Metadaten abruft. Dies muss möglicherweise beim Upgrade auf eine neue Hauptversion oder beim Erwerb einer neuen Quelle für Aktualisierungen angepasst werden, aber sollte unter normalen Umständen in Ruhe gelassen werden."
- frontend_signatures_update_event_log: "Einer Datei zum Protokollieren wenn Signaturen über das Front-End aktualisiert werden. Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
- frontend_theme: "Thema für das Front-End zu verwenden."
- frontend_theme_mode: "Der Modus für das Thema für das Front-End zu verwenden."
+ frontend_max_login_attempts: "Maximale Anzahl von Anmeldeversuchen (Frontend). Standardeinstellung = 5."
+ frontend_remotes: "Eine Liste der Adressen, von denen der Updater Komponentenmetadaten abruft. Dies muss möglicherweise beim Upgrade auf eine neue Hauptversion oder beim Erwerb einer neuen Quelle für Aktualisierungen angepasst werden, sollte aber unter normalen Umständen unverändert bleiben."
+ frontend_signatures_update_event_log: "Eine Datei zum Protokollieren, wenn Signaturen über das Frontend aktualisiert werden. Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
+ frontend_theme: "Für das Frontend zu verwendendes Thema."
+ frontend_theme_mode: "Für das Thema des Frontends zu verwendender Modus."
  general: "Allgemeine Konfiguration (jede Kernkonfiguration, die nicht zu anderen Kategorien gehört)."
- general_allow_gethostbyaddr_lookup: "gethostbyaddr-Suche erlauben, wenn UDP nicht verfügbar ist? True = Ja [Standardeinstellung]; False = Nein."
+ general_allow_gethostbyaddr_lookup: "gethostbyaddr-Abfrage erlauben, wenn UDP nicht verfügbar ist? True = Ja [Standardeinstellung]; False = Nein."
  general_default_algo: "Definiert den Algorithmus für alle zukünftigen Passwörter und Sitzungen."
- general_default_dns: "Eine Liste von DNS-Servern, die für Hostnamen-Lookups verwendet werden sollen. ACHTUNG: Ändern Sie diesen Wert nur, wenn Sie wissen, was Sie tun!"
- general_default_timeout: "Standardzeitlimit für externe Anforderungen? Standardeinstellung = 12 Sekunden."
- general_disabled_channels: "Dies kann verwendet werden, um zu verhindern, dass CIDRAM beim Senden von Anforderungen bestimmte Kanäle verwendet (z.B., beim Aktualisieren, beim Abrufen von Komponentenmetadaten, u.s.w.)."
- general_email_notification_address: "Wenn Sie Benachrichtigungen von CIDRAM per E-Mail wünschen, z.B., wenn bestimmte Hilfsregeln ausgelöst werden, hier können Sie die Empfängeradresse für diese Benachrichtigungen angeben."
- general_email_notification_name: "Wenn Sie Benachrichtigungen von CIDRAM per E-Mail wünschen, z.B., wenn bestimmte Hilfsregeln ausgelöst werden, hier können Sie den Empfängernamen für diese Benachrichtigungen angeben."
- general_email_notification_when: "Wann sollen Benachrichtigungen nach der Generierung gesendet werden."
- general_emailaddr: "Wenn Sie möchten, können Sie hier eine E-Mail-Adresse angeben, um den Benutzern zu geben wenn sie blockiert sind, für Unterstützung im Falle dass sie versehentlich oder im Fehler blockiert sind. WARNUNG: Jede E-Mail-Adresse die Sie hier angeben wird sicherlich durch Spambots erworben werden im Zuge ihrer Verwendung hier, und so, es wird dringend empfohlen, wenn Sie hier eine E-Mail-Adresse angeben, dass die E-Mail-Adresse die Sie hier angeben, eine Einwegadresse ist, und/oder eine Adresse die Sie nichts dagegen haben Spam (mit anderen Worten, möchten Sie wahrscheinlich nicht Ihre primären persönlichen oder primären geschäftlichen E-Mail-Adressen verwenden)."
- general_emailaddr_display_style: "Wie möchten Sie die E-Mail-Adresse für die Nutzer anzeigen?"
- general_fields: "Kontrollen für die Felder während Blockereignissen (wenn eine Anfrage blockiert wird)."
- general_force_hostname_lookup: "Hostnamen-Suchen werden normalerweise auf einer „wie benötigt“-Basis durchgeführt, können jedoch für alle Anforderungen erzwungen werden. Dies kann nützlich sein, um detailliertere Informationen in der Protokolldateien bereitzustellen, aber auch kann sich leicht negativ auf die Performance auswirken. Erzwinge Hostnamen-Suche? True = Ja; False = Nein [Standardeinstellung]."
- general_http_response_header_code: "Welche HTTP-Status-Message sollte CIDRAM senden, wenn Anfragen blockiert werden?"
- general_ipaddr: "Ort der IP-Adresse der aktuellen Verbindung im gesamten Datenstrom (nützlich für Dienste wie Cloudflare). Standardeinstellung = REMOTE_ADDR. ACHTUNG: Ändern Sie diesen Wert nur, wenn Sie wissen, was Sie tun!"
+ general_default_dns: "Eine Liste von DNS-Servern, die für Hostnamen-Abfragen verwendet werden sollen. ACHTUNG: Ändern Sie diesen Wert nur, wenn Sie wissen, was Sie tun!"
+ general_default_timeout: "Standardzeitlimit für externe Anfragen? Standardeinstellung = 12 Sekunden."
+ general_disabled_channels: "Dies kann verwendet werden, um zu verhindern, dass CIDRAM beim Senden von Anfragen bestimmte Kanäle verwendet (z. B. beim Aktualisieren, beim Abrufen von Komponentenmetadaten, usw.)."
+ general_email_notification_address: "Wenn Sie Benachrichtigungen von CIDRAM per E-Mail wünschen, z. B. wenn bestimmte Hilfsregeln ausgelöst werden, können Sie hier die Empfängeradresse für diese Benachrichtigungen angeben."
+ general_email_notification_name: "Wenn Sie Benachrichtigungen von CIDRAM per E-Mail wünschen, z. B. wenn bestimmte Hilfsregeln ausgelöst werden, können Sie hier den Empfängernamen für diese Benachrichtigungen angeben."
+ general_email_notification_when: "Wann sollen Benachrichtigungen nach ihrer Erzeugung gesendet werden."
+ general_emailaddr: "Wenn Sie möchten, können Sie hier eine E-Mail-Adresse angeben, die Benutzern genannt wird, wenn sie blockiert sind, damit sie Unterstützung erhalten, falls sie versehentlich oder irrtümlich blockiert wurden. WARNUNG: Jede E-Mail-Adresse, die Sie hier angeben, wird mit Sicherheit von Spambots erfasst werden, weil sie hier verwendet wird. Daher wird dringend empfohlen, dass es sich bei der hier angegebenen Adresse um eine Einwegadresse handelt und/oder um eine Adresse, bei der Spam Sie nicht stört (mit anderen Worten: Sie sollten wahrscheinlich nicht Ihre primäre private oder geschäftliche E-Mail-Adresse verwenden)."
+ general_emailaddr_display_style: "Wie möchten Sie die E-Mail-Adresse für die Benutzer anzeigen?"
+ general_fields: "Einstellungen für die Felder während Blockereignissen (wenn eine Anfrage blockiert wird)."
+ general_force_hostname_lookup: "Hostnamen-Abfragen werden normalerweise nach Bedarf durchgeführt, können aber für alle Anfragen erzwungen werden. Dies kann nützlich sein, um detailliertere Informationen in den Protokolldateien bereitzustellen, kann sich aber auch leicht negativ auf die Performance auswirken. Hostnamen-Abfragen erzwingen? True = Ja; False = Nein [Standardeinstellung]."
+ general_http_response_header_code: "Welche HTTP-Statusmeldung sollte CIDRAM senden, wenn Anfragen blockiert werden?"
+ general_ipaddr: "Ort der IP-Adresse der verbindenden Anfragen (nützlich für Dienste wie Cloudflare). Standardeinstellung = REMOTE_ADDR. ACHTUNG: Ändern Sie diesen Wert nur, wenn Sie wissen, was Sie tun!"
  general_lang: "Gibt die Standardsprache für CIDRAM an."
- general_lang_override: "Nach HTTP_ACCEPT_LANGUAGE lokalisieren wann möglich? True = Ja [Standardeinstellung]; False = Nein."
- general_numbers: "Wie willst du Nummern anzeigen? Wählen Sie das Beispiel aus, das Ihnen am besten entspricht."
- general_request_proxy: "Wenn Sie möchten dass ausgehende Anfragen über einen Proxy gesendet werden, geben Sie diesen Proxy hier an. Wenn nicht, lassen Sie dieses Feld leer."
- general_request_proxyauth: "Wenn Sie ausgehende Anfragen über einen Proxy senden und dieser Proxy einen Benutzernamen und ein Passwort erfordert, geben Sie diesen Benutzernamen und dieses Passwort hier an (z.B., <code>user:pass</code>). Wenn nicht, lassen Sie dieses Feld leer."
- general_sensitive: "Eine Liste von Pfaden die als vertrauliche Seiten betrachtet werden sollen. Jeder aufgelistete Pfad wird bei Bedarf mit dem rekonstruierten URI verglichen. Ein Pfad, der mit einem Schrägstrich beginnt, wird als Literal behandelt und ab der Pfadkomponente der Anforderung abgeglichen. Andernfalls wird ein Pfad, der mit einem nicht alphanumerischen Zeichen beginnt, und mit demselben Zeichen (oder demselben Zeichen plus einem optionalen „i“-Flag) endet, als regulärer Ausdruck behandelt. Jede andere Art von Pfad wird als Literal behandelt, und kann mit jedem Teil des URI abgeglichen. Ob ein Pfad als sensible Seite betrachtet wird, kann sich auf das Verhalten einiger Module auswirken, aber hat ansonsten keine Auswirkungen."
- general_silent_mode: "Anstatt die „Zugriff verweigert“ Meldung auszugeben, sollte CIDRAM leise die Zugriffe umleiten? Wenn ja, geben Sie den Speicherort an auf welchen die Zugriffe umgeleitet werden sollen. Wenn nein, diese Variable leer lassen."
- general_silent_mode_response_header_code: "Welche HTTP-Status-Message sollte CIDRAM senden, wenn blockierte Zugriffsversuche stillschweigend umgeleitet werden?"
- general_stages: "Kontrollen für die Phasen der Ausführungskette (ob aktiviert, ob Fehler protokolliert, u.s.w.)."
- general_statistics: "Kontrollen für welche statistischen Informationen nachverfolgt werden sollen."
- general_statistics_captchas: "Kontrollen für welche statistischen Informationen für CAPTCHAs nachverfolgt werden sollen."
- general_time_format: "Das Datumsformat verwendet von CIDRAM. Zusätzliche Optionen können auf Anfrage hinzugefügt werden."
+ general_lang_override: "Wenn möglich, nach HTTP_ACCEPT_LANGUAGE lokalisieren? True = Ja [Standardeinstellung]; False = Nein."
+ general_numbers: "Wie sollen Zahlen angezeigt werden? Wählen Sie das Beispiel aus, das Ihnen am besten entspricht."
+ general_request_proxy: "Wenn Sie möchten, dass ausgehende Anfragen über einen Proxy gesendet werden, geben Sie diesen Proxy hier an. Wenn nicht, lassen Sie dieses Feld leer."
+ general_request_proxyauth: "Wenn Sie ausgehende Anfragen über einen Proxy senden und dieser Proxy einen Benutzernamen und ein Passwort erfordert, geben Sie diesen Benutzernamen und dieses Passwort hier an (z. B. <code>user:pass</code>). Wenn nicht, lassen Sie dieses Feld leer."
+ general_sensitive: "Eine Liste von Pfaden, die als sensible Seiten betrachtet werden sollen. Jeder aufgelistete Pfad wird bei Bedarf mit dem rekonstruierten URI verglichen. Ein Pfad, der mit einem Schrägstrich beginnt, wird als Literal behandelt und ab der Pfadkomponente der Anfrage abgeglichen. Andernfalls wird ein Pfad, der mit einem nicht alphanumerischen Zeichen beginnt, und mit demselben Zeichen (oder demselben Zeichen plus einem optionalen „i“-Flag) endet, als regulärer Ausdruck behandelt. Jede andere Art von Pfad wird als Literal behandelt, und kann mit jedem Teil des URI abgeglichen werden. Ob ein Pfad als sensible Seite betrachtet wird, kann sich auf das Verhalten einiger Module auswirken, hat aber ansonsten keine Auswirkungen."
+ general_silent_mode: "Soll CIDRAM, anstatt die „Zugriff verweigert“-Meldung auszugeben, die Zugriffe stillschweigend umleiten? Wenn ja, geben Sie den Ort an, an den die Zugriffe umgeleitet werden sollen. Wenn nein, lassen Sie diese Variable leer."
+ general_silent_mode_response_header_code: "Welche HTTP-Statusmeldung sollte CIDRAM senden, wenn blockierte Zugriffsversuche stillschweigend umgeleitet werden?"
+ general_stages: "Einstellungen für die Phasen der Ausführungskette (ob aktiviert, ob Fehler protokolliert, usw.)."
+ general_statistics: "Einstellungen dafür, welche statistischen Informationen nachverfolgt werden sollen."
+ general_statistics_captchas: "Einstellungen dafür, welche statistischen Informationen für CAPTCHAs nachverfolgt werden sollen."
+ general_time_format: "Das von CIDRAM verwendete Datumsformat. Zusätzliche Optionen können auf Anfrage hinzugefügt werden."
  general_time_offset: "Zeitzonenversatz in Minuten."
- general_timezone: "Gibt welche Zeitzone verwendet werden soll an (z.B., Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, u.s.w.). Damit PHP dies automatisch für Sie erledigt, geben Sie „SYSTEM“ an."
+ general_timezone: "Gibt an, welche Zeitzone verwendet werden soll (z. B. Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam usw.). Damit PHP dies automatisch für Sie erledigt, geben Sie „SYSTEM“ an."
  ipapi: "Konfiguration für das IP-API-Modul (bietet eine ASN und Ländercode Suchfunktion für CIDRAM)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
  ipapi_whitelisted_asns: *ConfigWhitelistedASNs
  ipapi_whitelisted_ccs: *ConfigWhitelistedCCs
  legal: "Konfiguration für gesetzliche Anforderungen."
- legal_privacy_policy: "Die Adresse einer relevanten Datenschutz-Bestimmungen, die in der Fußzeile aller generierten Seiten angezeigt werden soll. Geben Sie eine URL ein, oder lassen Sie sie leer, um sie zu deaktivieren."
- legal_pseudonymise_ip_addresses: "Pseudonymisieren IP-Adressen beim Schreiben der Protokolldateien? True = Ja [Standardeinstellung]; False = Nein."
- logging: "Konfiguration im Zusammenhang mit der Protokollierung (mit Ausnahme der Konfiguration die für andere Kategorien gilt)."
- logging_apache_style_log: "Name einer Apache-Stil-Datei in welcher alle blockierten zugriffsversuche protokolliert werden. Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
- logging_error_log: "Einer Datei zum Protokollieren aller erkannten Fehler, die nicht schwerwiegend sind. Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
+ legal_privacy_policy: "Die Adresse der relevanten Datenschutzbestimmungen, die in der Fußzeile aller generierten Seiten angezeigt werden soll. Geben Sie eine URL ein, oder lassen Sie sie leer, um sie zu deaktivieren."
+ legal_pseudonymise_ip_addresses: "IP-Adressen beim Schreiben der Protokolldateien pseudonymisieren? True = Ja [Standardeinstellung]; False = Nein."
+ logging: "Konfiguration im Zusammenhang mit der Protokollierung (mit Ausnahme der Konfiguration, die für andere Kategorien gilt)."
+ logging_apache_style_log: "Name einer Datei im Apache-Stil, in der alle blockierten Zugriffsversuche protokolliert werden. Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
+ logging_error_log: "Eine Datei zum Protokollieren aller erkannten Fehler, die nicht schwerwiegend sind. Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
  logging_log_banned_ips: "Sollen auch blockierte Anfragen von verbannten IPs protokolliert werden? True = Ja [Standardeinstellung]; False = Nein."
- logging_log_rotation_action: "Die Protokollrotation begrenzt die Anzahl der Protokolldateien, die gleichzeitig vorhanden sein sollten. Wenn neue Protokolldateien erstellt werden, und wenn die Gesamtzahl der Protokolldateien den angegebenen Limit überschreitet, wird die angegebene Aktion ausgeführt. Sie können hier die gewünschte Aktion angeben."
- logging_log_rotation_limit: "Die Protokollrotation begrenzt die Anzahl der Protokolldateien, die gleichzeitig vorhanden sein dürfen. Wenn neue Protokolldateien erstellt werden, und wenn die Gesamtzahl der Protokolldateien den angegebenen Limit überschreitet, wird die angegebene Aktion ausgeführt. Sie können hier das gewünschte Limit angeben. Ein Wert von 0 deaktiviert die Protokollrotation."
- logging_log_sanitisation: "Wenn Sie die Frontend Protokolldateien-Seite verwenden, um Protokolldaten anzuzeigen, saniert CIDRAM die Protokolldaten vor der Anzeige, um Benutzer vor XSS-Angriffen und anderen potenziellen Bedrohungen zu schützen, die Protokolldaten enthalten könnten. Standardmäßig werden Daten während der Protokollierung jedoch nicht saniert. Dadurch wird sichergestellt, dass die Protokolldaten genau aufbewahrt werden, um eine eventuell erforderliche heuristische oder forensische Analyse zu unterstützen. Falls jedoch ein Benutzer versucht, Protokolldaten mit externen Werkzeuge zu lesen, und wenn diese externen Werkzeuge keinen eigenen Sanierungsprozess durchführen, der Benutzer könnte XSS-Angriffen ausgesetzt sein. Bei Bedarf können Sie das Standardverhalten mithilfe dieser Konfigurationsanweisung ändern. True = Sanieren der Daten, wenn der Daten protokolliert (Daten werden weniger genau aufbewahrt, jedoch das XSS-Risiko ist geringer). False = Sanieren der Daten nicht, wenn der Daten protokolliert (Daten werden genauer aufbewahrt, jedoch das XSS-Risiko ist höher) [Standardeinstellung]."
- logging_outbound_request_log: "Eine Datei zum Protokollieren der Ergebnisse aller ausgehenden Anforderungen. Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
+ logging_log_rotation_action: "Die Protokollrotation begrenzt die Anzahl der Protokolldateien, die gleichzeitig vorhanden sein sollten. Wenn neue Protokolldateien erstellt werden, und wenn die Gesamtzahl der Protokolldateien das angegebene Limit überschreitet, wird die angegebene Aktion ausgeführt. Sie können hier die gewünschte Aktion angeben."
+ logging_log_rotation_limit: "Die Protokollrotation begrenzt die Anzahl der Protokolldateien, die gleichzeitig vorhanden sein dürfen. Wenn neue Protokolldateien erstellt werden, und wenn die Gesamtzahl der Protokolldateien das angegebene Limit überschreitet, wird die angegebene Aktion ausgeführt. Sie können hier das gewünschte Limit angeben. Ein Wert von 0 deaktiviert die Protokollrotation."
+ logging_log_sanitisation: "Wenn Sie die Frontend-Protokolldateien-Seite verwenden, um Protokolldaten anzuzeigen, saniert CIDRAM die Protokolldaten vor der Anzeige, um Benutzer vor XSS-Angriffen und anderen potenziellen Bedrohungen zu schützen, die Protokolldaten enthalten könnten. Standardmäßig werden Daten während der Protokollierung jedoch nicht saniert. Dadurch wird sichergestellt, dass die Protokolldaten genau aufbewahrt werden, um eine eventuell erforderliche heuristische oder forensische Analyse zu unterstützen. Falls jedoch ein Benutzer versucht, Protokolldaten mit externen Werkzeugen zu lesen, und diese Werkzeuge keinen eigenen Sanierungsprozess durchführen, könnte der Benutzer XSS-Angriffen ausgesetzt sein. Bei Bedarf können Sie das Standardverhalten mithilfe dieser Konfigurationsanweisung ändern. True = Daten werden bei der Protokollierung saniert (Daten werden weniger genau aufbewahrt, aber das XSS-Risiko ist geringer). False = Daten werden bei der Protokollierung nicht saniert (Daten werden genauer aufbewahrt, aber das XSS-Risiko ist höher) [Standardeinstellung]."
+ logging_outbound_request_log: "Eine Datei zum Protokollieren der Ergebnisse aller ausgehenden Anfragen. Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
  logging_report_log: "Eine Datei zum Protokollieren aller an externe APIs gesendeten Berichte. Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
- logging_serialised_log: "Name einer Datei zu protokollieren alle blockierten Zugriffsversuche (Format ist serialisiert). Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
- logging_standard_log: "Name einer Datei in welcher Menschenlesbar alle blockierten zugriffsversuche protokolliert werden. Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
- logging_truncate: "Protokolldateien kürzen wenn diese eine bestimmte Größe erreichen? Wert ist die maximale Größe in B/KB/MB/GB/TB, die eine Protokolldatei erreichen kann, bevor sie gekürtzt wird. Der Standardwert von 0KB deaktiviert die Kürzung (Protokolldateien können unbegrenzt wachsen). Beachten: Gilt für einzelne Protokolldateien! Die Größe der Protokolldateien gilt nicht in der Summe aller Protokolldateien."
+ logging_serialised_log: "Name einer Datei, in der alle blockierten Zugriffsversuche protokolliert werden (Format ist serialisiert). Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
+ logging_standard_log: "Name einer Datei, in der alle blockierten Zugriffsversuche in menschenlesbarer Form protokolliert werden. Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
+ logging_truncate: "Protokolldateien kürzen, wenn diese eine bestimmte Größe erreichen? Der Wert ist die maximale Größe in B/KB/MB/GB/TB, die eine Protokolldatei erreichen kann, bevor sie gekürzt wird. Der Standardwert von 0KB deaktiviert die Kürzung (Protokolldateien können unbegrenzt wachsen). Hinweis: Gilt für einzelne Protokolldateien! Die Gesamtgröße aller Protokolldateien wird nicht berücksichtigt."
  phpmailer: "Konfiguration für PHPMailer (wird für die Zwei-Faktor-Authentifizierung und für E-Mail-Benachrichtigungen verwendet)."
  phpmailer_add_reply_to_address: "Die Antwortadresse, die beim Senden von E-Mails über SMTP verwendet werden soll."
  phpmailer_add_reply_to_name: "Der Name für der Antwort, die beim Senden von E-Mails über SMTP verwendet werden soll."
@@ -311,63 +311,63 @@ config: !lazy
  quic: "Konfiguration für das Quic cloud-Kompatibilitätsmodul."
  quic_positive_action: "Welche Aktion soll CIDRAM ausführen wenn es auf eine Anfrage von Quic cloud trifft? Standardaktion = Bypass."
  rate_limiting: "Konfiguration für Ratenbegrenzung (nicht für den allgemeinen Gebrauch empfohlen)."
- rate_limiting_allowance_period: "Die Dauer um die Nutzung zu überwachen. Standardeinstellung = 0°0′0″."
- rate_limiting_exceptions: "Ausnahmen (d.h., Anfragen die nicht ratenbegrenzt sein sollten). Nur relevant wenn die Ratenbegrenzung aktiviert ist."
- rate_limiting_hint: "Beachten Sie dass die Ratenbegrenzungsfunktionalität von CIDRAM, genau wie alle anderen CIDRAM-Funktionalität, kann nur auf Seiten und Ressourcen angewendet werden bei denen CIDRAM verbunden ist. Dies würde normalerweise bedeuten dass Nicht-PHP-Ressourcen nicht abgedeckt wären, außer wenn sie ausdrücklich von verbundenen PHP-Ressourcen bereitgestellt würden. Wenn Sie ein Servermodul, cPanel, oder ein anderes Netzwerktool verwenden können um eine Ratenbegrenzung durchzusetzen, wäre es besser dies anstelle der Ratenbegrenzungsfunktionalität von CIDRAM zu verwenden. Beachten Sie auch dass ein aufmerksamer und entschlossener Benutzer die Ratenbegrenzung leicht umgehen könnte indem er seine IP-Adresse rotiert oder zu einem Proxy oder VPN-Anbieter wechselt den CIDRAM noch nicht kennt, und beachten Sie dass die Ratenbegrenzung für tatsächliche Endbenutzer sehr ärgerlich sein kann. Dies kann manchmal notwendig sein, aber es ist selten wünschenswert."
- rate_limiting_max_bandwidth: "Die maximal zulässige Bandbreite innerhalb der Zulassungsperiode, bevor die Ratenbegrenzung für zukünftige Anforderungen aktiviert wird. Ein Wert von 0 deaktiviert diese Art der Ratenbegrenzung. Standardeinstellung = 0KB."
- rate_limiting_max_requests: "Die maximale Anzahl von Anforderungen, die innerhalb der Zulassungsperiode zulässig sind, bevor die Ratenbegrenzung für zukünftige Anforderungen aktiviert wird. Ein Wert von 0 deaktiviert diese Art der Ratenbegrenzung. Standardeinstellung = 0."
- rate_limiting_precision_ipv4: "Die Präzision für das Monitoring der IPv4-Nutzung. Der Wert spiegelt die CIDR-Blockgröße. Für beste Präzision auf 32 einstellen. Standardeinstellung = 32."
- rate_limiting_precision_ipv6: "Die Präzision für das Monitoring der IPv6-Nutzung. Der Wert spiegelt die CIDR-Blockgröße. Für beste Präzision auf 128 einstellen. Standardeinstellung = 128."
- rate_limiting_segregate: "Sollten Kontingente für verschiedene Domains und Hosts getrennt oder geteilt werden? True = Quoten werden getrennt. False = Quoten werden geteilt [Standardeinstellung]."
+ rate_limiting_allowance_period: "Die Dauer, über die die Nutzung überwacht wird. Standardeinstellung = 0°0′0″."
+ rate_limiting_exceptions: "Ausnahmen (d. h. Anfragen, die nicht ratenbegrenzt werden sollen). Nur relevant, wenn die Ratenbegrenzung aktiviert ist."
+ rate_limiting_hint: "Beachten Sie, dass die Ratenbegrenzungsfunktionalität von CIDRAM, genau wie alle anderen Funktionen von CIDRAM, nur auf Seiten und Ressourcen angewendet werden kann, in die CIDRAM eingebunden ist. Dies würde normalerweise bedeuten, dass Nicht-PHP-Ressourcen nicht abgedeckt wären, außer wenn sie ausdrücklich von eingebundenen PHP-Ressourcen bereitgestellt würden. Wenn Sie ein Servermodul, cPanel oder ein anderes Netzwerkwerkzeug verwenden können, um eine Ratenbegrenzung durchzusetzen, wäre es besser, dies anstelle der Ratenbegrenzungsfunktionalität von CIDRAM zu tun. Beachten Sie außerdem, dass ein aufmerksamer und entschlossener Benutzer die Ratenbegrenzung leicht umgehen könnte, indem er seine IP-Adresse rotieren lässt oder zu einem Proxy- oder VPN-Anbieter wechselt, den CIDRAM noch nicht kennt, und dass die Ratenbegrenzung für tatsächliche Endbenutzer sehr ärgerlich sein kann. Dies kann manchmal notwendig sein, ist aber selten wünschenswert."
+ rate_limiting_max_bandwidth: "Die maximal zulässige Bandbreite innerhalb der Zulassungsperiode, bevor die Ratenbegrenzung für zukünftige Anfragen aktiviert wird. Ein Wert von 0 deaktiviert diese Art der Ratenbegrenzung. Standardeinstellung = 0KB."
+ rate_limiting_max_requests: "Die maximale Anzahl von Anfragen, die innerhalb der Zulassungsperiode zulässig sind, bevor die Ratenbegrenzung für zukünftige Anfragen aktiviert wird. Ein Wert von 0 deaktiviert diese Art der Ratenbegrenzung. Standardeinstellung = 0."
+ rate_limiting_precision_ipv4: "Die Präzision für das Monitoring der IPv4-Nutzung. Der Wert entspricht der CIDR-Blockgröße. Für beste Präzision auf 32 einstellen. Standardeinstellung = 32."
+ rate_limiting_precision_ipv6: "Die Präzision für das Monitoring der IPv6-Nutzung. Der Wert entspricht der CIDR-Blockgröße. Für beste Präzision auf 128 einstellen. Standardeinstellung = 128."
+ rate_limiting_segregate: "Sollen Kontingente für verschiedene Domains und Hosts getrennt oder gemeinsam genutzt werden? True = Kontingente werden getrennt. False = Kontingente werden gemeinsam genutzt [Standardeinstellung]."
  sfs: "Konfiguration für das Stop Forum Spam Modul."
  shodandb: "Konfiguration für das ShodanDB-Modul (Shodan InternetDB)."
  shodandb_api_base: "Die Basis-URL für Shodan-InternetDB-Abfragen (oder ein kompatibler Endpunkt). Standardeinstellung = <code class=\"s\">https://internetdb.shodan.io</code>."
- shodandb_api_header: "Ein optionaler HTTP-Header der mit Suchanfragen gesendet wird (z.B., zur Authentifizierung gegenüber einem selbst gehosteten oder über einen Proxy angebundenen Endpunkt). Leer lassen falls nicht benötigt."
+ shodandb_api_header: "Ein optionaler HTTP-Header der mit Suchanfragen gesendet wird (z. B. zur Authentifizierung gegenüber einem selbst gehosteten oder über einen Proxy angebundenen Endpunkt). Leer lassen falls nicht benötigt."
  shodandb_expire_bad: "Wie lange das Ergebnis einer ShodanDB-Abfrage zwischengespeichert werden soll wenn keine Ports gefunden wurden. Standardeinstellung = 1 Stunde."
  shodandb_expire_good: "Wie lange das Ergebnis einer ShodanDB-Abfrage zwischengespeichert werden soll wenn Ports gefunden wurden. Standardeinstellung = 1 Tag."
  shodandb_lookup_strategy: "Wann sollten ShodanDB-Abfragen durchgeführt werden?"
- shodandb_noteworthy_ports: "Eine durch Kommas getrennte Liste von Ports (und/oder Portbereichen, z.B., 3389–3395) die als beachtenswert oder mit hohem Risiko behaftet gelten wenn sie bei einer anfragenden IP-Adresse offen sind (z.B., Remote-Administration, IoT, Datenbank-Ports)."
+ shodandb_noteworthy_ports: "Eine durch Kommas getrennte Liste von Ports (und/oder Portbereichen, z. B. 3389–3395) die als beachtenswert oder mit hohem Risiko behaftet gelten wenn sie bei einer anfragenden IP-Adresse offen sind (z. B. Remote-Administration, IoT, Datenbank-Ports)."
  shodandb_options: "Anzuwendende CAPTCHA-Optionen bei Erkennung eines offenen Ports gemäß der Kennzeichnung bei <code class=\"s\">ports_action</code>."
  shodandb_ports_action: "Was ist zu tun wenn bei einer anfragenden IP einer oder mehrere der konfigurierten „beachtenswerte Ports“ oder „Proxy-Ports“ geöffnet sind (oder, falls eine der „jeder Ports“-Optionen ausgewählt ist, jeder beliebige offene Port, mit Ausnahme der von „tr069_ports“ angegeben)."
- shodandb_proxy_ports: "Eine durch Kommas getrennte Liste von Ports (und/oder Portbereichen, z.B., 3389–3395) die üblicherweise mit offenen Proxys, SOCKS-Servern, oder anderen anonymisierenden Relays in Verbindung gebracht werden."
+ shodandb_proxy_ports: "Eine durch Kommas getrennte Liste von Ports (und/oder Portbereichen, z. B. 3389–3395) die üblicherweise mit offenen Proxys, SOCKS-Servern, oder anderen anonymisierenden Relays in Verbindung gebracht werden."
  shodandb_timeout_rl: "Wie lange Suchanfragen nach Überschreiten des Limits ausgesetzt werden sollen (HTTP 429). Standardeinstellung = 1 Stunde."
  shodandb_tr069_ports: "Eine durch Kommas getrennte Liste von TR-069/CWMP-Ports (CPE WAN Management Protocol) sowie weiteren Ports und/oder Portbereichen, die von jeglichen durch das Modul durchgeführten Aktionen ausgenommen werden sollen. Standardeinstellung = 7547 (der Standard b.z.w. IANA-registrierte CWMP-Port) und 30005 (eine verbreitete alternative Nicht-Standard-Portnummer die von einigen ISPs/Geräten verwendet wird). Die meisten Internetanbieter für Privatkunden verwalten Kundenrouter aus der Ferne per CWMP (typischerweise über Port 7547), daher ist es normal und zu erwarten dass dieser Port am Router geöffnet ist."
- signatures: "Konfiguration für Signaturen, Signaturdateien, Module, u.s.w."
- signatures_conflict_response: "Wenn es zu viele gleichzeitige Versuche gibt auf dieselben Ressourcen zuzugreifen (z.B., gleichzeitige Anforderungen an mehrere PHP-Prozesse auf demselben Computer für dieselben Ressourcen), können einige dieser Versuche fehlschlagen. In dem seltenen und unwahrscheinlichen Fall dass Signaturdateien oder Module hiervon betroffen sind, kann CIDRAM möglicherweise keine wirksame Entscheidung über die Anfrage treffen. Wenn dies geschieht, sollte die Anforderung blockiert werden, und welche HTTP-Statusmeldung sollte CIDRAM senden?"
- signatures_default_tracktime: "Die Dauer für die IP-Adressen getrackt werden sollen. Standardeinstellung = 7d0°0′0″ (1 Woche)."
- signatures_infraction_limit: "Maximale Anzahl von Verstöße, die eine IP zulassen darf, bevor sie durch IP-Tracking verbannt ist. Standardeinstellung = 10."
- signatures_shorthand: "Kontrollen für was mit einer Anfrage zu tun wenn es gibt eine positive Übereinstimmung mit einer Signatur die die angegebenen Kurzwörter verwendet."
- signatures_tracking_override: "Sollten Module erlaubt sein Tracking-Optionen zu überschreiben? True = Ja [Standardeinstellung]; False = Nein."
- supplementary_cache_options: "Zusätzliche Cache-Optionen. Hinweis: Das Ändern dieser Werte kann Sie möglicherweise ausloggen."
+ signatures: "Konfiguration für Signaturen, Signaturdateien, Module, usw."
+ signatures_conflict_response: "Wenn zu viele gleichzeitige Versuche unternommen werden, auf dieselben Ressourcen zuzugreifen (z. B. gleichzeitige Anfragen an mehrere PHP-Prozesse auf demselben Computer für dieselben Ressourcen), können einige dieser Versuche fehlschlagen. Sollten in dem seltenen und unwahrscheinlichen Fall Signaturdateien oder Module davon betroffen sein, kann CIDRAM möglicherweise keine wirksame Entscheidung über die Anfrage treffen. Falls dies geschieht: Soll die Anfrage blockiert werden, und welche HTTP-Statusmeldung soll CIDRAM senden?"
+ signatures_default_tracktime: "Die Dauer, für die IP-Adressen getrackt werden sollen. Standardeinstellung = 7d0°0′0″ (1 Woche)."
+ signatures_infraction_limit: "Maximale Anzahl von Verstößen, die eine IP ansammeln darf, bevor sie durch IP-Tracking verbannt wird. Standardeinstellung = 10."
+ signatures_shorthand: "Einstellungen dafür, was mit einer Anfrage geschehen soll, wenn sie mit einer Signatur übereinstimmt, die die angegebenen Kurzwörter verwendet."
+ signatures_tracking_override: "Sollen Module die Tracking-Optionen überschreiben dürfen? True = Ja [Standardeinstellung]; False = Nein."
+ supplementary_cache_options: "Zusätzliche Cache-Optionen. Hinweis: Das Ändern dieser Werte kann dazu führen, dass Sie ausgeloggt werden."
  supplementary_cache_options_enable_apcu: "Dies gibt an, ob APCu für das Caching verwendet werden soll. Standardeinstellung = True."
  supplementary_cache_options_enable_memcached: "Dies gibt an, ob Memcached für das Caching verwendet werden soll. Standardeinstellung = False."
  supplementary_cache_options_enable_pdo: "Dies gibt an, ob PDO für das Caching verwendet werden soll. Standardeinstellung = False."
  supplementary_cache_options_enable_redis: "Dies gibt an, ob Redis für das Caching verwendet werden soll. Standardeinstellung = False."
- supplementary_cache_options_memcached_host: "Memcached Hostwert. Standardeinstellung = localhost."
- supplementary_cache_options_memcached_port: "Memcached Portwert. Standardeinstellung = „11211“."
- supplementary_cache_options_pdo_dsn: "PDO DSN-Wert. Standardeinstellung = „mysql:dbname=cidram;host=localhost;port=3306“."
- supplementary_cache_options_pdo_password: "PDO Passwort."
- supplementary_cache_options_pdo_username: "PDO Nutzername."
- supplementary_cache_options_prefix: "Dieser Wert hier wird zu allen Cache-Eintragsschlüsseln vorangestellt. Standardeinstellung = „CIDRAM_“. Wenn mehrere Installationen auf demselben Server vorhanden sind, kann dies nützlich sein, um ihre Caches getrennt zu halten."
- supplementary_cache_options_redis_database_number: "Redis Datenbanknummer. Standardeinstellung = 0. Hinweis: Mit Redis Cluster können keine anderen Werte als 0 verwendet werden."
- supplementary_cache_options_redis_host: "Redis Hostwert. Standardeinstellung = localhost."
- supplementary_cache_options_redis_port: "Redis Portwert. Standardeinstellung = „6379“."
- supplementary_cache_options_redis_timeout: "Redis Timeout-Wert. Standardeinstellung = „2.5“."
+ supplementary_cache_options_memcached_host: "Memcached-Hostwert. Standardeinstellung = localhost."
+ supplementary_cache_options_memcached_port: "Memcached-Portwert. Standardeinstellung = „11211“."
+ supplementary_cache_options_pdo_dsn: "PDO-DSN-Wert. Standardeinstellung = „mysql:dbname=cidram;host=localhost;port=3306“."
+ supplementary_cache_options_pdo_password: "PDO-Passwort."
+ supplementary_cache_options_pdo_username: "PDO-Benutzername."
+ supplementary_cache_options_prefix: "Dieser Wert wird allen Cache-Eintragsschlüsseln vorangestellt. Standardeinstellung = „CIDRAM_“. Wenn mehrere Installationen auf demselben Server vorhanden sind, kann dies nützlich sein, um ihre Caches getrennt zu halten."
+ supplementary_cache_options_redis_database_number: "Redis-Datenbanknummer. Standardeinstellung = 0. Hinweis: Mit Redis Cluster können keine anderen Werte als 0 verwendet werden."
+ supplementary_cache_options_redis_host: "Redis-Hostwert. Standardeinstellung = localhost."
+ supplementary_cache_options_redis_port: "Redis-Portwert. Standardeinstellung = „6379“."
+ supplementary_cache_options_redis_timeout: "Redis-Timeout-Wert. Standardeinstellung = „2.5“."
  template_data: "Konfiguration für Vorlagen und Themen."
  template_data_block_event_title: "Der Seitentitel, der für Blockereignisse angezeigt werden soll."
- template_data_captcha_title: "Der Seitentitel, der für CAPTCHA-Anforderungen angezeigt werden soll."
- template_data_css_url: "CSS-Datei URL für benutzerdefinierte Themen."
- template_data_custom_footer: "Als HTML ganz am Unten aller "Zugriff verweigert"-Seiten eingefügt. Dies kann nützlich sein, wenn Sie auf allen solchen Seiten einen rechtlichen Hinweis, einen Kontaktlink, Geschäftsinformationen, oder ähnliches einfügen möchten."
- template_data_custom_header: "Als HTML ganz am Anfang aller "Zugriff verweigert"-Seiten eingefügt. Dies kann nützlich sein, wenn Sie auf allen solchen Seiten ein Website-Logo, einen personalisierten Header, Skripte, oder ähnliches einfügen möchten."
+ template_data_captcha_title: "Der Seitentitel, der für CAPTCHA-Anfragen angezeigt werden soll."
+ template_data_css_url: "URL der CSS-Datei für benutzerdefinierte Themen."
+ template_data_custom_footer: "Wird als HTML ganz unten in alle „Zugriff verweigert“-Seiten eingefügt. Dies kann nützlich sein, wenn Sie auf allen solchen Seiten einen rechtlichen Hinweis, einen Kontaktlink, Geschäftsinformationen oder Ähnliches einfügen möchten."
+ template_data_custom_header: "Wird als HTML ganz am Anfang aller „Zugriff verweigert“-Seiten eingefügt. Dies kann nützlich sein, wenn Sie auf allen solchen Seiten ein Website-Logo, einen personalisierten Header, Skripte oder Ähnliches einfügen möchten."
  template_data_magnification: *MagnifDesc
- template_data_theme: "Thema für Blockereignisse und CAPTCHA-Anfragen zu verwenden."
- template_data_theme_mode: "Der Modus für das Thema für Blockereignisse und CAPTCHA-Anfragen zu verwenden."
+ template_data_theme: "Für Blockereignisse und CAPTCHA-Anfragen zu verwendendes Thema."
+ template_data_theme_mode: "Für das Thema von Blockereignissen und CAPTCHA-Anfragen zu verwendender Modus."
  tor: "Konfiguration für das Tor-Blocker-Modul."
- verification: "Konfiguration zur Verifizierung woher Anfragen stammen."
- verification_adjust: "Kontrollen zum Anpassen anderer Funktionen im Zusammenhang mit der Verifizierung."
- verification_other: "Kontrollen für die Verifizierung die anderer Arten von Anfragen sofern möglich."
- verification_search_engines: "Kontrollen für die Verifizierung von Anfragen von Suchmaschinen."
- verification_social_media: "Kontrollen für die Verifizierung von Anfragen von Social-Media-Plattformen."
+ verification: "Konfiguration zur Verifizierung der Herkunft von Anfragen."
+ verification_adjust: "Einstellungen zum Anpassen anderer Funktionen im Zusammenhang mit der Verifizierung."
+ verification_other: "Einstellungen für die Verifizierung anderer Arten von Anfragen, sofern möglich."
+ verification_search_engines: "Einstellungen für die Verifizierung von Anfragen von Suchmaschinen."
+ verification_social_media: "Einstellungen für die Verifizierung von Anfragen von Social-Media-Plattformen."
 confirm:
  Action: "Möchten Sie wirklich zu „%s“?"
  Delete: "Möchten Sie wirklich „%s“ zu löschen?"
@@ -378,7 +378,7 @@ field:
  Add more conditions: "Fügen Sie mehr Bedingungen"
  Add to tracking: "Fügen Sie zum Tracking"
  Add webhook: "Webhook hinzufügen"
- After 24 hours, bundled together: "Nach 24 Stunden, gebündelt (oder bei manueller Auslösung, z.B., über Cron)."
+ After 24 hours, bundled together: "Nach 24 Stunden, gebündelt (oder bei manueller Auslösung, z. B. über Cron)."
  Blocked: "Blockiert"
  Clear all: "Alles löschen"
  Clear: "Löschen"
@@ -412,7 +412,7 @@ field:
  New name: "Neuer Name:"
  Non-clickable text: "Nicht klickbarer Text"
  Not tracking: "Nicht verfolgen."
- Only when triggered manually: "Nur bei manueller Auslösung (z.B., über Cron)."
+ Only when triggered manually: "Nur bei manueller Auslösung (z. B. über Cron)."
  Options: "Optionen"
  Password: "Passwort"
  Permissions: "Berechtigungen"
@@ -422,7 +422,7 @@ field:
  Rename: "Umbenennen"
  Repair all: "Reparieren alles"
  Repair: "Reparieren"
- Requests to the CIDRAM front-end: "Anfragen an das CIDRAM-Front-End"
+ Requests to the CIDRAM front-end: "Anfragen an das CIDRAM-Frontend"
  Reset: "Zurücksetzen"
  Set new password: "Neues Passwort eingeben"
  Status: "Status"
@@ -435,88 +435,88 @@ field:
  Update signature files: "Signaturdateien aktualisieren"
  Update: "Aktualisieren"
  Upload new file: "Neue Datei hochladen"
- Use system default timezone: "System Standard-Zeitzone verwenden."
+ Use system default timezone: "Standardzeitzone des Systems verwenden."
  Username: "Benutzername"
- Verified search engine and social media requests: "Verifizierte Suchmaschinen und Social Media Anfragen"
+ Verified search engine and social media requests: "Anfragen verifizierter Suchmaschinen und Social-Media-Plattformen"
  Verify all: "Verifizieren alles"
  Verify: "Verifizieren"
- Whitelisted requests: "Anfragen die als auf der Whitelist markiert sind"
+ Whitelisted requests: "Anfragen, die auf der Whitelist stehen"
  Your version: "Ihre Version"
- log_rotation_archive: "Zuerst archivieren, und dann löschen Sie die ältesten Protokolldateien, bis das Limit nicht mehr überschritten wird."
- log_rotation_delete: "Löschen Sie die ältesten Protokolldateien, bis das Limit nicht mehr überschritten wird."
+ log_rotation_archive: "Zuerst archivieren und dann die ältesten Protokolldateien löschen, bis das Limit nicht mehr überschritten wird."
+ log_rotation_delete: "Die ältesten Protokolldateien löschen, bis das Limit nicht mehr überschritten wird."
  size:
   Size: "Größe"
   Total size: "Gesamtgröße:"
 hint:
  This value can be found in the dashboard for your CAPTCHA service: "Dieser Wert befindet sich im Dashboard für Ihren CAPTCHA-Dienst."
-hints_asnlookup: "** Erfordert ASN-Lookup-Funktionalität (z.B., über das IP-API-Modul oder BGPView-Modul)."
-hints_aux_stats: "Hinweis: Ob Statistiken für Hilfsregeln verfolgt werden sollen, kann auf der Seite „Hilfsregeln“ kontrolliert werden."
-hints_cause_fp: "*!! Aufgrund von %s Falsch-Positive zu verursachen Wahrscheinlichkeit Hohe ist."
-hints_cclookup: "** Erfordert Ländercode-Lookup-Funktionalität (z.B., über das IP-API-Modul oder BGPView-Modul)."
-hints_client_hints: "!! Dies ist ein Client-Hinweis mit niedriger Entropie. Client-Hinweise sind eine neue, experimentelle Webtechnologie, die noch nicht von allen Browsern und wichtigen Clients allgemein unterstützt wird. <em>Sehen: {{Links.MDN.Client hints}}.</em> Client-Hinweise können für das Fingerprinting nützlich sein, aber da sie nicht allgemein unterstützt werden, sollte man weder davon ausgehen dass sie in Anfragen vorhanden sind, noch sich darauf verlassen (d.h., eine Blockierung aufgrund ihrer Abwesenheit ist keine gute Idee)."
-hints_client_honour: "Egal was wir dem Client sagen, Es ist wichtig zu bedenken, dass wir letztendlich keine Kontrolle darüber haben, was der Client tut, und es gibt keine Garantie dafür, dass der Client unseren Anweisungen Folge leistet."
+hints_asnlookup: "** Erfordert ASN-Abfragefunktionalität (z. B. über das IP-API-Modul oder das BGPView-Modul)."
+hints_aux_stats: "Hinweis: Ob Statistiken für Hilfsregeln verfolgt werden sollen, kann auf der Seite „Hilfsregeln“ festgelegt werden."
+hints_cause_fp: "*!! Hohe Wahrscheinlichkeit, aufgrund von %s Falsch-Positive zu verursachen."
+hints_cclookup: "** Erfordert Ländercode-Abfragefunktionalität (z. B. über das IP-API-Modul oder das BGPView-Modul)."
+hints_client_hints: "!! Dies ist ein Client-Hinweis mit niedriger Entropie. Client-Hinweise sind eine neue, experimentelle Webtechnologie, die noch nicht von allen Browsern und wichtigen Clients allgemein unterstützt wird. <em>Siehe: {{Links.MDN.Client hints}}.</em> Client-Hinweise können für das Fingerprinting nützlich sein, aber da sie nicht allgemein unterstützt werden, sollte man weder davon ausgehen, dass sie in Anfragen vorhanden sind, noch sich darauf verlassen (d. h. eine Blockierung aufgrund ihrer Abwesenheit ist keine gute Idee)."
+hints_client_honour: "Unabhängig davon, was wir dem Client mitteilen: Es ist wichtig zu bedenken, dass wir letztendlich keine Kontrolle darüber haben, was der Client tut, und dass es keine Garantie dafür gibt, dass der Client unseren Anweisungen Folge leistet."
 hints_default_dns:
  FAQ.: "<em><a href="{{Links.CIDRAM.Docs Base Path}}readme.de.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS" hreflang="de-DE">Was kann ich für „default_dns“ verwenden?</a></em>"
 hints_duration:
- SI.: "Die Dauer kann mit dem „International System of Units“ beschrieben werden. z.B., <strong>1d2h3min4s</strong> oder <strong>1d 2h 3min 4s</strong> für einen Tag, zwei Stunden, drei Minuten, vier Sekunden, oder <strong>5min</strong> für nur fünf Minuten."
- Bogenzeit.: "Die Dauer kann unter Verwendung der Bogenzeit-Notation beschrieben werden. z.B., <strong>1d2°3′4″</strong> für einen Tag, zwei Stunden, drei Minuten, vier Sekunden, oder <strong>5″</strong> für nur fünf Sekunden."
- Einfaches Englisch.: "Die Dauer kann beschrieben werden indem die Einheiten in einfachem Englisch geschrieben werden. z.B., <strong>1 week 2 days 3 hours 4 minutes 5 seconds</strong> für eine Woche, zwei Tage, drei Stunden, vier Minuten, fünf Sekunden."
- Einschränkungen.: "Die Notation kann gemischt werden, aber Einheiten müssen immer vom größten zum kleinsten beschrieben werden, und können nicht wiederholt werden. z.B., <strong>1 week 2 days 3′4″</strong> ist <span class="txtGn">gültig</span> und wird korrekt verstanden, aber <strong>3′4″ 1 week 2 days</strong> und <strong>3 hours 3h 3°</strong> sind <span class="txtRd">ungültig</span>. CIDRAM kümmert sich nicht darum ob Sie Leerzeichen verwenden oder nicht. Zahlen müssen einfach und unformatiert sein. Aus praktischen Gründen ist die größte unterstützte Einheit eine Woche. Wenn die Konfiguration aktualisiert wird, normalisiert CIDRAM die Dauer auf Bogenzeit."
-hints_has_bypass: "* Diese Option hat einen entsprechenden Bypass unter <code class=\"s\">bypasses➡used</code>. Es wird empfohlen sicherzustellen dass das Kontrollkästchen für die entsprechende Bypass genauso markiert ist wie das Kontrollkästchen für den Versuch aus diese Option zu überprüfen."
+ SI.: "Die Dauer kann mit dem Internationalen Einheitensystem (SI) beschrieben werden, z. B. <strong>1d2h3min4s</strong> oder <strong>1d 2h 3min 4s</strong> für einen Tag, zwei Stunden, drei Minuten und vier Sekunden oder <strong>5min</strong> für nur fünf Minuten."
+ Bogenzeit.: "Die Dauer kann unter Verwendung der Bogenzeit-Notation beschrieben werden, z. B. <strong>1d2°3′4″</strong> für einen Tag, zwei Stunden, drei Minuten und vier Sekunden oder <strong>5″</strong> für nur fünf Sekunden."
+ Einfaches Englisch.: "Die Dauer kann beschrieben werden, indem die Einheiten in einfachem Englisch geschrieben werden, z. B. <strong>1 week 2 days 3 hours 4 minutes 5 seconds</strong> für eine Woche, zwei Tage, drei Stunden, vier Minuten und fünf Sekunden."
+ Einschränkungen.: "Die Notation kann gemischt werden, aber Einheiten müssen immer vom größten zum kleinsten beschrieben werden und dürfen nicht wiederholt werden. Z. B. ist <strong>1 week 2 days 3′4″</strong> <span class=\"txtGn\">gültig</span> und wird korrekt verstanden, aber <strong>3′4″ 1 week 2 days</strong> und <strong>3 hours 3h 3°</strong> sind <span class=\"txtRd\">ungültig</span>. CIDRAM ist es egal, ob Sie Leerzeichen verwenden oder nicht. Zahlen müssen einfach und unformatiert sein. Aus praktischen Gründen ist die größte unterstützte Einheit eine Woche. Wenn die Konfiguration aktualisiert wird, normalisiert CIDRAM die Dauer auf Bogenzeit."
+hints_has_bypass: "* Diese Option hat einen entsprechenden Bypass unter <code class=\"s\">bypasses➡used</code>. Es wird empfohlen sicherzustellen, dass das Kontrollkästchen für den entsprechenden Bypass genauso markiert ist wie das Kontrollkästchen für den Versuch, diese Option zu überprüfen."
 hints_http_response_header_code:
  1.: "Wenn der „Silent-Modus“ aktiv ist, wird die durch <code class=\"s\">general➡silent_mode_response_header_code</code> definierte HTTP-Statusmeldung verwendet (diese hat die höchste Priorität)."
- 2.: "Wenn die anfordernde Entität aufgrund der Überschreitung des Verstoßlimits verbannt wurde, wird die HTTP-Statusmeldung für „verbannt“ verwendet."
+ 2.: "Wenn die anfragende Entität aufgrund der Überschreitung des Verstoßlimits verbannt wurde, wird die HTTP-Statusmeldung für „verbannt“ verwendet."
  3.: "Bei einer Blockierung aufgrund einer Ratenbegrenzung wird 429 verwendet, bei einer Blockierung aufgrund von Ressourcenkonflikten wird die durch <code class=\"s\">signatures➡conflict_response</code> definierte HTTP-Statusmeldung verwendet (Ratenbegrenzung und Ressourcenkonflikte haben in diesem Zusammenhang die gleiche Priorität)."
- 4.: "Bei einer Blockierung aufgrund einer Hilfsregel die eine „Überschreibung für den HTTP-Statuscode“ festlegt, wird diese Überschreibung für den HTTP-Statuscode verwendet."
- 5.: "Bei einer Blockierung aus rechtlichen Gründen (d.h., bei einer Blockierung aufgrund einer benutzerdefinierten Signatur die das Kurzwort „Gesetzliche“ verwendet), wird die HTTP-Statusmeldung für „Gesetzliche“ verwendet."
+ 4.: "Bei einer Blockierung aufgrund einer Hilfsregel, die eine „Überschreibung für den HTTP-Statuscode“ festlegt, wird diese Überschreibung für den HTTP-Statuscode verwendet."
+ 5.: "Bei einer Blockierung aus rechtlichen Gründen (d. h. bei einer Blockierung aufgrund einer benutzerdefinierten Signatur, die das Kurzwort „Gesetzlich“ verwendet), wird die HTTP-Statusmeldung für „Gesetzlich“ verwendet."
  6.: "Für alle anderen blockierten Anfragen wird die HTTP-Statusmeldung für „Standardeinstellung“ verwendet (dies hat die niedrigste Priorität)."
-hints_inspection: "* Nur zum Debuggen von Hilfsregeln vorgesehen. Blockierten Benutzern nicht angezeigt."
-hints_ipv6_on_32bit: "Hinweis: IPv6-Lookups funktionieren auf einigen 32-Bit-Systemen möglicherweise nicht richtig."
-hints_logging_datetime: "Nützlicher Tipp: Sie können den Namen der Protokolldateien Datums-/Uhrzeitinformationen hinzufügen, indem Sie Platzhalter für das Zeitformat verwenden. Verfügbare Platzhalter für Zeitformate werden bei {{Links.ConfigRef.time_format}} angezeigt."
+hints_inspection: "* Nur zum Debuggen von Hilfsregeln vorgesehen. Wird blockierten Benutzern nicht angezeigt."
+hints_ipv6_on_32bit: "Hinweis: IPv6-Abfragen funktionieren auf einigen 32-Bit-Systemen möglicherweise nicht richtig."
+hints_logging_datetime: "Nützlicher Tipp: Sie können dem Namen der Protokolldateien Datums-/Uhrzeitinformationen hinzufügen, indem Sie Platzhalter für das Zeitformat verwenden. Verfügbare Platzhalter für Zeitformate werden bei {{Links.ConfigRef.time_format}} angezeigt."
 hints_ports_action:
  0.: "Bezieht sich auf die durch <code class=\"s\">noteworthy_ports</code> angegebenen Ports und/oder Portbereiche."
- 1.: "Bezieht sich auf die durch <code class=\"s\">proxy_ports</code> angegebenen Ports und/oder Portbereiche. Für offene Proxy-Ports ist eine Meldeoption vorgesehen, für andere Ports jedoch nicht. Da zahlreiche unbedenkliche IP-Adressen Webserver, Spieleserver, TeamSpeak, u.s.w. betreiben, ist ein offener Port für sich genommen noch kein verlässlicher Hinweis auf Missbrauch. Daher würde die Möglichkeit, jeden beliebigen offenen Port zu melden, zu unnötigen und ungerechtfertigten Berichten führen. Eine Meldung offener Proxy-Ports ist jedoch gerechtfertigt, da sie ein stärkeres Indiz für Missbrauch darstellt als ein allgemein offener."
- 2.: "Bezieht sich auf alle offenen Ports, mit Ausnahme derjenigen Ports und/oder Portbereiche die durch <code class=\"s\">tr069_ports</code> angegebenen sind und von jeglichen durch das Modul auszuführenden Abgleichen oder Aktionen ausgeschlossen werden sollen. Wenn die Option für „jeder Ports“ ausgewählt wird, sollten die Optionen für „beachtenswerte Ports“ und „Proxy-Ports“ wahrscheinlich abgewählt werden, denn ihre gleichzeitige Auswahl könnte zu überflüssigen Übereinstimmungen und einer höher als erwarteten Zählung den Signaturen führen."
+ 1.: "Bezieht sich auf die durch <code class=\"s\">proxy_ports</code> angegebenen Ports und/oder Portbereiche. Für offene Proxy-Ports ist eine Meldeoption vorgesehen, für andere Ports jedoch nicht. Da zahlreiche unbedenkliche IP-Adressen Webserver, Spieleserver, TeamSpeak usw. betreiben, ist ein offener Port für sich genommen noch kein verlässlicher Hinweis auf Missbrauch. Daher würde die Möglichkeit, jeden beliebigen offenen Port zu melden, zu unnötigen und ungerechtfertigten Berichten führen. Eine Meldung offener Proxy-Ports ist jedoch gerechtfertigt, da sie ein stärkeres Indiz für Missbrauch darstellt als bei einem beliebigen offenen Port."
+ 2.: "Bezieht sich auf alle offenen Ports, mit Ausnahme der durch <code class=\"s\">tr069_ports</code> angegebenen Ports und/oder Portbereiche, die von jeglichen durch das Modul auszuführenden Abgleichen oder Aktionen ausgeschlossen werden sollen. Wenn die Option für „jeden Port“ ausgewählt wird, sollten die Optionen für „beachtenswerte Ports“ und „Proxy-Ports“ wahrscheinlich abgewählt werden, denn ihre gleichzeitige Auswahl könnte zu überflüssigen Übereinstimmungen und einer höheren Signaturanzahl als erwartet führen."
 hints_pdo_dsn:
  FAQ.: "<em><a href="{{Links.CIDRAM.Docs Base Path}}readme.de.md\#user-content-HOW_TO_USE_PDO" hreflang="de-DE">Was ist ein „PDO DSN“? Wie kann ich PDO mit CIDRAM verwenden?</a></em>"
 hints_sensitive_pages: "Hinweis: Was eine „sensible Seite“ ist, wird durch {{Links.ConfigRef.sensitive}} bestimmt."
 hints_shorthand:
  0.: "Wenn Ihre Website Zugriff über LAN oder localhost benötigt, blockieren Sie dies nicht. Andernfalls können Sie dies blockieren."
- 1.: "Keine der Standard-Signaturdateien verwendet dies, aber es wird trotzdem unterstützt für in dem Fall es für einige Benutzer nützlich sein könnte."
- 2.: "Wenn Sie möchten dass Benutzer können über Proxys auf Ihre Website zugreifen können, blockieren Sie dies nicht. Andernfalls können Sie dies blockieren."
+ 1.: "Keine der Standard-Signaturdateien verwendet dies, aber es wird trotzdem unterstützt, falls es für einige Benutzer nützlich sein könnte."
+ 2.: "Wenn Sie möchten, dass Benutzer über Proxys auf Ihre Website zugreifen können, blockieren Sie dies nicht. Andernfalls können Sie dies blockieren."
  3.: "Die direkte Verwendung in Signaturen wird nicht unterstützt, aber es kann unter bestimmten Umständen auf andere Weise aufgerufen werden."
- 4.: "Dies bezieht auf Fälle, in denen Kurzwörter überhaupt nicht verwendet werden, oder von CIDRAM nicht erkannt werden."
- Eine pro Signature.: "Eine Signatur kann mehrere Profile aufrufen, aber kann nur ein Kurzwort verwenden. Es ist möglich dass mehrere Kurzwörter geeignet sind, aber da nur eines verwendet werden kann, wir bemühen immer nur das geeignetste zu verwenden."
- Priorität.: "Eine ausgewählte Option hat immer Vorrang vor eine nicht ausgewählte Option. Wenn beispielsweise mehrere Kurzwörter im Spiel sind, aber nur eines davon als blockiert festgelegt ist, die Anfrage trotzdem blockiert wird sein."
- Menschliche Endpunkte und Cloud-Service.: "Cloud-Service können sich auf Webhosting-Anbieter, Serverfarmen, Rechenzentren, oder eine Reihe anderer Dinge beziehen. Menschliche Endpunkt bezieht sich auf die Mittel mit denen ein Mensch auf das Internet zugreift, beispielsweise über einen Internetdienstanbieter. Ein Netzwerk bietet normalerweise nur eine oder das andere, aber manchmal bietet beides. Wir bemühen potenzielle menschliche Endpunkte niemals als Cloud-Service zu identifizieren. Daher ein Cloud-Service als etwas anderes identifiziert werden kann wenn sein Bereiche von bekannten menschlichen Endpunkten geteilt wird. Ebenso, wir bemühen immer zum Cloud-Service, deren Bereiche mit keiner bekannten Menschlichen-Endpunkten geteilt werden, als Cloud-Service zu identifizieren. Daher eine Anfrage explizit als Cloud-Service identifizierte, wahrscheinlich ihren Bereich geteilt wird mit keiner bekannten menschlichen Endpunkten. Ebenso, eine Anfrage explizit als Angriffe oder Spam Risiko identifiziert wurde wahrscheinlich ihren Bereich doch teilt. Das Internet ist jedoch ständig in Bewegung, die Zwecke von Netzwerken ändern sich im Laufe der Zeit, und Bereiche werden ständig gekauft oder verkauft, also bleiben Sie aufmerksam und wachsam in Bezug auf Falsch-Positive."
+ 4.: "Dies bezieht sich auf Fälle, in denen Kurzwörter überhaupt nicht verwendet werden oder von CIDRAM nicht erkannt werden."
+ Eine pro Signature.: "Eine Signatur kann mehrere Profile aufrufen, aber nur ein Kurzwort verwenden. Es ist möglich, dass mehrere Kurzwörter geeignet sind, aber da nur eines verwendet werden kann, bemühen wir uns immer, nur das geeignetste zu verwenden."
+ Priorität.: "Eine ausgewählte Option hat immer Vorrang vor einer nicht ausgewählten Option. Wenn beispielsweise mehrere Kurzwörter im Spiel sind, aber nur eines davon als blockiert festgelegt ist, wird die Anfrage trotzdem blockiert."
+ Menschliche Endpunkte und Cloud-Service.: "Cloud-Services können sich auf Webhosting-Anbieter, Serverfarmen, Rechenzentren oder eine Reihe anderer Dinge beziehen. Menschliche Endpunkte beziehen sich auf die Mittel, mit denen ein Mensch auf das Internet zugreift, beispielsweise über einen Internetdienstanbieter. Ein Netzwerk bietet normalerweise nur das eine oder das andere, manchmal aber auch beides. Wir bemühen uns, potenzielle menschliche Endpunkte niemals als Cloud-Service zu identifizieren. Daher kann ein Cloud-Service als etwas anderes identifiziert werden, wenn seine Bereiche mit bekannten menschlichen Endpunkten geteilt werden. Ebenso bemühen wir uns, Cloud-Services, deren Bereiche mit keinen bekannten menschlichen Endpunkten geteilt werden, immer als Cloud-Service zu identifizieren. Wurde eine Anfrage daher ausdrücklich als Cloud-Service identifiziert, teilt sie ihren Bereich wahrscheinlich mit keinen bekannten menschlichen Endpunkten. Ebenso teilt eine Anfrage, die ausdrücklich als Angriff oder Spam identifiziert wurde, ihren Bereich wahrscheinlich doch. Das Internet ist jedoch ständig in Bewegung, die Zwecke von Netzwerken ändern sich im Laufe der Zeit, und Bereiche werden ständig gekauft oder verkauft. Bleiben Sie daher aufmerksam und wachsam in Bezug auf Falsch-Positive."
 hints_time_format: |
- <strong><em>Platzhalter – Erläuterung – Beispiel basierend auf 2024-04-30T18:27:49+08:00.</em></strong><br />
- <code class="s">{yyyy}</code> – Das Jahr – Z.B., 2024.<br />
- <code class="s">{yy}</code> – Das abgekürzte Jahr – Z.B., 24.<br />
- <code class="s">{Mon}</code> – Der abgekürzte Name des Monats (auf Englisch) – Z.B., Apr.<br />
- <code class="s">{mm}</code> – Der Monat mit führenden Nullen – Z.B., 04.<br />
- <code class="s">{m}</code> – Der Monat – Z.B., 4.<br />
- <code class="s">{Day}</code> – Der abgekürzte Name des Tages (auf Englisch) – Z.B., Tue.<br />
- <code class="s">{dd}</code> – Der Tag mit führenden Nullen – Z.B., 30.<br />
- <code class="s">{d}</code> – Der Tag – Z.B., 30.<br />
- <code class="s">{hh}</code> – Die Stunde mit führenden Nullen (verwendet 24-Stunden-Zeit) – Z.B., 18.<br />
- <code class="s">{h}</code> – Die Stunde (verwendet 24-Stunden-Zeit) – Z.B., 18.<br />
- <code class="s">{ii}</code> – Die Minute mit führenden Nullen – Z.B., 27.<br />
- <code class="s">{i}</code> – Die Minute – Z.B., 27.<br />
- <code class="s">{ss}</code> – Die Sekunde mit führenden Nullen – Z.B., 49.<br />
- <code class="s">{s}</code> – Die Sekunde – Z.B., 49.<br />
- <code class="s">{tz}</code> – Die Zeitzone (ohne Doppelpunkt) – Z.B., +0800.<br />
- <code class="s">{t:z}</code> – Die Zeitzone (mit Doppelpunkt) – Z.B., +08:00.
+ <strong><em>Platzhalter – Erläuterung – Beispiel auf Grundlage von 2024-04-30T18:27:49+08:00.</em></strong><br />
+ <code class="s">{yyyy}</code> – Das Jahr – Z. B. 2024.<br />
+ <code class="s">{yy}</code> – Das abgekürzte Jahr – Z. B. 24.<br />
+ <code class="s">{Mon}</code> – Der abgekürzte Name des Monats (auf Englisch) – Z. B. Apr.<br />
+ <code class="s">{mm}</code> – Der Monat mit führenden Nullen – Z. B. 04.<br />
+ <code class="s">{m}</code> – Der Monat – Z. B. 4.<br />
+ <code class="s">{Day}</code> – Der abgekürzte Name des Tages (auf Englisch) – Z. B. Tue.<br />
+ <code class="s">{dd}</code> – Der Tag mit führenden Nullen – Z. B. 30.<br />
+ <code class="s">{d}</code> – Der Tag – Z. B. 30.<br />
+ <code class="s">{hh}</code> – Die Stunde mit führenden Nullen (im 24-Stunden-Format) – Z. B. 18.<br />
+ <code class="s">{h}</code> – Die Stunde (im 24-Stunden-Format) – Z. B. 18.<br />
+ <code class="s">{ii}</code> – Die Minute mit führenden Nullen – Z. B. 27.<br />
+ <code class="s">{i}</code> – Die Minute – Z. B. 27.<br />
+ <code class="s">{ss}</code> – Die Sekunde mit führenden Nullen – Z. B. 49.<br />
+ <code class="s">{s}</code> – Die Sekunde – Z. B. 49.<br />
+ <code class="s">{tz}</code> – Die Zeitzone (ohne Doppelpunkt) – Z. B. +0800.<br />
+ <code class="s">{t:z}</code> – Die Zeitzone (mit Doppelpunkt) – Z. B. +08:00.
 hints_usemode:
- 0: "Hinweis: Whitelist markierte oder verifizierte und nicht blockierte Anfragen müssen niemals ein CAPTCHA abschließen."
- 1: "Auch: CAPTCHAs können eine nützliche zusätzliche Schutzebene gegen Bots und verschiedene Arten von böswilligen automatisierten Anfragen bieten, aber bieten keinen Schutz gegen böswilligen Menschen."
+ 0: "Hinweis: Auf der Whitelist stehende oder verifizierte, nicht blockierte Anfragen müssen niemals ein CAPTCHA lösen."
+ 1: "Außerdem: CAPTCHAs können eine nützliche zusätzliche Schutzebene gegen Bots und verschiedene Arten böswilliger automatisierter Anfragen bieten, bieten aber keinen Schutz gegen böswillige Menschen."
  2: "Anfragen können über Hilfsregeln „zur Verwendung markiert“ werden."
  3: "Ob eine Anfrage als „sensibel“ eingestuft wird, hängt von {{Links.ConfigRef.sensitive}} ab."
- 4: "Die "Signaturgrenze" wird durch {{Links.ConfigRef.signature_limit}} bestimmt."
+ 4: "Die „Signaturgrenze“ wird durch {{Links.ConfigRef.signature_limit}} bestimmt."
 hints_verification:
- "Was sind „Positive“ und „Negative“?": "Das erfolgreiche Ergebnis der Verifizierung der durch eine Anfrage präsentierten Identität könnte als „positiv“ oder „negativ“ beschrieben werden. In dem Fall dass die präsentierte Identität als die wahre Identität bestätigt wird, würde sie als „positiv“ bezeichnet werden. In dem Fall dass die präsentierten Identität als gefälscht bestätigt, würde sie als „negativ“ bezeichnet werden. Ein erfolgloses Ergebnis (z.B., die Verifizierung fehlschlägt, oder die Echtheit der präsentierten Identität kann nicht festgestellt werden) würde jedoch nicht als „positiv“ oder „negativ“ beschrieben. Stattdessen würde ein erfolgloses Ergebnis einfach als nicht verifiziert beschrieben. Wenn kein Versuch unternommen wird für die durch eine Anfrage präsentierte Identität zu verifizieren, würde die Anfrage ebenfalls als nicht verifiziert beschrieben. Die Begriffe sind nur in dem Kontext sinnvoll, in dem die durch eine Anfrage präsentierte Identität anerkannt wird und daher der Verifizierung möglich ist. In dem Fall in denen die präsentierte Identität nicht mit den oben bereitgestellten Optionen übereinstimmt, oder wenn keine Identität präsentiert wird, werden die oben bereitgestellten Optionen irrelevant."
- "Was sind „Single-Hit-Bypässe“?": "In einigen Fällen kann eine positiv verifizierte Anfrage aufgrund der Signaturdateien, Module, oder anderer Bedingungen der Anfrage immer noch blockiert werden, und Bypässe können erforderlich sein um Falsch-Positive zu vermeiden. In dem Fall in dem eine Bypass genau einen Verstoß behandeln beabsichtigt ist, nicht mehr und nicht weniger, könnte solche eine Bypass als „Single-Hit-Bypass“ beschrieben werden."
-hints_want_to_block: "!! Die meisten Benutzer möchten wahrscheinlich dass dies blockiert wird, unabhängig davon ob es echt oder gefälscht ist. Dies kann dadurch erreicht werden, dass „versuchen zu verifizieren“ nicht ausgewählt wird und „nicht verifizierte Anfragen blockieren“ ausgewählt wird. Da einige Benutzer jedoch möglicherweise in der Lage sein möchten, solche Anfragen zu verifizieren (um Negative zu blockieren und gleichzeitig Positive zuzulassen), werden hier Optionen für die Bearbeitung solcher Anfragen bereitgestellt, anstatt solche Anfragen über Module blockieren."
+ "Was sind „Positive“ und „Negative“?": "Das erfolgreiche Ergebnis der Verifizierung der durch eine Anfrage präsentierten Identität könnte als „positiv“ oder „negativ“ beschrieben werden. Wird die präsentierte Identität als die wahre Identität bestätigt, wird sie als „positiv“ bezeichnet. Wird die präsentierte Identität als gefälscht bestätigt, wird sie als „negativ“ bezeichnet. Ein erfolgloses Ergebnis (z. B. die Verifizierung schlägt fehl oder die Echtheit der präsentierten Identität kann nicht festgestellt werden) würde jedoch weder als „positiv“ noch als „negativ“ beschrieben, sondern einfach als nicht verifiziert. Wenn kein Versuch unternommen wird, die durch eine Anfrage präsentierte Identität zu verifizieren, würde die Anfrage ebenfalls als nicht verifiziert beschrieben. Die Begriffe sind nur in dem Kontext sinnvoll, in dem die durch eine Anfrage präsentierte Identität anerkannt wird und daher verifiziert werden kann. Entspricht die präsentierte Identität nicht den oben bereitgestellten Optionen oder wird keine Identität präsentiert, sind die oben bereitgestellten Optionen irrelevant."
+ "Was sind „Single-Hit-Bypässe“?": "In einigen Fällen kann eine positiv verifizierte Anfrage aufgrund der Signaturdateien, Module oder anderer Bedingungen immer noch blockiert werden, und Bypässe können erforderlich sein, um Falsch-Positive zu vermeiden. Ist ein Bypass dazu gedacht, genau einen Verstoß zu behandeln, nicht mehr und nicht weniger, könnte er als „Single-Hit-Bypass“ beschrieben werden."
+hints_want_to_block: "!! Die meisten Benutzer möchten wahrscheinlich, dass dies blockiert wird, unabhängig davon, ob es echt oder gefälscht ist. Dies kann erreicht werden, indem „Verifizierung versuchen?“ nicht ausgewählt und „Nicht verifizierte Anfragen blockieren?“ ausgewählt wird. Da einige Benutzer jedoch möglicherweise solche Anfragen verifizieren können möchten (um Negative zu blockieren und gleichzeitig Positive zuzulassen), werden hier Optionen für die Bearbeitung solcher Anfragen bereitgestellt, anstatt solche Anfragen über Module zu blockieren."
 info_cli: !lazy
  by_default_ips: |
   Standardmäßig werden IPs gegen alle Signaturdateien, alle Module, alle
@@ -531,7 +531,7 @@ info_cli: !lazy
  cidram_cli_mod: "CIDRAM CLI-Modus."
  ipv4_ipv6_are_: |
   IPv4/IPv6 werden beide unterstützt. Eine mehrzeilige Eingabe ist für alle
-  Operationen im CLI-Modus möglich (z.B., um mehrere IP-Adressen in einer
+  Operationen im CLI-Modus möglich (z. B. um mehrere IP-Adressen in einer
   einzigen Operation zu testen), indem Sie Anführungszeichen verwenden, so
   gemacht:
  or_depending_o: |
@@ -562,38 +562,38 @@ info_cli: !lazy
 Some useful links: |+
  Einige nützliche Links:<br />
      <ul class="pieul">
-       <li><span class="comCat" role="region" aria-controls="menuTRCIDRAM" aria-expanded="false">Werkzeuge, Ressourcen, u.s.w. für CIDRAM.</span>
+       <li><span class="comCat" role="region" aria-controls="menuTRCIDRAM" aria-expanded="false">Werkzeuge, Ressourcen, usw. für CIDRAM.</span>
          <ul class="comSub" id="menuTRCIDRAM">
            <li>{{Links.CIDRAM.Bitbucket}} – Speicherort des Repository-Backups.</li>
            <li>{{Links.CIDRAM.Codeberg}} – Speicherort des Repository-Backups.</li>
            <li>{{Links.CIDRAM.Extras}} – Sonstiges Extras.</li>
-           <li>{{Links.CIDRAM.Issues}} – Fragen-Seite für CIDRAM (Unterstützung, u.s.w.).</li>
+           <li>{{Links.CIDRAM.Issues}} – Fragen-Seite für CIDRAM (Unterstützung, usw.).</li>
            <li>{{Links.CIDRAM.WordPress}} – WordPress Plugin für CIDRAM.</li>
          </ul>
        </li>
-       <li><span class="comCat" role="region" aria-controls="menuGFC" aria-expanded="false">Gruppen, Foren, Gemeinschaften, u.s.w.</span>
+       <li><span class="comCat" role="region" aria-controls="menuGFC" aria-expanded="false">Gruppen, Foren, Gemeinschaften, usw.</span>
          <ul class="comSub" id="menuGFC">
            <li>{{Links.PHP.Earth.Facebook}} – PHP Lernressourcen und Diskussion.</li>
            <li><a href="https://www.stopforumspam.com/forum/" rel="noopener noreferrer external" target="_blank">Forum@Stop Forum Spam</a> – Nützliches Diskussionsforum zum Stoppen von Forumspam.</li>
          </ul>
        </li>
-       <li><span class="comCat" role="region" aria-controls="menuOUTRS" aria-expanded="false">Andere nützliche Werkzeuge, Ressourcen, Dienste, u.s.w.</span>
+       <li><span class="comCat" role="region" aria-controls="menuOUTRS" aria-expanded="false">Andere nützliche Werkzeuge, Ressourcen, Dienste, usw.</span>
          <ul class="comSub" id="menuOUTRS">
            <li>{{Links.SFS}} – Verwaltet eine Datenbank mit bekannten Forumspammern. Nützlich zum Schutz von Websites und Foren gegen Spammer.</li>
-           <li><a href="https://bgp.he.net/" hreflang="en-US" rel="noopener noreferrer external" target="_blank">Hurricane Electric BGP Toolkit</a> – Erhalten Sie CIDRs von ASNs, bestimmen Sie ASN-Beziehungen, entdecken Sie ASNs basierend auf Netzwerknamen, u.s.w.</li>
-           <li>{{Links.BGPView}} – Erhalten Sie CIDRs von ASNs, bestimmen Sie ASN-Beziehungen, entdecken Sie ASNs basierend auf Netzwerknamen, u.s.w.</li>
+           <li><a href="https://bgp.he.net/" hreflang="en-US" rel="noopener noreferrer external" target="_blank">Hurricane Electric BGP Toolkit</a> – Erhalten Sie CIDRs von ASNs, bestimmen Sie ASN-Beziehungen, entdecken Sie ASNs basierend auf Netzwerknamen, usw.</li>
+           <li>{{Links.BGPView}} – Erhalten Sie CIDRs von ASNs, bestimmen Sie ASN-Beziehungen, entdecken Sie ASNs basierend auf Netzwerknamen, usw.</li>
            <li><a href="https://radar.qrator.net/" hreflang="en" rel="noopener noreferrer external" target="_blank">Radar by Qrator</a> – Nützliches Werkzeug für die Überprüfung der Konnektivität von ASNs sowie für verschiedene andere Informationen über ASNs.</li>
            <li><a href="https://www.spamhaus.org/statistics/botnet-asn/" rel="noopener noreferrer external" target="_blank">The Spamhaus Project</a> – Zeigt Berichte über Botnet-Infektionsraten für ASNs.</li>
            <li>{{Links.AbuseIPDB}} – Verwaltet eine Datenbank für bekannter missbräuchlicher IPs; Bietet eine API zum Überprüfen und Melden IPs.</li>
-           <li>{{Links.IP-API}} – Erhalten Sie Informationen über IP-Adressen oder Hostnamen wie Ländercode, Regionsname, Längengrad, Breitengrad, Organisationsname, u.s.w.</li>
+           <li>{{Links.IP-API}} – Erhalten Sie Informationen über IP-Adressen oder Hostnamen wie Ländercode, Regionsname, Längengrad, Breitengrad, Organisationsname, usw.</li>
          </ul>
        </li>
        <li><span class="comCat">Informations und Lernressourcen.</span>
          <ul class="comSub" id="menuILR">
            <li>{{Links.PHP.Earth.Website}} – PHP Lernressourcen und Diskussion.</li>
            <li>{{Links.MDN.Homepage}} – Ressourcen für Entwickler, von Entwicklern. Eine fantastische Ressource zum Erlernen von HTML, CSS, JavaScript, Barrierefreiheit, und mehr.</li>
-           <li><a href="https://maikuolan.github.io/Vulnerability-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Sicherheitskarten</a> – Listet sichere/unsichere Versionen verschiedener Pakete auf (HHVM, PHP, phpMyAdmin, Python, u.s.w.).</li>
-           <li><a href="https://maikuolan.github.io/Compatibility-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Kompatibilitätskarten</a> – Listet Kompatibilitätsinformationen für verschiedene Pakete auf (CIDRAM, phpMussel, u.s.w.).</li>
+           <li><a href="https://maikuolan.github.io/Vulnerability-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Sicherheitskarten</a> – Listet sichere/unsichere Versionen verschiedener Pakete auf (HHVM, PHP, phpMyAdmin, Python, usw.).</li>
+           <li><a href="https://maikuolan.github.io/Compatibility-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Kompatibilitätskarten</a> – Listet Kompatibilitätsinformationen für verschiedene Pakete auf (CIDRAM, phpMussel, usw.).</li>
          </ul>
        </li>
      </ul>
@@ -610,18 +610,18 @@ label:
  %s signature:
   - "%s Signatur"
   - "%s Signaturen"
- 200 OK: "200 OK\nWenigsten robust, aber benutzerfreundlichsten. Automatisierte Anfragen werden dies höchstwahrscheinlich als erfolgreich interpretieren. Empfohlen für non-blockierte Anfragen."
- 301 Moved Permanently: "301 Moved Permanently (Dauerhaft umgezogen)\nWeist den Client an, dass die Weiterleitung DAUERHAFT ist, und die Anfragemethode der Weiterleitung KANN sich von der der ursprünglichen Anfrage unterscheiden."
- 302 Found: "302 Found (Gefunden)\nWeist den Client an, dass die Weiterleitung TEMPORÄR ist, und die Anfragemethode der Weiterleitung KANN sich von der der ursprünglichen Anfrage unterscheiden."
- 307 Temporary Redirect: "307 Temporary Redirect (Temporäre Weiterleitung)\nWeist den Client an, dass die Weiterleitung TEMPORÄR ist, und die Anfragemethode der Weiterleitung kann NICHT sich von der der ursprünglichen Anfrage unterscheiden."
- 308 Permanent Redirect: "308 Permanent Redirect (Permanente Weiterleitung)\nWeist den Client an, dass die Weiterleitung DAUERHAFT ist, und die Anfragemethode der Weiterleitung kann NICHT sich von der der ursprünglichen Anfrage unterscheiden."
+ 200 OK: "200 OK\nAm wenigsten robust, aber am benutzerfreundlichsten. Automatisierte Anfragen werden dies höchstwahrscheinlich als erfolgreich interpretieren. Empfohlen für nicht blockierte Anfragen."
+ 301 Moved Permanently: "301 Moved Permanently (Dauerhaft umgezogen)\nWeist den Client an, dass die Weiterleitung DAUERHAFT ist und dass sich die Anfragemethode der Weiterleitung von der der ursprünglichen Anfrage unterscheiden KANN."
+ 302 Found: "302 Found (Gefunden)\nWeist den Client an, dass die Weiterleitung TEMPORÄR ist und dass sich die Anfragemethode der Weiterleitung von der der ursprünglichen Anfrage unterscheiden KANN."
+ 307 Temporary Redirect: "307 Temporary Redirect (Temporäre Weiterleitung)\nWeist den Client an, dass die Weiterleitung TEMPORÄR ist und dass sich die Anfragemethode der Weiterleitung von der der ursprünglichen Anfrage NICHT unterscheiden DARF."
+ 308 Permanent Redirect: "308 Permanent Redirect (Permanente Weiterleitung)\nWeist den Client an, dass die Weiterleitung DAUERHAFT ist und dass sich die Anfragemethode der Weiterleitung von der der ursprünglichen Anfrage NICHT unterscheiden DARF."
  403 Forbidden: "403 Forbidden (Verboten)\nRobuster, aber weniger benutzerfreundlich. Empfohlen für die meisten allgemeinen Umstände."
- 409 Conflict: "409 Konflikt\nEmpfohlen für Ressourcenkonflikte (z.B., Zusammenführungskonflikte, Dateizugriffskonflikte, u.s.w.). Nicht in anderen Kontexten empfohlen."
- 410 Gone: "410 Gone (Gegangen)\nBeim Auflösen von Falsch-Positive können Probleme auftreten, aufgrund einiger Browser diese Statusmeldung zwischenspeichern und keine nachfolgenden Anfragen senden, selbst nachdem sie entsperrt wurden. Kann in einigen Kontexten für bestimmte Arten von Datenverkehr am besten sein."
- 418 I_m a teapot: "418 I'm a teapot (Ich bin eine Teekanne)\nBezieht sich auf einen Aprilscherz ({{Links.RFC2324}}). Es ist sehr unwahrscheinlich, dass es von einem Client, Bot, Browser, oder anderem verstanden wird. Zur Unterhaltung und Bequemlichkeit bereitgestellt, aber nicht allgemein empfohlen."
- 429 Too Many Requests: "429 Too Many Requests (Zu viele Anfragen)\nEmpfohlen zur Ratenbegrenzung, beim Umgang mit DDoS-Angriffen, und zur Verhinderung von Netzüberschwemmungen. Nicht in anderen Kontexten empfohlen."
+ 409 Conflict: "409 Conflict (Konflikt)\nEmpfohlen für Ressourcenkonflikte (z. B. Zusammenführungskonflikte, Dateizugriffskonflikte usw.). Nicht in anderen Kontexten empfohlen."
+ 410 Gone: "410 Gone (Gegangen)\nBeim Beheben von Falsch-Positiven können Probleme auftreten, weil einige Browser diese Statusmeldung zwischenspeichern und keine weiteren Anfragen senden, selbst nachdem der Zugriff wieder freigegeben wurde. Kann in manchen Kontexten für bestimmte Arten von Datenverkehr am besten geeignet sein."
+ 418 I_m a teapot: "418 I'm a teapot (Ich bin eine Teekanne)\nBezieht sich auf einen Aprilscherz ({{Links.RFC2324}}). Es ist sehr unwahrscheinlich, dass es von einem Client, Bot, Browser oder Ähnlichem verstanden wird. Zur Unterhaltung und Bequemlichkeit bereitgestellt, aber nicht allgemein empfohlen."
+ 429 Too Many Requests: "429 Too Many Requests (Zu viele Anfragen)\nEmpfohlen für die Ratenbegrenzung, im Umgang mit DDoS-Angriffen und zur Verhinderung von Flooding. Nicht in anderen Kontexten empfohlen."
  451 Unavailable For Legal Reasons: "451 Unavailable For Legal Reasons (Aus rechtlichen Gründen nicht verfügbar)\nEmpfohlen beim Blockieren vor allem aus rechtlichen Gründen. Nicht in anderen Kontexten empfohlen."
- 503 Service Unavailable: "503 Service Unavailable (Dienst nicht verfügbar)\nRobustesten, aber wenigsten benutzerfreundlich. Empfohlen wenn Sie angegriffen werden, oder wenn Sie mit extrem hartnäckigem unerwünschtem Datenverkehr umgehen."
+ 503 Service Unavailable: "503 Service Unavailable (Dienst nicht verfügbar)\nAm robustesten, aber am wenigsten benutzerfreundlich. Empfohlen, wenn Sie angegriffen werden oder wenn Sie es mit extrem hartnäckigem unerwünschtem Datenverkehr zu tun haben."
  A-Z: "A-Z"
  Action: "Aktion"
  Active IPv4 signature files: "Aktive IPv4 Signaturdateien"
@@ -674,7 +674,7 @@ label:
  Displaying %s entry:
   - "%s Eintrag angezeigt."
   - "%s Einträge angezeigt."
- Don_t block the request: "Blockieren die Anfrage nicht.\nWenn Sie es vorziehen dass Anfragen nur dann blockiert werden wenn Sie sicher dass sie bösartig sind, oder wenn Sie auf Nummer sicher in Bezug auf Falsche-Positives möchten (auf Kosten dessen, dass gelegentlich unerwünschter Datenverkehr durchkommt), wählen Sie diese. Wenn Sie es vorziehen dass Anfragen blockiert werden wenn Sie nicht sicher ob sie harmlos sind, oder wenn Sie möchten lieber wachsam bleiben (auf Kosten gelegentlicher Falsche-Positives), wählen Sie eine der anderen verfügbaren Optionen."
+ Don_t block the request: "Die Anfrage nicht blockieren.\nWenn Sie bevorzugen, dass Anfragen nur dann blockiert werden, wenn sicher ist, dass sie bösartig sind, oder wenn Sie bei Falsch-Positiven auf Nummer sicher gehen möchten (auf Kosten gelegentlich durchkommenden unerwünschten Datenverkehrs), wählen Sie diese Option. Wenn Sie bevorzugen, dass Anfragen blockiert werden, wenn nicht sicher ist, dass sie harmlos sind, oder wenn Sie lieber wachsam bleiben möchten (auf Kosten gelegentlicher Falsch-Positive), wählen Sie eine der anderen verfügbaren Optionen."
  Duplicate to %s: "Dupliziert zu %s"
  Duplicate: "Dupliziert"
  Empty, unfamiliar, and others: "Leer, ungewohnt, und andere."
@@ -690,7 +690,7 @@ label:
  False positive risk: "Falsch-Positive Risiko"
  Fancy: "Schick"
  Focus: "Fokus:"
- Greylist the request: "Setzen die Anfrage auf die graue Liste.\nSetzt die Anzahl der ausgelösten Signaturen zurück. Jedoch, verarbeitet die Anforderung weiter. Empfohlen wenn Sie möchten nicht dass die Anfrage auf die weiße Liste gesetzt wird, aber etwas Wesentlicheres als das Auslösen einer Bypass benötigen."
+ Greylist the request: "Setzen die Anfrage auf die graue Liste.\nSetzt die Anzahl der ausgelösten Signaturen zurück. Jedoch, verarbeitet die Anfrage weiter. Empfohlen wenn Sie möchten nicht dass die Anfrage auf die weiße Liste gesetzt wird, aber etwas Wesentlicheres als das Auslösen einer Bypass benötigen."
  Harvester: "Harvester"
  Hide: "Verstecke"
  Ignore this: "Ignoriere"
@@ -704,9 +704,9 @@ label:
  Latest stable: "Neueste stabil:"
  Latest unstable: "Neueste instabil:"
  Loading_: "Wird geladen..."
- Lock CAPTCHAs to the IP address of the user completing the CAPTCHA but not to the actual user: "Binden CAPTCHAs an die IP-Adresse des Benutzers der das CAPTCHA ausfüllt, aber nicht an den tatsächlichen Benutzer.\nCookies werden NICHT zur Identifizierung von Benutzern verwendet. Wenn der Zugriff durch die erfolgreiche Erfüllung eines CAPTCHA wiederhergestellt wird, gilt dies für jeden der sich von derselben IP-Adresse aus verbindet."
- Lock CAPTCHAs to the user completing the CAPTCHA as well as to their IP address: "Binden CAPTCHAs an den Benutzer der das CAPTCHA ausfüllt, sowie an seine IP-Adresse.\nCookies werden zur Identifizierung von Benutzern verwendet. Wenn der Zugriff durch die erfolgreiche Erfüllung eines CAPTCHA wiederhergestellt wird, gilt dies nur für den Benutzer der das CAPTCHA erfüllt hat, und bleibt nicht bestehen, wenn sich seine IP-Adresse ändert."
- Lock CAPTCHAs to the user completing the CAPTCHA but not to their IP address: "Binden CAPTCHAs an den Benutzer der das CAPTCHA ausfüllt, aber nicht an seine IP-Adresse.\nCookies werden zur Identifizierung von Benutzern verwendet. Wenn der Zugriff durch die erfolgreiche Erfüllung eines CAPTCHA wiederhergestellt wird, gilt dies nur für den Benutzer der das CAPTCHA erfüllt hat, und bleibt bestehen solange sein Cookie gültig ist, auch wenn sich seine IP-Adresse ändert."
+ Lock CAPTCHAs to the IP address of the user completing the CAPTCHA but not to the actual user: "CAPTCHAs an die IP-Adresse des Benutzers binden, der das CAPTCHA ausfüllt, aber nicht an den tatsächlichen Benutzer.\nCookies werden NICHT zur Identifizierung von Benutzern verwendet. Wenn der Zugriff durch das erfolgreiche Lösen eines CAPTCHA wiederhergestellt wird, gilt dies für jeden, der sich von derselben IP-Adresse aus verbindet."
+ Lock CAPTCHAs to the user completing the CAPTCHA as well as to their IP address: "CAPTCHAs an den Benutzer binden, der das CAPTCHA ausfüllt, sowie an seine IP-Adresse.\nCookies werden zur Identifizierung von Benutzern verwendet. Wenn der Zugriff durch das erfolgreiche Lösen eines CAPTCHA wiederhergestellt wird, gilt dies nur für den Benutzer, der das CAPTCHA gelöst hat, und bleibt nicht bestehen, wenn sich seine IP-Adresse ändert."
+ Lock CAPTCHAs to the user completing the CAPTCHA but not to their IP address: "CAPTCHAs an den Benutzer binden, der das CAPTCHA ausfüllt, aber nicht an seine IP-Adresse.\nCookies werden zur Identifizierung von Benutzern verwendet. Wenn der Zugriff durch das erfolgreiche Lösen eines CAPTCHA wiederhergestellt wird, gilt dies nur für den Benutzer, der das CAPTCHA gelöst hat, und bleibt bestehen, solange sein Cookie gültig ist, auch wenn sich seine IP-Adresse ändert."
  Logged in, 2FA pending: "Eingeloggt, warten auf 2FA."
  Logged in: "Eingeloggt."
  Logged out: "Ausgeloggt."
@@ -716,7 +716,7 @@ label:
  Minuend: "Minuend"
  Most recent: "Neueste"
  Netmask: "Netzmaske"
- Never: "Noch nie."
+ Never: "Nie."
  Next: "Nächste:"
  No data available: "Keine Daten verfügbar."
  No log file selected: "Keine Protokolldatei ausgewählt."
@@ -727,15 +727,15 @@ label:
  Only those with updates available: "Nur diejenigen mit verfügbaren Aktualisierungen."
  Only those installed: "Nur die installierten."
  Only those not installed: "Nur die nicht installierten."
- Only when blocked, specially marked for use, within the signature limit, and not banned: "Nur wenn blockiert, speziell für die Verwendung markiert, innerhalb der Signaturgrenze, und nicht verbannt."
- Only when blocked, within the signature limit, and not banned: "Nur wenn blockiert, innerhalb des Signaturgrenze, und nicht verbannt."
+ Only when blocked, specially marked for use, within the signature limit, and not banned: "Nur wenn blockiert, speziell für die Verwendung markiert, innerhalb der Signaturgrenze und nicht verbannt."
+ Only when blocked, within the signature limit, and not banned: "Nur wenn blockiert, innerhalb der Signaturgrenze und nicht verbannt."
  Only when not blocked, at sensitive page requests: "Nur wenn nicht blockiert, bei Anfragen für sensible Seiten."
- Only when not blocked, or when specially marked for use, within the signature limit, and not banned: "Nur wenn nicht blockiert, oder wenn speziell für die Verwendung markiert, innerhalb der Signaturgrenze, und nicht verbannt."
+ Only when not blocked, or when specially marked for use, within the signature limit, and not banned: "Nur wenn nicht blockiert oder wenn speziell für die Verwendung markiert, innerhalb der Signaturgrenze und nicht verbannt."
  Only when not blocked: "Nur wenn nicht blockiert."
- Only when within the signature limit, and not banned (regardless of whether blocked): "Nur wenn innerhalb des Signaturgrenze, und nicht verbannt (unabhängig ob blockiert)."
+ Only when within the signature limit, and not banned (regardless of whether blocked): "Nur wenn innerhalb der Signaturgrenze und nicht verbannt (unabhängig davon, ob blockiert)."
  Operating system used: "Betriebssystem verwendet:"
  Operator: "Operator"
- Other rules, signature files, etc: "Andere Regeln, Signaturdateien, u.s.w."
+ Other rules, signature files, etc: "Andere Regeln, Signaturdateien, usw."
  Other: "Andere"
  PHP version used: "PHP-Version verwendet:"
  Page request completed in %s seconds: "Seite-Anfrage in %s Sekunden abgeschlossen."
@@ -753,7 +753,7 @@ label:
  Report to AbuseIPDB: "Melden Sie es AbuseIPDB"
  Requests banned: "Anfragen verbannt"
  Requests blocked: "Anfragen blockiert"
- Requests for sensitive pages only: "Anfragen nur für sensible Seiten (z.B., Anmeldeseiten, Registrierungsformulare, u.s.w.).\nWeniger streng und gründlich, aber konservativer in Bezug auf Quoten und Limits und mit geringerer Wahrscheinlichkeit negativer Auswirkungen auf die Leistung. Die empfohlene Strategie in den meisten Fällen."
+ Requests for sensitive pages only: "Anfragen nur für sensible Seiten (z. B. Anmeldeseiten, Registrierungsformulare, usw.).\nWeniger streng und gründlich, aber konservativer in Bezug auf Quoten und Limits und mit geringerer Wahrscheinlichkeit negativer Auswirkungen auf die Leistung. Die empfohlene Strategie in den meisten Fällen."
  Requests passed: "Anfragen erlaubt"
  Requests reported to external APIs: "An externe APIs gemeldete Anfragen"
  Required: "Erforderlich:"
@@ -765,7 +765,7 @@ label:
  See also: "Siehe auch:"
  Selected log file doesn_t exist: "Ausgewählte Protokolldatei existiert nicht!"
  Show API message: "API-Nachricht anzeigen?\nAnweisungen an den Benutzer, passend zur verwendeten API, zum Ausfüllen des CAPTCHA."
- Show cookie warning: "Cookie-Warnung anzeigen?\nAbhängig von den Datenschutzgesetzen Ihres Landes oder Staates (z.B., GDPR/DSGVO in der EU, LGPD in Brasilien, u.s.w.), kann dies gesetzlich vorgeschrieben sein."
+ Show cookie warning: "Cookie-Warnung anzeigen?\nAbhängig von den Datenschutzgesetzen Ihres Landes oder Staates (z. B. DSGVO in der EU, LGPD in Brasilien usw.) kann dies gesetzlich vorgeschrieben sein."
  Show: "Zeig"
  Signature type: "Signaturtyp:"
  Simple: "Einfach"
@@ -848,9 +848,9 @@ label:
  bobuam:
   Ambiguous user agents: "Mehrdeutige Benutzeragenten"
   Clearly malformed user agents: "Offensichtlich missgebildet Benutzeragenten"
-  Masquerade attempts (e_g_, bots pretending to be browsers): "Maskierungsversuche (z.B., Bots die sich als Browser ausgeben)"
+  Masquerade attempts (e_g_, bots pretending to be browsers): "Maskierungsversuche (z. B. Bots die sich als Browser ausgeben)"
   Outdated or end of life browsers (you can set the versions below): "Veraltete oder nicht mehr unterstützte Browser (Sie können die Versionen unten angeben)"
-  Suspected bots, scrapers, probes, etc: "Verdächtige Bots, Scraper, Probes, u.s.w."
+  Suspected bots, scrapers, probes, etc: "Verdächtige Bots, Scraper, Probes, usw."
  expire_bad: "Ab der Zeit seiner Schöpfung, die Zeit, in der schlechte Daten, die von diesem Modul zwischengespeichert wurden, kann leben bevor es abläuft."
  expire_good: "Ab der Zeit seiner Schöpfung, die Zeit, in der gute Daten, die von diesem Modul zwischengespeichert wurden, kann leben bevor es abläuft."
  lookup_strategy: "Für welche Anfragen sollen Lookups durchgeführt werden?"
@@ -862,7 +862,7 @@ label:
   High: "Hohes"
   Low: "Niedriges"
   Medium: "Mittleres"
- timeout_limit: "Dieses Modul führt externe Anforderungen aus. Hier können Sie das Zeitlimit für diese Anforderungen festlegen (in Sekunden)."
+ timeout_limit: "Dieses Modul führt externe Anfragen aus. Hier können Sie das Zeitlimit für diese Anfragen festlegen (in Sekunden)."
  timeout_rl: "Nachdem externe Anfragen ratenbegrenzt wurden, die erforderliche Zeit bis zur Wiederaufnahme."
 link:
  Accounts: "Konten"
@@ -896,7 +896,7 @@ macro: !lazy
  Description:
   activate_modules: &MayImpactPerformance "Im Allgemeinen nicht empfohlen, da es wahrscheinlich einige, die Sie nicht benötigen. Das Installieren und Aktivieren von Komponenten, wenn sie nicht benötigt werden, kann die Leistung negativ beeinflussen."
   install_l10n_core: &RecommendKeepingCore "Wenn die <code>lang_override</code>-Konfigurationsanweisung aktiviert ist, Wenn der Browser eines Benutzers eine bestimmte Sprachpräferenz angibt, CIDRAM kann die Seite „Zugriff verweigert“ in dieser angegebenen Sprache anzeigen, solange L10N-Core-daten für diese Sprache installiert sind. Dementsprechend wird empfohlen, alle L10N-Core-daten installiert zu lassen."
-  install_l10n_fe: &RecommendFEOnlyNeeded "Ihre bevorzugte Sprache kann über die <code>lang</code>-Konfigurationsanweisung angegeben werden. Sobald dies erledigt ist, benötigen Sie wahrscheinlich keine anderen Front-End-L10N-Daten als die für Ihre bevorzugte Sprache und möchten sie möglicherweise entfernen, um etwas verfügbaren Speicherplatz geringfügig freizugeben. Aber, ob Sie es zu entfernen oder es zu behalten entscheiden, sollte in jedem Fall keinen Schaden anrichten."
+  install_l10n_fe: &RecommendFEOnlyNeeded "Ihre bevorzugte Sprache kann über die <code>lang</code>-Konfigurationsanweisung angegeben werden. Sobald dies erledigt ist, benötigen Sie wahrscheinlich keine anderen Frontend-L10N-Daten als die für Ihre bevorzugte Sprache und möchten sie möglicherweise entfernen, um etwas verfügbaren Speicherplatz geringfügig freizugeben. Aber, ob Sie es zu entfernen oder es zu behalten entscheiden, sollte in jedem Fall keinen Schaden anrichten."
   install_modules: *MayImpactPerformance
   uninstall_l10n_core: *RecommendKeepingCore
   uninstall_l10n_fe: *RecommendFEOnlyNeeded
@@ -906,11 +906,11 @@ macro: !lazy
   deactivate_modules: "Deaktivieren Sie alle Module."
   deactivate_signatures: "Deaktivieren Sie alle Signaturdateien."
   install_l10n_core: "Installieren Sie alle verfügbaren Core-L10N."
-  install_l10n_fe: "Installieren Sie alle verfügbaren Front-End-L10N."
+  install_l10n_fe: "Installieren Sie alle verfügbaren Frontend-L10N."
   install_modules: "Installieren Sie alle verfügbaren Module."
   install_signatures: "Installieren Sie alle verfügbaren Signaturdateien."
   uninstall_l10n_core: "Deinstallieren Sie alle inaktiven Core-L10N."
-  uninstall_l10n_fe: "Deinstallieren Sie alle inaktiven Front-End-L10N."
+  uninstall_l10n_fe: "Deinstallieren Sie alle inaktiven Frontend-L10N."
   uninstall_modules: "Deinstallieren Sie alle inaktiven Module."
   uninstall_no_longer_available: "Deinstallieren Sie nicht mehr verfügbare Komponenten."
   uninstall_signatures: "Deinstallieren Sie alle inaktiven Signaturdateien."
@@ -944,7 +944,7 @@ previewer:
  Weeks: "Wochen"
  Years: "Jahre"
 purpose: !lazy
- 3D graphics file: "3D-Grafikdatei (z.B., CAD, Modelle, Materialien, Texturen)"
+ 3D graphics file: "3D-Grafikdatei (z. B. CAD, Modelle, Materialien, Texturen)"
  Audio file: "Audiodatei"
  Card file: "Kartei"
  Configuration file: "Konfigurationsdatei"
@@ -956,9 +956,9 @@ purpose: !lazy
  Executable file or shell script: "Ausführbare Datei oder Shell-Skript"
  Font file: "Schriftartdatei"
  Formulas file: "Formeldatei"
- Graphics file: "Grafikdatei (z.B., Bilder, Vektoren, Videos)"
+ Graphics file: "Grafikdatei (z. B. Bilder, Vektoren, Videos)"
  Graphs or presentation file: "Diagramme oder Präsentationsdatei"
- Plain-text file: "Reine Textdatei (z.B., Markup, Quellcode, Skripte)"
+ Plain-text file: "Reine Textdatei (z. B. Markup, Quellcode, Skripte)"
  Quarantined file: "Datei in Quarantäne"
  Shortcut file: "Verknüpfungsdatei"
  Spreadsheet file or tabular data: "Tabellenkalkulationsdatei oder tabellarische Daten"
@@ -1026,7 +1026,7 @@ response:
  Password field empty: "Passwort-Feld leer!"
  Password successfully updated: "Passwort erfolgreich aktualisiert!"
  Payment required at the upstream: "Zahlung beim Upstream erforderlich."
- Permissions not adequate to perform asynchronous requests: "Berechtigungen sind nicht ausreichend, um asynchrone Anforderungen auszuführen. Versuchen Sie sich erneut anzumelden."
+ Permissions not adequate to perform asynchronous requests: "Berechtigungen sind nicht ausreichend, um asynchrone Anfragen auszuführen. Versuchen Sie sich erneut anzumelden."
  Please select at least one category: "Bitte wählen Sie mindestens eine Kategorie aus!"
  Rate limited by the upstream: "Ratenbegrenzt durch der Upstream."
  Ready to install: "Bereit zur Installation."
@@ -1034,7 +1034,7 @@ response:
  Removed %s from tracking: "%s aus dem Tracking entfernt."
  Repair process completed: "Reparaturvorgang abgeschlossen."
  Repair process failed: "Reparaturvorgang fehlgeschlagen."
- Served: "Serviert"
+ Served: "Angezeigt"
  Signature files have been updated (%s): "Signaturdateien wurden aktualisiert (%s)."
  Skipped: "Übersprang"
  Source not specified: "Quelle nicht angegeben!"
@@ -1071,9 +1071,9 @@ response:
  please_check_config: "Bitte überprüfen Sie Ihre Konfiguration um sicherzustellen dass das neu installierte Modul wie gewünscht verhält."
  release_notes: "<a href=\"%s\"><span class=\"navicon link\"></span>Versionshinweise für %s.</a>"
 stages: !lazy
- Check whether banned: "Prüfen ob verbannt"
- Deploy CAPTCHAs (blocked requests): "Richten die CAPTCHAs ein (blockierte Anfragen)"
- Deploy CAPTCHAs (non-blocked requests): "Richten die CAPTCHAs ein (non-blockierte Anfragen)"
+ Check whether banned: "Prüfen, ob verbannt"
+ Deploy CAPTCHAs (blocked requests): "CAPTCHAs bereitstellen (blockierte Anfragen)"
+ Deploy CAPTCHAs (non-blocked requests): "CAPTCHAs bereitstellen (nicht blockierte Anfragen)"
  Execute IP tracking: "IP-Tracking ausführen"
  Execute auxiliary rules: "Hilfsregeln ausführen"
  Execute modules: "Module ausführen"
@@ -1085,9 +1085,9 @@ stages: !lazy
  Execute social media verification: "Social-Media-Verifizierung ausführen"
  Execute webhooks: "Webhooks ausführen"
  Generate output (blocked requests): "Ausgabe generieren (blockierte Anfragen)"
- Prepare fields for output and logs: "Bereiten Felder für Ausgabe und Protokolle"
- Process email trigger notification queue: "Verarbeiten der Warteschlange für E-Mail-Auslösung-Benachrichtigungen"
- Redirect according to auxiliary rules: "Umleitung nach Hilfsregeln"
+ Prepare fields for output and logs: "Felder für Ausgabe und Protokolle vorbereiten"
+ Process email trigger notification queue: "Warteschlange für ausgelöste E-Mail-Benachrichtigungen verarbeiten"
+ Redirect according to auxiliary rules: "Gemäß Hilfsregeln umleiten"
  Terminate the request (blocked requests): "Die Anfrage beenden (blockierte Anfragen)"
  Update statistics: "Statistiken aktualisieren"
  Write to logs (blocked requests): "In Protokolle schreiben (blockierte Anfragen)"
@@ -1147,12 +1147,12 @@ tip:
  Accounts: "Das Kontenseite macht es möglich zu kontrollieren, wer kann Zugriff auf der CIDRAM Frontend haben."
  Actions menu: "Blockierung addiert 1 zur Zählung den Signaturen. Bypassung zieht 1 von der Zählung den Signaturen ab. Weiße-Liste setzt die Zählung den Signaturen auf 0 und beendet die Verarbeitung, wodurch alle nachfolgenden Regeln vollständig übersprungen werden. Graue-Liste setzt die Zählung den Signaturen auf 0, aber beendet die Verarbeitung jedoch nicht. Profilerstellung hat keinen Einfluss auf die Zählung den Signaturen, aber ist jedoch nützlich wenn eine komplexere Logik erforderlich ist um zu bestimmen ob andere Arten von Aktionen ausgeführt werden sollen, da generierte Profile an die Bedingungen nachfolgender Regeln gekettet werden könnten. Wenn die Zählung den Signaturen nach der Verarbeitung 1 oder höher ist, die Anfrage wird blockiert."
  Aggregator: "Mit dem Aggregator können Sie IPs, CIDRs, und Netzmasken auf kleinstmögliche Weise ausdrücken. Geben Sie die zu aggregierenden Daten und drücken Sie „OK“."
- An accepted value is any CIDR with a range that covers the IP address of the request: "Als zulässiger Wert gilt jede CIDR deren Bereich die IP-Adresse der Anfrage abdeckt. z.B., für 1.2.3.4 würden 1.2.3.0/24, 1.2.0.0/16, 1.0.0.0/8, u.s.w. akzeptiert werden. Um Falsch-Positive zu vermeiden, sind engere Bereiche (z.B., 1.2.3.4/32) im Allgemeinen größeren Bereichen (z.B., 0.0.0.0/1) vorzuziehen. Mithilfe der Rechnerseite kann ermittelt werden welche CIDRs Bereiche abdecken die eine bestimmte IP-Adresse umfassen."
+ An accepted value is any CIDR with a range that covers the IP address of the request: "Als zulässiger Wert gilt jede CIDR deren Bereich die IP-Adresse der Anfrage abdeckt. z. B. für 1.2.3.4 würden 1.2.3.0/24, 1.2.0.0/16, 1.0.0.0/8, usw. akzeptiert werden. Um Falsch-Positive zu vermeiden, sind engere Bereiche (z. B. 1.2.3.4/32) im Allgemeinen größeren Bereichen (z. B. 0.0.0.0/1) vorzuziehen. Mithilfe der Rechnerseite kann ermittelt werden welche CIDRs Bereiche abdecken die eine bestimmte IP-Adresse umfassen."
  Auxiliary Rules Modes: "Im Ansichtsmodus werden Hilfsregeln als kompakte Liste angezeigt, damit sie leichter zu lesen sind. Durch Anklicken können Regeln in der Liste erweitert und weitere Details angezeigt werden. Optionen zum Exportieren oder Löschen einer Regel werden angezeigt wenn Sie auf das Trigramm (☰) klicken. Regeln können per Drag-and-Drop neu angeordnet werden, indem eine Regel von ihrer vorhandenen Position an die gewünschte Position gezogen wird. Hilfsregeln können im Bearbeitungsmodus geändert werden, auf der Seite werden bearbeitbare Felder und Optionen bereitgestellt um den Regeln nach Bedarf neue Bedingungen, Webhooks, oder andere Logik hinzuzufügen. Neue Hilfsregeln können über beide Modi erstellt werden."
  Auxiliary Rules Priority: "Priorität (höchste➡(gleich🔄äquivalent)➡niedrigste):"
- Auxiliary Rules Webhooks: "Wenn eine Regel ausgelöst wird, CIDRAM versucht, alle Webhooks verbundenen über das Ereignis zu informieren. Ein Webhook ist eine URL die POST-Daten empfangen kann, und nützlich sein kann wenn ein externer Dienst, App, Skript u.s.w. auf einem völlig anderen Netzwerk als CIDRAM gehostet wird und die von CIDRAM generierten Daten über die Anfrage verarbeiten soll."
+ Auxiliary Rules Webhooks: "Wenn eine Regel ausgelöst wird, CIDRAM versucht, alle Webhooks verbundenen über das Ereignis zu informieren. Ein Webhook ist eine URL die POST-Daten empfangen kann, und nützlich sein kann wenn ein externer Dienst, App, Skript usw. auf einem völlig anderen Netzwerk als CIDRAM gehostet wird und die von CIDRAM generierten Daten über die Anfrage verarbeiten soll."
  Auxiliary Rules: "Sie können diese Seite verwenden, um Hilfsregeln für CIDRAM zu erstellen, zu löschen und zu ändern."
- Backup: "Auf dieser Seite können Sie Ihre Konfiguration, Hilfsregeln, u.s.w. importieren/exportieren. Dies kann nützlich sein wenn Sie Daten zwischen verschiedenen Installationen oder verschiedenen Hauptversionen migrieren müssen."
+ Backup: "Auf dieser Seite können Sie Ihre Konfiguration, Hilfsregeln, usw. importieren/exportieren. Dies kann nützlich sein wenn Sie Daten zwischen verschiedenen Installationen oder verschiedenen Hauptversionen migrieren müssen."
  Cache Data: "Hier können Sie den Inhalt des Cache überprüfen."
  Calculator: "Mit dem Rechner können Sie die CIDRs und Netzmasken einer IP-Adresse berechnen."
  Click the component name for more details: "Klicken Sie auf den Komponentennamen, um weitere Informationen zu erhalten."
@@ -1173,19 +1173,19 @@ tip:
  How many infractions to incur: "Wie viele Verstöße zu gelten."
  IP Testing: "Das IP-Test-Seite macht es möglich zu prüfen ob IP-Adressen blockiert durch die aktuell installierten Signaturen sind."
  IP Tracking: "Auf der Seite IP-Tracking können Sie den Tracking-Status für IP-Adressen überprüfen, welche von ihnen verbannt wurden, und Sie können das Tracking für sie widerrufen, wenn Sie dies tun möchten."
- If a request connects from an IPv6 address belonging to a range used by an IPv6 transition mechanism: "Wenn eine Anfrage von einer IPv6-Adresse stammt, die zu einem Bereich gehört der von einem IPv6-Übergangsmechanismus (z.B., 6to4, Teredo, ISATAP, u.s.w.) verwendet wird, wird das Feld „IP-Adresse (aufgelöst)“ mit der IPv4-Adresse gefüllt in die diese IPv6-Adresse gemäß diesem IPv6-Übergangsmechanismus übersetzt wird (z.B., wenn die „IP-Adresse“ „2002:c0a8:1::“ ist, dann ist die „IP-Adresse (aufgelöst)“ „192.168.0.1“). In allen anderen Fällen sind die Felder „IP-Adresse (aufgelöst)“ und „IP-Adresse“ identisch."
+ If a request connects from an IPv6 address belonging to a range used by an IPv6 transition mechanism: "Wenn eine Anfrage von einer IPv6-Adresse stammt, die zu einem Bereich gehört der von einem IPv6-Übergangsmechanismus (z. B. 6to4, Teredo, ISATAP, usw.) verwendet wird, wird das Feld „IP-Adresse (aufgelöst)“ mit der IPv4-Adresse gefüllt in die diese IPv6-Adresse gemäß diesem IPv6-Übergangsmechanismus übersetzt wird (z. B. wenn die „IP-Adresse“ „2002:c0a8:1::“ ist, dann ist die „IP-Adresse (aufgelöst)“ „192.168.0.1“). In allen anderen Fällen sind die Felder „IP-Adresse (aufgelöst)“ und „IP-Adresse“ identisch."
  Intersector: "Das Intersektor kann verwendet werden, um die gemeinsamen Faktoren aus zwei Sätzen von Bereichen zu bestimmen."
  Logs: "Wählen Sie eine Protokolldatei aus der folgenden Liste um den Inhalt dieser Protokolldatei anzuzeigen."
  Note that the exact value of this statistic will be the same as that shown at the statistics page at the time the rule is processed: "Beachten Sie dass der genaue Wert dieser Statistik entspricht der zum Zeitpunkt der Regelverarbeitung dem Wert auf der Statistikseite angezeigt wird."
  Number of seconds until it expires: "Anzahl der Sekunden bis zum Ablauf."
- Numeric comparison: "Um den numerischen Vergleich zu verwenden, wählen Sie den direkten String-Vergleich oder die automatische Methodenerkennung aus, stellen Sie sicher, dass der Wert der Bedingung numerisch ist, und stellen Sie ihm den gewünschten Operator voran.<br />z.B., für „gleich“ Bedingungen, &gt;=2 ergibt ≥2, &lt;=2 ergibt ≤2, für „nicht gleich“ Bedingungen, &gt;=2 ergibt ≱2, &lt;=2 ergibt ≰2, u.s.w."
+ Numeric comparison: "Um den numerischen Vergleich zu verwenden, wählen Sie den direkten String-Vergleich oder die automatische Methodenerkennung aus, stellen Sie sicher, dass der Wert der Bedingung numerisch ist, und stellen Sie ihm den gewünschten Operator voran.<br />z. B. für „gleich“ Bedingungen, &gt;=2 ergibt ≥2, &lt;=2 ergibt ≤2, für „nicht gleich“ Bedingungen, &gt;=2 ergibt ≱2, &lt;=2 ergibt ≰2, usw."
  Range Tables: "Diese Seite enthält einige grundlegende statistische Informationen zu den IP-Bereichen, die von den derzeit aktiven Signaturdateien abgedeckt werden."
  Rate Limiting: "Diese Seite zeigt die aktuelle Kontingentnutzung und Verfügbarkeit in Bezug auf die Ratenbegrenzung."
  Rate limiting is currently disabled: "Hinweis: Die Ratenbegrenzung ist derzeit deaktiviert, aber kann über die Konfigurationsseite aktiviert werden."
  Report to AbuseIPDB: "Diese Seite kann verwendet werden, um IP-Adressen an AbuseIPDB zu melden, oder um frühere Berichte zu löschen, falls eine IP-Adresse fälschlicherweise gemeldet wurde."
  Sections List: "Auf dieser Seite wird aufgelistet, welche Sektionen in den derzeit aktiven Signaturdateien vorhanden sind."
  See the documentation: "Siehe die <a href="{{Links.CIDRAM.Docs Base Path}}readme.de.md\#user-content-SECTION5" hreflang="de-DE" rel="noopener external"><span class="navicon documentation"></span>Dokumentation</a> für Informationen über den verschiedenen Konfigurationseinstellungen und ihren Zwecken."
- Server log snippets, abuse details, etc: "Auszüge aus Serverprotokollen, Missbrauchsdetails, u.s.w."
+ Server log snippets, abuse details, etc: "Auszüge aus Serverprotokollen, Missbrauchsdetails, usw."
  Signature File Fixer: "Mit dem Signaturdatei-Fixierer können potenzielle Probleme in Signaturdateien erkannt und behoben werden."
  Specify a URL, or leave blank to disregard: "Geben Sie eine URL an, oder lassen Sie das Feld leer, um es zu ignorieren."
  Specify a directory path, or leave blank to use the CIDRAM base path: "Geben Sie einen Verzeichnispfad an, oder lassen Sie das Feld leer, um den CIDRAM-Basispfad zu verwenden."
@@ -1193,15 +1193,15 @@ tip:
  Statistics tracking is currently disabled: "Hinweis: Die Statistikverfolgung ist derzeit deaktiviert, aber kann über die Konfigurationsseite aktiviert werden."
  Statistics: "Diese Seite zeigt einige grundlegende Nutzungsstatistiken zu Ihrer CIDRAM-Installation."
  Subtractor: "Der Subtrahierer kann verwendet werden, um einen Bereich von IPs/CIDRs/Netzmasken von einem anderen zu subtrahieren."
- Updates: "Das Aktualisierungsseite macht es möglich für Sie zu installieren, zu deinstallieren und zu aktualisieren die verschiedenen Komponenten von CIDRAM (das Kernpaket, Signaturen, L10N-Dateien, u.s.w.)."
- When available, the value of the country code lookup: "Sofern verfügbar, der Wert der Ländercode-Abfrage ein {{Links.ISO.3166}} 2-stelliger Ländercode ist. z.B., US für die Vereinigten Staaten, RU für Russland, CN für China, u.s.w."
+ Updates: "Das Aktualisierungsseite macht es möglich für Sie zu installieren, zu deinstallieren und zu aktualisieren die verschiedenen Komponenten von CIDRAM (das Kernpaket, Signaturen, L10N-Dateien, usw.)."
+ When available, the value of the country code lookup: "Sofern verfügbar, der Wert der Ländercode-Abfrage ein {{Links.ISO.3166}} 2-stelliger Ländercode ist. z. B. US für die Vereinigten Staaten, RU für Russland, CN für China, usw."
 warning: !lazy
  API_Rate_Limited: "Warnung: Der Zugriff auf die %s-API scheint derzeit ratenbeschränkt zu sein."
  Cookies: "Hinweis: CIDRAM verwendet einen Cookie zum Authentifizieren von Logins. Mit der Einloggen, Sie sich damit einverstanden, dass ein Cookie von Ihrem Browser erstellt und gespeichert wird."
- Editing PHP files: "Warnung: Es ist bekannt dass einige Webhosting-Sicherheitslösungen IP-Adressen automatisch sperren, wenn PHP-Tags in Anfragen erkannt werden (z.B., beim Versuch PHP-Dateien über einen Browser zu ändern). CIDRAM hat keine Möglichkeit zu wissen ob Ihr Webhosting-Dienst eine solche Sicherheitslösung verwendet. Um solche Probleme zu vermeiden, wird empfohlen für PHP-Dateien nach Möglichkeit nicht auf diese Weise zu bearbeiten."
+ Editing PHP files: "Warnung: Es ist bekannt dass einige Webhosting-Sicherheitslösungen IP-Adressen automatisch sperren, wenn PHP-Tags in Anfragen erkannt werden (z. B. beim Versuch PHP-Dateien über einen Browser zu ändern). CIDRAM hat keine Möglichkeit zu wissen ob Ihr Webhosting-Dienst eine solche Sicherheitslösung verwendet. Um solche Probleme zu vermeiden, wird empfohlen für PHP-Dateien nach Möglichkeit nicht auf diese Weise zu bearbeiten."
  Extremely common passwords should be avoided: "Warnung: Extrem häufige Passwörter sollten vermieden werden."
  IP tests are disabled: "Warnung: IP-Tests sind deaktiviert! Signaturdateien können nicht verwendet werden, bis dies behoben ist."
- JavaScript required: "Warnung: Einige Front-End-Funktionalität erfordern JavaScript. Um sicherzustellen dass sich das gesamte Front-End wie erwartet verhält, wird die Aktivierung von JavaScript empfohlen."
+ JavaScript required: "Warnung: Einige Frontend-Funktionalität erfordern JavaScript. Um sicherzustellen dass sich das gesamte Frontend wie erwartet verhält, wird die Aktivierung von JavaScript empfohlen."
  Likely to be overwritten: "Warnung: Die aktuell bearbeitete Datei gehört zur Komponente „%s“. Alle an dieser Datei vorgenommenen Änderungen werden sehr wahrscheinlich überschrieben, wenn diese Komponente nächste aktualisiert wird."
  Likely to become corrupted: "Warnung: In der aktuell bearbeiteten Datei wurden Nicht-UTF-8-Bytes erkannt. Wenn die Datei mit dieser speziellen Funktionalität bearbeitet wird kann es zu einer Beschädigung kommen."
  Modules are disabled: "Warnung: Module sind deaktiviert! Module können nicht verwendet werden, bis dies behoben ist."

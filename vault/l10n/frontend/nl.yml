@@ -61,6 +61,7 @@ Extended Description: !lazy
  Cookie scanner module: "Biedt een beperkte bescherming tegen gevaarlijke cookies."
  HTTP version checker module: "Maakt het mogelijk om specifieke protocollen en HTTP-versies te blokkeren via de CIDRAM-configuratie."
  IP-API module: "Maakt gebruik van de {{Links.IP-API}} API om ASN en landcode op te zoeken voor CIDRAM, waardoor ASN's en landen kunnen worden geblokkeerd of op de witte lijst kunnen worden gezet via de CIDRAM-configuratie, en het verschaffen van een middel voor sociale netwerkverificatie om Facebook-verzoeken te verifiëren. Als u deze module gebruikt, hoef u de modules BGPView, IP2Location.io of VPNDetection niet te gebruiken voor het opzoeken van ASN of landcodes."
+ IP2Location.io module: "Maakt gebruik van de {{Links.IP2LocationIO}}-API voor het detecteren van proxy's en Tor, en biedt een functionaliteit voor het opzoeken van ASN's en landcodes binnen CIDRAM. Hierdoor kunnen proxy's, Tor-gebruikers, specifieke ASN's en landen via de CIDRAM-configuratie worden geblokkeerd of op een witte lijst worden geplaatst. Daarnaast biedt het een methode voor verificatie via sociale netwerken, waarmee verzoeken vanuit Facebook kunnen worden gecontroleerd. Werkt zonder API-sleutel, en een gratis API-sleutel verhoogt de limiet voor opzoekingen. Als u deze module gebruikt, hoef u de modules BGPView, IP-API of VPNDetection niet te gebruiken voor het opzoeken van ASN of landcodes."
  IPv4: &ExtDesCloud "Blokkeert ongewenste cloud-diensten en niet-menselijke eindpunten."
  IPv4-Bogons: &ExtDesBogons "Blokkeert bogon/martian CIDR's."
  IPv4-ISPs: &ExtDesISPs "Blokkeert gevaarlijk en spammy ISP's (omvat multiplay-netwerken, die zowel menselijke als niet-menselijke eindpunten kunnen bevatten)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "Zoekt het IP-adres van het verzoek op via de Shodan InternetDB-API."
  Stop Forum Spam module: "Beschermt registratie en login tegen IP's die door SFS worden vermeld."
  Tor blocker module: "Verbiedt toegang vanaf Tor exit-knooppunten."
+ VPNDetection module: "Maakt gebruik van de {{Links.VPNDetection}} API om ASN en landcode op te zoeken voor CIDRAM, waardoor ASN's en landen kunnen worden geblokkeerd of op de witte lijst kunnen worden gezet via de CIDRAM-configuratie, en het verschaffen van een middel voor sociale netwerkverificatie om Facebook-verzoeken te verifiëren. Als u deze module gebruikt, hoef u de modules BGPView, IP-API of IP2Location.io niet te gebruiken voor het opzoeken van ASN of landcodes."
 Glossary: !lazy
  Entries:
   CIDR: |

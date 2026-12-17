@@ -61,6 +61,7 @@ Extended Description: !lazy
  Cookie scanner module: "Bietet einige begrenzte Schutzmaßnahmen gegen gefährliche Cookies."
  HTTP version checker module: "Ermöglicht das Blockieren bestimmter Protokolle und HTTP-Versionen über die CIDRAM-Konfiguration."
  IP-API module: "Nutzt die {{Links.IP-API}}-API, um ASN-Suchfunktionalität und Ländercode-Suchfunktionalität für CIDRAM bereitzustellen, um ASNer und Länder über die CIDRAM-Konfiguration zu blockieren oder in die Whitelist aufzulisten werden, und Bereitstellung eines Mittels zur Social-Media-Verifizierung um Facebook-Anfragen zu überprüfen. Wenn Sie dieses Modul verwenden, müssen Sie für ASN- oder Ländercode-Abfragen nicht auf die Module BGPView, IP2Location.io oder VPNDetection zurückgreifen."
+ IP2Location.io module: "Nutzt die {{Links.IP2LocationIO}}-API, um für CIDRAM eine Erkennung von Proxys und Tor sowie eine Abfragemöglichkeit für ASN- und Ländercodes bereitzustellen. Dies ermöglicht es, Proxys, Tor-Verbindungen, ASNs und Länder über die CIDRAM-Konfiguration zu blockieren oder auf eine Whitelist zu setzen, zudem bietet es eine Funktion zur Verifizierung von Anfragen aus sozialen Netzwerken, etwa zur Überprüfung von Facebook-Anfragen. Funktioniert ohne API-Schlüssel, und ein kostenloser API-Schlüssel erhöht das Abfragelimit. Wenn Sie dieses Modul verwenden, müssen Sie für ASN- oder Ländercode-Abfragen nicht auf die Module BGPView, IP-API oder VPNDetection zurückgreifen."
  IPv4: &ExtDesCloud "Blockiert unerwünschte Cloud-Services und nicht-menschliche Endpunkte."
  IPv4-Bogons: &ExtDesBogons "Blockiert Bogon/Marsmensch CIDRs."
  IPv4-ISPs: &ExtDesISPs "Blockiert gefährliche und spam-anfällig ISPs (umfasst Mehrspielnetzwerke, die sowohl menschliche als auch nichtmenschliche Endpunkte enthalten können)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "Überprüft die IP-Adresse der Anfrage über die Shodan InternetDB-API."
  Stop Forum Spam module: "Schützt die Registrierung und die Einloggen-Seiten vor den von SFS aufgelisteten IPs."
  Tor blocker module: "Verbietet den Zugriff von Tor-Ausgangsknoten."
+ VPNDetection module: "Nutzt die {{Links.VPNDetection}}-API, um ASN-Suchfunktionalität und Ländercode-Suchfunktionalität für CIDRAM bereitzustellen, um ASNer und Länder über die CIDRAM-Konfiguration zu blockieren oder in die Whitelist aufzulisten werden, und Bereitstellung eines Mittels zur Social-Media-Verifizierung um Facebook-Anfragen zu überprüfen. Wenn Sie dieses Modul verwenden, müssen Sie für ASN- oder Ländercode-Abfragen nicht auf die Module BGPView, IP-API oder IP2Location.io zurückgreifen."
 Glossary: !lazy
  Entries:
   CIDR: |

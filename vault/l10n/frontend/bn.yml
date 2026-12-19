@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Bangla language data for the front-end (last modified: 2026.12.16).
+# This file: Bangla language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -41,7 +41,7 @@ Abuse category: !lazy
  Fraudulent orders: "প্রতারণামূলক আদেশ।"
  Hacking: "হ্যাকিং।"
  IoT targeted: "IoT-লক্ষ্যযুক্ত অপব্যবহার। মন্তব্যে লক্ষ্যযুক্ত ডিভাইস সম্পর্কে তথ্য অন্তর্ভুক্ত করুন।"
- Open proxy, open relay, or tor endpoint: "ওপেন প্রক্সি, ওপেন রিলে, বা tor এন্ডপয়েন্ট।"
+ Open proxy, open relay, or tor endpoint: "ওপেন প্রক্সি, ওপেন রিলে, বা টর এন্ডপয়েন্ট।"
  Phishing: "ফিশিং ওয়েবসাইট এবং/বা ইমেইল।"
  Ping of death: "মৃত্যুর পিং (বড় আকারের আইপি প্যাকেট)।"
  Port scans: "পোর্ট স্ক্যান (খোলা পোর্ট এবং দুর্বল পরিষেবাগুলির জন্য স্ক্যানিং)।"
@@ -61,6 +61,7 @@ Extended Description: !lazy
  Cookie scanner module: "বিপজ্জনক কুকিজগুলির বিরুদ্ধে কিছু সীমিত সুরক্ষা প্রদান করে।"
  HTTP version checker module: "CIDRAM কনফিগারেশনের মাধ্যমে নির্দিষ্ট প্রোটোকল এবং HTTP সংস্করণগুলি অবরুদ্ধ করা সম্ভব করে তোলে।"
  IP-API module: "{{Links.IP-API}}, CIDRAM জন্য একটি ASN এবং দেশ কোড পরিষেবা সরবরাহ করে, CIDRAM কনফিগারেশনের মাধ্যমে ASN এবং দেশগুলিকে অবরুদ্ধ বা শ্বেত তালিকাভুক্ত করতে সক্ষম করে, এবং Facebook অনুরোধগুলি যাচাই করার জন্য একটি উপায় সরবরাহ করে। আপনি যদি এই মডিউলটি ব্যবহার করেন, তবে ASN বা কান্ট্রি কোড খোঁজার জন্য আপনাকে BGPView, IP2Location.io বা VPNDetection মডিউলগুলো ব্যবহার করার প্রয়োজন হবে না।"
+ IP2Location.io module: "এটি {{Links.IP2LocationIO}} API-কে কাজে লাগিয়ে প্রক্সি ও টর শনাক্তকরণ, এবং CIDRAM-এর জন্য ASN ও কান্ট্রি কোড খোঁজার সুবিধা প্রদান করে। এর মাধ্যমে CIDRAM কনফিগারেশনের সাহায্যে প্রক্সি, টর, ASN এবং বিভিন্ন দেশকে ব্লক বা হোয়াইটলিস্ট করা সম্ভব হয়। এছাড়া, এটি ফেসবুক থেকে আসা অনুরোধগুলো যাচাই করার জন্য সোশ্যাল নেটওয়ার্কিং ভেরিফিকেশনের ব্যবস্থাও প্রদান করে। এটি API কি ছাড়াই কাজ করে, আর একটি ফ্রি API কি ব্যবহার করলে লুকআপের সীমা বৃদ্ধি পায়। আপনি যদি এই মডিউলটি ব্যবহার করেন, তবে ASN বা কান্ট্রি কোড খোঁজার জন্য আপনাকে BGPView, IP-API বা VPNDetection মডিউলগুলো ব্যবহার করার প্রয়োজন হবে না।"
  IPv4: &ExtDesCloud "অবাঞ্ছিত ক্লাউড পরিষেবা এবং অ মানবিক বিন্দুগুলি অবরুদ্ধ করে।"
  IPv4-Bogons: &ExtDesBogons "Bogon/মঙ্গল CIDRগুলি অবরুদ্ধ করে দেয়।"
  IPv4-ISPs: &ExtDesISPs "বিপজ্জনক এবং স্প্যামবাই ISPগুলি অবরুদ্ধ করে (মাল্টিপ্লে নেটওয়ার্কগুলি অন্তর্ভুক্ত করে, যা মানব এবং অ-মানব উভয়ই সংযোগগুলি সরবরাহ করতে পারে)।"
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "Shodan InternetDB API-র মাধ্যমে অনুরোধকারী আইপি ঠিকানাটি যাচাই বা অনুসন্ধান করে।"
  Stop Forum Spam module: "SFS দ্বারা তালিকাভুক্ত আইপিগুলির বিরুদ্ধে রেজিস্ট্রেশন এবং লগইন পেজ রক্ষা করে।"
  Tor blocker module: "এটি টর এক্সিট নোড থেকে প্রবেশ নিষিদ্ধ করে।"
+ VPNDetection module: "{{Links.VPNDetection}}, CIDRAM জন্য একটি ASN এবং দেশ কোড পরিষেবা সরবরাহ করে, CIDRAM কনফিগারেশনের মাধ্যমে ASN এবং দেশগুলিকে অবরুদ্ধ বা শ্বেত তালিকাভুক্ত করতে সক্ষম করে, এবং Facebook অনুরোধগুলি যাচাই করার জন্য একটি উপায় সরবরাহ করে। আপনি যদি এই মডিউলটি ব্যবহার করেন, তবে ASN বা কান্ট্রি কোড খোঁজার জন্য আপনাকে BGPView, IP-API বা IP2Location.io মডিউলগুলো ব্যবহার করার প্রয়োজন হবে না।"
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -251,7 +253,7 @@ config: !lazy
  general_fields: "ব্লক ইভেন্টের সময় ক্ষেত্রের জন্য নিয়ন্ত্রণ (যখন একটি অনুরোধ অবরুদ্ধ করা হয়)।"
  general_force_hostname_lookup: "হোস্টনাম সন্ধান করার জন্য ফোর্স? True = হাঁ; False = না [ডিফল্ট]। হোস্টনাম সন্ধানগুলি সাধারণভাবে একটি "প্রয়োজনীয়" ভিত্তিতে সঞ্চালিত হয়, কিন্তু সব অনুরোধের জন্য বাধ্য করা যেতে পারে। লগ ফাইলে আরো বিস্তারিত তথ্য প্রদানের একটি উপায় হিসাবে এটি করা দরকারী হতে পারে, কিন্তু এটি কর্মক্ষমতা উপর সামান্য নেতিবাচক প্রভাব থাকতে পারে।"
  general_http_response_header_code: "অনুরোধগুলি অবরুদ্ধ করার সময় HTTP স্থিতি বার্তা CIDRAM পাঠাতে হবে?"
- general_ipaddr: "ইনবাউন্ড অনুরোধের আইপি ঠিকানা কোথায় পাওয়া যায়? (যেমন Cloudflare সেবা জন্য দরকারী)। ডিফল্ট = REMOTE_ADDR। সতর্কতা: আপনি কি করছেন তা না জানলে তা পরিবর্তন করবেন না!"
+ general_ipaddr: "ইনবাউন্ড অনুরোধের আইপি ঠিকানা কোথায় পাওয়া যায়? যেমন Cloudflare সেবা জন্য দরকারী। ডিফল্ট = REMOTE_ADDR। সতর্কতা: আপনি কি করছেন তা না জানলে তা পরিবর্তন করবেন না!"
  general_lang: "CIDRAM এর জন্য ডিফল্ট ভাষা নির্দিষ্ট করুন।"
  general_lang_override: "HTTP_ACCEPT_LANGUAGE অনুসারে স্থানীয়করণ যখনই সম্ভব? True = হাঁ [ডিফল্ট]; False = না।"
  general_numbers: "কিভাবে সংখ্যা প্রদর্শন করা উচিত? উদাহরণটি নির্বাচন করুন যা আপনার কাছে সবচেয়ে সঠিক দেখায়।"
@@ -266,6 +268,10 @@ config: !lazy
  general_time_format: "CIDRAM দ্বারা ব্যবহৃত তারিখ/সময় স্বরলিপি বিন্যাস। অনুরোধ উপর অতিরিক্ত বিকল্প যোগ করা যেতে পারে।"
  general_time_offset: "টাইমজোন মিনিটে অফসেট।"
  general_timezone: "ব্যবহারের সময় অঞ্চল নির্দিষ্ট করে (যেমন, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, ইত্যাদি)। আপনার জন্য স্বয়ংক্রিয়ভাবে PHP এটি পরিচালনা করতে "SYSTEM" নির্দিষ্ট করুন।"
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "IP-API মডিউলের জন্য কনফিগারেশন (CIDRAM এর জন্য একটি ASN এবং দেশের কোড লুকআপ সুবিধা প্রদান করে)।"
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -368,6 +374,10 @@ config: !lazy
  verification_other: "যেখানে সম্ভব অন্য ধরনের অনুরোধ যাচাই করার জন্য নিয়ন্ত্রণ।"
  verification_search_engines: "সার্চ ইঞ্জিন থেকে অনুরোধ যাচাই করার জন্য নিয়ন্ত্রণ।"
  verification_social_media: "সোশ্যাল মিডিয়া প্ল্যাটফর্ম থেকে অনুরোধ যাচাই করার জন্য নিয়ন্ত্রণ।"
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "আপনি কি \"%s\" চান?"
  Delete: "আপনি কি \"%s\" মুছতে চান?"

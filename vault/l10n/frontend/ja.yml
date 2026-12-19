@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Japanese language data for the front-end (last modified: 2026.12.16).
+# This file: Japanese language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -61,6 +61,7 @@ Extended Description: !lazy
  Cookie scanner module: "危険なクッキーに対するいくつかの限定された保護を提供します。"
  HTTP version checker module: "CIDRAMコンフィギュレーションを介して特定のプロトコルとＨＴＴＰバージョンをブロックすることを可能にします。"
  IP-API module: "{{Links.IP-API}}のＡＰＩを活用して、ＣＩＤＲＡＭのためにＡＳＮおよび国コード検索機能を提供します。 ＣＩＤＲＡＭコンフィギュレーションを介して、ＡＳＮと国をブロックまたはホワイトリストに登録できます。 Facebookリクエストを検証する、ソーシャル・メディア・ベリフィケーションの手段を提供します。 このモジュールを使用すれば、ＡＳＮや国コードの検索のためにBGPView、IP2Location.io、あるいはVPNDetectionといったモジュールを利用する必要はなくなります。"
+ IP2Location.io module: "{{Links.IP2LocationIO}}のＡＰＩを活用し、プロキシやＴｏｒの検知機能、ならびにＣＩＤＲＡＭ向けのＡＳＮおよび国コードの照会機能を提供します。 これにより、ＣＩＤＲＡＭの設定を通じて、プロキシ、Ｔｏｒノード、ＡＳＮ、あるいは特定の国からのアクセスをブロックしたり、ホワイトリストに登録したりすることが可能です。 また、Facebookからのリクエストを検証する手段も提供します。 ＡＰＩキーなしでも動作しますが、無料のＡＰＩキーを使用すると検索上限が引き上げられます。 このモジュールを使用すれば、ＡＳＮや国コードの検索のためにBGPView、IP-API、あるいはVPNDetectionといったモジュールを利用する必要はなくなります。"
  IPv4: &ExtDesCloud "不要なクラウドサービスと非人のエンドポイントをブロックします。"
  IPv4-Bogons: &ExtDesBogons "ボゴンＣＩＤＲをブロックします。"
  IPv4-ISPs: &ExtDesISPs "スパマーを持つ危険なＩＳＰをブロックします（マルチプレイ・ネットワークが含まれています。人間と人間以外のエンドポイントの両方が含まれる場合があります）。"
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "Shodan InternetDB APIを使用して、リクエストのＩＰアドレスを検索します。"
  Stop Forum Spam module: "ＳＦＳによってリストされたＩＰに対して登録ページとログインページを保護。"
  Tor blocker module: "Ｔｏｒ出口ノードからのアクセスを禁止。"
+ VPNDetection module: "{{Links.VPNDetection}}のＡＰＩを活用して、ＣＩＤＲＡＭのためにＡＳＮおよび国コード検索機能を提供します。 ＣＩＤＲＡＭコンフィギュレーションを介して、ＡＳＮと国をブロックまたはホワイトリストに登録できます。 Facebookリクエストを検証する、ソーシャル・メディア・ベリフィケーションの手段を提供します。 このモジュールを使用すれば、ＡＳＮや国コードの検索のためにBGPView、IP-API、あるいはIP2Location.ioといったモジュールを利用する必要はなくなります。"
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -267,6 +269,10 @@ config: !lazy
  general_time_format: "CIDRAMで使用される日付表記形式。 追加のオプションがリクエストに応じて追加される場合があります。"
  general_time_offset: "タイムゾーン・オフセット（分）。"
  general_timezone: "使用するタイムゾーンを指定します​（例えば、「Africa/Cairo」、「America/New_York」、「Asia/Tokyo」、「Australia/Perth」、「Europe/Berlin」、「Pacific/Guam」、等）。 「SYSTEM」を指定すると、ＰＨＰがこれを自動的に処理します。"
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "IP-APIモジュールの設定（CIDRAMにＡＳＮおよび国コード検索機能を提供します）。"
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -369,6 +375,10 @@ config: !lazy
  verification_other: "可能な場合は、他の種類のリクエストを検証するためのコントロール。"
  verification_search_engines: "検索エンジンからのリクエストを検証するためのコントロール。"
  verification_social_media: "ソーシャル・メディア・プラットフォームからのリクエストを検証するためのコントロール。"
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "あなたは「%s」したいですか？"
  Delete: "あなたは「%s」を削除したいですか？"

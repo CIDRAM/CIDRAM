@@ -57,8 +57,8 @@ Abuse category: !lazy
 Extended Description: !lazy
  AbuseIPDB module: "Bloqueia solicitações de IPs listados no AbuseIPDB."
  BGPView module:
-  pt-BR: "Aproveita a API {{Links.BGPView}} para fornecer funcionalidade de pesquisa para ASNs e códigos de país para o CIDRAM, permitindo que ASNs e países sejam bloqueados ou incluídos na lista branca por meio da configuração da CIDRAM, e fornecer um meio de verificação de rede social para verificar solicitações do Facebook. Se você usar este módulo, não precisará recorrer aos módulos IP-API, IP2Location.io ou VPNDetection para consultas de ASN ou de código de país."
-  pt-PT: "Aproveita a API {{Links.BGPView}} para fornecer funcionalidade de pesquisa para ASNs e códigos de país para o CIDRAM, a permitir que ASNs e países sejam bloqueados ou incluídos na lista branca por meio da configuração da CIDRAM, e fornecer um meio de verificação de rede social para verificar solicitações do Facebook. Se utilizar este módulo, não precisará de recorrer aos módulos IP-API, IP2Location.io ou VPNDetection para consultas de ASN ou de código de país."
+  pt-BR: "Utiliza a API de {{Links.BGPView}} para fornecer funcionalidade de pesquisa para ASNs e códigos de país para o CIDRAM, permitindo que ASNs e países sejam bloqueados ou incluídos na lista branca por meio da configuração da CIDRAM, e fornecer um meio de verificação de rede social para verificar solicitações do Facebook. Se você usar este módulo, não precisará recorrer aos módulos IP-API, IP2Location.io ou VPNDetection para consultas de ASN ou de código de país."
+  pt-PT: "Utiliza a API de {{Links.BGPView}} para fornecer funcionalidade de pesquisa para ASNs e códigos de país para o CIDRAM, a permitir que ASNs e países sejam bloqueados ou incluídos na lista branca por meio da configuração da CIDRAM, e fornecer um meio de verificação de rede social para verificar solicitações do Facebook. Se utilizar este módulo, não precisará de recorrer aos módulos IP-API, IP2Location.io ou VPNDetection para consultas de ASN ou de código de país."
  Bad TLDs blocker module: "Bloqueia hosts pertencentes a ISPs freqüentemente usados por spammers, hackers e outras entidades nefastas."
  Bad hosts blocker module: "Bloqueia hosts frequentemente usados por spammers, hackers e outras entidades nefastas."
  Bot user agents module:
@@ -71,8 +71,11 @@ Extended Description: !lazy
  Cookie scanner module: "Fornece algumas proteções limitadas contra cookies perigosos."
  HTTP version checker module: "Possibilita o bloqueio de protocolos específicos e versões HTTP por meio da configuração CIDRAM."
  IP-API module:
-  pt-BR: "Aproveita a API {{Links.IP-API}} para fornecer funcionalidade de pesquisa para ASNs e códigos de país para o CIDRAM, permitindo que ASNs e países sejam bloqueados ou incluídos na lista branca por meio da configuração da CIDRAM, e fornecer um meio de verificação de rede social para verificar solicitações do Facebook. Se você usar este módulo, não precisará recorrer aos módulos BGPView, IP2Location.io ou VPNDetection para consultas de ASN ou de código de país."
-  pt-PT: "Aproveita a API {{Links.IP-API}} para fornecer funcionalidade de pesquisa para ASNs e códigos de país para o CIDRAM, a permitir que ASNs e países sejam bloqueados ou incluídos na lista branca por meio da configuração da CIDRAM, e fornecer um meio de verificação de rede social para verificar solicitações do Facebook. Se utilizar este módulo, não precisará de recorrer aos módulos BGPView, IP2Location.io ou VPNDetection para consultas de ASN ou de código de país."
+  pt-BR: "Utiliza a API de {{Links.IP-API}} para fornecer funcionalidade de pesquisa para ASNs e códigos de país para o CIDRAM, permitindo que ASNs e países sejam bloqueados ou incluídos na lista branca por meio da configuração da CIDRAM, e fornecer um meio de verificação de rede social para verificar solicitações do Facebook. Se você usar este módulo, não precisará recorrer aos módulos BGPView, IP2Location.io ou VPNDetection para consultas de ASN ou de código de país."
+  pt-PT: "Utiliza a API de {{Links.IP-API}} para fornecer funcionalidade de pesquisa para ASNs e códigos de país para o CIDRAM, a permitir que ASNs e países sejam bloqueados ou incluídos na lista branca por meio da configuração da CIDRAM, e fornecer um meio de verificação de rede social para verificar solicitações do Facebook. Se utilizar este módulo, não precisará de recorrer aos módulos BGPView, IP2Location.io ou VPNDetection para consultas de ASN ou de código de país."
+ IP2Location.io module:
+  pt-BR: "Utiliza a API de {{Links.IP2LocationIO}} para detectar proxies e o Tor, além de uma funcionalidade de consulta de ASN e código de país para o CIDRAM. Isso permite bloquear ou incluir em listas brancas proxies, redes de Tor, ASNs e países por meio da configuração do CIDRAM, e disponibiliza um mecanismo de verificação de redes sociais para validar solicitações provenientes do Facebook. Funciona sem uma chave de API, e uma chave de API gratuita aumenta o limite de consultas. Se você usar este módulo, não precisará recorrer aos módulos BGPView, IP-API ou VPNDetection para consultas de ASN ou de código de país."
+  pt-PT: "Utiliza a API de {{Links.IP2LocationIO}} para detetar proxies e o Tor, bem como para consultar o ASN e o código de país para o CIDRAM. Isto permite bloquear ou incluir em listas brancas proxies, redes do Tor, ASNs e países através da configuração do CIDRAM, disponibilizando ainda um mecanismo de verificação de redes sociais para validar solicitações provenientes do Facebook. Funciona sem uma chave de API, e uma chave de API gratuita aumenta o limite de consultas. Se utilizar este módulo, não precisará de recorrer aos módulos BGPView, IP-API ou VPNDetection para consultas de ASN ou de código de país."
  IPv4: &ExtDesCloud "Bloqueia serviços em nuvem indesejados e pontos de extremidade não-humanos."
  IPv4-Bogons: &ExtDesBogons "Bloqueia bogon/marciano CIDRs."
  IPv4-ISPs: &ExtDesISPs "Bloqueia ISPs perigosos e propensos a spam (inclui redes multijogos, que podem conter endpoints humanos e não humanos)."
@@ -95,8 +98,8 @@ Extended Description: !lazy
  Stop Forum Spam module: "Protege as páginas de registro e login contra IPs listados pelo SFS."
  Tor blocker module: "Proíbe o acesso de nós de saída do Tor."
  VPNDetection module:
-  pt-BR: "Aproveita a API {{Links.VPNDetection}} para fornecer funcionalidade de pesquisa para ASNs e códigos de país para o CIDRAM, permitindo que ASNs e países sejam bloqueados ou incluídos na lista branca por meio da configuração da CIDRAM, e fornecer um meio de verificação de rede social para verificar solicitações do Facebook. Se você usar este módulo, não precisará recorrer aos módulos BGPView, IP-API ou IP2Location.io para consultas de ASN ou de código de país."
-  pt-PT: "Aproveita a API {{Links.VPNDetection}} para fornecer funcionalidade de pesquisa para ASNs e códigos de país para o CIDRAM, a permitir que ASNs e países sejam bloqueados ou incluídos na lista branca por meio da configuração da CIDRAM, e fornecer um meio de verificação de rede social para verificar solicitações do Facebook. Se utilizar este módulo, não precisará de recorrer aos módulos BGPView, IP-API ou IP2Location.io para consultas de ASN ou de código de país."
+  pt-BR: "Utiliza a API de {{Links.VPNDetection}} para fornecer funcionalidade de pesquisa para ASNs e códigos de país para o CIDRAM, permitindo que ASNs e países sejam bloqueados ou incluídos na lista branca por meio da configuração da CIDRAM, e fornecer um meio de verificação de rede social para verificar solicitações do Facebook. Se você usar este módulo, não precisará recorrer aos módulos BGPView, IP-API ou IP2Location.io para consultas de ASN ou de código de país."
+  pt-PT: "Utiliza a API de {{Links.VPNDetection}} para fornecer funcionalidade de pesquisa para ASNs e códigos de país para o CIDRAM, a permitir que ASNs e países sejam bloqueados ou incluídos na lista branca por meio da configuração da CIDRAM, e fornecer um meio de verificação de rede social para verificar solicitações do Facebook. Se utilizar este módulo, não precisará de recorrer aos módulos BGPView, IP-API ou IP2Location.io para consultas de ASN ou de código de país."
 Glossary: !lazy
  Entries:
   CIDR:
@@ -276,7 +279,9 @@ config: !lazy
  captcha_signature_limit: "O número máximo de assinaturas permitidas antes que o CAPTCHA seja retirado. Padrão = 1."
  captcha_turnstile_secret: &TurnstileCred {"pt-BR": "Se quiser usar o Cloudflare Turnstile com o CIDRAM, você precisará inserir um valor aqui. Caso contrário, pode ignorá-lo.", "pt-PT": "Se quiser utilizar o Cloudflare Turnstile com o CIDRAM, terá de introduzir um valor aqui. Caso contrário, pode ignorá-lo."}
  captcha_turnstile_sitekey: *TurnstileCred
- captcha_usemode: "Quando devem ser oferecidos os CAPTCHAs? Você pode especificar o comportamento preferido para cada provedor suportado aqui."
+ captcha_usemode:
+  pt-BR: "Quando devem ser oferecidos os CAPTCHAs? Você pode especificar o comportamento preferido para cada provedor suportado aqui."
+  pt-PT: "Quando devem ser oferecidos os CAPTCHAs? Pode especificar o comportamento preferido para cada provedor suportado aqui."
  components: "Configuração para ativação e desativação dos componentes utilizados pelo CIDRAM. Normalmente preenchido pela página de atualizações, mas também pode ser gerenciado aqui para um controle mais preciso e para componentes personalizados não reconhecidos pela página de atualizações."
  components_events: "Manipuladores de eventos. Normalmente usado para modificar a maneira como o CIDRAM se comporta internamente ou para fornecer funcionalidade adicional."
  components_imports: "Importações. Normalmente usado para fornecer informações de configuração de um componente ao CIDRAM."
@@ -381,6 +386,10 @@ config: !lazy
  general_timezone:
   pt-BR: "Isso serve para especificar o fuso horário a ser usado (por exemplo, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc.). Especifique "SYSTEM" para permitir que o PHP lide com isso automaticamente."
   pt-PT: "Isto é utilizado para especificar o fuso horário a utilizar (por exemplo, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc.). Especifique "SYSTEM" para permitir que o PHP lide com isto automaticamente."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "Configuração para o módulo IP-API (fornece um recurso de pesquisa de código de país e ASN para CIDRAM)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -398,9 +407,15 @@ config: !lazy
  logging_error_log:
   pt-BR: "Um arquivo para registrar erros detectados que não são fatais. Especifique o nome de um arquivo, ou deixe em branco para desativar."
   pt-PT: "Um ficheiro para registar erros detetados que não são fatais. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
- logging_log_banned_ips: "Incluir solicitações bloqueadas de IPs banidos nos arquivos de log? True = Sim [Padrão]; False = Não."
- logging_log_rotation_action: "A rotação de log limita o número de arquivos de log que devem existir a qualquer momento. Quando novos arquivos de log são criados, se o número total de arquivos de log exceder o limite especificado, a ação especificada será executada. Você pode especificar a ação desejada aqui."
- logging_log_rotation_limit: "A rotação de log limita o número de arquivos de log que devem existir a qualquer momento. Quando novos arquivos de log são criados, se o número total de arquivos de log exceder o limite especificado, a ação especificada será executada. Você pode especificar o limite desejado aqui. Um valor de 0 desativará a rotação de log."
+ logging_log_banned_ips:
+  pt-BR: "Incluir solicitações bloqueadas de IPs banidos nos arquivos de log? True = Sim [Padrão]; False = Não."
+  pt-PT: "Incluir solicitações bloqueadas de IPs banidos nos ficheiros de log? True = Sim [Padrão]; False = Não."
+ logging_log_rotation_action:
+  pt-BR: "A rotação de log limita o número de arquivos de log que devem existir a qualquer momento. Quando novos arquivos de log são criados, se o número total de arquivos de log exceder o limite especificado, a ação especificada será executada. Você pode especificar a ação desejada aqui."
+  pt-PT: "A rotação de log limita o número de ficheiros de log que devem existir a qualquer momento. Quando novos ficheiros de log são criados, se o número total de ficheiros de log exceder o limite especificado, a ação especificada será executada. Pode especificar a ação desejada aqui."
+ logging_log_rotation_limit:
+  pt-BR: "A rotação de log limita o número de arquivos de log que devem existir a qualquer momento. Quando novos arquivos de log são criados, se o número total de arquivos de log exceder o limite especificado, a ação especificada será executada. Você pode especificar o limite desejado aqui. Um valor de 0 desativará a rotação de log."
+  pt-PT: "A rotação de log limita o número de ficheiros de log que devem existir a qualquer momento. Quando novos ficheiros de log são criados, se o número total de ficheiros de log exceder o limite especificado, a ação especificada será executada. Pode especificar o limite desejado aqui. Um valor de 0 desativará a rotação de log."
  logging_log_sanitisation:
   pt-BR: "Ao usar a página de arquivos de log do front-end para exibir dados de log, o CIDRAM sanitiza os dados de log antes de exibi-los, para proteger os usuários contra ataques XSS e outras ameaças potenciais que os dados de log podem conter. No entanto, por padrão, os dados não são sanitizados durante o registro. Isso é para assegurar que os dados de log sejam preservados com precisão, para auxiliar qualquer análise heurística ou forense que possa ser necessária no futuro. Se um usuário ler dados de log usando ferramentas externas que não realizem seu próprio processo de sanitização, ele pode ficar exposto a ataques XSS. Se necessário, você pode alterar o comportamento padrão usando esta diretiva de configuração. True = Sanitizar os dados ao registrá-los (os dados são preservados com menos precisão, mas o risco de XSS é menor). False = Não sanitizar os dados ao registrá-los (os dados são preservados com mais precisão, mas o risco de XSS é maior) [Padrão]."
   pt-PT: "Ao usar o front-end página para os ficheiros de log para exibir dados de log, o CIDRAM sanitiza os dados de log antes de exibi-los, para proteger os utilizadores contra ataques XSS e outras ameaças potenciais que os dados de log podem conter. No entanto, por padrão, os dados não são sanitizados durante o registro. Isso é para assegurar que os dados de log sejam preservados com precisão, para auxiliar qualquer análise heurística ou forense que possa ser necessária no futuro. No entanto, no caso de um utilizador tentar ler dados de log utilizando ferramentas externas, e se essas ferramentas externas não realizarem o seu próprio processo de sanitização, o usuário pode estar exposto a ataques XSS. Se necessário, pode alterar o comportamento padrão utilizando esta directiva de configuração. True = Sanitize dados ao registrá-lo (os dados são preservados com menos precisão, mas o risco de XSS é menor). False = Não sanitize dados ao registrá-lo (os dados são preservados com mais precisão, mas o risco de XSS é maior) [Padrão]."
@@ -493,7 +508,9 @@ config: !lazy
  shodandb_tr069_ports:
   pt-BR: "Uma lista, separada por vírgulas, de portas TR-069/CWMP (CPE WAN Management Protocol) e de quaisquer outras portas e/ou intervalos de portas a serem excluídos de quaisquer tipos de correspondências ou ações a serem executadas pelo módulo. Padrão = 7547 (a porta CWMP padrão/registrada na IANA) e 30005 (uma alternativa comum não padrão utilizada por alguns ISPs/dispositivos). A maioria dos provedores de internet residencial gerencia remotamente os roteadores dos clientes via CWMP (normalmente pela porta 7547), e assim, é normal e esperado que um roteador apresente essa porta aberta."
   pt-PT: "Uma lista, separada por vírgulas, de portas TR-069/CWMP (CPE WAN Management Protocol) e de quaisquer outras portas e/ou intervalos de portas a serem excluídos de quaisquer tipos de correspondências ou ações a serem executadas pelo módulo. Padrão = 7547 (a porta CWMP padrão/registrada na IANA) e 30005 (uma alternativa comum não padrão utilizada por alguns ISPs/dispositivos). A maioria dos fornecedores de internet residenciais gere remotamente os routers dos clientes via CWMP (normalmente através da porta 7547), pelo que ter esta porta aberta num router é normal e esperado."
- signatures: "Configuração para assinaturas, arquivos de assinaturas, módulos, etc."
+ signatures:
+  pt-BR: "Configuração para assinaturas, arquivos de assinaturas, módulos, etc."
+  pt-BR: "Configuração para assinaturas, ficheiros de assinaturas, módulos, etc."
  signatures_conflict_response:
   pt-BR: "Quando há muitas tentativas simultâneas de acessar os mesmos recursos (por exemplo, solicitações simultâneas para vários processos PHP na mesma máquina para os mesmos recursos), algumas dessas tentativas podem falhar. No caso raro e improvável de isso afetar arquivos de assinaturas ou módulos, o CIDRAM pode ser impedido de tomar uma decisão efetiva sobre a solicitação. Nesse caso, a solicitação deve ser bloqueada e, em caso afirmativo, qual mensagem de status HTTP o CIDRAM deve enviar?"
   pt-PT: "Quando existem muitas tentativas simultâneas de aceder aos mesmos recursos (por exemplo, solicitações simultâneos para vários processos PHP na mesma máquina para os mesmos recursos), algumas destas tentativas podem falhar. No caso raro e improvável de isto afetar ficheiros de assinatura ou módulos, o CIDRAM pode ser impedido de tomar uma decisão eficaz sobre a solicitação. Se isto acontecer, a solicitação deve ser bloqueado, e qual a mensagem de estado HTTP que o CIDRAM deve enviar?"
@@ -531,7 +548,9 @@ config: !lazy
  template_data: "Configuração para modelos e temas."
  template_data_block_event_title: "O título da página a ser exibido para eventos de bloqueio."
  template_data_captcha_title: "O título da página a ser exibido para solicitações CAPTCHA."
- template_data_css_url: "URL de arquivo CSS para temas personalizados."
+ template_data_css_url:
+  pt-BR: "URL de arquivo CSS para temas personalizados."
+  pt-PT: "URL de ficheiro CSS para temas personalizados."
  template_data_custom_footer:
   pt-BR: "Inserido como HTML no final de todas as páginas de "acesso negado". Isso pode ser útil caso você queira incluir um aviso legal, link de contato, informações comerciais ou algo semelhante em todas essas páginas."
   pt-PT: "Inserido como HTML no final de todas as páginas de "acesso negado". Isto pode ser útil caso queira incluir um aviso legal, link de contacto, informações comerciais ou algo semelhante em todas estas páginas."
@@ -553,6 +572,10 @@ config: !lazy
  verification_social_media:
   pt-BR: "Controles para verificar solicitações de plataformas de mídias sociais."
   pt-PT: "Controles para verificar solicitações de plataformas de media social."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "Você tem certeza de que deseja \"%s\"?"
  Delete: "Você tem certeza de que deseja deletar \"%s\"?"
@@ -572,7 +595,9 @@ field:
  Components: "Componentes"
  Confirm: "Confirme"
  Create new account: "Criar nova conta"
- Currently active signature files: "Arquivos de assinatura atualmente ativos"
+ Currently active signature files:
+  pt-BR: "Arquivos de assinatura atualmente ativos"
+  pt-PT: "Ficheiros de assinatura atualmente ativos"
  Deactivate: "Desativar"
  Delete account: "Deletar conta"
  Delete: "Deletar"
@@ -906,8 +931,8 @@ label:
  %s (Copy %s): "%s (Cópia %s)"
  %s (Copy): "%s (Cópia)"
  %s across %s file:
-  - "%s em %s arquivo"
-  - "%s em %s arquivos"
+  - {"pt-BR": "%s em %s arquivo", "pt-PT": "%s em %s ficheiro"}
+  - {"pt-BR": "%s em %s arquivos", "pt-PT": "%s em %s ficheiros"}
  %s is available (%s): "%s está disponível (%s)."
  %s is available: "%s está disponível."
  %s is not available: "%s não está disponível."
@@ -1036,8 +1061,12 @@ label:
  Never: "Nunca."
  Next: "Próxima:"
  No data available: "Nenhum dado disponível."
- No log file selected: "Não qualquer arquivo de log selecionado."
- No log files available: "Não quaisquer arquivos de log disponíveis."
+ No log file selected:
+  pt-BR: "Não qualquer arquivo de log selecionado."
+  pt-PT: "Não qualquer ficheiro de log selecionado."
+ No log files available:
+  pt-BR: "Não quaisquer arquivos de log disponíveis."
+  pt-PT: "Não quaisquer ficheiros de log disponíveis."
  None:
   pt-BR: "Nenhum.\nSe você quiser usar o módulo apenas para fins de denúncia, sem pesquisar nada, use isso."
   pt-PT: "Nenhum.\nSe quiser usar o módulo apenas para fins de denúncia, sem pesquisar nada, use isto."
@@ -1082,7 +1111,9 @@ label:
  Search Engine: "Motor de pesquisa"
  Search for: "Procurar:"
  See also: "Veja também:"
- Selected log file doesn_t exist: "O arquivo de log selecionado não existe!"
+ Selected log file doesn_t exist:
+  pt-BR: "O arquivo de log selecionado não existe!"
+  pt-PT: "O ficheiro de log selecionado não existe!"
  Show API message:
   pt-BR: "Mostrar mensagem da API?\nInstruções ao usuário, adequadas à API utilizada, sobre como concluir o CAPTCHA."
   pt-PT: "Mostrar mensagem API?\nInstruções ao utilizador, adequadas à API utilizada, sobre a completando do CAPTCHA."
@@ -1214,7 +1245,7 @@ link:
  Discussions: "Discussões"
  Documentation: "Documentação"
  Edit mode: "Modo de edição"
- File Manager: "Gerenciador de arquivos"
+ File Manager: {"pt-BR": "Gerenciador de arquivos", "pt-PT": "Gerenciador de ficheiros"}
  Get API key:
   pt-BR: "Se você ainda não tiver uma chave de API, clique aqui para obter uma."
   pt-PT: "Se ainda não tiver uma chave API, clique aqui para obter uma."
@@ -1224,7 +1255,7 @@ link:
  IP Tracking: {"pt-BR": "Monitoração IP", "pt-PT": "Monitorização IP"}
  Intersector: "Intersetor"
  Log Out: "Sair"
- Logs: "Arquivos de log"
+ Logs: {"pt-BR": "Arquivos de log", "pt-PT": "Ficheiros de log"}
  Range Tables: "Tabelas de alcance"
  Rate Limiting: "Limitação de taxa"
  Sections List: {"pt-BR": "Lista de seções", "pt-PT": "Lista de secções"}
@@ -1245,20 +1276,28 @@ macro: !lazy
   uninstall_l10n_fe: *RecommendFEOnlyNeeded
  Name:
   activate_modules: "Ative todos os módulos."
-  activate_signatures: "Ative todos os arquivos de assinaturas."
+  activate_signatures:
+   pt-BR: "Ative todos os arquivos de assinaturas."
+   pt-PT: "Ative todos os ficheiros de assinaturas."
   deactivate_modules: "Desative todos os módulos."
-  deactivate_signatures: "Desative todos os arquivos de assinaturas."
+  deactivate_signatures:
+   pt-BR: "Desative todos os arquivos de assinaturas."
+   pt-PT: "Desative todos os ficheiros de assinaturas."
   install_l10n_core: "Instale todos os L10N core disponíveis."
   install_l10n_fe: "Instale todos os L10N front-end disponíveis."
   install_modules: "Instale todos os módulos disponíveis."
-  install_signatures: "Instale todos os arquivos de assinaturas disponíveis."
+  install_signatures:
+   pt-BR: "Instale todos os arquivos de assinaturas disponíveis."
+   pt-PT: "Instale todos os ficheiros de assinaturas disponíveis."
   uninstall_l10n_core: "Desinstale todos os L10N core inativos."
   uninstall_l10n_fe: "Desinstale todos os L10N front-end inativos."
   uninstall_modules: "Desinstale todos os módulos inativos."
   uninstall_no_longer_available:
    pt-BR: "Desinstale componentes que não estão mais disponíveis."
    pt-PT: "Desinstale os componentes que já não estão disponíveis."
-  uninstall_signatures: "Desinstale todos os arquivos de assinaturas inativos."
+  uninstall_signatures:
+   pt-BR: "Desinstale todos os arquivos de assinaturas inativos."
+   pt-PT: "Desinstale todos os ficheiros de assinaturas inativos."
 msg_subject_2fa: "Autenticação de dois fatores"
 msg_template_2fa:
  pt-BR: |
@@ -1360,11 +1399,11 @@ response:
  Failed to update tracking: {"pt-BR": "Falha ao atualizar o rastreamento!", "pt-PT": "Falha ao atualizar a monitorização!"}
  Failed to update: "Atualização falhada!"
  Failed to upload: "Falha ao carregar!"
- File contains unexpected content: "Arquivo contém conteúdo inesperado!"
- File rejected: "Arquivo rejeitado"
- File successfully duplicated: "Arquivo duplicado com sucesso!"
- File successfully modified: "Arquivo modificado com sucesso!"
- File successfully uploaded: "Arquivo carregado com sucesso!"
+ File contains unexpected content: {"pt-BR": "Arquivo contém conteúdo inesperado!", "pt-PT": "Ficheiro contém conteúdo inesperado!"}
+ File rejected: {"pt-BR": "Arquivo rejeitado", "pt-PT": "Ficheiro rejeitado"}
+ File successfully duplicated: {"pt-BR": "Arquivo duplicado com sucesso!", "pt-PT": "Ficheiro duplicado com sucesso!"}
+ File successfully modified: {"pt-BR": "Arquivo modificado com sucesso!", "pt-PT": "Ficheiro modificado com sucesso!"}
+ File successfully uploaded: {"pt-BR": "Arquivo carregado com sucesso!", "pt-PT": "Ficheiro carregado com sucesso!"}
  Finished reading from %s: "Leitura de \"%s\" é feita."
  Finished writing to %s: "Gravação concluída em \"%s\"."
  I can_t write to %s, sorry: "Não consigo escrever para \"%s\", desculpe."
@@ -1411,7 +1450,9 @@ response:
  The IP address, %s, successfully reported: "O endereço IP, %s, denunciado com sucesso!"
  The report has not been enqueued: "A denúncia não foi enfileirada."
  The same IP address can be reported only once every 15 minutes: "O mesmo endereço IP pode ser denunciado apenas uma vez a cada 15 minutos. A denúncia foi enfileirada e o CIDRAM tentará enviá-lo posteriormente."
- The targeted file_s size exceeds PHP_s memory limit: "O tamanho do arquivo de destino excede o limite de memória do PHP!"
+ The targeted file_s size exceeds PHP_s memory limit:
+  pt-BR: "O tamanho do arquivo de destino excede o limite de memória do PHP!"
+  pt-PT: "O tamanho do ficheiro de destino excede o limite de memória do PHP!"
  There aren_t currently any auxiliary rules: "Atualmente não há quaisquer regras auxiliares."
  There_s nothing to analyse, sorry: "Não há nada para analisar, desculpe."
  There_s nothing to print, sorry: "Não há nada para imprimir, desculpe."
@@ -1572,7 +1613,9 @@ tip:
  Intersector:
   pt-BR: "O intersetor pode ser usado para determinar os fatores comuns de dois conjuntos de alcances."
   pt-PT: "O intersetor pode ser utilizado para determinar os fatores comuns de dois conjuntos de alcances."
- Logs: "Selecionar um arquivo de log da lista abaixo para visualizar o conteúdo desse arquivo de log."
+ Logs:
+  pt-BR: "Selecionar um arquivo de log da lista abaixo para visualizar o conteúdo desse arquivo de log."
+  pt-PT: "Selecionar um ficheiro de log da lista abaixo para visualizar o conteúdo desse ficheiro de log."
  Note that the exact value of this statistic will be the same as that shown at the statistics page at the time the rule is processed: "Note que o valor exato desta estatística será o mesmo que o apresentado na página de estatísticas no momento em que a regra é processada."
  Number of seconds until it expires: "Número de segundos até expirar."
  Numeric comparison:

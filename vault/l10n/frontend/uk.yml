@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Ukrainian language data for the front-end (last modified: 2026.12.16).
+# This file: Ukrainian language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -61,6 +61,7 @@ Extended Description: !lazy
  Cookie scanner module: "Забезпечує обмежений захист від небезпечних файлів cookie."
  HTTP version checker module: "Дозволяє блокувати певні протоколи та версії HTTP за допомогою конфігурації CIDRAM."
  IP-API module: "Використовує {{Links.IP-API}} API щоб надати можливість пошуку за ASN і кодами країни для CIDRAM, таким чином дозволяючи ASN і країни бути заблокованими або додавати в білий список через конфігурацію CIDRAM, і надаючи засоби перевірки соціальних мереж для перевірки запитів Facebook. Якщо ви використовуєте цей модуль, вам не знадобиться застосовувати модулі BGPView, IP2Location.io або VPNDetection для визначення ASN чи коду країни."
+ IP2Location.io module: "Використовує {{Links.IP2LocationIO}} API для виявлення проксі-серверів і вузли Tor, а також для визначення ASN і коду країни для CIDRAM. Це дозволяє блокувати або додавати до «білого списку» проксі-сервери, вузли Tor, ASN і країни через конфігурацію CIDRAM, а також забезпечує механізм перевірки запитів від Facebook. Працює без ключа API, а безкоштовний ключ API збільшує ліміт запитів. Якщо ви використовуєте цей модуль, вам не знадобиться застосовувати модулі BGPView, IP-API або VPNDetection для визначення ASN чи коду країни."
  IPv4: &ExtDesCloud "Блокує небажані хмарні служби та нелюдські кінцеві точки."
  IPv4-Bogons: &ExtDesBogons "Блокує bogon/martian CIDR."
  IPv4-ISPs: &ExtDesISPs "Блокує небезпечних і схильних до спаму інтернет-провайдерів (включає multiplay мережу, які можуть містити як людські, так і нелюдські кінцеві точки)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "Перевіряє IP-адресу запиту через API Shodan InternetDB."
  Stop Forum Spam module: "Захищає сторінки реєстрації та входу від IP-адрес, указаних SFS."
  Tor blocker module: "Забороняє доступ із вузлів виходу Tor."
+ VPNDetection module: "Використовує {{Links.VPNDetection}} API щоб надати можливість пошуку за ASN і кодами країни для CIDRAM, таким чином дозволяючи ASN і країни бути заблокованими або додавати в білий список через конфігурацію CIDRAM, і надаючи засоби перевірки соціальних мереж для перевірки запитів Facebook. Якщо ви використовуєте цей модуль, вам не знадобиться застосовувати модулі BGPView, IP-API або IP2Location.io для визначення ASN чи коду країни."
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -268,6 +270,10 @@ config: !lazy
  general_time_format: "Формат позначення дати/часу, який використовується CIDRAM. Додаткові опції можуть бути додані за запитом."
  general_time_offset: "Зміщення часового поясу в хвилинах."
  general_timezone: "Часовий пояс для використання (наприклад, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, тощо). Вкажіть «SYSTEM», щоб PHP автоматично обробив це за вас."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "Конфігурація для модуля IP-API (забезпечує ASN і засіб пошуку коду країни для CIDRAM)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -370,6 +376,10 @@ config: !lazy
  verification_other: "Елементи керування для перевірки інших видів запитів, де це можливо."
  verification_search_engines: "Елементи керування для перевірки запитів від пошукових систем."
  verification_social_media: "Елементи керування для перевірки запитів із платформ соціальних мереж."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "Ви впевнені, що хочете «%s»?"
  Delete: "Ви впевнені, що хочете видаліть «%s»?"

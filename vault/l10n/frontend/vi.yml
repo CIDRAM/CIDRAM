@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Vietnamese language data for the front-end (last modified: 2026.12.16).
+# This file: Vietnamese language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -61,6 +61,7 @@ Extended Description: !lazy
  Cookie scanner module: "Cung cấp một số bảo vệ hạn chế đối với cookie nguy hiểm."
  HTTP version checker module: "Bạn có thể chặn các giao thức và phiên bản HTTP cụ thể thông qua cấu hình CIDRAM."
  IP-API module: "Tận dụng API {{Links.IP-API}} để cung cấp phương tiện tra cứu mã quốc gia và ASN cho CIDRAM, cho phép các ASN và quốc gia bị chặn hay đưa vào danh sách trắng thông qua cấu hình CIDRAM, và cung cấp một phương tiện để xác minh mạng xã hội để xác minh các yêu cầu của Facebook. Nếu sử dụng mô-đun này, bạn sẽ không cần dùng đến các mô-đun BGPView, IP2Location.io hay VPNDetection để tra cứu mã ASN hoặc mã quốc gia."
+ IP2Location.io module: "Tận dụng API {{Links.IP2LocationIO}} để cung cấp tính năng phát hiện proxy và Tor, cũng như tra cứu ASN và mã quốc gia cho CIDRAM. Nhờ đó, người dùng có thể chặn hoặc đưa vào danh sách trắng các proxy, mạng Tor, ASN và quốc gia thông qua cấu hình CIDRAM. Ngoài ra, còn có một phương thức để xác minh các yêu cầu từ Facebook. Hoạt động mà không cần khóa API, còn khóa API miễn phí sẽ giúp nâng cao giới hạn tra cứu. Nếu sử dụng mô-đun này, bạn sẽ không cần dùng đến các mô-đun BGPView, IP-API hay VPNDetection để tra cứu mã ASN hoặc mã quốc gia."
  IPv4: &ExtDesCloud "Chặn dịch vụ điện toán đám mây không mong muốn và thiết bị đầu cuối không phải con người."
  IPv4-Bogons: &ExtDesBogons "Chặn các CIDR bogon/martian."
  IPv4-ISPs: &ExtDesISPs "Chặn ISP nguy hiểm và gửi thư rác (bao gồm các mạng nhiều chơi, có thể chứa cả điểm cuối của con người và không con người)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "Tra cứu địa chỉ IP của yêu cầu thông qua API Shodan InternetDB."
  Stop Forum Spam module: "Bảo vệ các trang đăng ký và đăng nhập đối với các địa chỉ IP do SFS liệt kê."
  Tor blocker module: "Cấm truy cập từ các nút thoát Tor."
+ VPNDetection module: "Tận dụng API {{Links.VPNDetection}} để cung cấp phương tiện tra cứu mã quốc gia và ASN cho CIDRAM, cho phép các ASN và quốc gia bị chặn hay đưa vào danh sách trắng thông qua cấu hình CIDRAM, và cung cấp một phương tiện để xác minh mạng xã hội để xác minh các yêu cầu của Facebook. Nếu sử dụng mô-đun này, bạn sẽ không cần dùng đến các mô-đun BGPView, IP-API hay IP2Location.io để tra cứu mã ASN hoặc mã quốc gia."
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -267,6 +269,10 @@ config: !lazy
  general_time_format: "Định dạng ngày/giờ tháng sử dụng bởi CIDRAM. Tùy chọn bổ sung có thể được bổ sung theo yêu cầu."
  general_time_offset: "Múi giờ bù đắp trong phút."
  general_timezone: "Điều này được sử dụng để chỉ định múi giờ sử dụng (ví dụ, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, vv). Chỉ định "SYSTEM" để cho phép PHP tự động xử lý việc này cho bạn."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "Cấu hình cho mô-đun IP-API (cung cấp cơ sở tra cứu cho ASN và mã quốc gia cho CIDRAM)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -369,6 +375,10 @@ config: !lazy
  verification_other: "Điều khiển cho xác minh các loại yêu cầu khác nếu có thể."
  verification_search_engines: "Điều khiển cho xác minh các yêu cầu từ các máy tìm kiếm."
  verification_social_media: "Điều khiển cho xác minh các yêu cầu từ các nền tảng truyền thông xã hội."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "Bạn có chắc chắn muốn \"%s\" không?"
  Delete: "Bạn có chắc chắn muốn xóa \"%s\" không?"

@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Turkish language data for the front-end (last modified: 2026.12.16).
+# This file: Turkish language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -61,6 +61,7 @@ Extended Description: !lazy
  Cookie scanner module: "Tehlikeli çerezlere karşı bazı sınırlı koruma sağlar."
  HTTP version checker module: "CIDRAM yapılandırması aracılığıyla belirli protokolleri ve HTTP sürümlerini engellemeyi mümkün kılar."
  IP-API module: "CIDRAM için ASN ve ülke kodu arama olanağı sağlamak için {{Links.IP-API}} API'den yararlanır, ASN'lerin ve ülkelerin CIDRAM yapılandırması aracılığıyla engellenmesini veya beyaz listeye eklenmesini sağlamak, ve Facebook isteklerini doğrulamak için sosyal ağ doğrulaması için bir araç sağlamak. Bu modülü kullanırsanız, ASN veya ülke kodu sorgulamaları için BGPView, IP2Location.io ya da VPNDetection modüllerini kullanmanıza gerek kalmayacaktır."
+ IP2Location.io module: "CIDRAM için vekiller ve Tor tespiti sağlamanın yanı sıra, ASN ve ülke kodu sorgulama imkânı sunmak adına {{Links.IP2LocationIO}} API'sinden yararlanır. Bununla birlikte, vekiller, Tor düğümleri, ASN'ler ve ülkeler, CIDRAM yapılandırması aracılığıyla engellenebilir veya beyaz listeye eklenebilir. Ayrıca, Facebook'tan gelen istekleri doğrulamanın bir yolunu da sunar. API anahtarı olmadan da çalışır, ve ücretsiz bir API anahtarı ise sorgulama sınırını yükseltir. Bu modülü kullanırsanız, ASN veya ülke kodu sorgulamaları için BGPView, IP-API ya da VPNDetection modüllerini kullanmanıza gerek kalmayacaktır."
  IPv4: &ExtDesCloud "İstenmeyen bulut servislerini ve insan olmayan uç noktaları engeller."
  IPv4-Bogons: &ExtDesBogons "Bogon/martian CIDR'leri engeller."
  IPv4-ISPs: &ExtDesISPs "Tehlikeli ve spam yapan ISS'leri engeller (çoklu hizmet ağları içerir; bunlar insan ve ayrıca insan dışı uç noktaları içerebilir)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "İsteğin IP adresini Shodan InternetDB API'si üzerinden sorgular."
  Stop Forum Spam module: "SFS tarafından listelenen IP'lere karşı kayıt ve oturum açma sayfalarını korur."
  Tor blocker module: "Tor çıkış düğümlerinden erişimi yasaklar."
+ VPNDetection module: "CIDRAM için ASN ve ülke kodu arama olanağı sağlamak için {{Links.VPNDetection}} API'den yararlanır, ASN'lerin ve ülkelerin CIDRAM yapılandırması aracılığıyla engellenmesini veya beyaz listeye eklenmesini sağlamak, ve Facebook isteklerini doğrulamak için sosyal ağ doğrulaması için bir araç sağlamak. Bu modülü kullanırsanız, ASN veya ülke kodu sorgulamaları için BGPView, IP-API ya da IP2Location.io modüllerini kullanmanıza gerek kalmayacaktır."
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -268,6 +270,10 @@ config: !lazy
  general_time_format: "CIDRAM tarafından kullanılan tarih/saat gösterimi biçimi. İsteğe bağlı olarak ek seçenekler eklenebilir."
  general_time_offset: "Dakika cinsinden zaman dilimi farkı."
  general_timezone: "Kullanılacak saat dilimini belirtir (örneğin, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, vb). PHP'nin bunu sizin için otomatik olarak yapmasına izin vermek için "SYSTEM" i belirtin."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "IP-API modülü için yapılandırma (CIDRAM için bir ASN ve ülke kodu arama olanağı sağlar)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -370,6 +376,10 @@ config: !lazy
  verification_other: "Mümkün olduğunda diğer türdeki istekleri doğrulamak için kontroller."
  verification_search_engines: "Arama motorlarından gelen istekleri doğrulamak için kontroller."
  verification_social_media: "Sosyal medya platformlarından gelen istekleri doğrulamak için kontroller."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "\"%s\" istediğinizden emin misiniz?"
  Delete: "\"%s\"yı silmek istediğinizden emin misiniz?"

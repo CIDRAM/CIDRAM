@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Polish language data for the front-end (last modified: 2026.12.16).
+# This file: Polish language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -61,6 +61,7 @@ Extended Description: !lazy
  Cookie scanner module: "Zapewnia pewne ograniczone zabezpieczenia przed niebezpiecznymi plikami cookie."
  HTTP version checker module: "Umożliwia blokowanie określonych protokołów i wersji HTTP poprzez konfigurację CIDRAM."
  IP-API module: "Wykorzystuje API {{Links.IP-API}} do zapewnienia dla CIDRAM funkcjonalności wyszukiwania dla ASN i kodu kraju, który umożliwia blokowanie ASN i krajów lub umieszczanie ich na białej liście za pomocą konfiguracji CIDRAM oraz zapewnia sposób weryfikacji żądań z sieci społecznościowych, takich jak Facebook. Jeśli korzystasz z tego modułu, nie będzie już konieczne używanie modułów BGPView, IP2Location.io ani VPNDetection do sprawdzania numeru ASN lub kodu kraju."
+ IP2Location.io module: "Wykorzystuje API {{Links.IP2LocationIO}} do wykrywania serwerów proxy oraz sieci Tor, a także umożliwia sprawdzanie numerów ASN i kodów krajów w ramach systemu CIDRAM. Pozwala to na blokowanie lub dodawanie do „białej listy” serwerów proxy, węzłów sieci Tor, określonych numerów ASN oraz krajów za pomocą konfiguracji CIDRAM, a także zapewnia mechanizm weryfikacji za pośrednictwem portali społecznościowych, służący do potwierdzania zapytań pochodzących z serwisu Facebook. Działa bez klucza API, a darmowy klucz API zwiększa limit zapytań. Jeśli korzystasz z tego modułu, nie będzie już konieczne używanie modułów BGPView, IP-API ani VPNDetection do sprawdzania numeru ASN lub kodu kraju."
  IPv4: &ExtDesCloud "Blokuje niechciane usługi w chmurze i punkty końcowe inne niż ludzkie."
  IPv4-Bogons: &ExtDesBogons "Blokuje bogid/marsjańskie CIDR."
  IPv4-ISPs: &ExtDesISPs "Blokuje niebezpieczne i spamerscy dostawcy usług internetowych (obejmuje sieci typu multiplay, które mogą zawierać zarówno ludzkie, jak i inne niż ludzkie punkty końcowe)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "Sprawdza adres IP żądania w API Shodan InternetDB."
  Stop Forum Spam module: "Chroni strony rejestracji i logowania przed adresami IP wymienionymi przez SFS."
  Tor blocker module: "Zabrania dostępu z węzłów wyjściowych Tora."
+ VPNDetection module: "Wykorzystuje API {{Links.VPNDetection}} do zapewnienia dla CIDRAM funkcjonalności wyszukiwania dla ASN i kodu kraju, który umożliwia blokowanie ASN i krajów lub umieszczanie ich na białej liście za pomocą konfiguracji CIDRAM oraz zapewnia sposób weryfikacji żądań z sieci społecznościowych, takich jak Facebook. Jeśli korzystasz z tego modułu, nie będzie już konieczne używanie modułów BGPView, IP-API ani IP2Location.io do sprawdzania numeru ASN lub kodu kraju."
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -252,7 +254,7 @@ config: !lazy
  general_fields: "Kontrole na polach podczas imprez blokowych (gdy żądanie jest zablokowane)."
  general_force_hostname_lookup: "Wymuszać wyszukiwanie nazw hostów? True (Prawdziwe) = Tak; False (Fałszywy) = Nie [Domyślna]. Wyszukiwanie nazw hostów jest zwykle wykonywane „na żądanie”, ale można je wymusić dla wszystkich żądań. Może to być przydatne jako sposób na dostarczenie bardziej szczegółowych informacji w plikach dziennika, ale może również mieć nieco negatywny wpływ na wydajność."
  general_http_response_header_code: "Który komunikat o stanie HTTP powinien wysłać CIDRAM podczas blokowania żądań?"
- general_ipaddr: "Gdzie znaleźć adres IP żądań połączenia? (Przydatny w przypadku usług takich jak Cloudflare). Domyślna = REMOTE_ADDR. OSTRZEŻENIE: Nie zmieniaj tego, jeśli nie wiesz, co robisz!"
+ general_ipaddr: "Gdzie znaleźć adres IP żądań połączenia? Przydatny w przypadku usług takich jak Cloudflare. Domyślna = REMOTE_ADDR. OSTRZEŻENIE: Nie zmieniaj tego, jeśli nie wiesz, co robisz!"
  general_lang: "Określ domyślny język dla CIDRAM."
  general_lang_override: "Kiedy to możliwe, lokalizuj według HTTP_ACCEPT_LANGUAGE? True (Prawdziwe) = Tak [Domyślna]; False (Fałszywy) = Nie."
  general_numbers: "Jak wolisz wyświetlać liczby? Wybierz przykład, który wygląda najlepiej dla Ciebie."
@@ -267,6 +269,10 @@ config: !lazy
  general_time_format: "Format notacja daty/godziny używany przez CIDRAM. Dodatkowe opcje mogą być dodane na życzenie."
  general_time_offset: "Przesunięcie strefy czasowej w minutach."
  general_timezone: "Służy do określania używanej strefy czasowej (np., Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, itp). Podaj „SYSTEM”, aby PHP mógł to zrobić automatycznie."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "Konfiguracja dla modułu IP-API (zapewnia funkcjonalność wyszukiwania ASN i kodu kraju dla CIDRAM)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -369,6 +375,10 @@ config: !lazy
  verification_other: "Kontrolki do weryfikacji innych rodzajów żądań tam, gdzie to możliwe."
  verification_search_engines: "Kontrolki do weryfikacji żądań z wyszukiwarek."
  verification_social_media: "Kontrolki do weryfikacji żądań z platform mediów społecznościowych."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "Czy na pewno chcesz „%s”?"
  Delete: "Czy na pewno chcesz usunąć „%s”?"

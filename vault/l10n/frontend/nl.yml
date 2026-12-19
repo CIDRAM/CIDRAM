@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Dutch language data for the front-end (last modified: 2026.12.16).
+# This file: Dutch language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -255,7 +255,7 @@ config: !lazy
  general_fields: "Controles voor de velden tijdens blokgebeurtenissen (wanneer een verzoek wordt geblokkeerd)."
  general_force_hostname_lookup: "Hostnaamlookups afdwingen? True = Ja; False = Nee [Standaard]. Hostnaamlookups worden normaal gesproken alleen uitgevoerd wanneer dat nodig is, maar kunnen voor alle verzoeken worden afgedwongen. Dit kan nuttig zijn om meer gedetailleerde informatie in de logbestanden te verstrekken, maar kan ook een licht negatief effect hebben op de prestaties."
  general_http_response_header_code: "Welk HTTP-statusbericht moet CIDRAM verzenden bij het blokkeren van verzoeken?"
- general_ipaddr: "Waar is het IP-adres van inkomende verzoeken te vinden? (Handig voor diensten zoals Cloudflare.) Standaard = REMOTE_ADDR. WAARSCHUWING: Verander dit niet, tenzij u de gevolgen begrijpt."
+ general_ipaddr: "Waar is het IP-adres van inkomende verzoeken te vinden? Handig voor diensten zoals Cloudflare. Standaard = REMOTE_ADDR. WAARSCHUWING: Verander dit niet, tenzij u de gevolgen begrijpt."
  general_lang: "Geef de standaardtaal voor CIDRAM op."
  general_lang_override: "Waar mogelijk lokaliseren volgens HTTP_ACCEPT_LANGUAGE? True = Ja [Standaard]; False = Nee."
  general_numbers: "Hoe wilt u dat getallen worden weergegeven? Selecteer het voorbeeld dat u het meest correct lijkt."
@@ -270,6 +270,10 @@ config: !lazy
  general_time_format: "De datumnotatie die door CIDRAM wordt gebruikt. Extra opties kunnen op aanvraag worden toegevoegd."
  general_time_offset: "Tijdzone-offset in minuten."
  general_timezone: "Dit wordt gebruikt om de te gebruiken tijdzone op te geven (bijv. Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, enz.). Geef "SYSTEM" op om PHP dit automatisch voor u te laten afhandelen."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "Configuratie voor de IP-API-module (biedt een zoekfunctie voor ASN en landcodes voor CIDRAM)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -372,6 +376,10 @@ config: !lazy
  verification_other: "Controles voor het verifiëren van andere soorten verzoeken waar mogelijk."
  verification_search_engines: "Controles voor het verifiëren van verzoeken van zoekmachines."
  verification_social_media: "Controles voor het verifiëren van verzoeken van sociale mediaplatforms."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "Weet u zeker dat u wilt \"%s\"?"
  Delete: "Weet u zeker dat u \"%s\" wilt verwijderen?"

@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Bulgarian language data for the front-end (last modified: 2026.12.16).
+# This file: Bulgarian language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "Атаки на уеб приложения (сондиране за уязвимости или експлойти за използване срещу инсталирани уеб приложения, CMS, или решения за електронна търговия, напр., WordPress, Drupal, phpMyAdmin, и т.н)."
 Extended Description: !lazy
  AbuseIPDB module: "Блокира заявки от IP адреси, изброени в AbuseIPDB."
- BGPView module: "Използва {{Links.BGPView}} API, за да предостави средство за търсене на ASN и код на държава за CIDRAM, позволявайки ASN и държави да бъдат блокирани или включени в белия списък чрез конфигурацията на CIDRAM и предоставя средство за проверка на социалните мрежи за проверка на заявки във Facebook. Ако използвате този модул, няма да е необходимо да използвате модулите IP-API, IP2Location.io или VPNDetection за справки относно ASN или код на държава."
+ BGPView module: "Използва API на {{Links.BGPView}} за да предостави средство за търсене на ASN и код на държава за CIDRAM, позволявайки ASN и държави да бъдат блокирани или включени в белия списък чрез конфигурацията на CIDRAM и предоставя средство за проверка на социалните мрежи за проверка на заявки във Facebook. Ако използвате този модул, няма да е необходимо да използвате модулите IP-API, IP2Location.io или VPNDetection за справки относно ASN или код на държава."
  Bad TLDs blocker module: "Блокира хостове, принадлежащи към TLD, често използвани от спамъри, хакери и други нечестиви субекти."
  Bad hosts blocker module: "Блокира хостове, често използвани от спамери, хакери и други нечестиви субекти."
  Bot user agents module: "Блокира потребителски агенти, свързани с нежелани ботове и нечестиви субекти."
@@ -60,7 +60,8 @@ Extended Description: !lazy
  Bypasses: "Стандартните файлове за заобикаляне на сигнатура, обикновено включени в основния пакет."
  Cookie scanner module: "Предоставя някои ограничени защити срещу опасни бисквитки."
  HTTP version checker module: "Дава възможност за блокиране на конкретни протоколи и HTTP версии чрез конфигурацията на CIDRAM."
- IP-API module: "Използва {{Links.IP-API}} API, за да предостави средство за търсене на ASN и код на държава за CIDRAM, позволявайки ASN и държави да бъдат блокирани или включени в белия списък чрез конфигурацията на CIDRAM и предоставя средство за проверка на социалните мрежи за проверка на заявки във Facebook. Ако използвате този модул, няма да е необходимо да използвате модулите BGPView, IP2Location.io или VPNDetection за справки относно ASN или код на държава."
+ IP-API module: "Използва API на {{Links.IP-API}} за да предостави средство за търсене на ASN и код на държава за CIDRAM, позволявайки ASN и държави да бъдат блокирани или включени в белия списък чрез конфигурацията на CIDRAM и предоставя средство за проверка на социалните мрежи за проверка на заявки във Facebook. Ако използвате този модул, няма да е необходимо да използвате модулите BGPView, IP2Location.io или VPNDetection за справки относно ASN или код на държава."
+ IP2Location.io module: "Използва API на {{Links.IP2LocationIO}} за откриване на прокси сървъри и Tor, както и за проверка на ASN и кодове на държави в рамките на CIDRAM. Това позволява блокиране или добавяне в „белия списък“ на проксита, Tor мрежи, ASN и държави чрез конфигурацията на CIDRAM, като същевременно предоставя механизъм за проверка чрез социални мрежи за верифициране на заявки от Facebook. Работи без API ключ, а безплатен API ключ увеличава лимита за заявки. Ако използвате този модул, няма да е необходимо да използвате модулите BGPView, IP-API или VPNDetection за справки относно ASN или код на държава."
  IPv4: &ExtDesCloud "Блокира нежелани облачни услуги и нечовешки крайни точки."
  IPv4-Bogons: &ExtDesBogons "Блокира богон/марсиански CIDR."
  IPv4-ISPs: &ExtDesISPs "Блокира опасни и спам интернет доставчици (включва мрежи, които могат да съдържат както човешки, така и нечовешки крайни точки)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "Проверява IP адреса на заявката чрез API-то на Shodan InternetDB."
  Stop Forum Spam module: "Защитава страниците за регистрация и влизане срещу IP адреси, изброени от SFS."
  Tor blocker module: "Забранява достъпа от изходните възли на Tor."
+ VPNDetection module: "Използва API на {{Links.VPNDetection}} за да предостави средство за търсене на ASN и код на държава за CIDRAM, позволявайки ASN и държави да бъдат блокирани или включени в белия списък чрез конфигурацията на CIDRAM и предоставя средство за проверка на социалните мрежи за проверка на заявки във Facebook. Ако използвате този модул, няма да е необходимо да използвате модулите BGPView, IP-API или IP2Location.io за справки относно ASN или код на държава."
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -250,7 +252,7 @@ config: !lazy
  general_fields: "Контроли за полетата по време на блокови събития (когато дадена заявка е блокирана)."
  general_force_hostname_lookup: "Принудително търсене на име на хост? True (Вярно) = Да; False (Невярно) = Не [Стандарт]. Търсенето на име на хост обикновено се извършва на база „при необходимост“, но може да бъде принудително за всички заявки. Това може да е полезно като средство за предоставяне на по-подробна информация в регистрационните файлове, но може също така да има леко отрицателен ефект върху производителността."
  general_http_response_header_code: "Кое HTTP съобщение за статус трябва да изпраща CIDRAM при блокиране на заявки?"
- general_ipaddr: "Къде да намеря IP адреса на входящи заявки? (Полезно за услуги като Cloudflare). Стандарт = REMOTE_ADDR. ВНИМАНИЕ: Не променяйте това, ако не знаете какво правите!"
+ general_ipaddr: "Къде да намеря IP адреса на входящи заявки? Полезно за услуги като Cloudflare. Стандарт = REMOTE_ADDR. ВНИМАНИЕ: Не променяйте това, ако не знаете какво правите!"
  general_lang: "Посочете стандартния език за CIDRAM."
  general_lang_override: "Да се локализира според HTTP_ACCEPT_LANGUAGE, когато е възможно? True (Вярно) = Да [Стандарт]; False (Невярно) = Не."
  general_numbers: "Как предпочитате да се показват числата? Изберете примера, който ви се струва най-правилен."
@@ -265,6 +267,10 @@ config: !lazy
  general_time_format: "Форматът за нотиране на дата/час, използван от CIDRAM. Допълнителни опции могат да бъдат добавени при поискване."
  general_time_offset: "Отместване на часовата зона в минути."
  general_timezone: "Това се използва за указване на часовата зона, която да се използва (напр., Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, и т.н). Посочете „SYSTEM“, за да позволите на PHP да се справи с това автоматично."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "Конфигурация за IP-API модула (осигурява средство за търсене на ASN и код на държава за CIDRAM)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -367,6 +373,10 @@ config: !lazy
  verification_other: "Контроли за проверка на други видове заявки, където е възможно."
  verification_search_engines: "Контроли за проверка на заявки от търсачките."
  verification_social_media: "Контроли за проверка на заявки от социални медийни платформи."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "Сигурни ли сте, че искате да „%s“?"
  Delete: "Сигурни ли сте, че искате да изтриете „%s“?"

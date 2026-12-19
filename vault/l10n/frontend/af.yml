@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Afrikaans language data for the front-end (last modified: 2026.12.16).
+# This file: Afrikaans language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -61,6 +61,7 @@ Extended Description: !lazy
  Cookie scanner module: "Bied beperkte beskerming teen gevaarlike koekies."
  HTTP version checker module: "Maak dit moontlik om spesifieke protokolle en HTTP-weergawes te blokkeer deur die CIDRAM-konfigurasie."
  IP-API module: "Gebruik die {{Links.IP-API}}-API om 'n ASN en landkode opsoekfasiliteit vir CIDRAM te verskaf, wat dit moontlik maak om ASN'e en lande via die CIDRAM-konfigurasie geblokkeer of gewitlys te word, en die verskaffing van 'n manier om versoeke van Facebook en ander sosiale versoeke te verifieer. As jy hierdie module gebruik, hoef jy nie die BGPView-, IP2Location.io- of VPNDetection-modules te gebruik vir ASN- of landkode-opsoeke nie."
+ IP2Location.io module: "Maak gebruik van die {{Links.IP2LocationIO}}-API om opsporing van instaanbedieners en Tor te bied, sowel as 'n opsoekfasiliteit vir ASN's en landkodes vir CIDRAM. Dit maak dit moontlik om instaanbedieners, Tor, ASN's en lande deur middel van die CIDRAM-konfigurasie te blokkeer of op 'n witlys te plaas, en bied 'n meganisme vir sosiale netwerk-verifikasie om Facebook-versoeke te verifieer. Werk sonder 'n API-sleutel, en 'n gratis API-sleutel verhoog die soeklimiet. As jy hierdie module gebruik, hoef jy nie die BGPView-, IP-API- of VPNDetection-modules te gebruik vir ASN- of landkode-opsoeke nie."
  IPv4: &ExtDesCloud "Blokkeer ongewenste wolkdienste en nie-menslike eindpunte."
  IPv4-Bogons: &ExtDesBogons "Blokkeer bogon/mars CIDR's."
  IPv4-ISPs: &ExtDesISPs "Blokkeer gevaarlike en spamagtige ISP's (sluit multispeler-netwerke in, wat beide menslike en nie-menslike eindpunte kan bevat)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "Soek die IP-adres van die versoek op via die Shodan InternetDB-API."
  Stop Forum Spam module: "Beskerm registrasie en intekenbladsye teen IP's wat deur SFS gelys word."
  Tor blocker module: "Verbied toegang vanaf Tor-uitgangsnodusse."
+ VPNDetection module: "Gebruik die {{Links.VPNDetection}}-API om 'n ASN en landkode opsoekfasiliteit vir CIDRAM te verskaf, wat dit moontlik maak om ASN'e en lande via die CIDRAM-konfigurasie geblokkeer of gewitlys te word, en die verskaffing van 'n manier om versoeke van Facebook en ander sosiale versoeke te verifieer. As jy hierdie module gebruik, hoef jy nie die BGPView-, IP-API- of IP2Location.io-modules te gebruik vir ASN- of landkode-opsoeke nie."
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -251,7 +253,7 @@ config: !lazy
  general_fields: "Kontroles vir die velde tydens blokgebeure (wanneer 'n versoek geblokkeer word)."
  general_force_hostname_lookup: "Dwing gasheernaam-opsoeke? True = Ja; False = Nee [Verstek]. Gasheernaam-soektogte word normaalweg uitgevoer op 'n basis soos benodig, maar kan gedwing word vir alle versoeke. Dit kan nuttig wees as 'n manier om meer gedetailleerde inligting in die loglêers te verskaf, maar kan ook 'n effens negatiewe uitwerking op prestasie hê."
  general_http_response_header_code: "Watter HTTP-statusboodskap moet CIDRAM stuur wanneer versoeke geblokkeer word?"
- general_ipaddr: "Waar om die IP-adres van inkomende versoeke te vind? (Nuttig vir dienste soos Cloudflare). Verstek = REMOTE_ADDR. WAARSKUWING: Moenie dit verander tensy jy weet wat jy doen nie!"
+ general_ipaddr: "Waar om die IP-adres van inkomende versoeke te vind? Nuttig vir dienste soos Cloudflare. Verstek = REMOTE_ADDR. WAARSKUWING: Moenie dit verander tensy jy weet wat jy doen nie!"
  general_lang: "Spesifiseer die verstektaal vir CIDRAM."
  general_lang_override: "Lokaliseer volgens HTTP_ACCEPT_LANGUAGE waar moontlik? True = Ja [Verstek]; False = Nee."
  general_numbers: "Hoe verkies jy dat getalle vertoon word? Kies die voorbeeld wat vir jou die korrekste lyk."
@@ -266,6 +268,10 @@ config: !lazy
  general_time_format: "Die datum/tyd-notasieformaat wat deur CIDRAM gebruik word. Bykomende opsies kan op versoek bygevoeg word."
  general_time_offset: "Tydsone verskil in minute."
  general_timezone: "Dit word gebruik om die tydsone te spesifiseer (bv., Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, ens). Spesifiseer "SYSTEM" om PHP dit outomaties vir jou te laat hanteer."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "Konfigurasie vir die IP-API module (bied 'n ASN en landkode opsoekfasiliteit vir CIDRAM)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -368,6 +374,10 @@ config: !lazy
  verification_other: "Kontroles om ander soorte versoeke waar moontlik te verifieer."
  verification_search_engines: "Kontroles vir die verifikasie van versoeke vanaf soekenjins."
  verification_social_media: "Kontroles vir die verifikasie van versoeke vanaf sosiale media-platforms."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "Is jy seker jy wil \"%s\"?"
  Delete: "Is jy seker jy wil \"%s\" uitvee?"

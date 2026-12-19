@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Farsi language data for the front (last modified: 2026.12.16).
+# This file: Farsi language data for the front (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -61,6 +61,7 @@ Extended Description: !lazy
  Cookie scanner module: "محافظت های محدودی در برابر کوکی های خطرناک ارائه می دهد."
  HTTP version checker module: "مسدود کردن پروتکل‌های خاص و نسخه‌های HTTP را از طریق پیکربندی CIDRAM ممکن می‌سازد."
  IP-API module: "از API {{Links.IP-API}} برای ارائه تسهیلات جستجوی ASN و کد کشور برای CIDRAM استفاده می‌کند، این امکان را می دهد که ASN ها و کشورها از طریق پیکربندی CIDRAM مسدود یا در لیست سفید قرار گیرند و ابزاری برای تأیید شبکه های اجتماعی برای تأیید درخواست های فیس بوک فراهم شود. اگر از این ماژول استفاده کنید، برای جستجوی ASN یا کد کشور، دیگر نیازی به استفاده از ماژول‌های BGPView، IP2Location.io یا VPNDetection نخواهید داشت."
+ IP2Location.io module: "از رابط برنامه‌نویسی کاربردی {{Links.IP2LocationIO}} برای شناسایی پروکسی و Tor و همچنین امکان جستجوی ASN و کد کشور برای CIDRAM بهره می‌برد و امکان مسدود کردن یا قرار دادن پروکسی‌ها، Tor، ASNها و کشورها را از طریق پیکربندی CIDRAM فراهم می‌کند و ابزاری برای تأیید شبکه‌های اجتماعی جهت تأیید درخواست‌های فیس‌بوک فراهم می‌کند. بدون کلید API کار می‌کند و داشتن یک کلید API رایگان، سقف تعداد جستجوها را افزایش می‌دهد. اگر از این ماژول استفاده کنید، برای جستجوی ASN یا کد کشور، دیگر نیازی به استفاده از ماژول‌های BGPView، IP-API یا VPNDetection نخواهید داشت."
  IPv4: &ExtDesCloud "خدمات ابری ناخواسته و نقاط پایانی غیر انسانی را مسدود می‌کند."
  IPv4-Bogons: &ExtDesBogons "CIDR های بوگون/مریخی را مسدود می‌کند."
  IPv4-ISPs: &ExtDesISPs "ISP های خطرناک و اسپم را مسدود می‌کند (شامل شبکه‌هایی می‌شود که ممکن است حاوی نقاط پایانی انسانی و غیر انسانی باشند)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "آدرس IP درخواست را در «Shodan InternetDB API» جستجو می‌کند."
  Stop Forum Spam module: "از صفحات ثبت نام و ورود به سیستم در برابر IP های لیست شده توسط SFS محافظت می‌کند."
  Tor blocker module: "دسترسی از گره‌های خروجی Tor را ممنوع می‌کند."
+ VPNDetection module: "از API {{Links.VPNDetection}} برای ارائه تسهیلات جستجوی ASN و کد کشور برای CIDRAM استفاده می‌کند، این امکان را می دهد که ASN ها و کشورها از طریق پیکربندی CIDRAM مسدود یا در لیست سفید قرار گیرند و ابزاری برای تأیید شبکه های اجتماعی برای تأیید درخواست های فیس بوک فراهم شود. اگر از این ماژول استفاده کنید، برای جستجوی ASN یا کد کشور، دیگر نیازی به استفاده از ماژول‌های BGPView، IP-API یا IP2Location.io نخواهید داشت."
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -251,7 +253,7 @@ config: !lazy
  general_fields: "کنترل فیلدهای رویدادهای بلوک (هنگامی که یک درخواست مسدود می شود)."
  general_force_hostname_lookup: "جستجوی نام میزبان اجباری شود؟ True = آره؛ False = نکن [پیش فرض]. جستجوی نام میزبان معمولاً بر اساس «در صورت نیاز» انجام می شود، اما می تواند برای همه درخواست ها اجباری شود. انجام این کار ممکن است به‌عنوان وسیله‌ای برای ارائه اطلاعات دقیق‌تر در فایل‌های گزارش مفید باشد، اما ممکن است تأثیر کمی منفی بر عملکرد داشته باشد."
  general_http_response_header_code: "CIDRAM هنگام مسدود کردن درخواست‌ها، کدام پیام وضعیت HTTP را باید ارسال کند؟"
- general_ipaddr: "آدرس IP درخواست های ورودی را از کجا پیدا کنیم؟ (برای سرویس‌هایی مانند Cloudflare مفید است). پیش فرض = REMOTE_ADDR. هشدار: این را تغییر ندهید مگر اینکه بدانید دارید چه کار می کنید!"
+ general_ipaddr: "آدرس IP درخواست های ورودی را از کجا پیدا کنیم؟ برای سرویس‌هایی مانند Cloudflare مفید است. پیش فرض = REMOTE_ADDR. هشدار: این را تغییر ندهید مگر اینکه بدانید دارید چه کار می کنید!"
  general_lang: "زبان پیش فرض CIDRAM را مشخص کنید."
  general_lang_override: "هر زمان ممکن است بر اساس HTTP_ACCEPT_LANGUAGE بومی سازی شود؟ True = آره [پیش فرض]؛ False = نکن."
  general_numbers: "ترجیح می دهید اعداد چگونه نمایش داده شوند؟? مثالی را که به نظر شما صحیح تر است را انتخاب کنید."
@@ -266,6 +268,10 @@ config: !lazy
  general_time_format: "قالب نماد تاریخ/زمان استفاده شده توسط CIDRAM. در صورت درخواست ممکن است گزینه های اضافی اضافه شود."
  general_time_offset: "تغییر منطقه زمانی در دقیقه."
  general_timezone: "این برای تعیین منطقه زمانی استفاده می شود (به عنوان مثال، Africa/Cairo ،America/New_York ،Asia/Tokyo، Australia/Perth ،Europe/Berlin ،Pacific/Guam، و غیره). «SYSTEM» را مشخص کنید تا PHP به طور خودکار این کار را برای شما انجام دهد."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "پیکربندی ماژول IP-API (یک مرکز جستجوی کد ASN و کشور برای CIDRAM فراهم می‌کند)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -368,6 +374,10 @@ config: !lazy
  verification_other: "کنترل‌هایی برای تأیید انواع دیگر درخواست ها در صورت امکان."
  verification_search_engines: "کنترل‌هایی برای تأیید درخواست‌های موتورهای جستجو."
  verification_social_media: "کنترل‌هایی برای تأیید درخواست ها از سیستم عامل های رسانه های اجتماعی."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "آیا مطمئن هستید که می خواهید «%s» کنید؟"
  Delete: "آیا مطمئن هستید که می خواهید «%s» را حذف کنید؟"

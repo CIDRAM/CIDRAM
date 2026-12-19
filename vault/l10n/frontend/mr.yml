@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Marathi language data for the front-end (last modified: 2026.12.16).
+# This file: Marathi language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -61,6 +61,7 @@ Extended Description: !lazy
  Cookie scanner module: "धोकादायक कुकीजपासून काही मर्यादित संरक्षण प्रदान करते."
  HTTP version checker module: "CIDRAM कॉन्फिगरेशनद्वारे विशिष्ट प्रोटोकॉल आणि HTTP आवृत्त्या अवरोधित करणे शक्य करते."
  IP-API module: "CIDRAM साठी ASN आणि देश कोड लुकअप सुविधा प्रदान करण्यासाठी {{Links.IP-API}} API चा वापर करते, ज्यामुळे ASN आणि देशांना CIDRAM कॉन्फिगरेशनद्वारे ब्लॉक किंवा श्वेतसूची केले जाऊ शकते आणि फेसबुक विनंत्या सत्यापित करण्यासाठी सोशल नेटवर्किंग पडताळणीसाठी एक साधन प्रदान केले जाते. जर तुम्ही या मॉड्यूलचा वापर केला, तर ASN किंवा देशाचा कोड शोधण्यासाठी तुम्हाला BGPView, IP2Location.io किंवा VPNDetection मॉड्यूल्स वापरण्याची गरज पडणार नाही."
+ IP2Location.io module: "CIDRAM साठी प्रॉक्सी आणि Tor शोधण्याची सुविधा, तसेच ASN आणि देश कोड शोधण्याची सुविधा पुरवण्यासाठी {{Links.IP2LocationIO}} API चा वापर करते. याद्वारे, CIDRAM कॉन्फिगरेशनच्या माध्यमातून प्रॉक्सी , Tor नोड्स, ASN आणि देश यांना अवरोधित किंवा व्हाईटलिस्ट करता येते. तसेच, Facebookडून आलेल्या विनंत्यांची पडताळणी करण्याचा एक मार्गही उपलब्ध करून देते. हे API की शिवाय काम करते, आणि मोफत API की वापरल्यास शोध मर्यादा वाढते. जर तुम्ही या मॉड्यूलचा वापर केला, तर ASN किंवा देशाचा कोड शोधण्यासाठी तुम्हाला BGPView, IP-API किंवा VPNDetection मॉड्यूल्स वापरण्याची गरज पडणार नाही."
  IPv4: &ExtDesCloud "अवांछित क्लाउड सेवा आणि गैर-मानवी एंडपॉइंट्स अवरोधित करते."
  IPv4-Bogons: &ExtDesBogons "बोगन/मार्टियन CIDR अवरोधित करते."
  IPv4-ISPs: &ExtDesISPs "धोकादायक आणि स्पॅमी ISP अवरोधित करते (मल्टीप्ले नेटवर्क्स समाविष्ट आहेत, ज्यामध्ये मानवी आणि गैर-मानवी एंडपॉइंट्स दोन्ही असू शकतात)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "Shodan InternetDB API वर विनंतीच्या IP पत्त्याची तपासणी करते."
  Stop Forum Spam module: "SFS द्वारे सूचीबद्ध केलेल्या IP पत्त्यांपासून नोंदणी आणि लॉगिन पृष्ठांचे संरक्षण करते."
  Tor blocker module: "Tor एक्झिट नोड्सवरून प्रवेश करण्यास मनाई करते."
+ VPNDetection module: "CIDRAM साठी ASN आणि देश कोड लुकअप सुविधा प्रदान करण्यासाठी {{Links.VPNDetection}} API चा वापर करते, ज्यामुळे ASN आणि देशांना CIDRAM कॉन्फिगरेशनद्वारे ब्लॉक किंवा श्वेतसूची केले जाऊ शकते आणि फेसबुक विनंत्या सत्यापित करण्यासाठी सोशल नेटवर्किंग पडताळणीसाठी एक साधन प्रदान केले जाते. जर तुम्ही या मॉड्यूलचा वापर केला, तर ASN किंवा देशाचा कोड शोधण्यासाठी तुम्हाला BGPView, IP-API किंवा IP2Location.io मॉड्यूल्स वापरण्याची गरज पडणार नाही."
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -250,7 +252,7 @@ config: !lazy
  general_fields: "जेव्हा विनंती अवरोधित केली जाते तेव्हा क्षेत्रांसाठी नियंत्रणे."
  general_force_hostname_lookup: "होस्टनाव लुकअपची सक्ती करायची? True = होय; False = नाही [डीफॉल्ट]. होस्टनाव लुकअप सहसा "आवश्यकतेनुसार" आधारावर केले जातात, परंतु सर्व विनंत्यांसाठी ते सक्ती केले जाऊ शकतात. लॉग फायलीमध्ये अधिक तपशीलवार माहिती प्रदान करण्यासाठी असे करणे उपयुक्त ठरू शकते, परंतु कामगिरीवर थोडासा नकारात्मक परिणाम देखील होऊ शकतो."
  general_http_response_header_code: "विनंत्या अवरोधित करताना CIDRAM ने कोणता HTTP स्थिती संदेश पाठवावा?"
- general_ipaddr: "येणाऱ्या विनंत्यांचा IP पत्ता कुठे शोधायचा? (क्लाउडफ्लेअर सेवांसाठी उपयुक्त). डीफॉल्ट = REMOTE_ADDR. चेतावणी: तुम्ही काय करत आहात हे माहित असल्याशिवाय हे बदलू नका!"
+ general_ipaddr: "येणाऱ्या विनंत्यांचा IP पत्ता कुठे शोधायचा? क्लाउडफ्लेअर सेवांसाठी उपयुक्त. डीफॉल्ट = REMOTE_ADDR. चेतावणी: तुम्ही काय करत आहात हे माहित असल्याशिवाय हे बदलू नका!"
  general_lang: "CIDRAM साठी डीफॉल्ट भाषा निर्दिष्ट करा."
  general_lang_override: "शक्य असेल तेव्हा HTTP_ACCEPT_LANGUAGE नुसार स्थानिकीकरण करायचे? True = होय [डीफॉल्ट]; False = नाही."
  general_numbers: "तुम्हाला संख्या कशा प्रकारे दाखवायला आवडतात? तुम्हाला सर्वात योग्य वाटणारे उदाहरण निवडा."
@@ -265,6 +267,10 @@ config: !lazy
  general_time_format: "CIDRAM द्वारे वापरलेले तारीख/वेळ नोटेशन फॉरमॅट. विनंतीनुसार अतिरिक्त पर्याय जोडले जाऊ शकतात."
  general_time_offset: "टाइमझोन ऑफसेट मिनिटांमध्ये."
  general_timezone: "हे वापरण्यासाठी टाइमझोन निर्दिष्ट करण्यासाठी वापरले जाते (उदाहरणार्थ, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, इ). PHP ला तुमच्यासाठी हे आपोआप हाताळता यावे म्हणून "SYSTEM" निर्दिष्ट करा."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "IP-API मॉड्यूलसाठी कॉन्फिगरेशन (CIDRAM साठी ASN आणि देश कोड लुकअप सुविधा प्रदान करते)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -367,6 +373,10 @@ config: !lazy
  verification_other: "शक्य असेल तेव्हा इतर प्रकारच्या विनंत्या पडताळण्यासाठी नियंत्रणे."
  verification_search_engines: "शोध इंजिनांकडून येणाऱ्या विनंत्या पडताळण्यासाठी नियंत्रणे."
  verification_social_media: "सोशल मीडिया प्लॅटफॉर्मवरील विनंत्या पडताळण्यासाठी नियंत्रणे."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "तुम्हाला खात्री आहे की तुम्हाला \"%s\" करायचे आहे?"
  Delete: "तुम्हाला खात्री आहे की तुम्हाला \"%s\" हटवायचा आहे का?"

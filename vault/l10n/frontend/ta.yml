@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Tamil language data for the front-end (last modified: 2026.12.16).
+# This file: Tamil language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -61,6 +61,7 @@ Extended Description: !lazy
  Cookie scanner module: "ஆபத்தான இணைய குக்கீகளுக்கு எதிராக சில வரையறுக்கப்பட்ட பாதுகாப்புகளை வழங்குகிறது."
  HTTP version checker module: "CIDRAM உள்ளமைவு மூலம் குறிப்பிட்ட நெறிமுறைகள் மற்றும் HTTP பதிப்புகளைத் தடுப்பதை சாத்தியமாக்குகிறது."
  IP-API module: "CIDRAMகான ASN மற்றும் நாட்டு குறியீடு தேடல் வசதியை வழங்க {{Links.IP-API}} APIக் கட்டுப்படுத்துகிறது. இது ASN மற்றும் நாடுகளை CIDRAM உள்ளமைவு வழியாக தடுக்க அல்லது அனுமதிப்பட்டியல் செய்ய உதவுகிறது, மேலும் Facebook கோரிக்கைகளை சரிபார்க்க ஒரு வழிமுறையை வழங்குகிறது. இந்தத் தொகுதியைப் பயன்படுத்தினால், ASN அல்லது நாட்டு குறியீடு தேடல்களுக்காக நீங்கள் BGPView, IP2Location.io அல்லது VPNDetection ஆகிய தொகுதிகளைப் பயன்படுத்த வேண்டிய அவசியமிருக்காது."
+ IP2Location.io module: "{{Links.IP2LocationIO}} API-ஐப் பயன்படுத்தி, CIDRAM-க்காக ப்ராக்ஸி மற்றும் Tor கண்டறிதல், அத்துடன் ASN மற்றும் நாட்டு குறியீடு தேடல் வசதிகளை வழங்குகிறது. இதன் மூலம், ப்ராக்ஸிகள், Tor, குறிப்பிட்ட ASN-கள் மற்றும் நாடுகளை CIDRAM உள்ளமைவு வாயிலாகத் தடுக்கவோ அல்லது அனுமதிக்கப்பட்ட பட்டியலில் சேர்க்கவோ முடியும். மேலும், Facebook கோரிக்கைகளைச் சரிபார்க்க சமூக வலைதள சரிபார்ப்பு வசதியையும் இது வழங்குகிறது. API சாவி இல்லாமலும் செயல்படும்; இலவச API சாவியைப் பயன்படுத்தினால் தேடல் வரம்பு அதிகரிக்கும். இந்தத் தொகுதியைப் பயன்படுத்தினால், ASN அல்லது நாட்டு குறியீடு தேடல்களுக்காக நீங்கள் BGPView, IP-API அல்லது VPNDetection ஆகிய தொகுதிகளைப் பயன்படுத்த வேண்டிய அவசியமிருக்காது."
  IPv4: &ExtDesCloud "தேவையற்ற மேகக்கணி சேவைகள் மற்றும் மனிதரல்லாத இறுதிப் புள்ளிகளைத் தடுக்கிறது."
  IPv4-Bogons: &ExtDesBogons "போகன்/bogon CIDRக்களைத் தடுக்கிறது."
  IPv4-ISPs: &ExtDesISPs "ஆபத்தான மற்றும் ஸ்பேமி ISPகளைத் தடுக்கிறது (மல்டிபிளே நெட்வொர்க்குகள் அடங்கும், அவை மனித மற்றும் மனிதரல்லாத இறுதி புள்ளிகளைக் கொண்டிருக்கலாம்)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "கோரிக்கையின் IP முகவரியை Shodan InternetDB API-இல் தேடிப் பார்க்கிறது."
  Stop Forum Spam module: "SFSஆல் பட்டியலிடப்பட்ட IP முகவரிகளுக்கு எதிராக பதிவு மற்றும் உள்நுழைவு பக்கங்களை பாதுகாக்கிறது."
  Tor blocker module: "Tor வெளியேறும் முனைகளிலிருந்து அணுகுவதைத் தடை செய்கிறது."
+ VPNDetection module: "CIDRAMகான ASN மற்றும் நாட்டு குறியீடு தேடல் வசதியை வழங்க {{Links.VPNDetection}} APIக் கட்டுப்படுத்துகிறது. இது ASN மற்றும் நாடுகளை CIDRAM உள்ளமைவு வழியாக தடுக்க அல்லது அனுமதிப்பட்டியல் செய்ய உதவுகிறது, மேலும் Facebook கோரிக்கைகளை சரிபார்க்க ஒரு வழிமுறையை வழங்குகிறது. இந்தத் தொகுதியைப் பயன்படுத்தினால், ASN அல்லது நாட்டு குறியீடு தேடல்களுக்காக நீங்கள் BGPView, IP-API அல்லது IP2Location.io ஆகிய தொகுதிகளைப் பயன்படுத்த வேண்டிய அவசியமிருக்காது."
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -265,6 +267,10 @@ config: !lazy
  general_time_format: "CIDRAM பயன்படுத்தும் தேதி/நேர குறியீட்டு வடிவம். கோரிக்கையின் பேரில் கூடுதல் விருப்பங்கள் சேர்க்கப்படலாம்."
  general_time_offset: "நேர மண்டலம் நிமிடங்களில் ஆஃப்செட்."
  general_timezone: "பயன்படுத்த வேண்டிய நேர மண்டலத்தைக் குறிப்பிடுகிறது (எ.கா., Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, போன்றவை). PHP உங்களுக்காக இதை தானாக கையாள அனுமதிக்க "SYSTEM" ஐ குறிப்பிடவும்."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "IP-API தொகுதிக்கான உள்ளமைவு (CIDRAM க்கான ASN மற்றும் நாட்டின் குறியீடு தேடும் வசதியை வழங்குகிறது)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -367,6 +373,10 @@ config: !lazy
  verification_other: "முடிந்தவரை பிற வகையான கோரிக்கைகளைச் சரிபார்ப்பதற்கான கட்டுப்பாட்டு வழிமுறை."
  verification_search_engines: "தேடுபொறிகளில் இருந்து கோரிக்கைகளை சரிபார்ப்பதற்கான கட்டுப்பாட்டு வழிமுறை."
  verification_social_media: "சமூக ஊடக தளங்களில் இருந்து கோரிக்கைகளை சரிபார்ப்பதற்கான கட்டுப்பாட்டு வழிமுறை."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "நீங்கள் நிச்சயமாக \"%s\" விரும்புகிறீர்களா?"
  Delete: "\"%s\" ஐ நிச்சயமாக நீக்க விரும்புகிறீர்களா?"

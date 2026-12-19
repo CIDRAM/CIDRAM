@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: German language data for the front-end (last modified: 2026.12.16).
+# This file: German language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -270,6 +270,10 @@ config: !lazy
  general_time_format: "Das von CIDRAM verwendete Datumsformat. Zusätzliche Optionen können auf Anfrage hinzugefügt werden."
  general_time_offset: "Zeitzonenversatz in Minuten."
  general_timezone: "Gibt an, welche Zeitzone verwendet werden soll (z. B. Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam usw.). Damit PHP dies automatisch für Sie erledigt, geben Sie „SYSTEM“ an."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "Konfiguration für das IP-API-Modul (bietet eine ASN und Ländercode Suchfunktion für CIDRAM)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -372,6 +376,10 @@ config: !lazy
  verification_other: "Einstellungen für die Verifizierung anderer Arten von Anfragen, sofern möglich."
  verification_search_engines: "Einstellungen für die Verifizierung von Anfragen von Suchmaschinen."
  verification_social_media: "Einstellungen für die Verifizierung von Anfragen von Social-Media-Plattformen."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "Möchten Sie wirklich zu „%s“?"
  Delete: "Möchten Sie wirklich „%s“ zu löschen?"

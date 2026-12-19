@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Chinese language data for the front-end (last modified: 2026.12.16).
+# This file: Chinese language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -87,6 +87,9 @@ Extended Description: !lazy
  IP-API module:
   zh-Hans: "利用 {{Links.IP-API}} API 为 CIDRAM 提供 ASN 和国家/地区代码查找功能，允许通过 CIDRAM 配置阻止或白名单 ASN 和国家/地区，并提供一种社交媒体验证手段，用于验证 Facebook 请求。 如果使用此模块，您便无需再借助 BGPView、IP2Location.io 或 VPNDetection 模块来进行 ASN 或国家代码查询。"
   zh-Hant: "利用 {{Links.IP-API}} API 為 CIDRAM 提供 ASN 和國家/地區代碼查找功能，允許透過 CIDRAM 設定阻止或白名單 ASN 和國家/地區，並提供一種社交媒體驗證手段，用於驗證 Facebook 請求。 若使用此模組，您便無需再使用 BGPView、IP2Location.io 或 VPNDetection 模組來查詢 ASN 或國家代碼。"
+ IP2Location.io module:
+  zh-Hans: "利用 {{Links.IP2LocationIO}} API 为 CIDRAM 提供代理及 Tor 检测功能，并支持查询 ASN 和国家代码。 通过 CIDRAM 配置，用户可以对代理、Tor 节点、ASN 及国家/地区进行拦截或加入白名单。 此外，它还提供了验证来自 Facebook 的请求的机制。 无需 API 密钥即可使用；若使用免费 API 密钥，则可提高查询限额。 如果使用此模块，您便无需再借助 BGPView、IP-API 或 VPNDetection 模块来进行 ASN 或国家代码查询。"
+  zh-Hant: "利用 {{Links.IP2LocationIO}} API 提供代理與 Tor 偵測功能，以及 CIDRAM 所需的 ASN 與國家代碼查詢機制。 透過此功能，使用者可在 CIDRAM 設定中針對代理、Tor 節點、ASN 或特定國家進行封鎖或加入白名單。 此外，亦提供驗證來自 Facebook 之請求的機制。 無需 API 金鑰即可運作，使用免費 API 金鑰則可提高查詢上限。 若使用此模組，您便無需再使用 BGPView、IP-API 或 VPNDetection 模組來查詢 ASN 或國家代碼。"
  IPv4: &ExtDesCloud {"zh-Hans": "阻止不需要的云服务和非人类访问端点。", "zh-Hant": "阻止不需要的雲端服務和非人類存取端點。"}
  IPv4-Bogons: &ExtDesBogons {"zh-Hans": "阻止 bogon/火星 CIDR。", "zh-Hant": "阻止 bogon/火星 CIDR。"}
  IPv4-ISPs: &ExtDesISPs {"zh-Hans": "阻止危险和容易发送垃圾邮件的 ISP（包括多业务网络，可能同时包含人类和非人类端点）。", "zh-Hant": "阻止危險和容易傳送垃圾郵件的 ISP（包括多業務網路，可能同時包含人類和非人類端點）。"}
@@ -352,8 +355,8 @@ config: !lazy
   zh-Hant: "強制進行主機名稱查詢？ True（真） = 是； False（假） = 否【預設】。 主機名稱查詢通常以「按需」方式執行，但可以對所有請求強制進行。 這樣做可能有助於在日誌檔案中提供更詳細的資訊，但也可能對效能產生輕微的負面影響。"
  general_http_response_header_code: {"zh-Hans": "阻止请求时，CIDRAM 应发送哪个 HTTP 状态消息？", "zh-Hant": "阻止請求時，CIDRAM 應傳送哪個 HTTP 狀態訊息？"}
  general_ipaddr:
-  zh-Hans: "在哪里可以找到连接请求的 IP 地址？（对于 Cloudflare 等服务有用）。 默认 = REMOTE_ADDR。 警告：除非您清楚自己在做什么，否则请勿更改此项！"
-  zh-Hant: "在哪裡可以找到連線請求的 IP 位址？（對於 Cloudflare 等服務有用）。 預設 = REMOTE_ADDR。 警告：除非您清楚自己在做什麼，否則請勿變更此項！"
+  zh-Hans: "在哪里可以找到连接请求的 IP 地址？ 对于 Cloudflare 等服务有用。 默认 = REMOTE_ADDR。 警告：除非您清楚自己在做什么，否则请勿更改此项！"
+  zh-Hant: "在哪裡可以找到連線請求的 IP 位址？ 對於 Cloudflare 等服務有用。 預設 = REMOTE_ADDR。 警告：除非您清楚自己在做什麼，否則請勿變更此項！"
  general_lang: {"zh-Hans": "指定 CIDRAM 的默认语言。", "zh-Hant": "指定 CIDRAM 的預設語言。"}
  general_lang_override: {"zh-Hans": "尽可能根据 HTTP_ACCEPT_LANGUAGE 进行本地化？ True（真） = 是【默认】； False（假） = 否。", "zh-Hant": "盡可能根據 HTTP_ACCEPT_LANGUAGE 進行在地化？ True（真） = 是【預設】； False（假） = 否。"}
  general_numbers: {"zh-Hans": "您希望如何显示数字？请选择看起来最正确的示例。", "zh-Hant": "您希望如何顯示數字？請選擇看起來最正確的範例。"}
@@ -374,6 +377,10 @@ config: !lazy
  general_timezone:
   zh-Hans: "用于指定要使用的时区（例如 Africa/Cairo、America/New_York、Asia/Tokyo、Australia/Perth、Europe/Berlin、Pacific/Guam 等）。 指定“SYSTEM”可让 PHP 自动为您处理。"
   zh-Hant: "用於指定要使用的時區（例如 Africa/Cairo、America/New_York、Asia/Tokyo、Australia/Perth、Europe/Berlin、Pacific/Guam 等）。 指定「SYSTEM」可讓 PHP 自動為您處理。"
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: {"zh-Hans": "IP-API 模块的配置（为 CIDRAM 提供 ASN 和国家/地区代码查找功能）。", "zh-Hant": "IP-API 模組的設定（為 CIDRAM 提供 ASN 和國家/地區代碼查找功能）。"}
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -524,6 +531,10 @@ config: !lazy
  verification_other: {"zh-Hans": "在可能的情况下，用于验证其他类型请求的控件。", "zh-Hant": "在可能的情況下，用於驗證其他類型請求的控制項。"}
  verification_search_engines: {"zh-Hans": "用于验证来自搜索引擎的请求的控件。", "zh-Hant": "用於驗證來自搜尋引擎的請求的控制項。"}
  verification_social_media: {"zh-Hans": "用于验证来自社交媒体平台的请求的控件。", "zh-Hant": "用於驗證來自社交媒體平台的請求的控制項。"}
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: {"zh-Hans": "您确定要“%s”吗？", "zh-Hant": "您確定要「%s」嗎？"}
  Delete: {"zh-Hans": "您确定要删除“%s”吗？", "zh-Hant": "您確定要刪除「%s」嗎？"}

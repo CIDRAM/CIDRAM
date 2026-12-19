@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Serbian language data for the front-end (last modified: 2026.12.16).
+# This file: Serbian language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -61,6 +61,7 @@ Extended Description: !lazy
  Cookie scanner module: "Пружа ограничену заштиту од опасних колачића."
  HTTP version checker module: "Омогућава блокирање одређених протокола и ХТТП верзија преко ЦИДРАМ конфигурације."
  IP-API module: "Користи {{Links.IP-API}} АПИ да обезбеди могућност тражења АСН-а и кода земље за ЦИДРАМ, омогућавајући АСН-овима и земљама да буду блокирани или стављени на белу листу преко конфигурације ЦИДРАМ-а, и обезбеђујући средства за верификацију друштвених мрежа ради верификације Фацебоок захтева. Ако користите овај модул, неће вам бити потребно да користите модуле БГПВиев, IP2Location.io или VPNDetection за провере АСН-а или кода земље."
+ IP2Location.io module: "Користи {{Links.IP2LocationIO}} АПИ за откривање проксија и Тор-а, као и за проверу АСН-а и кода државе у оквиру система ЦИДРАМ. Ово омогућава блокирање или стављање на белу листу проксија, Тор-а, АСН-ова и држава путем ЦИДРАМ конфигурације, а такође пружа механизам за верификацију захтева који долазе са друштвених мрежа, попут Facebook-а. Ради и без АПИ кључа, а бесплатни АПИ кључ повећава ограничење броја упита. Ако користите овај модул, неће вам бити потребно да користите модуле БГПВиев, ИП-АПИ или VPNDetection за провере АСН-а или кода земље."
  IPv4: &ExtDesCloud "Блокира нежељене услуге у облаку и крајње тачке које нису људи."
  IPv4-Bogons: &ExtDesBogons "Блокира богон/марсовске ЦИДР-ове."
  IPv4-ISPs: &ExtDesISPs "Блокира оне ИСП-ове за које се сматра да су опасни или склони нежељеној пошти (укључује мреже мултиплаи, које могу да садрже и људске и нељудске крајње тачке)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "Проверава IP адресу захтева путем Шодан ИнтернетДБ АПИ-ја."
  Stop Forum Spam module: "ИП адресама које је навео СФС биће онемогућен приступ страницама за пријаву и регистрацију."
  Tor blocker module: "Забрањује приступ из Тор излазних чворова."
+ VPNDetection module: "Користи {{Links.VPNDetection}} АПИ да обезбеди могућност тражења АСН-а и кода земље за ЦИДРАМ, омогућавајући АСН-овима и земљама да буду блокирани или стављени на белу листу преко конфигурације ЦИДРАМ-а, и обезбеђујући средства за верификацију друштвених мрежа ради верификације Фацебоок захтева. Ако користите овај модул, неће вам бити потребно да користите модуле БГПВиев, ИП-АПИ или IP2Location.io за провере АСН-а или кода земље."
 Glossary: !lazy
  Entries:
   CIDR/ЦИДР: |
@@ -267,6 +269,10 @@ config: !lazy
  general_time_format: "Формат записа датума/времена који користи ЦИДРАМ. Додатне опције се могу додати на захтев."
  general_time_offset: "Померање временске зоне у минутима."
  general_timezone: "Временска зона коју треба користити (нпр., Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc). Наведите „SYSTEM“ да бисте дозволили ПХП-у да то аутоматски обави уместо вас."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "Конфигурација за ИП-АПИ модул (пружа могућност тражења АСН-а и кода земље за ЦИДРАМ)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -369,6 +375,10 @@ config: !lazy
  verification_other: "Контроле за верификацију других врста захтева где је то могуће."
  verification_search_engines: "Контроле за верификацију захтева са претраживача."
  verification_social_media: "Контроле за верификацију захтева са платформи друштвених медија."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "Јесте ли сигурни да желите „%s“?"
  Delete: "Јесте ли сигурни да желите избришете „%s“?"

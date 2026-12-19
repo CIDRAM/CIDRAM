@@ -255,7 +255,7 @@ config: !lazy
  general_fields: "Controles para los campos durante eventos de bloqueo (cuando se bloquea una solicitud)."
  general_force_hostname_lookup: "¿Forzar búsquedas de nombres de host? True = Sí; False = No [Predefinido]. Las búsquedas de nombres de host normalmente se realizan según sea necesario, pero se pueden forzar para todas las solicitudes. Hacerlo puede ser útil como un medio para proporcionar información más detallada en los archivos de registro, pero también puede tener un efecto ligeramente negativo en el rendimiento."
  general_http_response_header_code: "¿Qué mensaje de estado HTTP debe enviar CIDRAM cuando se bloquean las solicitudes?"
- general_ipaddr: "¿Dónde puedo encontrar la dirección IP de las solicitudes entrantes? (Útil para servicios como Cloudflare). Predefinido = REMOTE_ADDR. ¡AVISO: No cambie esto a menos que comprenda las consecuencias!"
+ general_ipaddr: "¿Dónde puedo encontrar la dirección IP de las solicitudes entrantes? Útil para servicios como Cloudflare. Predefinido = REMOTE_ADDR. ¡AVISO: No cambie esto a menos que comprenda las consecuencias!"
  general_lang: "Especifique el idioma predefinido para CIDRAM."
  general_lang_override: "¿Localizar según HTTP_ACCEPT_LANGUAGE siempre que sea posible? True = Sí [Predefinido]; False = No."
  general_numbers: "¿Cómo prefiere que se muestren los números? Seleccione el ejemplo que le parezca más correcto."
@@ -270,6 +270,10 @@ config: !lazy
  general_time_format: "El formato de notación de fecha/hora usado por CIDRAM. Se pueden añadir opciones adicionales bajo petición."
  general_time_offset: "Desplazamiento del huso horario en minutos."
  general_timezone: "Esto se usa para especificar la zona horaria a usar (por ejemplo, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc.). Especifique "SYSTEM" para que PHP lo gestione automáticamente."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "Configuración para el módulo IP-API (proporciona una funcionalidad de búsqueda de ASNs y códigos de país para CIDRAM)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -372,6 +376,10 @@ config: !lazy
  verification_other: "Controles para verificar otros tipos de solicitudes cuando sea posible."
  verification_search_engines: "Controles para verificar las solicitudes de los motores de búsqueda."
  verification_social_media: "Controles para verificar las solicitudes de las plataformas de redes sociales."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "¿Estás seguro de que quieres \"%s\"?"
  Delete: "¿Estás seguro de que quieres eliminar \"%s\"?"

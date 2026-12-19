@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Thai language data for the front-end (last modified: 2026.12.16).
+# This file: Thai language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -61,6 +61,7 @@ Extended Description: !lazy
  Cookie scanner module: "ให้การป้องกันที่ จำกัด สำหรับคุกกี้ที่เป็นอันตราย."
  HTTP version checker module: "ทำให้สามารถบล็อคโปรโตคอลและเวอร์ชัน HTTP เฉพาะผ่านการกำหนดค่า CIDRAM."
  IP-API module: "ใช้ {{Links.IP-API}} เพื่อจัดเตรียมความสามารถในการค้นหา ASN และรหัสประเทศสำหรับ CIDRAM การเปิดใช้งาน ASN และประเทศต่างๆให้ถูกบล็อคหรืออนุญาตผ่านการกำหนดค่า CIDRAM และจัดหาวิธีสำหรับการตรวจสอบเครือข่ายสังคมออนไลน์เพื่อยืนยันคำขอ Facebook. หากคุณใช้โมดูลนี้ คุณก็ไม่จำเป็นต้องใช้โมดูล BGPView, IP2Location.io หรือ VPNDetection เพื่อตรวจสอบข้อมูล ASN หรือรหัสประเทศอีกต่อไป."
+ IP2Location.io module: "ใช้ประโยชน์จาก {{Links.IP2LocationIO}} API เพื่อตรวจจับพร็อกซีและ Tor รวมถึงจัดเตรียมฟังก์ชันสำหรับตรวจสอบ ASN และรหัสประเทศให้กับ CIDRAM. ด้วยเหตุนี้ จึงสามารถบล็อกหรืออนุญาตพร็อกซี, โหนด Tor, ASN และประเทศต่าง ๆ ได้ผ่านการตั้งค่าใน CIDRAM. นอกจากนี้ยังจัดเตรียมช่องทางสำหรับตรวจสอบคำขอที่มาจาก Facebook อีกด้วย.สามารถใช้งานได้โดยไม่ต้องมี API คีย์ และหากมี API คีย์แบบฟรี ก็จะช่วยเพิ่มขีดจำกัดในการสืบค้นข้อมูลได้. หากคุณใช้โมดูลนี้ คุณก็ไม่จำเป็นต้องใช้โมดูล BGPView, IP-API หรือ VPNDetection เพื่อตรวจสอบข้อมูล ASN หรือรหัสประเทศอีกต่อไป."
  IPv4: &ExtDesCloud "บล็อคบริการคลาวด์ที่ไม่พึงประสงค์และจุดเชื่อมต่อที่ไม่ใช่ของมนุษย์."
  IPv4-Bogons: &ExtDesBogons "บล็อค bogon/martian CIDR."
  IPv4-ISPs: &ExtDesISPs "บล็อคผู้ให้บริการอินเทอร์เน็ตที่เป็นอันตรายและสแปม (รวมถึงเครือข่ายมัลติเพลย์. อาจมีทั้งจุดสิ้นสุดของมนุษย์และไม่ใช่ของมนุษย์)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "ตรวจสอบที่อยู่ IP ของคำร้องขอโดยเทียบกับ Shodan InternetDB API."
  Stop Forum Spam module: "ปกป้องหน้าการลงทะเบียนและเข้าสู่ระบบต่อต้าน IP ที่ระบุโดย SFS."
  Tor blocker module: "ห้ามการเข้าถึงจากโหนดทางออกของ Tor."
+ VPNDetection module: "ใช้ {{Links.VPNDetection}} เพื่อจัดเตรียมความสามารถในการค้นหา ASN และรหัสประเทศสำหรับ CIDRAM การเปิดใช้งาน ASN และประเทศต่างๆให้ถูกบล็อคหรืออนุญาตผ่านการกำหนดค่า CIDRAM และจัดหาวิธีสำหรับการตรวจสอบเครือข่ายสังคมออนไลน์เพื่อยืนยันคำขอ Facebook. หากคุณใช้โมดูลนี้ คุณก็ไม่จำเป็นต้องใช้โมดูล BGPView, IP-API หรือ IP2Location.io เพื่อตรวจสอบข้อมูล ASN หรือรหัสประเทศอีกต่อไป."
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -266,6 +268,10 @@ config: !lazy
  general_time_format: "รูปแบบสัญกรณ์สำหรับวันและเวลาใช้โดย CIDRAM. ตัวเลือกเพิ่มเติมอาจเพิ่มเมื่อมีการร้องขอ."
  general_time_offset: "เขตเวลาชดเชยในนาที."
  general_timezone: "ใช้เพื่อระบุเขตเวลาที่จะใช้ (เช่น., Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, ฯลฯ). ระบุ "SYSTEM" เพื่อให้ PHP จัดการสิ่งนี้ให้คุณโดยอัตโนมัติ."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "การกำหนดค่าสำหรับโมดูล IP-API (ให้สิ่งอำนวยความสะดวกในการค้นหา ASN และรหัสประเทศสำหรับ CIDRAM)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -368,6 +374,10 @@ config: !lazy
  verification_other: "การควบคุมสำหรับสอบคำขอประเภทอื่นๆ ที่เป็นไปได้."
  verification_search_engines: "การควบคุมสำหรับการตรวจสอบคำขอจากเครื่องมือค้นหา."
  verification_social_media: "การควบคุมสำหรับการตรวจสอบคำขอจากแพลตฟอร์มโซเชียลมีเดีย."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "คุณแน่ใจหรือไม่ว่าต้องการ \"%s\"?"
  Delete: "คุณแน่ใจหรือไม่ว่าต้องการลบ \"%s\"?"

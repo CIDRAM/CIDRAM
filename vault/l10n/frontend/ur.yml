@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Urdu language data for the front-end (last modified: 2026.12.16).
+# This file: Urdu language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -61,6 +61,7 @@ Extended Description: !lazy
  Cookie scanner module: "خطرناک کوکیز کے خلاف کچھ محدود تحفظ فراہم کرتا ہے."
  HTTP version checker module: "CIDRAM کنفگریشن کے ذریعے مخصوص پروٹوکول اور HTTP ورژن کو روکنا ممکن بناتا ہے."
  IP-API module: "ASN اور ملکی کوڈز کو تلاش کرنے کے لیے {{Links.IP-API}} کا استعمال کریں. اس سے ASN اور ممالک کو کنفگریشن کے ذریعے مسدود یا وائٹ لسٹ کرنے کا اہل بناتا ہے، اور Facebook درخواستوں کی توثیق کرنے کا ایک ذریعہ فراہم کرتا ہے. اگر آپ اس ماڈیول کا استعمال کرتے ہیں، تو آپ کو ASN یا کنٹری کوڈ معلوم کرنے کے لیے BGPView، IP2Location.io، یا VPNDetection ماڈیولز استعمال کرنے کی ضرورت نہیں پڑے گی."
+ IP2Location.io module: "یہ {{Links.IP2LocationIO}} API کا استعمال کرتے ہوئے پراکسی اور Tor کی شناخت کی سہولت فراہم کرتا ہے، نیز CIDRAM کے لیے ASN اور کنٹری کوڈ معلوم کرنے کی سہولت بھی دیتا ہے. اس کی بدولت CIDRAM کنفیگریشن کے ذریعے پراکسیز، Tor، ASN اور ممالک کو بلاک یا وائٹ لسٹ کیا جا سکتا ہے. مزید برآں، یہ Facebook کی درخواستوں کی تصدیق کے لیے سوشل نیٹ ورکنگ ویریفیکیشن کا ذریعہ بھی فراہم کرتا ہے. یہ بغیر API کی کے کام کرتا ہے، اور ایک مفت API کی استعمال کرنے سے تلاش کی حد میں اضافہ ہو جاتا ہے. اگر آپ اس ماڈیول کا استعمال کرتے ہیں، تو آپ کو ASN یا کنٹری کوڈ معلوم کرنے کے لیے BGPView، IP-API، یا VPNDetection ماڈیولز استعمال کرنے کی ضرورت نہیں پڑے گی."
  IPv4: &ExtDesCloud "بلاکس ناپسندیدہ کلاؤڈ سروسز اور غیر انسانی رسائی پوائنٹس."
  IPv4-Bogons: &ExtDesBogons "بلاکس مریخ/بوگون CIDR."
  IPv4-ISPs: &ExtDesISPs "خطرناک بلاکس اور سپام ISP (ملٹی پلے نیٹ ورک پر مشتمل ہے. ان میں انسانی اور غیر انسانی مقامات بھی ہوسکتے ہیں)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "Shodan InternetDB API کے ذریعے درخواست کے IP پتہ کو تلاش کرتا ہے."
  Stop Forum Spam module: "SFS کے ذریعہ درج کردہ IP پتوں کے خلاف رجسٹریشن اور لاگ ان صفحات کی حفاظت کرتا ہے."
  Tor blocker module: "یہ ٹور ایگزٹ نوڈس تک رسائی کو روکتا ہے."
+ VPNDetection module: "ASN اور ملکی کوڈز کو تلاش کرنے کے لیے {{Links.VPNDetection}} کا استعمال کریں. اس سے ASN اور ممالک کو کنفگریشن کے ذریعے مسدود یا وائٹ لسٹ کرنے کا اہل بناتا ہے، اور Facebook درخواستوں کی توثیق کرنے کا ایک ذریعہ فراہم کرتا ہے. اگر آپ اس ماڈیول کا استعمال کرتے ہیں، تو آپ کو ASN یا کنٹری کوڈ معلوم کرنے کے لیے BGPView، IP-API، یا IP2Location.io ماڈیولز استعمال کرنے کی ضرورت نہیں پڑے گی."
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -265,6 +267,10 @@ config: !lazy
  general_time_format: "CIDRAM کی طرف سے استعمال کی تاریخوں کا فارم. اضافی اختیارات درخواست پر شامل کیا جا سکتا ہے."
  general_time_offset: "ٹائم زون منٹ میں آفسیٹ."
  general_timezone: "استعمال کرنے کے لیے ٹائم زون کی وضاحت کرتا ہے (جیسے، Africa/Cairo، America/New_York، Asia/Tokyo، Australia/Perth، Europe/Berlin، Pacific/Guam، وغیرہ). SYSTEM کی وضاحت کریں تاکہ PHP کو آپ کے لیے خود بخود یہ سنبھل سکے."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "IP-API ماڈیول کے لیے کنفیگریشن (CIDRAM کے لیے ASN اور ملک کا کوڈ تلاش کرنے کی سہولت فراہم کرتا ہے)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -367,6 +373,10 @@ config: !lazy
  verification_other: "جہاں ممکن ہو دوسری قسم کی درخواستوں کی تصدیق کے لیے کنٹرولز."
  verification_search_engines: "سرچ انجنوں سے درخواستوں کی تصدیق کے لیے کنٹرولز."
  verification_social_media: "سوشل میڈیا پلیٹ فارمز سے درخواستوں کی تصدیق کے لیے کنٹرولز."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "کیا آپ واقعی \"%s\" کرنا چاہتے ہیں؟"
  Delete: "کیا آپ واقعی \"%s\" کو حذف کرنا چاہتے ہیں؟"

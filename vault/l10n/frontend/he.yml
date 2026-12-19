@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Hebrew language data for the front-end (last modified: 2026.12.16).
+# This file: Hebrew language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "התקפות של אפליקציות אינטרנט (חיפוש אחר פגיעויות או ניצול, או ניסיון לנצל אפליקציות אינטרנט, CMS, או פתרונות מסחר אלקטרוני מותקנים, למשל., WordPress, Drupal, phpMyAdmin, וכו')."
 Extended Description: !lazy
  AbuseIPDB module: "חוסם בקשות מכתובות IP הרשומות ב-AbuseIPDB."
- BGPView module: "מנף את ה-{{Links.BGPView}} API כדי לספק מתקן חיפוש ASN וקוד מדינה עבור CIDRAM, המאפשרת חסימה או אישור של ASN ומדינות באמצעות תצורת CIDRAM, ומספקת אמצעי לאימות רשתות חברתיות לאימות בקשות של פייסבוק. אם תשתמש במודול זה, לא תצטרך להשתמש במודולים IP-API‏, IP2Location.io או VPNDetection לצורך ביצוע בדיקות של ASN או קוד מדינה."
+ BGPView module: "עושה שימוש ב-API של {{Links.BGPView}} כדי לספק מתקן חיפוש ASN וקוד מדינה עבור CIDRAM, המאפשרת חסימה או אישור של ASN ומדינות באמצעות תצורת CIDRAM, ומספקת אמצעי לאימות רשתות חברתיות לאימות בקשות של פייסבוק. אם תשתמש במודול זה, לא תצטרך להשתמש במודולים IP-API‏, IP2Location.io או VPNDetection לצורך ביצוע בדיקות של ASN או קוד מדינה."
  Bad TLDs blocker module: "חוסם מארחים השייכים ל-TLD בשימוש תכוף על ידי שולחי ספאם, האקרים, וגורמים מרושעים אחרים."
  Bad hosts blocker module: "חוסם מארחים בשימוש תכוף על ידי שולחי ספאם, האקרים, וגורמים מרושעים אחרים."
  Bot user agents module: "חוסם סוכני משתמשים הקשורים לבוטים לא רצויים ולפעילות מרושעת."
@@ -60,7 +60,8 @@ Extended Description: !lazy
  Bypasses: "החתימה הסטנדרטית עוקפת קבצים הנכללים בדרך כלל בחבילה הראשית."
  Cookie scanner module: "מספק כמה הגנות מוגבלות מפני קוקיות מסוכנות."
  HTTP version checker module: "מאפשר לחסום פרוטוקולים ספציפיים וגרסאות HTTP באמצעות תצורת CIDRAM."
- IP-API module: "מנף את ה-{{Links.IP-API}} API כדי לספק מתקן חיפוש ASN וקוד מדינה עבור CIDRAM, המאפשרת חסימה או אישור של ASN ומדינות באמצעות תצורת CIDRAM, ומספקת אמצעי לאימות רשתות חברתיות לאימות בקשות של פייסבוק. אם תשתמש במודול זה, לא תצטרך להשתמש במודולים BGPView‏, IP2Location.io או VPNDetection לצורך ביצוע בדיקות של ASN או קוד מדינה."
+ IP-API module: "עושה שימוש ב-API של {{Links.IP-API}} כדי לספק מתקן חיפוש ASN וקוד מדינה עבור CIDRAM, המאפשרת חסימה או אישור של ASN ומדינות באמצעות תצורת CIDRAM, ומספקת אמצעי לאימות רשתות חברתיות לאימות בקשות של פייסבוק. אם תשתמש במודול זה, לא תצטרך להשתמש במודולים BGPView‏, IP2Location.io או VPNDetection לצורך ביצוע בדיקות של ASN או קוד מדינה."
+ IP2Location.io module: "עושה שימוש ב-API של {{Links.IP2LocationIO}} כדי לספק זיהוי של שרתי פרוקסי ורשת Tor, וכן מאפשר איתור של ASN וקוד מדינה עבור CIDRAM. הדבר מאפשר לחסום או להוסיף לרשימה הלבנה שרתי פרוקסי, רשת Tor, מספרי ASN ומדינות דרך הגדרות CIDRAM, וכן מספק אמצעי לאימות מול רשתות חברתיות, לצורך אימות בקשות המגיעות מפייסבוק. עובד ללא מפתח API, ומפתח API חינמי מגדיל את מגבלת הבדיקות. אם תשתמש במודול זה, לא תצטרך להשתמש במודולים BGPView‏, IP-API או VPNDetection לצורך ביצוע בדיקות של ASN או קוד מדינה."
  IPv4: &ExtDesCloud "חוסם שירותי ענן לא רצויים ונקודות קצה לא אנושיות."
  IPv4-Bogons: &ExtDesBogons "חוסם בוגון/מאדים CIDR."
  IPv4-ISPs: &ExtDesISPs "חוסם ספקי אינטרנט מסוכנים וספאמיים (כולל רשתות מולטיפליי, שעשויות להכיל נקודות קצה אנושיות ולא אנושיות כאחד)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "בודק את כתובת ה-IP של הבקשה מול ה-API של Shodan InternetDB."
  Stop Forum Spam module: "מגן על דפי רישום וכניסה מפני כתובות IP הרשומות על ידי SFS."
  Tor blocker module: "אוסר על גישה מצמתי יציאה של Tor."
+ VPNDetection module: "עושה שימוש ב-API של {{Links.VPNDetection}} כדי לספק מתקן חיפוש ASN וקוד מדינה עבור CIDRAM, המאפשרת חסימה או אישור של ASN ומדינות באמצעות תצורת CIDRAM, ומספקת אמצעי לאימות רשתות חברתיות לאימות בקשות של פייסבוק. אם תשתמש במודול זה, לא תצטרך להשתמש במודולים BGPView‏, IP-API או IP2Location.io לצורך ביצוע בדיקות של ASN או קוד מדינה."
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -251,7 +253,7 @@ config: !lazy
  general_fields: "בקרות עבור השדות במהלך אירועי חסימה (כאשר בקשה חסומה)."
  general_force_hostname_lookup: "לאלץ חיפושי שם מארח? True = כן; False = לא [סטנדרטי]. חיפושי שמות מארח מבוצעים בדרך כלל על בסיס "לפי הצורך", אך ניתן לאלץ אותם עבור כל הבקשות. פעולה זו עשויה להיות שימושית כאמצעי לספק מידע מפורט יותר בקובצי היומן, אך עשויה גם להשפיע מעט לרעה על הביצועים."
  general_http_response_header_code: "איזו הודעת מצב HTTP צריך לשלוח CIDRAM בעת חסימת בקשות?"
- general_ipaddr: "היכן למצוא את כתובת ה-IP של בקשות נכנסות? (שימושי עבור שירותים כגון Cloudflare). סטנדרטי = REMOTE_ADDR. אזהרה: שנה זאת רק אם אתה יודע מה אתה עושה!"
+ general_ipaddr: "היכן למצוא את כתובת ה-IP של בקשות נכנסות? שימושי עבור שירותים כגון Cloudflare. סטנדרטי = REMOTE_ADDR. אזהרה: שנה זאת רק אם אתה יודע מה אתה עושה!"
  general_lang: "ציין את השפה הסטנדרטית עבור CIDRAM."
  general_lang_override: "האם לבצע לוקליזציה לפי HTTP_ACCEPT_LANGUAGE במידת האפשר? True = כן [סטנדרטי]; False = לא."
  general_numbers: "איך אתה מעדיף שמספרים יוצגו? בחר את הדוגמה שנראית לך הנכונה ביותר."
@@ -266,6 +268,10 @@ config: !lazy
  general_time_format: "פורמט סימון התאריך/שעה המשמש את CIDRAM. ניתן להוסיף אפשרויות נוספות לפי בקשה."
  general_time_offset: "קיזוז אזור הזמן בדקות."
  general_timezone: "זה משמש כדי לציין את אזור הזמן לשימוש (למשל., Africa/Cairo ,America/New_York ,Asia/Tokyo ,Australia/Perth ,Europe/Berlin ,Pacific/Guam, וכו'). ציין "SYSTEM" כדי לאפשר ל-PHP לטפל בזה עבורך באופן אוטומטי."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "תצורה עבור מודול IP-API (מספק מתקן חיפוש ASN וקוד מדינה עבור CIDRAM)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -368,6 +374,10 @@ config: !lazy
  verification_other: "בקרות לאימות סוגים אחרים של בקשות במידת האפשר."
  verification_search_engines: "בקרות לאימות בקשות ממנועי חיפוש."
  verification_social_media: "בקרות לאימות בקשות מפלטפורמות מדיה חברתית."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "האם אתה בטוח שברצונך \"%s\"?"
  Delete: "האם אתה בטוח שברצונך למחוק את \"%s\"?"

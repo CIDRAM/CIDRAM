@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Catalan language data for the front-end (last modified: 2026.12.16).
+# This file: Catalan language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "Atacs a aplicacions web (cercar vulnerabilitats o exploits, o intentar explotar aplicacions web instal·lades, CMS, o solucions de comerç electrònic, per exemple, WordPress, Drupal, phpMyAdmin, etc)."
 Extended Description: !lazy
  AbuseIPDB module: "Bloqueja les sol·licituds de les IP enumerades a AbuseIPDB."
- BGPView module: "Aprofita l'API {{Links.BGPView}} per proporcionar una funció de cerca d'ASN i codi de país per a CIDRAM, que permet bloquejar o incloure a la llista blanca ASN i països mitjançant la configuració CIDRAM, i proporciona un mitjà per a la verificació de xarxes socials per verificar les sol·licituds de Facebook. Si utilitzeu aquest mòdul, no caldrà que feu servir els mòduls IP-API, IP2Location.io o VPNDetection per a consultes d'ASN o de codi de país."
+ BGPView module: "Aprofita l'API de {{Links.BGPView}} per proporcionar una funció de cerca d'ASN i codi de país per a CIDRAM, que permet bloquejar o incloure a la llista blanca ASN i països mitjançant la configuració CIDRAM, i proporciona un mitjà per a la verificació de xarxes socials per verificar les sol·licituds de Facebook. Si utilitzeu aquest mòdul, no caldrà que feu servir els mòduls IP-API, IP2Location.io o VPNDetection per a consultes d'ASN o de codi de país."
  Bad TLDs blocker module: "Bloqueja els amfitrions pertanyents a TLD utilitzats freqüentment per spammers, pirates informàtics, i altres entitats nefastes."
  Bad hosts blocker module: "Bloqueja els amfitrions utilitzats amb freqüència per spammers, pirates informàtics, i altres entitats nefastes."
  Bot user agents module: "Bloqueja els agents d'usuari associats amb robots no desitjats i activitats nefastes."
@@ -60,7 +60,8 @@ Extended Description: !lazy
  Bypasses: "Els fitxers de bypass de signatura estàndard que s'inclouen normalment amb el paquet principal."
  Cookie scanner module: "Ofereix algunes proteccions limitades contra les galetes perilloses."
  HTTP version checker module: "Permet bloquejar protocols específics i versions HTTP específiques mitjançant la configuració CIDRAM."
- IP-API module: "Aprofita l'API {{Links.IP-API}} per proporcionar una funció de cerca d'ASN i codi de país per a CIDRAM, que permet bloquejar o incloure a la llista blanca ASN i països mitjançant la configuració CIDRAM, i proporciona un mitjà per a la verificació de xarxes socials per verificar les sol·licituds de Facebook. Si utilitzeu aquest mòdul, no caldrà que feu servir els mòduls BGPView, IP2Location.io o VPNDetection per a consultes d'ASN o de codis de país."
+ IP-API module: "Aprofita l'API de {{Links.IP-API}} per proporcionar una funció de cerca d'ASN i codi de país per a CIDRAM, que permet bloquejar o incloure a la llista blanca ASN i països mitjançant la configuració CIDRAM, i proporciona un mitjà per a la verificació de xarxes socials per verificar les sol·licituds de Facebook. Si utilitzeu aquest mòdul, no caldrà que feu servir els mòduls BGPView, IP2Location.io o VPNDetection per a consultes d'ASN o de codis de país."
+ IP2Location.io module: "Aprofita l'API de {{Links.IP2LocationIO}} per oferir detecció de servidors intermediaris i Tor, així com una funció de consulta d'ASN i codis de país per a CIDRAM. Això permet bloquejar o incloure en llista blanca servidors intermediaris, nodes Tor, ASN i països mitjançant la configuració de CIDRAM, i proporciona un mecanisme de verificació per a xarxes socials per validar les sol·licituds provinents de Facebook. Funciona sense una clau d'API, i una clau d'API gratuïta augmenta el límit de consultes. Si utilitzeu aquest mòdul, no caldrà que feu servir els mòduls BGPView, IP-API o VPNDetection per a consultes d'ASN o de codis de país."
  IPv4: &ExtDesCloud "Bloqueja els serveis al núvol no desitjats i els punts finals no humans."
  IPv4-Bogons: &ExtDesBogons "Bloqueja els CIDR bogon/martians."
  IPv4-ISPs: &ExtDesISPs "Bloqueja els ISP perillosos i propensos al correu brossa (inclou xarxes multiplay, que poden contenir punts finals tant humans com no humans)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "Consulta l'adreça IP de la sol·licitud a l'API Shodan InternetDB."
  Stop Forum Spam module: "Protegeix les pàgines de registre i d'inici de sessió contra les IP enumerades per SFS."
  Tor blocker module: "Prohibeix l'accés des dels nodes de sortida de Tor."
+ VPNDetection module: "Aprofita l'API de {{Links.VPNDetection}} per proporcionar una funció de cerca d'ASN i codi de país per a CIDRAM, que permet bloquejar o incloure a la llista blanca ASN i països mitjançant la configuració CIDRAM, i proporciona un mitjà per a la verificació de xarxes socials per verificar les sol·licituds de Facebook. Si utilitzeu aquest mòdul, no caldrà que feu servir els mòduls BGPView, IP-API o IP2Location.io per a consultes d'ASN o de codis de país."
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -253,7 +255,7 @@ config: !lazy
  general_fields: "Controls dels camps durant els esdeveniments de bloqueig (quan es bloqueja una sol·licitud)."
  general_force_hostname_lookup: "Forçar les cerques de noms d'amfitrió? True/Cert = Sí; False/Fals = No [Predeterminat]. Les cerques de noms d'amfitrió normalment es realitzen "segons sigui necessari", però es poden forçar per a totes les sol·licituds. Fer-ho pot ser útil com a mitjà per proporcionar informació més detallada als fitxers de registre, però també pot tenir un efecte lleugerament negatiu en el rendiment."
  general_http_response_header_code: "Quin missatge d'estat HTTP hauria d'enviar CIDRAM quan es bloquegen les sol·licituds?"
- general_ipaddr: "On trobar l'adreça IP de les sol·licituds de connexió? (Útil per a serveis com Cloudflare). Predeterminat = REMOTE_ADDR. ADVERTIMENT: No canvieu això tret que sàpigues què estàs fent!"
+ general_ipaddr: "On trobar l'adreça IP de les sol·licituds de connexió? Útil per a serveis com Cloudflare. Predeterminat = REMOTE_ADDR. ADVERTIMENT: No canvieu això tret que sàpigues què estàs fent!"
  general_lang: "Especifiqueu l'idioma predeterminat per a CIDRAM."
  general_lang_override: "Localitzar segons HTTP_ACCEPT_LANGUAGE sempre que sigui possible? True/Cert = Sí [Predeterminat]; False/Fals = No."
  general_numbers: "Com prefereixes que es mostrin els números? Seleccioneu l'exemple que us sembli més correcte."
@@ -268,6 +270,10 @@ config: !lazy
  general_time_format: "El format de notació de data/hora utilitzat per CIDRAM. Es poden afegir opcions addicionals a petició."
  general_time_offset: "Desplaçament de la zona horària en minuts."
  general_timezone: "S'utilitza per especificar la zona horària a utilitzar (per exemple, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc). Especifiqueu "SYSTEM" per tal que PHP ho gestioni automàticament."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "Configuració del mòdul IP-API (proporciona una funció de cerca d'ASN i codi de país per a CIDRAM)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -370,6 +376,10 @@ config: !lazy
  verification_other: "Controls per verificar altres tipus de sol·licituds sempre que sigui possible."
  verification_search_engines: "Controls per verificar les sol·licituds dels motors de cerca."
  verification_social_media: "Controls per verificar les sol·licituds de les plataformes de xarxes socials."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "Esteu segur que voleu \"%s\"?"
  Delete: "Esteu segur que voleu suprimir \"%s\"?"

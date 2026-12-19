@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Croatian language data for the front-end (last modified: 2026.12.16).
+# This file: Croatian language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "Napadi na web aplikacije (traženje ranjivosti ili iskorištavanja, ili pokušaj iskorištavanja instaliranih web aplikacija, CMS-a, ili rješenja za e-trgovinu, npr., WordPress, Drupal, phpMyAdmin, itd)."
 Extended Description: !lazy
  AbuseIPDB module: "Blokira zahtjeve sa IP adresa navedenih na AbuseIPDB."
- BGPView module: "Iskorištava {{Links.BGPView}} API za pružanje mogućnosti traženja ASN-a i koda zemlje za CIDRAM, omogućavajući blokiranje ASN-ova i zemalja ili stavljanje na bijelu listu putem konfiguracije CIDRAM-a, i pružajući sredstva za provjeru društvenog umrežavanja za provjeru Facebook zahtjeva. Ako koristite ovaj modul, nećete morati koristiti module IP-API, IP2Location.io ili VPNDetection za dohvaćanje ASN-a ili koda države."
+ BGPView module: "Koristi {{Links.BGPView}} API za pružanje mogućnosti traženja ASN-a i koda zemlje za CIDRAM, omogućavajući blokiranje ASN-ova i zemalja ili stavljanje na bijelu listu putem konfiguracije CIDRAM-a, i pružajući sredstva za provjeru društvenog umrežavanja za provjeru Facebook zahtjeva. Ako koristite ovaj modul, nećete morati koristiti module IP-API, IP2Location.io ili VPNDetection za dohvaćanje ASN-a ili koda države."
  Bad TLDs blocker module: "Blokira hostove koji pripadaju TLD-ovima koje često koriste spameri, hakeri, i drugi zlobni entiteti."
  Bad hosts blocker module: "Blokira hostove koje često koriste spameri, hakeri, i drugi zlobni entiteti."
  Bot user agents module: "Blokira korisničke agente povezane s neželjenim botovima i opakim aktivnostima."
@@ -60,7 +60,8 @@ Extended Description: !lazy
  Bypasses: "Standardne datoteke za zaobilaženje potpisa obično su uključene u glavni paket."
  Cookie scanner module: "Pruža neke ograničene zaštite od opasnih kolačića."
  HTTP version checker module: "Omogućuje blokiranje određenih protokola i HTTP verzija putem CIDRAM konfiguracije."
- IP-API module: "Iskorištava {{Links.IP-API}} API za pružanje mogućnosti traženja ASN-a i koda zemlje za CIDRAM, omogućavajući blokiranje ASN-ova i zemalja ili stavljanje na bijelu listu putem konfiguracije CIDRAM-a, i pružajući sredstva za provjeru društvenog umrežavanja za provjeru Facebook zahtjeva. Ako koristite ovaj modul, nećete morati koristiti module BGPView, IP2Location.io ili VPNDetection za dohvaćanje ASN-a ili koda države."
+ IP-API module: "Koristi {{Links.IP-API}} API za pružanje mogućnosti traženja ASN-a i koda zemlje za CIDRAM, omogućavajući blokiranje ASN-ova i zemalja ili stavljanje na bijelu listu putem konfiguracije CIDRAM-a, i pružajući sredstva za provjeru društvenog umrežavanja za provjeru Facebook zahtjeva. Ako koristite ovaj modul, nećete morati koristiti module BGPView, IP2Location.io ili VPNDetection za dohvaćanje ASN-a ili koda države."
+ IP2Location.io module: "Koristi {{Links.IP2LocationIO}} API za otkrivanje proxyja i Tor-a, kao i za dohvaćanje ASN-a i koda države unutar sustava CIDRAM, čime se omogućuje blokiranje ili stavljanje na popis dopuštenih proxyja, Tor-a, ASN-a i država putem konfiguracije sustava CIDRAM, a također pruža mehanizam za provjeru zahtjeva koji dolaze s društvenih mreža, poput Facebooka. Radi bez API ključa, a besplatni API ključ povećava ograničenje broja upita. Ako koristite ovaj modul, nećete morati koristiti module BGPView, IP-API ili VPNDetection za dohvaćanje ASN-a ili koda države."
  IPv4: &ExtDesCloud "Blokira neželjene usluge u oblaku i neljudske krajnje točke."
  IPv4-Bogons: &ExtDesBogons "Blokira bogon/marsovske CIDR-ove."
  IPv4-ISPs: &ExtDesISPs "Blokira one ISP-ove koji se smatraju opasnima ili sklonima spamu (uključuje multiplay mreže, koje mogu sadržavati ljudske i neljudske krajnje točke)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "Provjerava IP adresu zahtjeva putem Shodan InternetDB API-ja."
  Stop Forum Spam module: "IP adresama koje navodi SFS bit će onemogućen pristup stranicama za prijavu i registraciju."
  Tor blocker module: "Zabranjuje pristup s Tor izlaznih čvorova."
+ VPNDetection module: "Koristi {{Links.VPNDetection}} API za pružanje mogućnosti traženja ASN-a i koda zemlje za CIDRAM, omogućavajući blokiranje ASN-ova i zemalja ili stavljanje na bijelu listu putem konfiguracije CIDRAM-a, i pružajući sredstva za provjeru društvenog umrežavanja za provjeru Facebook zahtjeva. Ako koristite ovaj modul, nećete morati koristiti module BGPView, IP-API ili IP2Location.io za dohvaćanje ASN-a ili koda države."
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -252,7 +254,7 @@ config: !lazy
  general_fields: "Kontrole za polja tijekom događaja blokiranja (kada je zahtjev blokiran)."
  general_force_hostname_lookup: "Prisilno tražiti naziva hosta? True/Istinito = Da; False/Lažno = Ne [Zadano]. Traženje naziva hosta obično se izvodi po potrebi, ali se može prisilno izvršiti za sve zahtjeve. To može biti korisno kao način pružanja detaljnijih informacija u datotekama dnevnika, ali može imati i blagi negativan učinak na performanse."
  general_http_response_header_code: "Koju HTTP statusnu poruku CIDRAM treba poslati kada blokira zahtjeve?"
- general_ipaddr: "Gdje pronaći IP adresu zahtjeva za povezivanje? (Korisno za usluge kao što je Cloudflare). Zadano = REMOTE_ADDR. UPOZORENJE: Promijenite ovo samo ako znate što radite!"
+ general_ipaddr: "Gdje pronaći IP adresu zahtjeva za povezivanje? Korisno za usluge kao što je Cloudflare. Zadano = REMOTE_ADDR. UPOZORENJE: Promijenite ovo samo ako znate što radite!"
  general_lang: "Navedite zadani jezik za CIDRAM."
  general_lang_override: "Lokalizirati prema HTTP_ACCEPT_LANGUAGE kad god je to moguće? True/Istinito = Da [Zadano]; False/Lažno = Ne."
  general_numbers: "Kako želite da se prikazuju brojevi? Odaberite primjer koji vam se čini najispravnijim."
@@ -267,6 +269,10 @@ config: !lazy
  general_time_format: "Format zapisa datuma/vremena koji koristi CIDRAM. Dodatne opcije mogu se dodati na zahtjev."
  general_time_offset: "Pomak vremenske zone u minutama."
  general_timezone: "Vremenska zona za korištenje (npr., Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc). Navedite "SYSTEM" kako bi PHP to automatski obradio za vas."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "Konfiguracija za IP-API modul (pruža mogućnost pretraživanja ASN-a i koda zemlje za CIDRAM)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -369,6 +375,10 @@ config: !lazy
  verification_other: "Kontrole za provjeru drugih vrsta zahtjeva gdje je to moguće."
  verification_search_engines: "Kontrole za provjeru zahtjeva iz tražilica."
  verification_social_media: "Kontrole za provjeru zahtjeva s platformi društvenih medija."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "Jeste li sigurni da želite \"%s\"?"
  Delete: "Jeste li sigurni da želite izbrisati \"%s\"?"

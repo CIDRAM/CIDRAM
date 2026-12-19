@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Romanian language data for the front-end (last modified: 2026.12.16).
+# This file: Romanian language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "Atacurile aplicațiilor web (sondarea vulnerabilităților sau exploatărilor, sau încercarea de a exploata aplicațiile web, CMS, sau soluții de comerț electronic instalate, de exemplu, WordPress, Drupal, phpMyAdmin, etc)."
 Extended Description: !lazy
  AbuseIPDB module: "Blochează solicitările de la IP-uri listate la AbuseIPDB."
- BGPView module: "Utilizează {{Links.BGPView}} API pentru a oferi o facilitate de căutare ASN și cod de țară pentru CIDRAM, permițând blocarea sau înscrierea în lista albă a ASN-urilor și a țărilor prin configurația CIDRAM, și oferind un mijloc de verificare a rețelelor sociale pentru a verifica solicitările Facebook. Dacă utilizați acest modul, nu va mai fi nevoie să folosiți modulele IP-API, IP2Location.io sau VPNDetection pentru interogări legate de ASN sau codul țării."
+ BGPView module: "Utilizează API-ul {{Links.BGPView}} pentru a oferi o facilitate de căutare ASN și cod de țară pentru CIDRAM, permițând blocarea sau înscrierea în lista albă a ASN-urilor și a țărilor prin configurația CIDRAM, și oferind un mijloc de verificare a rețelelor sociale pentru a verifica solicitările Facebook. Dacă utilizați acest modul, nu va mai fi nevoie să folosiți modulele IP-API, IP2Location.io sau VPNDetection pentru interogări legate de ASN sau codul țării."
  Bad TLDs blocker module: "Blochează gazdele aparținând TLD-urilor utilizate frecvent de spammeri, hackeri, și alte entități nefaste."
  Bad hosts blocker module: "Blochează gazdele utilizate frecvent de spammeri, hackeri, și alte entități nefaste."
  Bot user agents module: "Blochează agenții utilizatori asociați cu roboți nedoriți și cu activități nefaste."
@@ -60,7 +60,8 @@ Extended Description: !lazy
  Bypasses: "Fișierele implicite de bypass a semnăturii incluse în mod normal în pachetul principal."
  Cookie scanner module: "Oferă unele protecții limitate împotriva cookie-urilor periculoase."
  HTTP version checker module: "Face posibilă blocarea anumitor protocoale și versiuni HTTP prin configurația CIDRAM."
- IP-API module: "Utilizează {{Links.IP-API}} API pentru a oferi o facilitate de căutare ASN și cod de țară pentru CIDRAM, permițând blocarea sau înscrierea în lista albă a ASN-urilor și a țărilor prin configurația CIDRAM, și oferind un mijloc de verificare a rețelelor sociale pentru a verifica solicitările Facebook. Dacă utilizați acest modul, nu va mai fi nevoie să folosiți modulele BGPView, IP2Location.io sau VPNDetection pentru interogări legate de ASN sau codul țării."
+ IP-API module: "Utilizează API-ul {{Links.IP-API}} pentru a oferi o facilitate de căutare ASN și cod de țară pentru CIDRAM, permițând blocarea sau înscrierea în lista albă a ASN-urilor și a țărilor prin configurația CIDRAM, și oferind un mijloc de verificare a rețelelor sociale pentru a verifica solicitările Facebook. Dacă utilizați acest modul, nu va mai fi nevoie să folosiți modulele BGPView, IP2Location.io sau VPNDetection pentru interogări legate de ASN sau codul țării."
+ IP2Location.io module: "Utilizează API-ul {{Links.IP2LocationIO}} pentru a asigura detectarea serverelor proxy și a rețelei Tor, precum și o funcție de interogare a codurilor ASN și a codurilor de țară pentru CIDRAM. Acest lucru permite blocarea sau includerea în lista albă a serverelor proxy, a rețelei Tor, a anumitor ASN-uri și țări prin intermediul configurației CIDRAM, oferind totodată un mecanism de verificare prin intermediul rețelelor sociale pentru validarea cererilor provenite de la Facebook. Funcționează fără o cheie API, iar o cheie API gratuită mărește limita de interogări. Dacă utilizați acest modul, nu va mai fi nevoie să folosiți modulele BGPView, IP-API sau VPNDetection pentru interogări legate de ASN sau codul țării."
  IPv4: &ExtDesCloud "Blochează serviciile cloud nedorite și punctele finale non-umane."
  IPv4-Bogons: &ExtDesBogons "Blochează CIDR-urile bogon/martian."
  IPv4-ISPs: &ExtDesISPs "Blochează ISP-urile periculoase și spam (include rețele multiplay, care pot conține atât puncte finale umane, cât și non-umane)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "Verifică adresa IP a solicitării în API-ul Shodan InternetDB."
  Stop Forum Spam module: "Protejează paginile de înregistrare și autentificare împotriva IP-urilor enumerate de SFS."
  Tor blocker module: "Refuză accesul de la nodurile de ieșire Tor."
+ VPNDetection module: "Utilizează API-ul {{Links.VPNDetection}} pentru a oferi o facilitate de căutare ASN și cod de țară pentru CIDRAM, permițând blocarea sau înscrierea în lista albă a ASN-urilor și a țărilor prin configurația CIDRAM, și oferind un mijloc de verificare a rețelelor sociale pentru a verifica solicitările Facebook. Dacă utilizați acest modul, nu va mai fi nevoie să folosiți modulele BGPView, IP-API sau IP2Location.io pentru interogări legate de ASN sau codul țării."
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -265,6 +267,10 @@ config: !lazy
  general_time_format: "Formatul de notație dată/ora utilizat de CIDRAM. Opțiuni suplimentare pot fi adăugate la cerere."
  general_time_offset: "Compensarea fusului orar în minute."
  general_timezone: "Acesta este folosit pentru a specifica fusul orar de utilizat (de exemplu, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc). Specificați „SISTEM” pentru a lăsa PHP să se ocupe de asta în mod automat."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "Configurare pentru modulul IP-API (oferă o facilitate de căutare ASN și cod de țară pentru CIDRAM)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -367,6 +373,10 @@ config: !lazy
  verification_other: "Controale pentru verificarea altor tipuri de solicitări acolo unde este posibil."
  verification_search_engines: "Controale pentru verificarea solicitărilor de la motoarele de căutare."
  verification_social_media: "Controale pentru verificarea solicitărilor de pe platformele de social media."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "Sigur doriți să „%s”?"
  Delete: "Sigur doriți să ștergeți „%s”?"

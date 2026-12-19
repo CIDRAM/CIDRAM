@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Czech language data for the front-end (last modified: 2026.12.16).
+# This file: Czech language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -61,6 +61,7 @@ Extended Description: !lazy
  Cookie scanner module: "Poskytuje určitou omezenou ochranu před nebezpečnými soubory cookie."
  HTTP version checker module: "Umožňuje blokovat konkrétní protokoly a verze HTTP prostřednictvím konfigurace CIDRAM."
  IP-API module: "Využívá {{Links.IP-API}} API k poskytování zařízení pro vyhledávání ASN a kódu země pro CIDRAM, umožňující blokování nebo whitelistaci ASN a zemí prostřednictvím konfigurace CIDRAM a poskytuje prostředky pro ověření sociálních sítí pro ověření požadavků Facebooku. Pokud použijete tento modul, nebudete muset využívat moduly BGPView, IP2Location.io ani VPNDetection pro vyhledávání ASN nebo kódů zemí."
+ IP2Location.io module: "Využívá API sítě {{Links.IP2LocationIO}} k detekci proxy serverů a sítě Tor, a dále k vyhledávání informací o ASN a kódech zemí pro systém CIDRAM. To umožňuje blokovat nebo naopak povolit (zařadit na „bílou listinu“) přístupy z proxy serverů, sítě Tor, konkrétních ASN či zemí prostřednictvím konfigurace CIDRAM. Systém rovněž poskytuje nástroje pro ověřování požadavků přicházejících ze sociálních sítí, konkrétně ze sítě Facebook. Funguje i bez API klíče, přičemž bezplatný API klíč zvyšuje limit pro vyhledávání. Pokud použijete tento modul, nebudete muset využívat moduly BGPView, IP-API ani VPNDetection pro vyhledávání ASN nebo kódů zemí."
  IPv4: &ExtDesCloud "Blokuje nežádoucí cloudové služby a jiné koncové body."
  IPv4-Bogons: &ExtDesBogons "Blokuje bogony/marťanské CIDR."
  IPv4-ISPs: &ExtDesISPs "Blokuje nebezpečné a spamové ISP (zahrnuje multiplayerové sítě, které mohou obsahovat lidské i nelidské koncové body)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "Vyhledá IP adresu požadavku v rozhraní API Shodan InternetDB."
  Stop Forum Spam module: "Chrání registrační a přihlašovací stránky před IP adresami uvedenými v SFS."
  Tor blocker module: "Zakazuje přístup z výstupních uzlů Tor."
+ VPNDetection module: "Využívá {{Links.VPNDetection}} API k poskytování zařízení pro vyhledávání ASN a kódu země pro CIDRAM, umožňující blokování nebo whitelistaci ASN a zemí prostřednictvím konfigurace CIDRAM a poskytuje prostředky pro ověření sociálních sítí pro ověření požadavků Facebooku. Pokud použijete tento modul, nebudete muset využívat moduly BGPView, IP-API ani IP2Location.io pro vyhledávání ASN nebo kódů zemí."
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -252,7 +254,7 @@ config: !lazy
  general_fields: "Ovládací prvky pro pole během blokových událostí (když je požadavek zablokován)."
  general_force_hostname_lookup: "Vynutit vyhledávání názvu hostitele? True (Pravdivé) = Ano; False (Nepravdivé) = Ne [Standardní]. Vyhledávání názvů hostitele se běžně provádějí na základě „podle potřeby“, ale lze je vynutit pro všechny požadavky. To může být užitečné jako prostředek k poskytnutí podrobnějších informací v souborech protokolu, ale může to mít také mírně negativní vliv na výkon."
  general_http_response_header_code: "Jakou zprávu o stavu HTTP má CIDRAM odeslat při blokování požadavků?"
- general_ipaddr: "Kde najít IP adresu požadavků na připojení? (Užitečné pro služby jako Cloudflare). Standardní = REMOTE_ADDR. VAROVÁNÍ: Neměňte to, pokud nevíte co děláte!"
+ general_ipaddr: "Kde najít IP adresu požadavků na připojení? Užitečné pro služby jako Cloudflare. Standardní = REMOTE_ADDR. VAROVÁNÍ: Neměňte to, pokud nevíte co děláte!"
  general_lang: "Zadejte standardní jazyk pro CIDRAM."
  general_lang_override: "Lokalizovat podle HTTP_ACCEPT_LANGUAGE, kdykoli je to možné? True (Pravdivé) = Ano [Standardní]; False (Nepravdivé) = Ne."
  general_numbers: "Jak preferujete zobrazení čísel? Vyberte příklad, který se vám zdá nejsprávnější."
@@ -267,6 +269,10 @@ config: !lazy
  general_time_format: "Formát zápisu data/času používaný CIDRAM. Další možnosti mohou být přidáno na žádostí."
  general_time_offset: "Posun časového pásma v minutách."
  general_timezone: "Slouží k určení časového pásma, které se má použít (např., Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, atd). Zadejte „SYSTEM“, aby to PHP zpracovalo za vás automaticky."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "Konfigurace pro modul IP-API (poskytuje nástroj pro vyhledávání ASN a kódu země pro CIDRAM)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -369,6 +375,10 @@ config: !lazy
  verification_other: "Ovládací prvky pro ověřování jiných druhů požadavků."
  verification_search_engines: "Ovládací prvky pro ověřování požadavků z vyhledávačů."
  verification_social_media: "Ovládací prvky pro ověřování požadavků z platforem sociálních médií."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "Jste si jisti, že chcete „%s“?"
  Delete: "Jste si jisti, že chcete smazat „%s“?"

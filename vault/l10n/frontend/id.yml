@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Indonesian language data for the front-end (last modified: 2026.12.16).
+# This file: Indonesian language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "Serangan aplikasi web (menyelidiki kerentanan atau eksploitasi, atau mencoba mengeksploitasi aplikasi web, CMS, atau solusi e-niaga yang diinstal, misalnya, WordPress, Drupal, phpMyAdmin, dsb)."
 Extended Description: !lazy
  AbuseIPDB module: "Memblokir permintaan dari IP yang terdaftar oleh AbuseIPDB."
- BGPView module: "Memanfaatkan {{Links.BGPView}} API untuk menyediakan fasilitas pencarian untuk ASN dan kode negara untuk CIDRAM, memungkinkan ASN dan negara untuk diblokir atau masuk daftar putih melalui konfigurasi CIDRAM, dan menyediakan sarana untuk verifikasi media sosial untuk memverifikasi permintaan Facebook. Jika Anda menggunakan modul ini, Anda tidak perlu lagi menggunakan modul IP-API, IP2Location.io, atau VPNDetection untuk pencarian ASN maupun kode negara."
+ BGPView module: "Memanfaatkan API {{Links.BGPView}} untuk menyediakan fasilitas pencarian untuk ASN dan kode negara untuk CIDRAM, memungkinkan ASN dan negara untuk diblokir atau masuk daftar putih melalui konfigurasi CIDRAM, dan menyediakan sarana untuk verifikasi media sosial untuk memverifikasi permintaan Facebook. Jika Anda menggunakan modul ini, Anda tidak perlu lagi menggunakan modul IP-API, IP2Location.io, atau VPNDetection untuk pencarian ASN maupun kode negara."
  Bad TLDs blocker module: "Memblokir host yang milik TLD, yang sering digunakan oleh spammer, peretas, dan entitas jahat lainnya."
  Bad hosts blocker module: "Memblokir host yang sering digunakan oleh spammer, peretas, dan entitas jahat lainnya."
  Bot user agents module: "Memblokir agen pengguna yang terkait dengan bot yang tidak diinginkan dan aktivitas jahat."
@@ -60,7 +60,8 @@ Extended Description: !lazy
  Bypasses: "File untuk bypass tanda tangan standar yang biasanya disertakan dengan paket utama."
  Cookie scanner module: "Menyediakan beberapa perlindungan terbatas terhadap cookie berbahaya."
  HTTP version checker module: "Memungkinkan untuk memblokir protokol tertentu dan versi HTTP melalui konfigurasi CIDRAM."
- IP-API module: "Memanfaatkan {{Links.IP-API}} API untuk menyediakan fasilitas pencarian untuk ASN dan kode negara untuk CIDRAM, memungkinkan ASN dan negara untuk diblokir atau masuk daftar putih melalui konfigurasi CIDRAM, dan menyediakan sarana untuk verifikasi media sosial untuk memverifikasi permintaan Facebook. Jika Anda menggunakan modul ini, Anda tidak perlu lagi menggunakan modul BGPView, IP2Location.io, atau VPNDetection untuk pencarian ASN maupun kode negara."
+ IP-API module: "Memanfaatkan API {{Links.IP-API}} untuk menyediakan fasilitas pencarian untuk ASN dan kode negara untuk CIDRAM, memungkinkan ASN dan negara untuk diblokir atau masuk daftar putih melalui konfigurasi CIDRAM, dan menyediakan sarana untuk verifikasi media sosial untuk memverifikasi permintaan Facebook. Jika Anda menggunakan modul ini, Anda tidak perlu lagi menggunakan modul BGPView, IP2Location.io, atau VPNDetection untuk pencarian ASN maupun kode negara."
+ IP2Location.io module: "Memanfaatkan API {{Links.IP2LocationIO}} untuk menyediakan deteksi proxy dan Tor, serta fasilitas pencarian ASN dan kode negara bagi CIDRAM. Hal ini memungkinkan pemblokiran atau pemberian izin terhadap proxy, Tor, ASN, dan negara tertentu melalui konfigurasi CIDRAM, sekaligus menyediakan sarana verifikasi jejaring sosial untuk memverifikasi permintaan yang berasal dari Facebook. Dapat berfungsi tanpa kunci API, dan kunci API gratis akan meningkatkan batas pencarian. Jika Anda menggunakan modul ini, Anda tidak perlu lagi menggunakan modul BGPView, IP-API, atau VPNDetection untuk pencarian ASN maupun kode negara."
  IPv4: &ExtDesCloud "Memblokir layanan cloud tidak diinginkan dan jalur akses non-manusia."
  IPv4-Bogons: &ExtDesBogons "Memblokir CIDR bogon/martian."
  IPv4-ISPs: &ExtDesISPs "Memblokir ISP berbahaya dan spam rawan (termasuk jaringan multi-permainan, yang mungkin berisi titik akhir manusia dan non-manusia)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "Mencari alamat IP permintaan tersebut melalui API Shodan InternetDB."
  Stop Forum Spam module: "Melindungi halaman pendaftaran dan login terhadap IP yang terdaftar oleh SFS."
  Tor blocker module: "Melarang akses dari simpul keluar Tor."
+ VPNDetection module: "Memanfaatkan API {{Links.VPNDetection}} untuk menyediakan fasilitas pencarian untuk ASN dan kode negara untuk CIDRAM, memungkinkan ASN dan negara untuk diblokir atau masuk daftar putih melalui konfigurasi CIDRAM, dan menyediakan sarana untuk verifikasi media sosial untuk memverifikasi permintaan Facebook. Jika Anda menggunakan modul ini, Anda tidak perlu lagi menggunakan modul BGPView, IP-API, atau IP2Location.io untuk pencarian ASN maupun kode negara."
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -253,7 +255,7 @@ config: !lazy
  general_fields: "Kontrol untuk bidang selama acara blokir (ketika permintaan diblokir)."
  general_force_hostname_lookup: "Memaksa periksa untuk nama host? True = Ya; False = Tidak [Default]. Periksa untuk nama host biasanya dilakukan pada dasar "sesuai kebutuhan", tetapi bisa dipaksakan untuk semua permintaan. Melakukan hal tersebut mungkin berguna sebagai sarana untuk memberikan informasi lebih rinci di log, tetapi mungkin juga memiliki sedikit efek negatif pada kinerja."
  general_http_response_header_code: "Pesan status HTTP mana yang harus dikirim oleh CIDRAM ketika memblokir permintaan?"
- general_ipaddr: "Dimana menemukan alamat IP dari menghubungkan permintaan? (Berguna untuk layanan seperti Cloudflare). Default = REMOTE_ADDR. PERINGATAN: Jangan ganti ini kecuali Anda tahu apa yang Anda lakukan!"
+ general_ipaddr: "Dimana menemukan alamat IP dari menghubungkan permintaan? Berguna untuk layanan seperti Cloudflare. Default = REMOTE_ADDR. PERINGATAN: Jangan ganti ini kecuali Anda tahu apa yang Anda lakukan!"
  general_lang: "Tentukan bahasa default untuk CIDRAM."
  general_lang_override: "Melokalisasikan sesuai dengan HTTP_ACCEPT_LANGUAGE jika/bila memungkinkan? True = Ya [Default]; False = Tidak."
  general_numbers: "Cara apa yang kamu suka nomor menjadi ditampilkan? Pilih contoh yang paling sesuai untuk Anda."
@@ -268,6 +270,10 @@ config: !lazy
  general_time_format: "Format notasi tanggal/waktu yang digunakan oleh CIDRAM. Opsi tambahan dapat ditambahkan atas permintaan."
  general_time_offset: "Offset zona waktu dalam hitungan menit."
  general_timezone: "Ini digunakan untuk menentukan zona waktu yang akan digunakan (misalnya, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, dsb). Menentukan "SYSTEM" untuk membiarkan PHP menangani ini untuk Anda secara otomatis."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "Konfigurasi untuk modul IP-API (menyediakan fasilitas pencarian ASN dan kode negara untuk CIDRAM)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -370,6 +376,10 @@ config: !lazy
  verification_other: "Kontrol untuk memverifikasi jenis permintaan lain jika/bila memungkinkan."
  verification_search_engines: "Kontrol untuk memverifikasi permintaan dari mesin pencari."
  verification_social_media: "Kontrol untuk memverifikasi permintaan dari platform media sosial."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "Anda yakin ingin \"%s\"?"
  Delete: "Anda yakin ingin menghapus \"%s\"?"

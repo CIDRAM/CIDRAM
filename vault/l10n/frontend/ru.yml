@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Russian language data for the front-end (last modified: 2026.12.16).
+# This file: Russian language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -61,6 +61,7 @@ Extended Description: !lazy
  Cookie scanner module: "Обеспечивает некоторые ограниченные средства защиты против опасных куки."
  HTTP version checker module: "Дает возможность блокировать определенные протоколы и версии HTTP через конфигурацию CIDRAM."
  IP-API module: "Использует API {{Links.IP-API}} для предоставления средства поиска для ASN и коды страны для CIDRAM, таким образом, позволяя блокировать или вносить белый список ASN и стран через конфигурацию CIDRAM, и предоставление средств для проверки в социальных сетях для проверки запросов Facebook. Если вы используете этот модуль, вам не потребуется применять модули BGPView, IP2Location.io или VPNDetection для получения данных об ASN или коде страны."
+ IP2Location.io module: "Использует API {{Links.IP2LocationIO}} для обнаружения прокси-серверов и узлов узлы Tor, а также для определения ASN и кода страны для CIDRAM. Это позволяет блокировать или вносить в «белый список» прокси-серверы, узлы Tor, ASN и целые страны через конфигурацию CIDRAM, а также предоставляет механизм проверки запросов, поступающих из социальной сети Facebook. Работает без API-ключа, а бесплатный API-ключ увеличивает лимит запросов. Если вы используете этот модуль, вам не потребуется применять модули BGPView, IP-API или VPNDetection для получения данных об ASN или коде страны."
  IPv4: &ExtDesCloud "Блокирует нежелательные облачные сервисы и нечеловеческие конечные точки."
  IPv4-Bogons: &ExtDesBogons "Блокирует bogon/марсианин CIDR-ы."
  IPv4-ISPs: &ExtDesISPs "Блокирует опасно и спам-склонным интернет-провайдеры (включает multiplay сети, которые могут содержать человеческие и нечеловеческие конечные точки)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "Выполняет поиск IP-адреса запроса через API Shodan InternetDB."
  Stop Forum Spam module: "Защищает страницы регистрации и входа в систему от IP-адресов, перечисленных в SFS."
  Tor blocker module: "Запрещает доступ с выходных узлов Tor."
+ VPNDetection module: "Использует API {{Links.VPNDetection}} для предоставления средства поиска для ASN и коды страны для CIDRAM, таким образом, позволяя блокировать или вносить белый список ASN и стран через конфигурацию CIDRAM, и предоставление средств для проверки в социальных сетях для проверки запросов Facebook. Если вы используете этот модуль, вам не потребуется применять модули BGPView, IP-API или IP2Location.io для получения данных об ASN или коде страны."
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -267,6 +269,10 @@ config: !lazy
  general_time_format: "Формат нотации даты, используемый CIDRAM. Дополнительные опции могут быть добавлены по запросу."
  general_time_offset: "Смещение часового пояса в минут."
  general_timezone: "Часовой пояс для использования (например, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, и т.д.). Укажите «SYSTEM», чтобы позволить PHP обрабатывать это автоматически."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "Конфигурация для модуля IP-API (предоставляет средство поиска ASN и кода страны для CIDRAM)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -369,6 +375,10 @@ config: !lazy
  verification_other: "Элементы управления для проверки других типов запросов, где это возможно."
  verification_search_engines: "Элементы управления для проверки запросов от поисковых систем."
  verification_social_media: "Элементы управления для проверки запросов от платформ социальных сетей."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "Вы уверены, что хотите «%s»?"
  Delete: "Вы уверены, что хотите удалить «%s»?"

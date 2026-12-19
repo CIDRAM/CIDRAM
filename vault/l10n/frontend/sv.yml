@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Swedish language data for the front-end (last modified: 2026.12.16).
+# This file: Swedish language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "Webapp attacker (söka efter sårbarheter eller utnyttjande, eller försöka utnyttja installerade webbappar, CMS, eller e-handelslösningar, t.ex., WordPress, Drupal, phpMyAdmin, osv)."
 Extended Description: !lazy
  AbuseIPDB module: "Blockerar förfrågningar från IP-adresser som listas på AbuseIPDB."
- BGPView module: "Utnyttjar {{Links.BGPView}} API för att tillhandahålla sökfunktioner för ASNer och landskoder för CIDRAM, så att ASNer och länder kan blockeras eller listas med vitlista via CIDRAM-konfigurationen, och tillhandahålla ett sätt för verifiering av socialt nätverk för att verifiera Facebook-förfrågningar. Om du använder den här modulen behöver du inte använda modulerna IP-API, IP2Location.io eller VPNDetection för uppslag av ASN eller landskod."
+ BGPView module: "Använder {{Links.BGPView}}-API-et för att tillhandahålla sökfunktioner för ASNer och landskoder för CIDRAM, så att ASNer och länder kan blockeras eller listas med vitlista via CIDRAM-konfigurationen, och tillhandahålla ett sätt för verifiering av socialt nätverk för att verifiera Facebook-förfrågningar. Om du använder den här modulen behöver du inte använda modulerna IP-API, IP2Location.io eller VPNDetection för uppslag av ASN eller landskod."
  Bad TLDs blocker module: "Blockerar värdar som tillhör toppdomäner som ofta används av spammare, hackare och andra skändlig enheter."
  Bad hosts blocker module: "Blockar värdar som ofta används av spammare, hackare och andra skändlig enheter."
  Bot user agents module: "Blockerar användaragenter associerade med oönskade bots och nöjesaktivitet."
@@ -60,7 +60,8 @@ Extended Description: !lazy
  Bypasses: "Standard-signatur-bypass-filer som normalt ingår i huvudpaketet."
  Cookie scanner module: "Ger vissa begränsade skydd mot farliga kakor."
  HTTP version checker module: "Gör det möjligt att blockera specifika protokoll och HTTP-versioner genom CIDRAM-konfigurationen."
- IP-API module: "Utnyttjar {{Links.IP-API}} API för att tillhandahålla sökfunktioner för ASNer och landskoder för CIDRAM, så att ASNer och länder kan blockeras eller listas med vitlista via CIDRAM-konfigurationen, och tillhandahålla ett sätt för verifiering av socialt nätverk för att verifiera Facebook-förfrågningar. Om du använder den här modulen behöver du inte använda modulerna BGPView, IP2Location.io eller VPNDetection för uppslag av ASN eller landskod."
+ IP-API module: "Använder {{Links.IP-API}}-API-et för att tillhandahålla sökfunktioner för ASNer och landskoder för CIDRAM, så att ASNer och länder kan blockeras eller listas med vitlista via CIDRAM-konfigurationen, och tillhandahålla ett sätt för verifiering av socialt nätverk för att verifiera Facebook-förfrågningar. Om du använder den här modulen behöver du inte använda modulerna BGPView, IP2Location.io eller VPNDetection för uppslag av ASN eller landskod."
+ IP2Location.io module: "Använder {{Links.IP2LocationIO}}-API-et för att identifiera proxyservrar och Tor-användning, samt för att slå upp ASN och landskoder inom ramen för CIDRAM. Detta gör det möjligt att blockera eller vitlista proxyservrar, Tor-noder, ASN:er och länder via CIDRAM-konfigurationen, samtidigt som det tillhandahåller en metod för verifiering via sociala nätverk, exempelvis för att bekräfta anrop från Facebook. Fungerar utan API-nyckel, och en kostnadsfri API-nyckel höjer gränsen för sökningar. Om du använder den här modulen behöver du inte använda modulerna BGPView, IP-API eller VPNDetection för uppslag av ASN eller landskod."
  IPv4: &ExtDesCloud "Blockerar oönskade molntjänster och icke-mänskliga ändpunkter."
  IPv4-Bogons: &ExtDesBogons "Blockerar bogon/martian CIDRer."
  IPv4-ISPs: &ExtDesISPs "Blockerar farliga och spammiga internetleverantörer (inkluderar multiplay-nätverk, som kan innehålla både mänskliga och icke-mänskliga slutpunkter)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "Slår upp begärans IP-adress mot Shodan InternetDB-API-et."
  Stop Forum Spam module: "Skyddar registrerings och inloggningssidor mot IP-adresser som listas av SFS."
  Tor blocker module: "Förbjuder åtkomst från Tor-utgångsnoder."
+ VPNDetection module: "Använder {{Links.VPNDetection}}-API-et för att tillhandahålla sökfunktioner för ASNer och landskoder för CIDRAM, så att ASNer och länder kan blockeras eller listas med vitlista via CIDRAM-konfigurationen, och tillhandahålla ett sätt för verifiering av socialt nätverk för att verifiera Facebook-förfrågningar. Om du använder den här modulen behöver du inte använda modulerna BGPView, IP-API eller IP2Location.io för uppslag av ASN eller landskod."
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -267,6 +269,10 @@ config: !lazy
  general_time_format: "Datum/tid notationsformat som används av CIDRAM. Ytterligare alternativ kan läggas till på begäran."
  general_time_offset: "Tidszonen kompenseras i minuter."
  general_timezone: "Detta används för att specificera den tidszon som ska användas (t.ex., Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, osv). Ange "SYSTEM" för att låta PHP hantera detta åt dig automatiskt."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "Konfiguration för IP-API-modulen (tillhandahåller en ASN- och landskodsökningsfunktion för CIDRAM)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -369,6 +375,10 @@ config: !lazy
  verification_other: "Kontroller för att verifiera andra typer av förfrågningar där det är möjligt."
  verification_search_engines: "Kontroller för att verifiera förfrågningar från sökmotorer."
  verification_social_media: "Kontroller för att verifiera förfrågningar från sociala medieplattformar."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "Är du säker på att du vill \"%s\"?"
  Delete: "Är du säker på att du vill radera \"%s\"?"

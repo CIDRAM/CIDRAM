@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Latvian language data for the front-end (last modified: 2026.12.16).
+# This file: Latvian language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -61,6 +61,7 @@ Extended Description: !lazy
  Cookie scanner module: "Nodrošina ierobežotu aizsardzību pret bīstamām sīkdatnēm."
  HTTP version checker module: "Ļauj bloķēt noteiktus protokolus un HTTP versijas, izmantojot CIDRAM konfigurāciju."
  IP-API module: "Izmanto {{Links.IP-API}} API, lai nodrošinātu ASN un valsts koda meklēšanas iespēju CIDRAM, tādējādi dodot iespēju bloķēt vai iekļaut baltajā sarakstā ASN un valstis, izmantojot CIDRAM konfigurāciju, un sociālo mediju verifikācijas līdzekļu nodrošināšana, lai pārbaudītu Facebook pieprasījumus. Ja izmantosiet šo moduli, jums nebūs jāizmanto BGPView, IP2Location.io vai VPNDetection moduļi, lai veiktu ASN vai valsts koda meklēšanu."
+ IP2Location.io module: "Izmanto {{Links.IP2LocationIO}} API, lai nodrošinātu starpniekserveru un Tor tīkla noteikšanu, kā arī ASN un valsts kodu noskaidrošanas iespēju sistēmai CIDRAM. Tas ļauj, izmantojot CIDRAM konfigurāciju, bloķēt vai iekļaut “baltajā sarakstā” starpniekserverus, Tor tīklu, konkrētus ASN vai valstis, kā arī nodrošina rīkus sociālo tīklu verifikācijai, lai pārbaudītu no Facebook saņemtos pieprasījumus. Darbojas bez API atslēgas, savukārt bezmaksas API atslēga palielina vaicājumu limitu. Ja izmantosiet šo moduli, jums nebūs jāizmanto BGPView, IP-API vai VPNDetection moduļi, lai veiktu ASN vai valsts koda meklēšanu."
  IPv4: &ExtDesCloud "Bloķē nevēlamus mākoņa pakalpojumus un necilvēku galapunktus."
  IPv4-Bogons: &ExtDesBogons "Bloķē bogona CIDRs."
  IPv4-ISPs: &ExtDesISPs "Bloķē bīstamus un surogātpastu ISPs (ietver daudzspēļu tīklus, kas var saturēt cilvēks galapunktus un nēcilvēks galapunktus)."
@@ -80,6 +81,7 @@ Extended Description: !lazy
  ShodanDB module: "Pārbauda pieprasījuma IP adresi, izmantojot Shodan InternetDB API."
  Stop Forum Spam module: "Aizsargā reģistrācijas un ielogošanās lapas pret SFS uzskaitītajiem IP."
  Tor blocker module: "Aizliedz piekļuvi no Tor izejas mezgliem."
+ VPNDetection module: "Izmanto {{Links.VPNDetection}} API, lai nodrošinātu ASN un valsts koda meklēšanas iespēju CIDRAM, tādējādi dodot iespēju bloķēt vai iekļaut baltajā sarakstā ASN un valstis, izmantojot CIDRAM konfigurāciju, un sociālo mediju verifikācijas līdzekļu nodrošināšana, lai pārbaudītu Facebook pieprasījumus. Ja izmantosiet šo moduli, jums nebūs jāizmanto BGPView, IP-API vai IP2Location.io moduļi, lai veiktu ASN vai valsts koda meklēšanu."
 Glossary: !lazy
  Entries:
   CIDR: |
@@ -252,7 +254,7 @@ config: !lazy
  general_fields: "Kontroles mehānisms laukiem bloka notikumu laikā (kad pieprasījums ir bloķēts)."
  general_force_hostname_lookup: "Vai piespiest resursdatora nosaukuma meklēšanu? True (Patiess) = Jā; False (Nepatiess) = Nē [Noklusējuma]. Resursdatora nosaukuma meklēšana parasti tiek veikta pēc vajadzības, taču to var piespiest visiem pieprasījumiem. Šāda rīcība var būt noderīga, lai žurnālfailos sniegtu detalizētāku informāciju, taču tā var arī nedaudz negatīvi ietekmēt veiktspēju."
  general_http_response_header_code: "Kurš HTTP statusa ziņojums būtu jāsūta CIDRAM, bloķējot pieprasījumus?"
- general_ipaddr: "Kur atrast savienojošo pieprasījumu IP adresi? (Noderīga tādiem pakalpojumiem kā Cloudflare). Noklusējuma = REMOTE_ADDR. BRĪDINĀJUMS: Nemainiet to, ja vien nezināt, ko darāt!"
+ general_ipaddr: "Kur atrast savienojošo pieprasījumu IP adresi? Noderīga tādiem pakalpojumiem kā Cloudflare. Noklusējuma = REMOTE_ADDR. BRĪDINĀJUMS: Nemainiet to, ja vien nezināt, ko darāt!"
  general_lang: "Norādiet CIDRAM noklusējuma valodu."
  general_lang_override: "Ja iespējams, lokalizēt saskaņā ar HTTP_ACCEPT_LANGUAGE? True (Patiess) = Jā [Noklusējuma]; False (Nepatiess) = Nē."
  general_numbers: "Kā jūs izvēlaties skaitļu parādīšanu? Atlasiet piemēru, kas jums šķiet vispareizākais."
@@ -267,6 +269,10 @@ config: !lazy
  general_time_format: "CIDRAM izmantotais datuma/laika apzīmējuma formāts. Pēc pieprasījuma var tikt pievienotas papildu iespējas."
  general_time_offset: "Laika joslas nobīde minūtēs."
  general_timezone: "To izmanto, lai norādītu izmantojamo laika joslu (piemēram, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, utt). Norādiet “SYSTEM”, lai PHP varētu rīkoties ar to automātiski."
+ ip2locationio_blocked_asns: *ConfigBlockedASNs
+ ip2locationio_blocked_ccs: *ConfigBlockedCCs
+ ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
+ ip2locationio_whitelisted_ccs: *ConfigWhitelistedCCs
  ipapi: "IP-API moduļa konfigurācija (nodrošina ASN un valsts koda uzmeklēšanas iespēju CIDRAM)."
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -369,6 +375,10 @@ config: !lazy
  verification_other: "Kontroles cita veida pieprasījumu pārbaudei, ja iespējams."
  verification_search_engines: "Kontroles meklētājprogrammas pieprasījumu pārbaudei."
  verification_social_media: "Kontroles sociālo mediju platformas pieprasījumu pārbaudei."
+ vpndetection_blocked_asns: *ConfigBlockedASNs
+ vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
+ vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
  Action: "Vai tiešām vēlaties “%s”?"
  Delete: "Vai tiešām vēlaties izdzēst “%s”?"

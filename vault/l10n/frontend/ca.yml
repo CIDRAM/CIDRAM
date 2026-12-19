@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Catalan language data for the front-end (last modified: 2026.12.16).
+# This file: Catalan language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "Atacs a aplicacions web (cercar vulnerabilitats o exploits, o intentar explotar aplicacions web instal·lades, CMS, o solucions de comerç electrònic, per exemple, WordPress, Drupal, phpMyAdmin, etc)."
 Extended Description: !lazy
  AbuseIPDB module: "Bloqueja les sol·licituds de les IP enumerades a AbuseIPDB."
- BGPView module: "Aprofita l'API {{Links.BGPView}} per proporcionar una funció de cerca d'ASN i codi de país per a CIDRAM, que permet bloquejar o incloure a la llista blanca ASN i països mitjançant la configuració CIDRAM, i proporciona un mitjà per a la verificació de xarxes socials per verificar les sol·licituds de Facebook. (Si utilitzeu aquest mòdul, no haureu d'utilitzar el mòdul IP-API, ja que tenen el mateix propòsit)."
+ BGPView module: "Aprofita l'API de {{Links.BGPView}} per proporcionar una funció de cerca d'ASN i codi de país per a CIDRAM, que permet bloquejar o incloure a la llista blanca ASN i països mitjançant la configuració CIDRAM, i proporciona un mitjà per a la verificació de xarxes socials per verificar les sol·licituds de Facebook. (Si utilitzeu aquest mòdul, no haureu d'utilitzar el mòdul IP-API, ja que tenen el mateix propòsit)."
  Bad TLDs blocker module: "Bloqueja els amfitrions pertanyents a TLD utilitzats freqüentment per spammers, pirates informàtics, i altres entitats nefastes."
  Bad hosts blocker module: "Bloqueja els amfitrions utilitzats amb freqüència per spammers, pirates informàtics, i altres entitats nefastes."
  Bot user agents module: "Bloqueja els agents d'usuari associats amb robots no desitjats i activitats nefastes."
@@ -61,7 +61,7 @@ Extended Description: !lazy
  Chart.js: "Permet que el front-end generi gràfics de donuts.<br />{{Links.Chart.js}} està disponible mitjançant la llicència {{Links.MIT}}."
  Cookie scanner module: "Ofereix algunes proteccions limitades contra les galetes perilloses."
  HTTP version checker module: "Permet bloquejar protocols específics i versions HTTP específiques mitjançant la configuració CIDRAM."
- IP-API module: "Aprofita l'API {{Links.IP-API}} per proporcionar una funció de cerca d'ASN i codi de país per a CIDRAM, que permet bloquejar o incloure a la llista blanca ASN i països mitjançant la configuració CIDRAM, i proporciona un mitjà per a la verificació de xarxes socials per verificar les sol·licituds de Facebook. (Si utilitzeu aquest mòdul, no haureu d'utilitzar el mòdul BGPView, ja que tenen el mateix propòsit)."
+ IP-API module: "Aprofita l'API de {{Links.IP-API}} per proporcionar una funció de cerca d'ASN i codi de país per a CIDRAM, que permet bloquejar o incloure a la llista blanca ASN i països mitjançant la configuració CIDRAM, i proporciona un mitjà per a la verificació de xarxes socials per verificar les sol·licituds de Facebook. (Si utilitzeu aquest mòdul, no haureu d'utilitzar el mòdul BGPView, ja que tenen el mateix propòsit)."
  IPv4: &ExtDesCloud "Bloqueja els serveis al núvol no desitjats i els punts finals no humans."
  IPv4-Bogons: &ExtDesBogons "Bloqueja els CIDR bogon/martians."
  IPv4-ISPs: &ExtDesISPs "Bloqueja els ISP perillosos i propensos al correu brossa (inclou xarxes multiplay, que poden contenir punts finals tant humans com no humans)."
@@ -203,7 +203,7 @@ config: !lazy
  general_fields: "Controls dels camps durant els esdeveniments de bloqueig (quan es bloqueja una sol·licitud)."
  general_force_hostname_lookup: "Forçar les cerques de noms d'amfitrió? True/Cert = Sí; False/Fals = No [Predeterminat]. Les cerques de noms d'amfitrió normalment es realitzen "segons sigui necessari", però es poden forçar per a totes les sol·licituds. Fer-ho pot ser útil com a mitjà per proporcionar informació més detallada als fitxers de registre, però també pot tenir un efecte lleugerament negatiu en el rendiment."
  general_http_response_header_code: "Quin missatge d'estat HTTP hauria d'enviar CIDRAM quan es bloquegen les sol·licituds?"
- general_ipaddr: "On trobar l'adreça IP de les sol·licituds de connexió? (Útil per a serveis com Cloudflare). Predeterminat = REMOTE_ADDR. ADVERTIMENT: No canvieu això tret que sàpigues què estàs fent!"
+ general_ipaddr: "On trobar l'adreça IP de les sol·licituds de connexió? Útil per a serveis com Cloudflare. Predeterminat = REMOTE_ADDR. ADVERTIMENT: No canvieu això tret que sàpigues què estàs fent!"
  general_lang: "Especifiqueu l'idioma predeterminat per a CIDRAM."
  general_lang_override: "Localitzar segons HTTP_ACCEPT_LANGUAGE sempre que sigui possible? True/Cert = Sí [Predeterminat]; False/Fals = No."
  general_numbers: "Com prefereixes que es mostrin els números? Seleccioneu l'exemple que us sembli més correcte."

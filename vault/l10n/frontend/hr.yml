@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Croatian language data for the front-end (last modified: 2026.12.16).
+# This file: Croatian language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "Napadi na web aplikacije (traženje ranjivosti ili iskorištavanja, ili pokušaj iskorištavanja instaliranih web aplikacija, CMS-a, ili rješenja za e-trgovinu, npr., WordPress, Drupal, phpMyAdmin, itd)."
 Extended Description: !lazy
  AbuseIPDB module: "Blokira zahtjeve sa IP adresa navedenih na AbuseIPDB."
- BGPView module: "Iskorištava {{Links.BGPView}} API za pružanje mogućnosti traženja ASN-a i koda zemlje za CIDRAM, omogućavajući blokiranje ASN-ova i zemalja ili stavljanje na bijelu listu putem konfiguracije CIDRAM-a, i pružajući sredstva za provjeru društvenog umrežavanja za provjeru Facebook zahtjeva. (Ako koristite ovaj modul, nećete morati koristiti IP-API modul jer oni služe istoj svrsi)."
+ BGPView module: "Koristi {{Links.BGPView}} API za pružanje mogućnosti traženja ASN-a i koda zemlje za CIDRAM, omogućavajući blokiranje ASN-ova i zemalja ili stavljanje na bijelu listu putem konfiguracije CIDRAM-a, i pružajući sredstva za provjeru društvenog umrežavanja za provjeru Facebook zahtjeva. (Ako koristite ovaj modul, nećete morati koristiti IP-API modul jer oni služe istoj svrsi)."
  Bad TLDs blocker module: "Blokira hostove koji pripadaju TLD-ovima koje često koriste spameri, hakeri, i drugi zlobni entiteti."
  Bad hosts blocker module: "Blokira hostove koje često koriste spameri, hakeri, i drugi zlobni entiteti."
  Bot user agents module: "Blokira korisničke agente povezane s neželjenim botovima i opakim aktivnostima."
@@ -61,7 +61,7 @@ Extended Description: !lazy
  Chart.js: "Omogućuje generiranje prstenastih grafikona na front-end.<br />{{Links.Chart.js}} je dostupan preko {{Links.MIT}} licence."
  Cookie scanner module: "Pruža neke ograničene zaštite od opasnih kolačića."
  HTTP version checker module: "Omogućuje blokiranje određenih protokola i HTTP verzija putem CIDRAM konfiguracije."
- IP-API module: "Iskorištava {{Links.IP-API}} API za pružanje mogućnosti traženja ASN-a i koda zemlje za CIDRAM, omogućavajući blokiranje ASN-ova i zemalja ili stavljanje na bijelu listu putem konfiguracije CIDRAM-a, i pružajući sredstva za provjeru društvenog umrežavanja za provjeru Facebook zahtjeva. (Ako koristite ovaj modul, nećete morati koristiti BGPView modul jer oni služe istoj svrsi)."
+ IP-API module: "Koristi {{Links.IP-API}} API za pružanje mogućnosti traženja ASN-a i koda zemlje za CIDRAM, omogućavajući blokiranje ASN-ova i zemalja ili stavljanje na bijelu listu putem konfiguracije CIDRAM-a, i pružajući sredstva za provjeru društvenog umrežavanja za provjeru Facebook zahtjeva. (Ako koristite ovaj modul, nećete morati koristiti BGPView modul jer oni služe istoj svrsi)."
  IPv4: &ExtDesCloud "Blokira neželjene usluge u oblaku i neljudske krajnje točke."
  IPv4-Bogons: &ExtDesBogons "Blokira bogon/marsovske CIDR-ove."
  IPv4-ISPs: &ExtDesISPs "Blokira one ISP-ove koji se smatraju opasnima ili sklonima spamu (uključuje multiplay mreže, koje mogu sadržavati ljudske i neljudske krajnje točke)."
@@ -203,7 +203,7 @@ config: !lazy
  general_fields: "Kontrole za polja tijekom događaja blokiranja (kada je zahtjev blokiran)."
  general_force_hostname_lookup: "Prisilno tražiti naziva hosta? True/Istinito = Da; False/Lažno = Ne [Zadano]. Traženje naziva hosta obično se izvodi po potrebi, ali se može prisilno izvršiti za sve zahtjeve. To može biti korisno kao način pružanja detaljnijih informacija u datotekama dnevnika, ali može imati i blagi negativan učinak na performanse."
  general_http_response_header_code: "Koju HTTP statusnu poruku CIDRAM treba poslati kada blokira zahtjeve?"
- general_ipaddr: "Gdje pronaći IP adresu zahtjeva za povezivanje? (Korisno za usluge kao što je Cloudflare). Zadano = REMOTE_ADDR. UPOZORENJE: Promijenite ovo samo ako znate što radite!"
+ general_ipaddr: "Gdje pronaći IP adresu zahtjeva za povezivanje? Korisno za usluge kao što je Cloudflare. Zadano = REMOTE_ADDR. UPOZORENJE: Promijenite ovo samo ako znate što radite!"
  general_lang: "Navedite zadani jezik za CIDRAM."
  general_lang_override: "Lokalizirati prema HTTP_ACCEPT_LANGUAGE kad god je to moguće? True/Istinito = Da [Zadano]; False/Lažno = Ne."
  general_numbers: "Kako želite da se prikazuju brojevi? Odaberite primjer koji vam se čini najispravnijim."

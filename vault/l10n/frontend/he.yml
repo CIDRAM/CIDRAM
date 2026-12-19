@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Hebrew language data for the front-end (last modified: 2026.12.16).
+# This file: Hebrew language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "התקפות של אפליקציות אינטרנט (חיפוש אחר פגיעויות או ניצול, או ניסיון לנצל אפליקציות אינטרנט, CMS, או פתרונות מסחר אלקטרוני מותקנים, למשל., WordPress, Drupal, phpMyAdmin, וכו')."
 Extended Description: !lazy
  AbuseIPDB module: "חוסם בקשות מכתובות IP הרשומות ב-AbuseIPDB."
- BGPView module: "מנף את ה-{{Links.BGPView}} API כדי לספק מתקן חיפוש ASN וקוד מדינה עבור CIDRAM, המאפשרת חסימה או אישור של ASN ומדינות באמצעות תצורת CIDRAM, ומספקת אמצעי לאימות רשתות חברתיות לאימות בקשות של פייסבוק. (אם אתה משתמש במודול זה, לא תצטרך להשתמש במודול IP-API, מכיוון שהם משרתים את אותה מטרה)."
+ BGPView module: "עושה שימוש ב-API של {{Links.BGPView}} כדי לספק מתקן חיפוש ASN וקוד מדינה עבור CIDRAM, המאפשרת חסימה או אישור של ASN ומדינות באמצעות תצורת CIDRAM, ומספקת אמצעי לאימות רשתות חברתיות לאימות בקשות של פייסבוק. (אם אתה משתמש במודול זה, לא תצטרך להשתמש במודול IP-API, מכיוון שהם משרתים את אותה מטרה)."
  Bad TLDs blocker module: "חוסם מארחים השייכים ל-TLD בשימוש תכוף על ידי שולחי ספאם, האקרים, וגורמים מרושעים אחרים."
  Bad hosts blocker module: "חוסם מארחים בשימוש תכוף על ידי שולחי ספאם, האקרים, וגורמים מרושעים אחרים."
  Bot user agents module: "חוסם סוכני משתמשים הקשורים לבוטים לא רצויים ולפעילות מרושעת."
@@ -61,7 +61,7 @@ Extended Description: !lazy
  Chart.js: "מאפשר לקצה הקדמי ליצור תרשימי סופגניות.<br />{{Links.Chart.js}} זמין באמצעות רישיון {{Links.MIT}}."
  Cookie scanner module: "מספק כמה הגנות מוגבלות מפני קוקיות מסוכנות."
  HTTP version checker module: "מאפשר לחסום פרוטוקולים ספציפיים וגרסאות HTTP באמצעות תצורת CIDRAM."
- IP-API module: "מנף את ה-{{Links.IP-API}} API כדי לספק מתקן חיפוש ASN וקוד מדינה עבור CIDRAM, המאפשרת חסימה או אישור של ASN ומדינות באמצעות תצורת CIDRAM, ומספקת אמצעי לאימות רשתות חברתיות לאימות בקשות של פייסבוק. (אם אתה משתמש במודול זה, לא תצטרך להשתמש במודול BGPView, מכיוון שהם משרתים את אותה מטרה)."
+ IP-API module: "עושה שימוש ב-API של {{Links.IP-API}} כדי לספק מתקן חיפוש ASN וקוד מדינה עבור CIDRAM, המאפשרת חסימה או אישור של ASN ומדינות באמצעות תצורת CIDRAM, ומספקת אמצעי לאימות רשתות חברתיות לאימות בקשות של פייסבוק. (אם אתה משתמש במודול זה, לא תצטרך להשתמש במודול BGPView, מכיוון שהם משרתים את אותה מטרה)."
  IPv4: &ExtDesCloud "חוסם שירותי ענן לא רצויים ונקודות קצה לא אנושיות."
  IPv4-Bogons: &ExtDesBogons "חוסם בוגון/מאדים CIDR."
  IPv4-ISPs: &ExtDesISPs "חוסם ספקי אינטרנט מסוכנים וספאמיים (כולל רשתות מולטיפליי, שעשויות להכיל נקודות קצה אנושיות ולא אנושיות כאחד)."
@@ -203,7 +203,7 @@ config: !lazy
  general_fields: "בקרות עבור השדות במהלך אירועי חסימה (כאשר בקשה חסומה)."
  general_force_hostname_lookup: "לאלץ חיפושי שם מארח? True = כן; False = לא [סטנדרטי]. חיפושי שמות מארח מבוצעים בדרך כלל על בסיס "לפי הצורך", אך ניתן לאלץ אותם עבור כל הבקשות. פעולה זו עשויה להיות שימושית כאמצעי לספק מידע מפורט יותר בקובצי היומן, אך עשויה גם להשפיע מעט לרעה על הביצועים."
  general_http_response_header_code: "איזו הודעת מצב HTTP צריך לשלוח CIDRAM בעת חסימת בקשות?"
- general_ipaddr: "היכן למצוא את כתובת ה-IP של בקשות נכנסות? (שימושי עבור שירותים כגון Cloudflare). סטנדרטי = REMOTE_ADDR. אזהרה: שנה זאת רק אם אתה יודע מה אתה עושה!"
+ general_ipaddr: "היכן למצוא את כתובת ה-IP של בקשות נכנסות? שימושי עבור שירותים כגון Cloudflare. סטנדרטי = REMOTE_ADDR. אזהרה: שנה זאת רק אם אתה יודע מה אתה עושה!"
  general_lang: "ציין את השפה הסטנדרטית עבור CIDRAM."
  general_lang_override: "האם לבצע לוקליזציה לפי HTTP_ACCEPT_LANGUAGE במידת האפשר? True = כן [סטנדרטי]; False = לא."
  general_numbers: "איך אתה מעדיף שמספרים יוצגו? בחר את הדוגמה שנראית לך הנכונה ביותר."

@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Malay language data for the front-end (last modified: 2026.12.16).
+# This file: Malay language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "Serangan aplikasi web (meneliti kelemahan atau eksploitasi, atau cuba mengeksploitasi aplikasi web, CMS, atau penyelesaian e-dagang yang dipasang, cth., WordPress, Drupal, phpMyAdmin, dsb)."
 Extended Description: !lazy
  AbuseIPDB module: "Menyekat permintaan daripada IP yang disenaraikan oleh AbuseIPDB."
- BGPView module: "Memanfaatkan {{Links.BGPView}} API untuk menyediakan kemudahan carian ASN dan kod negara untuk CIDRAM, membolehkan ASN dan negara untuk disekat atau disenarai putih melalui konfigurasi CIDRAM, dan menyediakan cara untuk pengesahan rangkaian sosial untuk mengesahkan permintaan Facebook. (Jika anda menggunakan modul ini, anda tidak perlu menggunakan modul IP-API, kerana mereka mempunyai tujuan yang sama)."
+ BGPView module: "Memanfaatkan API {{Links.BGPView}} untuk menyediakan kemudahan carian ASN dan kod negara untuk CIDRAM, membolehkan ASN dan negara untuk disekat atau disenarai putih melalui konfigurasi CIDRAM, dan menyediakan cara untuk pengesahan rangkaian sosial untuk mengesahkan permintaan Facebook. (Jika anda menggunakan modul ini, anda tidak perlu menggunakan modul IP-API, kerana mereka mempunyai tujuan yang sama)."
  Bad TLDs blocker module: "Menyekat hos kepunyaan TLD yang kerap digunakan oleh penghantar spam, penggodam, dan entiti jahat lain."
  Bad hosts blocker module: "Menyekat hos yang kerap digunakan oleh penghantar spam, penggodam, dan entiti jahat lain."
  Bot user agents module: "Menyekat ejen pengguna yang dikaitkan dengan bot yang tidak diingini dan aktiviti jahat."
@@ -61,7 +61,7 @@ Extended Description: !lazy
  Chart.js: "Membolehkan bahagian hadapan menjana carta donat.<br />{{Links.Chart.js}} tersedia melalui lisensi {{Links.MIT}}."
  Cookie scanner module: "Menyediakan beberapa perlindungan terhad terhadap kuki berbahaya."
  HTTP version checker module: "Memungkinkan untuk menyekat protokol tertentu dan versi HTTP melalui konfigurasi CIDRAM."
- IP-API module: "Memanfaatkan {{Links.IP-API}} API untuk menyediakan kemudahan carian ASN dan kod negara untuk CIDRAM, membolehkan ASN dan negara untuk disekat atau disenarai putih melalui konfigurasi CIDRAM, dan menyediakan cara untuk pengesahan rangkaian sosial untuk mengesahkan permintaan Facebook. (Jika anda menggunakan modul ini, anda tidak perlu menggunakan modul BGPView, kerana mereka mempunyai tujuan yang sama)."
+ IP-API module: "Memanfaatkan API {{Links.IP-API}} untuk menyediakan kemudahan carian ASN dan kod negara untuk CIDRAM, membolehkan ASN dan negara untuk disekat atau disenarai putih melalui konfigurasi CIDRAM, dan menyediakan cara untuk pengesahan rangkaian sosial untuk mengesahkan permintaan Facebook. (Jika anda menggunakan modul ini, anda tidak perlu menggunakan modul BGPView, kerana mereka mempunyai tujuan yang sama)."
  IPv4: &ExtDesCloud "Menyekat perkhidmatan awan yang tidak diingini dan titik akhir bukan manusia."
  IPv4-Bogons: &ExtDesBogons "Menyekat CIDR bogon/martian."
  IPv4-ISPs: &ExtDesISPs "Menyekat ISP yang berbahaya dan terdedah kepada spam (termasuk rangkaian berbilang-permainan, yang mungkin mengandungi titik akhir manusia dan bukan manusia)."
@@ -203,7 +203,7 @@ config: !lazy
  general_fields: "Kawalan untuk medan semasa acara sekat (apabila permintaan disekat)."
  general_force_hostname_lookup: "Kuatkuasakan carian nama hos? True = Ya; False = Tidak [Lalai]. Carian nama hos biasanya dilakukan atas dasar "seperti yang diperlukan", tetapi boleh dipaksa untuk semua permintaan. Melakukannya mungkin berguna sebagai cara menyediakan maklumat yang lebih terperinci dalam fail log, tetapi mungkin juga mempunyai kesan negatif sedikit pada prestasi."
  general_http_response_header_code: "Mesej status HTTP manakah yang harus dihantar oleh CIDRAM apabila menyekat permintaan?"
- general_ipaddr: "Dimana untuk mencari alamat IP daripada permintaan penyambungan? (Berguna untuk perkhidmatan seperti Cloudflare). Lalai = REMOTE_ADDR. AMARAN: Jangan ganti ini melainkan anda tahu apa yang anda lakukan!"
+ general_ipaddr: "Dimana untuk mencari alamat IP daripada permintaan penyambungan? Berguna untuk perkhidmatan seperti Cloudflare. Lalai = REMOTE_ADDR. AMARAN: Jangan ganti ini melainkan anda tahu apa yang anda lakukan!"
  general_lang: "Tentukan bahasa lalai untuk CIDRAM."
  general_lang_override: "Setempatkan mengikut HTTP_ACCEPT_LANGUAGE apabila boleh? True = Ya [Lalai]; False = Tidak."
  general_numbers: "Bagaimanakah anda lebih suka nombor untuk dipaparkan? Pilih contoh yang kelihatan paling betul untuk anda."

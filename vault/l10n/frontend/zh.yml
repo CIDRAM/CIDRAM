@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Chinese language data for the front-end (last modified: 2026.12.16).
+# This file: Chinese language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -25,8 +25,12 @@
 ##/
 
 Abuse category: !lazy
- Bad web bot: {"zh-Hans": "不良 Web 机器人（抓取电子邮件地址、内容、不遵守 robots.txt 的爬虫、过多请求、用户代理欺骗等）。", "zh-Hant": "不良 Web 機器人（抓取電子郵件地址、內容、不遵守 robots.txt 的爬蟲、過多請求、使用者代理欺騙等）。"}
- Brute-force attacks: {"zh-Hans": "暴力破解攻击（针对网页登录、SMTP、RDP 等的凭证暴力破解攻击）。", "zh-Hant": "暴力破解攻擊（針對網頁登入、SMTP、RDP 等的憑證暴力破解攻擊）。"}
+ Bad web bot:
+  zh-Hans: "不良 Web 机器人（抓取电子邮件地址、内容、不遵守 robots.txt 的爬虫、过多请求、用户代理欺骗等）。"
+  zh-Hant: "不良 Web 機器人（抓取電子郵件地址、內容、不遵守 robots.txt 的爬蟲、過多請求、使用者代理欺騙等）。"
+ Brute-force attacks:
+  zh-Hans: "暴力破解攻击（针对网页登录、SMTP、RDP 等的凭证暴力破解攻击）。"
+  zh-Hant: "暴力破解攻擊（針對網頁登入、SMTP、RDP 等的憑證暴力破解攻擊）。"
  Categories (at least one is required): {"zh-Hans": "类别（至少需要一项）", "zh-Hant": "類別（至少需要一項）"}
  CMS blog comment spam: {"zh-Hans": "CMS 博客垃圾评论。", "zh-Hant": "CMS 部落格垃圾留言。"}
  Conjunctive category: {"zh-Hans": "组合类别（与其他更具体的类别搭配使用）。", "zh-Hant": "組合類別（與其他更具體的類別搭配使用）。"}
@@ -34,13 +38,19 @@ Abuse category: !lazy
  DNS compromise: {"zh-Hans": "DNS 入侵（更改 DNS 记录导致不正确的重定向）。", "zh-Hant": "DNS 入侵（更改 DNS 記錄導致不正確的重定向）。"}
  DNS poisoning: "DNS 中毒。"
  Email sender spoofing: {"zh-Hans": "电子邮件发件人欺骗。", "zh-Hant": "電子郵件寄件者欺騙。"}
- Email spam: {"zh-Hans": "垃圾邮件（垃圾邮件内容、受感染的附件、网络钓鱼邮件等）。", "zh-Hant": "垃圾郵件（垃圾郵件內容、受感染的附件、網路釣魚郵件等）。"}
- Exploited host: {"zh-Hans": "被利用的主机（主机可能已感染恶意软件，并被用于其他攻击或托管恶意内容）。", "zh-Hant": "被利用的主機（主機可能已感染惡意軟體，並被用於其他攻擊或託管惡意內容）。"}
+ Email spam:
+  zh-Hans: "垃圾邮件（垃圾邮件内容、受感染的附件、网络钓鱼邮件等）。"
+  zh-Hant: "垃圾郵件（垃圾郵件內容、受感染的附件、網路釣魚郵件等）。"
+ Exploited host:
+  zh-Hans: "被利用的主机（主机可能已感染恶意软件，并被用于其他攻击或托管恶意内容）。"
+  zh-Hant: "被利用的主機（主機可能已感染惡意軟體，並被用於其他攻擊或託管惡意內容）。"
  FTP brute-force attacks: {"zh-Hans": "FTP 暴力破解攻击。", "zh-Hant": "FTP 暴力破解攻擊。"}
  Fraudulent VoIP: {"zh-Hans": "欺诈性 VoIP。", "zh-Hant": "詐欺性 VoIP。"}
  Fraudulent orders: {"zh-Hans": "欺诈订单。", "zh-Hant": "詐欺訂單。"}
  Hacking: {"zh-Hans": "黑客攻击。", "zh-Hant": "駭客攻擊。"}
- IoT targeted: {"zh-Hans": "针对物联网的滥用。请在备注中说明所针对的设备类型。", "zh-Hant": "針對物聯網的濫用。請在備註中說明所針對的裝置類型。"}
+ IoT targeted:
+  zh-Hans: "针对物联网的滥用。 请在备注中说明所针对的设备类型。"
+  zh-Hant: "針對物聯網的濫用。 請在備註中說明所針對的裝置類型。"
  Open proxy, open relay, or tor endpoint: {"zh-Hans": "开放代理、开放中继或 Tor 端点。", "zh-Hant": "開放代理、開放中繼或 Tor 端點。"}
  Phishing: {"zh-Hans": "网络钓鱼网站和/或邮件。", "zh-Hant": "網路釣魚網站和/或郵件。"}
  Ping of death: {"zh-Hans": "死亡之 Ping（超大的 IP 数据包）。", "zh-Hant": "死亡之 Ping（超大的 IP 封包）。"}
@@ -48,16 +58,26 @@ Abuse category: !lazy
  SQL injection: "SQL 注入。"
  SSH abuse: {"zh-Hans": "SSH 滥用。", "zh-Hant": "SSH 濫用。"}
  VPN IP: "VPN IP。"
- Web spam: {"zh-Hans": "网络垃圾（评论/论坛垃圾、HTTP 引用来源垃圾或其他 CMS 垃圾）。", "zh-Hant": "網路垃圾（評論/論壇垃圾、HTTP 引用來源垃圾或其他 CMS 垃圾）。"}
- Webapp attacks: {"zh-Hans": "Web 应用攻击（探测漏洞或漏洞利用，或尝试利用已安装的 Web 应用、CMS 或电子商务解决方案，例如 WordPress、Drupal、phpMyAdmin 等）。", "zh-Hant": "Web 應用程式攻擊（探測漏洞或漏洞利用，或嘗試利用已安裝的 Web 應用程式、CMS 或電子商務解決方案，例如 WordPress、Drupal、phpMyAdmin 等）。"}
+ Web spam:
+  zh-Hans: "网络垃圾（评论/论坛垃圾、HTTP 引用来源垃圾或其他 CMS 垃圾）。"
+  zh-Hant: "網路垃圾（評論/論壇垃圾、HTTP 引用來源垃圾或其他 CMS 垃圾）。"
+ Webapp attacks:
+  zh-Hans: "Web 应用攻击（探测漏洞或漏洞利用，或尝试利用已安装的 Web 应用、CMS 或电子商务解决方案，例如 WordPress、Drupal、phpMyAdmin 等）。"
+  zh-Hant: "Web 應用程式攻擊（探測漏洞或漏洞利用，或嘗試利用已安裝的 Web 應用程式、CMS 或電子商務解決方案，例如 WordPress、Drupal、phpMyAdmin 等）。"
 Extended Description: !lazy
  AbuseIPDB module: {"zh-Hans": "阻止来自 AbuseIPDB 所列 IP 地址的请求。", "zh-Hant": "阻止來自 AbuseIPDB 所列 IP 位址的請求。"}
  BGPView module:
-  zh-Hans: "利用 {{Links.BGPView}} API 为 CIDRAM 提供 ASN 和国家/地区代码查找功能，允许通过 CIDRAM 配置阻止或白名单 ASN 和国家/地区，并提供一种社交媒体验证手段，用于验证 Facebook 请求。（如果使用此模块，则无需使用 IP-API 模块，因为二者用途相同）。"
-  zh-Hant: "利用 {{Links.BGPView}} API 為 CIDRAM 提供 ASN 和國家/地區代碼查找功能，允許透過 CIDRAM 設定阻止或白名單 ASN 和國家/地區，並提供一種社交媒體驗證手段，用於驗證 Facebook 請求。（如果使用此模組，則無需使用 IP-API 模組，因為兩者用途相同）。"
- Bad TLDs blocker module: {"zh-Hans": "阻止属于垃圾邮件发送者、黑客及其他恶意实体常用 TLD 的主机。", "zh-Hant": "阻止屬於垃圾郵件寄件者、駭客及其他惡意實體常用 TLD 的主機。"}
- Bad hosts blocker module: {"zh-Hans": "阻止垃圾邮件发送者、黑客及其他恶意实体经常使用的主机。", "zh-Hant": "阻止垃圾郵件寄件者、駭客及其他惡意實體經常使用的主機。"}
- Bot user agents module: {"zh-Hans": "阻止与不需要的机器人及恶意活动相关联的用户代理。", "zh-Hant": "阻止與不需要的機器人及惡意活動相關聯的使用者代理。"}
+  zh-Hans: "利用 {{Links.BGPView}} API 为 CIDRAM 提供 ASN 和国家/地区代码查找功能，允许通过 CIDRAM 配置阻止或白名单 ASN 和国家/地区，并提供一种社交媒体验证手段，用于验证 Facebook 请求。 如果使用此模块，您便无需再借助 IP-API、IP2Location.io 或 VPNDetection 模块来进行 ASN 或国家代码查询。"
+  zh-Hant: "利用 {{Links.BGPView}} API 為 CIDRAM 提供 ASN 和國家/地區代碼查找功能，允許透過 CIDRAM 設定阻止或白名單 ASN 和國家/地區，並提供一種社交媒體驗證手段，用於驗證 Facebook 請求。 若使用此模組，您便無需再使用 IP-API、IP2Location.io 或 VPNDetection 模組來查詢 ASN 或國家代碼。"
+ Bad TLDs blocker module:
+  zh-Hans: "阻止属于垃圾邮件发送者、黑客及其他恶意实体常用 TLD 的主机。"
+  zh-Hant: "阻止屬於垃圾郵件寄件者、駭客及其他惡意實體常用 TLD 的主機。"
+ Bad hosts blocker module:
+  zh-Hans: "阻止垃圾邮件发送者、黑客及其他恶意实体经常使用的主机。"
+  zh-Hant: "阻止垃圾郵件寄件者、駭客及其他惡意實體經常使用的主機。"
+ Bot user agents module:
+  zh-Hans: "阻止与不需要的机器人及恶意活动相关联的用户代理。"
+  zh-Hant: "阻止與不需要的機器人及惡意活動相關聯的使用者代理。"
  BunnyCDN compatibility module:
   zh-Hans: "有助于确保 CIDRAM 在 BunnyCDN 后方运行的网站上正常运行。对于不在 BunnyCDN 后方运行的网站，此模块并非必需。"
   zh-Hant: "有助於確保 CIDRAM 在 BunnyCDN 後方運作的網站上正常運作。對於不在 BunnyCDN 後方運作的網站，此模組並非必要。"
@@ -256,8 +276,8 @@ config: !lazy
   zh-Hant: "強制進行主機名稱查詢？ True（真） = 是； False（假） = 否【預設】。 主機名稱查詢通常以「按需」方式執行，但可以對所有請求強制進行。 這樣做可能有助於在日誌檔案中提供更詳細的資訊，但也可能對效能產生輕微的負面影響。"
  general_http_response_header_code: {"zh-Hans": "阻止请求时，CIDRAM 应发送哪个 HTTP 状态消息？", "zh-Hant": "阻止請求時，CIDRAM 應傳送哪個 HTTP 狀態訊息？"}
  general_ipaddr:
-  zh-Hans: "在哪里可以找到连接请求的 IP 地址？（对于 Cloudflare 等服务有用）。 默认 = REMOTE_ADDR。 警告：除非您清楚自己在做什么，否则请勿更改此项！"
-  zh-Hant: "在哪裡可以找到連線請求的 IP 位址？（對於 Cloudflare 等服務有用）。 預設 = REMOTE_ADDR。 警告：除非您清楚自己在做什麼，否則請勿變更此項！"
+  zh-Hans: "在哪里可以找到连接请求的 IP 地址？ 对于 Cloudflare 等服务有用。 默认 = REMOTE_ADDR。 警告：除非您清楚自己在做什么，否则请勿更改此项！"
+  zh-Hant: "在哪裡可以找到連線請求的 IP 位址？ 對於 Cloudflare 等服務有用。 預設 = REMOTE_ADDR。 警告：除非您清楚自己在做什麼，否則請勿變更此項！"
  general_lang: {"zh-Hans": "指定 CIDRAM 的默认语言。", "zh-Hant": "指定 CIDRAM 的預設語言。"}
  general_lang_override: {"zh-Hans": "尽可能根据 HTTP_ACCEPT_LANGUAGE 进行本地化？ True（真） = 是【默认】； False（假） = 否。", "zh-Hant": "盡可能根據 HTTP_ACCEPT_LANGUAGE 進行在地化？ True（真） = 是【預設】； False（假） = 否。"}
  general_numbers: {"zh-Hans": "您希望如何显示数字？请选择看起来最正确的示例。", "zh-Hant": "您希望如何顯示數字？請選擇看起來最正確的範例。"}

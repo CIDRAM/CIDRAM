@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Galician language data for the front-end (last modified: 2026.12.16).
+# This file: Galician language data for the front-end (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "Ataques a aplicacións web (buscar vulnerabilidades ou exploits, ou intentar explotar aplicacións web instaladas, CMS, ou solucións de comercio electrónico, por exemplo, WordPress, Drupal, phpMyAdmin, etc)."
 Extended Description: !lazy
  AbuseIPDB module: "Bloquea solicitudes de IPs listadas en AbuseIPDB."
- BGPView module: "Aproveita a API {{Links.BGPView}} para proporcionar unha función de busca de códigos de país e ASN para CIDRAM, permitindo que ASNs e países sexan bloqueados ou incluídos na lista branca mediante a configuración CIDRAM, e proporcionando un medio para verificar as redes sociais para verificar as solicitudes de Facebook. (Se usa este módulo, non necesitará utilizar o módulo IP-API, xa que serven para o mesmo propósito)."
+ BGPView module: "Utiliza a API de {{Links.BGPView}} para proporcionar unha función de busca de códigos de país e ASN para CIDRAM, permitindo que ASNs e países sexan bloqueados ou incluídos na lista branca mediante a configuración CIDRAM, e proporcionando un medio para verificar as redes sociais para verificar as solicitudes de Facebook. (Se usa este módulo, non necesitará utilizar o módulo IP-API, xa que serven para o mesmo propósito)."
  Bad TLDs blocker module: "Bloquea os hosts pertencentes a TLD usados con frecuencia por spammers, hackers, e outras entidades nefastas."
  Bad hosts blocker module: "Bloquea os hosts usados con frecuencia por spammers, hackers, e outras entidades nefastas."
  Bot user agents module: "Bloquea os axentes de usuario asociados con bots non desexados e actividade nefasta."
@@ -61,7 +61,7 @@ Extended Description: !lazy
  Chart.js: "Permite que o front-end xere gráficos de rosquillas.<br />{{Links.Chart.js}} está dispoñible a través da licenza {{Links.MIT}}."
  Cookie scanner module: "Ofrece algunhas proteccións limitadas contra cookies perigosas."
  HTTP version checker module: "Permite bloquear protocolos específicos e versións HTTP específicas mediante a configuración CIDRAM."
- IP-API module: "Aproveita a API {{Links.IP-API}} para proporcionar unha función de busca de códigos de país e ASN para CIDRAM, permitindo que ASNs e países sexan bloqueados ou incluídos na lista branca mediante a configuración CIDRAM, e proporcionando un medio para verificar as redes sociais para verificar as solicitudes de Facebook. (Se usa este módulo, non necesitará utilizar o módulo BGPView, xa que serven para o mesmo propósito)."
+ IP-API module: "Utiliza a API de {{Links.IP-API}} para proporcionar unha función de busca de códigos de país e ASN para CIDRAM, permitindo que ASNs e países sexan bloqueados ou incluídos na lista branca mediante a configuración CIDRAM, e proporcionando un medio para verificar as redes sociais para verificar as solicitudes de Facebook. (Se usa este módulo, non necesitará utilizar o módulo BGPView, xa que serven para o mesmo propósito)."
  IPv4: &ExtDesCloud "Bloquea servizos na nube non desexados e puntos finais non humanos."
  IPv4-Bogons: &ExtDesBogons "Bloquea os CIDR bogon/marcianos."
  IPv4-ISPs: &ExtDesISPs "Bloquea os ISP perigosos e propensos ao spam (inclúe redes multiplay, que poden conter puntos finais humanos e non humanos)."
@@ -203,7 +203,7 @@ config: !lazy
  general_fields: "Controis para os campos durante eventos de bloqueo (cando se bloquea unha solicitude)."
  general_force_hostname_lookup: "Forzar buscas de nomes de host? True/Verdadeiro = Si; False/Falso = Non [Predeterminado]. As buscas de nomes de host normalmente realízanse "según sexa necesario", pero pódense forzar para todas as solicitudes. Facelo pode ser útil como medio para proporcionar información máis detallada nos ficheiros de rexistro, pero tamén pode ter un efecto lixeiramente negativo no rendemento."
  general_http_response_header_code: "Que mensaxe de estado HTTP debe enviar CIDRAM ao bloquear solicitudes?"
- general_ipaddr: "Onde atopar o enderezo IP das solicitudes de conexión? (Útil para servizos como Cloudflare). Predeterminado = REMOTE_ADDR. AVISO: Non cambies isto a menos que saibas o que estás facendo!"
+ general_ipaddr: "Onde atopar o enderezo IP das solicitudes de conexión? Útil para servizos como Cloudflare. Predeterminado = REMOTE_ADDR. AVISO: Non cambies isto a menos que saibas o que estás facendo!"
  general_lang: "Especifique o idioma predeterminado para CIDRAM."
  general_lang_override: "Localizar segundo HTTP_ACCEPT_LANGUAGE sempre que sexa posible? True/Verdadeiro = Si [Predeterminado]; False/Falso = Non."
  general_numbers: "Como prefires que se mostren os números? Selecciona o exemplo que che pareza máis correcto."

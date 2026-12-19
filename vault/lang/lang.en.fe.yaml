@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: English language data for the front-end (last modified: 2026.12.14).
+# This file: English language data for the front-end (last modified: 2026.12.18).
 ##/
 
 Extended Description Bypasses: "The default signature bypass files normally included with the main package."
@@ -102,7 +102,7 @@ config_general_events: "Files listed here are loaded directly after the event ha
 config_general_forbid_on_block: "Which HTTP status message should CIDRAM send when blocking requests?"
 config_general_force_hostname_lookup: "Force hostname lookups? True = Yes; False = No [Default]. Hostname lookups are normally performed on an "as needed" basis, but can be forced for all requests. Doing so may be useful as a means of providing more detailed information in the log files, but may also have a slightly negative effect on performance."
 config_general_hide_version: "Hide version information from logs and page output? True = Yes; False = No [Default]."
-config_general_ipaddr: "Where to find the IP address of connecting requests? (Useful for services such as Cloudflare.) Default = REMOTE_ADDR. WARNING: Don't change this unless you understand the consequences."
+config_general_ipaddr: "Where to find the IP address of connecting requests? Useful for services such as Cloudflare. Default = REMOTE_ADDR. WARNING: Don't change this unless you understand the consequences."
 config_general_lang: "Specify the default language for CIDRAM."
 config_general_lang_override: "Localise according to HTTP_ACCEPT_LANGUAGE whenever possible? True = Yes [Default]; False = No."
 config_general_log_banned_ips: "Include blocked requests from banned IPs in the log files? True = Yes [Default]; False = No."

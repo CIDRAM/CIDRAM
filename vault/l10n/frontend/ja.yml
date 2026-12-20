@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Japanese language data for the front-end (last modified: 2026.12.16).
+# This file: Japanese language data for the front-end (last modified: 2026.12.20).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -194,11 +194,11 @@ config: !lazy
  general_default_algo: "将来のすべてのパスワードとセッションに使用するアルゴリズムを定義します。"
  general_default_dns: "ホスト名検索に使用する、ＤＮＳ（ドメイン・ネーム・システム）サーバーのリスト。 注意：あなたが何をしているのか、分からない限り、これを変更しないでください。"
  general_default_timeout: "外部リクエストに使用するデフォルトのタイムアウト？ Default/デフォルルト = １２秒。"
- general_disabled_channels: "これは、リクエストを送信するときにCIDRAMが特定のチャネルを使用しないようにするために使用できます​（例えば、更新時、コンポーネント・メタデータの取得時、など）。"
+ general_disabled_channels: "これは、リクエストを送信するときにCIDRAMが特定のチャネルを使用しないようにするために使用できます（例えば、更新時、コンポーネント・メタデータの取得時、など）。"
  general_email_notification_address: "CIDRAMからＥメールで通知を受け取ることを選択した場合、例えば、特定の補助ルールがトリガーされたとき、ここで、これらの通知の受信者アドレスを指定できます。"
  general_email_notification_name: "CIDRAMからＥメールで通知を受け取ることを選択した場合、例えば、特定の補助ルールがトリガーされたとき、ここで、これらの通知の受信者名を指定できます。"
  general_email_notification_when: "通知が生成された後に送信するタイミング。"
- general_emailaddr: "ここにＥメールアドレスを入力して、ユーザーがブロックされているときにユーザーに送信することができます。 これはサポートと支援に使用できます（誤ってブロックされた場合、等）。 警告：​ここに入力されたＥメールアドレスは、おそらくスパムロボットによって取得されます。 ここで提供されるＥメールアドレスは、すべて使い捨てにすることを強く推奨します（例えば、プライマリ個人アドレスまたはビジネスアドレスを使用しない、等）。"
+ general_emailaddr: "ここにＥメールアドレスを入力して、ユーザーがブロックされているときにユーザーに送信することができます。 これはサポートと支援に使用できます（誤ってブロックされた場合、等）。 警告：ここに入力されたＥメールアドレスは、おそらくスパムロボットによって取得されます。 ここで提供されるＥメールアドレスは、すべて使い捨てにすることを強く推奨します（例えば、プライマリ個人アドレスまたはビジネスアドレスを使用しない、等）。"
  general_emailaddr_display_style: "ユーザーにＥメール・アドレスを提示することをどのように希望しますか？"
  general_fields: "ブロック・イベント中のために、フィールドのコントロールです （リクエストがブロックされたとき）。"
  general_force_hostname_lookup: "ホスト名検索を強制しますか？ True = はい。 False = いいえ（Default/デフォルルト）。 ホスト名検索は、通常、「必要に応じて」実行されますが、すべてのリクエストに対して強制することができます。 これは、より詳細な情報をログ・ファイルに提供する手段として有用ですが、パフォーマンスに多少の悪影響を及ぼすこともあります。"
@@ -206,17 +206,17 @@ config: !lazy
  general_ipaddr: "接続リクエストのＩＰアドレスをどこで見つけるべきかについて（Cloudflareなどのサービスに役立ちます）。 Default/デフォルルト = REMOTE_ADDR。 注意：あなたが何をしているのか、分からない限り、これを変更しないでください。"
  general_lang: "CIDRAMのデフォルト言語を設定。"
  general_lang_override: "可能な限り「HTTP_ACCEPT_LANGUAGE」に従ってローカライズしますか？ True = はい（Default/デフォルルト）。 False = いいえ。"
- general_numbers: "どのように数字を表示するのが好きですか？​あなたに一番正しい例を選択してください。"
+ general_numbers: "どのように数字を表示するのが好きですか？あなたに一番正しい例を選択してください。"
  general_request_proxy: "送信リクエストをプロキシ経由で送信したい場合は、ここでそのプロキシを指定します。 そうでない場合は、空白のままに。"
  general_request_proxyauth: "プロキシ経由で送信リクエストを送信する場合、そのプロキシでユーザー名とパスワードが必要な場合は、ここでユーザー名とパスワードを指定します（例えば、<code>user:pass</code>）。 そうでない場合は、空白のままに。"
  general_sensitive: "機密ページとみなすパスのリスト。 各のリストされたパスは、必要に応じて、ＵＲＩ再構築されたに対してチェックされます。 スラッシュで始まるパスはリテラルとして扱われ、リクエストのパス・コンポーネントから照合されます。 英数字以外の文字で始まり、同じ文字（または同じ文字と「i」フラグ）で終わるパスは、正規表現として扱われます。 他の種類のパスはリテラルとして扱われ、ＵＲＩのどの部分からでも一致できます。 パスが機密ページと見なされるかどうかは、一部のモジュールの動作に影響を与える可能性がありますが、他の影響はありません。"
- general_silent_mode: "「アクセス拒否」ページを表示する代わりに、CIDRAMはブロックされたアクセス試行を自動的にリダイレクトする必要がありますか？​はいの場合は、リダイレクトの場所を指定します。 いいえの場合は、この変数を空白のままに。"
+ general_silent_mode: "「アクセス拒否」ページを表示する代わりに、CIDRAMはブロックされたアクセス試行を自動的にリダイレクトする必要がありますか？はいの場合は、リダイレクトの場所を指定します。 いいえの場合は、この変数を空白のままに。"
  general_silent_mode_response_header_code: "ブロックされたアクセス試行をサイレントにリダイレクトする場合、CIDRAMが送信するＨＴＴＰステータス・メッセージはどれですか？"
  general_stages: "実行チェーンの段階のコントロールです （有効かどうか、エラーがログに記録されるかどうか、など）。"
  general_statistics: "追跡する統計情報を制御します。"
  general_time_format: "CIDRAMで使用される日付表記形式。 追加のオプションがリクエストに応じて追加される場合があります。"
  general_time_offset: "タイムゾーン・オフセット（分）。"
- general_timezone: "使用するタイムゾーンを指定します​（例えば、「Africa/Cairo」、「America/New_York」、「Asia/Tokyo」、「Australia/Perth」、「Europe/Berlin」、「Pacific/Guam」、等）。 「SYSTEM」を指定すると、ＰＨＰがこれを自動的に処理します。"
+ general_timezone: "使用するタイムゾーンを指定します（例えば、「Africa/Cairo」、「America/New_York」、「Asia/Tokyo」、「Australia/Perth」、「Europe/Berlin」、「Pacific/Guam」、等）。 「SYSTEM」を指定すると、ＰＨＰがこれを自動的に処理します。"
  hcaptcha: "HCaptchaの設定（ブロックされたときに人間がアクセスを取り戻す方法を提供します）。"
  hcaptcha_api: &CaptchaAPI "どのＡＰＩを使用するのですか？"
  hcaptcha_expiry: &CaptchaExpiry "キャプチャ・インスタンスを覚えておく時間数。 Default（デフォルルト） = ７２０（１ヶ月）。"
@@ -229,7 +229,7 @@ config: !lazy
  hcaptcha_show_cookie_warning: &ShowCookieWarning "クッキーの警告を表示しますか？ True = はい（Default/デフォルルト）。 False = いいえ。"
  hcaptcha_signature_limit: &CaptchaSignatureLimit "キャプチャが取り消される前に許可されるシグネチャの最大数。 Default/デフォルルト = １。"
  hcaptcha_sitekey: *CaptchaDashboard
- hcaptcha_usemode: &CaptchaUseMode "キャプチャはいつ提供する必要がありますか？"
+ hcaptcha_usemode: &CaptchaUseMode "キャプチャはいつ提供されるべきでしょうか？"
  ipapi: "IP-APIモジュールの設定（CIDRAMにＡＳＮおよび国コード検索機能を提供します）。"
  ipapi_blocked_asns: *ConfigBlockedASNs
  ipapi_blocked_ccs: *ConfigBlockedCCs
@@ -249,7 +249,7 @@ config: !lazy
  logging_report_log: "外部ＡＰＩに送信されたレポートを記録するためのファイル。 ファイル名指定するか、無効にしたい場合は空白のままにして下さい。"
  logging_serialised_log: "アクセス試行阻止の記録、シリアル化されました。 ファイル名指定するか、無効にしたい場合は空白のままにして下さい。"
  logging_standard_log: "アクセス試行阻止の記録、人間によって読み取り可能。 ファイル名指定するか、無効にしたい場合は空白のままにして下さい。"
- logging_truncate: "ログ・ファイルが一定のサイズに達したら切り詰めますか？​値は、ログ・ファイルが切り捨てられる前に大きくなる可能性があるＢ/ＫＢ/ＭＢ/ＧＢ/ＴＢ単位の最大サイズです。 デフォルト値の０ＫＢは切り捨てを無効にします （ログ・ファイルは無期限に拡張できます）。 注：個々のログ・ファイルに適用されます。 ログ・ファイルのサイズは一括して考慮されません。"
+ logging_truncate: "ログ・ファイルが一定のサイズに達したら切り詰めますか？値は、ログ・ファイルが切り捨てられる前に大きくなる可能性があるＢ/ＫＢ/ＭＢ/ＧＢ/ＴＢ単位の最大サイズです。 デフォルト値の０ＫＢは切り捨てを無効にします （ログ・ファイルは無期限に拡張できます）。 注：個々のログ・ファイルに適用されます。 ログ・ファイルのサイズは一括して考慮されません。"
  phpmailer: "PHPMailerの設定（二要素認証とＥメール通知に使用されます）。"
  phpmailer_add_reply_to_address: "ＳＭＴＰ経由でＥメールを送信するときに引用する返信アドレス。"
  phpmailer_add_reply_to_name: "ＳＭＴＰ経由でＥメールを送信するときに引用する返信名。"
@@ -298,7 +298,7 @@ config: !lazy
  recaptcha_usemode: *CaptchaUseMode
  sfs: "Stop Forum Spam モジュールの設定。"
  signatures: "シグネチャ、シグネチャ・ファイル、モジュール、などのコンフィギュレーション。"
- signatures_conflict_response: "同じリソースへの同時アクセス試行が多すぎる場合（同じリソースに対して同じマシン上の複数のＰＨＰプロセスへの同時リクエストなど）、それらの試行の一部が失敗する可能性があります。 万が一、これがシグネチャ・ファイルまたはモジュールに影響した場合、CIDRAMはリクエストに関して有効な決定を下すことができなくなる可能性があります。 このような場合、リクエストはブロックされる必要がありますか？​また、CIDRAMは、どのＨＴＴＰステータス・メッセージを送信する必要がありますか？"
+ signatures_conflict_response: "同じリソースへの同時アクセス試行が多すぎる場合（同じリソースに対して同じマシン上の複数のＰＨＰプロセスへの同時リクエストなど）、それらの試行の一部が失敗する可能性があります。 万が一、これがシグネチャ・ファイルまたはモジュールに影響した場合、CIDRAMはリクエストに関して有効な決定を下すことができなくなる可能性があります。 このような場合、リクエストはブロックされる必要がありますか？また、CIDRAMは、どのＨＴＴＰステータス・メッセージを送信する必要がありますか？"
  signatures_default_tracktime: "ＩＰアドレスを追跡する期間。 Default/デフォルルト = 「7d0°0′0″」 （１週間）。"
  signatures_infraction_limit: "ＩＰがＩＰトラッキングによって禁止される前に発生することが、許される違反の最大数。 Default/デフォルルト = １０。"
  signatures_shorthand: "与えられた速記語を利用するシグネチャに対してポジティブ・マッチがある場合に、リクエストをどう処理するかを制御のためです。"
@@ -527,9 +527,9 @@ Some useful links: |+
            <li>{{Links.SFS}} – 既知のフォーラム・スパマーのデータベースを維持。 ウェブサイトやフォーラムをスパマーから保護するのに役立ちます。</li>
            <li><a href="https://bgp.he.net/" hreflang="en-US" rel="noopener noreferrer external" target="_blank">Hurricane Electric BGP Toolkit</a> – ＡＳＮからＣＩＤＲを取得する、ＡＳＮ関係を決定する、ネットワーク名に基づいてＡＳＮを検出する、等。</li>
            <li>{{Links.BGPView}} – ＡＳＮからＣＩＤＲを取得する、ＡＳＮ関係を決定する、ネットワーク名に基づいてＡＳＮを検出する、等。</li>
-           <li><a href="https://radar.qrator.net/" hreflang="en" rel="noopener noreferrer external" target="_blank">QratorのRadar</a> – ＡＳＮの接続性をチェックするのに便利なツール；​ＡＳＮに関するその他の様々な情報。</li>
+           <li><a href="https://radar.qrator.net/" hreflang="en" rel="noopener noreferrer external" target="_blank">QratorのRadar</a> – ＡＳＮの接続性をチェックするのに便利なツール；ＡＳＮに関するその他の様々な情報。</li>
            <li><a href="https://www.spamhaus.org/statistics/botnet-asn/" rel="noopener noreferrer external" target="_blank">Spamhausプロジェクト</a> – ＡＳＮのボットネット感染率に関するレポートを表示。</li>
-           <li>{{Links.AbuseIPDB}} – 既知危険なＩＰアドレスのデータベースを維持；​ＩＰアドレスを確認と報告するためのＡＰＩを提供。</li>
+           <li>{{Links.AbuseIPDB}} – 既知危険なＩＰアドレスのデータベースを維持；ＩＰアドレスを確認と報告するためのＡＰＩを提供。</li>
            <li>{{Links.IP-API}} – 国コード、地域名、経度、緯度、組織名、など、ＩＰアドレスまたはホスト名に関する情報を取得。</li>
          </ul>
        </li>

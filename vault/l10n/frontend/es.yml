@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Spanish language data for the front-end (last modified: 2026.12.18).
+# This file: Spanish language data for the front-end (last modified: 2026.12.20).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -270,6 +270,13 @@ config: !lazy
  general_time_format: "El formato de notación de fecha/hora usado por CIDRAM. Se pueden añadir opciones adicionales bajo petición."
  general_time_offset: "Desplazamiento del huso horario en minutos."
  general_timezone: "Esto se usa para especificar la zona horaria a usar (por ejemplo, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc.). Especifique "SYSTEM" para que PHP lo gestione automáticamente."
+ ip2locationio: "Configuración del módulo IP2Location.io (ofrece detección de proxies y Tor, así como una función de consulta de ASN y código de país para CIDRAM)."
+ ip2locationio_api_key: "Opcional. Las consultas funcionan sin clave de API, pero están limitadas a 1000 por día. Una clave de API gratuita eleva el límite a 50 000 al mes."
+ ip2locationio_block_data_center: "¿Bloquear las solicitudes de proveedores de alojamiento, centros de datos y redes de distribución de contenido? Requiere el plan Security. True = Sí; False = No [Predefinido]."
+ ip2locationio_block_proxy: "¿Bloquear las solicitudes de proxies públicos y proxies web? True = Sí [Predefinido]; False = No. Sin el plan Security, esto también se aplica a todo lo demás que cubre el indicador de proxy combinado de la API para su plan (Tor en el plan Free, y además las VPN en el plan Plus y superiores)."
+ ip2locationio_block_residential: "¿Bloquear las solicitudes de proxies residenciales? Requiere el plan Security. True = Sí; False = No [Predefinido]."
+ ip2locationio_block_tor: "¿Bloquear las solicitudes de nodos de salida de Tor? Requiere el plan Security (en otros planes, Tor queda cubierto por el ajuste de proxy). True = Sí [Predefinido]; False = No."
+ ip2locationio_block_vpn: "¿Bloquear las solicitudes de VPN? Requiere el plan Security (en el plan Plus y superiores, las VPN quedan cubiertas por el ajuste de proxy). True = Sí; False = No [Predefinido]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -332,7 +339,7 @@ config: !lazy
  shodandb_api_base: "La URL base para las consultas a Shodan InternetDB (o un endpoint compatible). Predefinido = <code class=\"s\">https://internetdb.shodan.io</code>."
  shodandb_api_header: "Un encabezado HTTP opcional para enviar con las solicitudes de búsqueda (por ejemplo, para la autenticación a un punto de conexión autohospedado o que utiliza un proxy). Deje en blanco si no es necesario."
  shodandb_expire_bad: "Cuánto tiempo almacenar en caché el resultado de una consulta a ShodanDB cuando no se encontraron puertos. Predefinido = 1 hora."
- shodandb_expire_good: "Cuánto tiempo almacenar en caché el resultado de una consulta a ShodanDB sobre cuándo se encontraron puertos. Predefinido = 1 día."
+ shodandb_expire_good: "Cuánto tiempo almacenar en caché el resultado de una consulta a ShodanDB cuando se encontraron puertos. Predefinido = 1 día."
  shodandb_lookup_strategy: "¿Cuándo se deben realizar las búsquedas en ShodanDB?"
  shodandb_noteworthy_ports: "Una lista separada por comas de puertos (y/o rangos de puertos, p. ej., 3389-3395) considerados destacados o de alto riesgo si se encuentran abiertos en una dirección IP solicitante (p. ej., puertos de administración remota, IoT, bases de datos)."
  shodandb_options: "Opciones de CAPTCHA que se aplicarán cuando se detecte un puerto abierto, de acuerdo con lo indicado en <code class=\"s\">ports_action</code>."
@@ -376,8 +383,19 @@ config: !lazy
  verification_other: "Controles para verificar otros tipos de solicitudes cuando sea posible."
  verification_search_engines: "Controles para verificar las solicitudes de los motores de búsqueda."
  verification_social_media: "Controles para verificar las solicitudes de las plataformas de redes sociales."
+ vpndetection: "Configuración del módulo VPNDetection (ofrece detección de VPN, Tor y relays privados, así como una función de consulta de ASN y código de país para CIDRAM)."
+ vpndetection_api_key: "Opcional. Las consultas funcionan sin clave de API, pero el indicador de VPN solo se responde de forma consistente con una (una clave gratuita es suficiente)."
+ vpndetection_block_hosting: "¿Bloquear las solicitudes de redes de alojamiento y centros de datos? Solo se responde con una clave de pago. True = Sí; False = No [Predefinido]."
+ vpndetection_block_relay: "¿Bloquear las solicitudes de relays privados como iCloud Private Relay (en su mayoría usuarios normales de Safari)? True = Sí; False = No [Predefinido]."
+ vpndetection_block_tor: "¿Bloquear las solicitudes de relays de Tor? True = Sí [Predefinido]; False = No."
+ vpndetection_block_vpn: "¿Bloquear las solicitudes de VPN? True = Sí [Predefinido]; False = No."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "Cuánto tiempo almacenar en caché el resultado de una consulta cuando el indicador de VPN no se respondió o la consulta falló. Predefinido = 1 hora."
+ vpndetection_expire_good: "Cuánto tiempo almacenar en caché el resultado de una consulta cuando el indicador de VPN se respondió. Predefinido = 1 día."
+ vpndetection_lookup_strategy: "¿Cuándo se deben realizar las consultas a VPNDetection?"
+ vpndetection_options: "Opciones de CAPTCHA que se aplicarán cuando el módulo bloquee una solicitud."
+ vpndetection_timeout_rl: "Cuánto tiempo suspender las consultas tras superar el límite de consultas (HTTP 429) o cuando se rechazó la clave de API. Predefinido = 1 hora."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:

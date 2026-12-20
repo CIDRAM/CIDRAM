@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Italian language data for the front-end (last modified: 2026.12.18).
+# This file: Italian language data for the front-end (last modified: 2026.12.20).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -270,6 +270,13 @@ config: !lazy
  general_time_format: "Il formato di notazione della data/ora usato da CIDRAM. Ulteriori opzioni possono essere aggiunte su richiesta."
  general_time_offset: "Scostamento del fuso orario in minuti."
  general_timezone: "Serve a specificare il fuso orario da utilizzare (per esempio, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, ecc.). Specifica "SYSTEM" per consentire a PHP di gestirlo automaticamente."
+ ip2locationio: "Configurazione per il modulo IP2Location.io (fornisce il rilevamento di proxy e Tor, oltre a una funzionalità di ricerca di ASN e codici paese per CIDRAM)."
+ ip2locationio_api_key: "Facoltativo. Le ricerche funzionano senza chiave API, ma sono limitate a 1.000 al giorno. Una chiave API gratuita aumenta il limite a 50.000 al mese."
+ ip2locationio_block_data_center: "Blocca le richieste da provider di hosting, data center e reti di distribuzione dei contenuti? Richiede il piano Security. True = Sì; False = No [Predefinito]."
+ ip2locationio_block_proxy: "Blocca le richieste da proxy pubblici e proxy web? True = Sì [Predefinito]; False = No. Senza il piano Security, ciò si applica anche a tutto il resto che l'indicatore proxy combinato dell'API copre per il tuo piano (Tor nel piano Free, più le VPN dal piano Plus in su)."
+ ip2locationio_block_residential: "Blocca le richieste da proxy residenziali? Richiede il piano Security. True = Sì; False = No [Predefinito]."
+ ip2locationio_block_tor: "Blocca le richieste da nodi di uscita Tor? Richiede il piano Security (negli altri piani Tor è coperto dall'impostazione proxy). True = Sì [Predefinito]; False = No."
+ ip2locationio_block_vpn: "Blocca le richieste da VPN? Richiede il piano Security (dal piano Plus in su, le VPN sono coperte dall'impostazione proxy). True = Sì; False = No [Predefinito]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -376,8 +383,19 @@ config: !lazy
  verification_other: "Controlli per la verifica di altri tipi di richieste ove possibile."
  verification_search_engines: "Controlli per la verifica delle richieste dai motori di ricerca."
  verification_social_media: "Controlli per la verifica delle richieste dalle piattaforme dei social media."
+ vpndetection: "Configurazione per il modulo VPNDetection (fornisce il rilevamento di VPN, Tor e relay privati, oltre a una funzionalità di ricerca di ASN e codici paese per CIDRAM)."
+ vpndetection_api_key: "Facoltativo. Le ricerche funzionano senza chiave API, ma il flag VPN riceve risposta in modo coerente solo con una chiave (va bene anche una chiave gratuita)."
+ vpndetection_block_hosting: "Blocca le richieste da reti di hosting e data center? Si ottiene risposta solo con una chiave a pagamento. True = Sì; False = No [Predefinito]."
+ vpndetection_block_relay: "Blocca le richieste da relay privati come iCloud Private Relay (in gran parte normali utenti di Safari)? True = Sì; False = No [Predefinito]."
+ vpndetection_block_tor: "Blocca le richieste da relay Tor? True = Sì [Predefinito]; False = No."
+ vpndetection_block_vpn: "Blocca le richieste da VPN? True = Sì [Predefinito]; False = No."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "Per quanto tempo memorizzare nella cache il risultato di una ricerca nel caso in cui il flag VPN non abbia ricevuto risposta o la ricerca non sia riuscita. Predefinito = 1 ora."
+ vpndetection_expire_good: "Per quanto tempo memorizzare nella cache il risultato di una ricerca nel caso in cui il flag VPN abbia ricevuto risposta. Predefinito = 1 giorno."
+ vpndetection_lookup_strategy: "Quando dovrebbero essere effettuate le ricerche su VPNDetection?"
+ vpndetection_options: "Opzioni CAPTCHA da applicare quando il modulo blocca una richiesta."
+ vpndetection_timeout_rl: "Per quanto tempo sospendere le ricerche dopo il superamento del limite di ricerca (HTTP 429) o il rifiuto della chiave API. Predefinito = 1 ora."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:

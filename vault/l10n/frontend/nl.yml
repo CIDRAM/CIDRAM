@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Dutch language data for the front-end (last modified: 2026.12.18).
+# This file: Dutch language data for the front-end (last modified: 2026.12.20).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -270,6 +270,13 @@ config: !lazy
  general_time_format: "De datumnotatie die door CIDRAM wordt gebruikt. Extra opties kunnen op aanvraag worden toegevoegd."
  general_time_offset: "Tijdzone-offset in minuten."
  general_timezone: "Dit wordt gebruikt om de te gebruiken tijdzone op te geven (bijv. Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, enz.). Geef "SYSTEM" op om PHP dit automatisch voor u te laten afhandelen."
+ ip2locationio: "Configuratie voor de IP2Location.io-module (biedt detectie van proxy's en Tor, evenals een opzoekfunctie voor ASN's en landcodes voor CIDRAM)."
+ ip2locationio_api_key: "Optioneel. Opzoekingen werken ook zonder API-sleutel, maar zijn dan beperkt tot 1.000 per dag. Een gratis API-sleutel verhoogt de limiet naar 50.000 per maand."
+ ip2locationio_block_data_center: "Verzoeken van hostingproviders, datacenters en contentdeliverynetwerken blokkeren? Vereist het Security-abonnement. True = Ja; False = Nee [Standaard]."
+ ip2locationio_block_proxy: "Verzoeken van openbare proxy's en webproxy's blokkeren? True = Ja [Standaard]; False = Nee. Zonder het Security-abonnement geldt dit ook voor alles wat de gecombineerde proxyvlag van de API voor uw abonnement dekt (Tor in het Free-abonnement, plus VPN's vanaf het Plus-abonnement)."
+ ip2locationio_block_residential: "Verzoeken van residentiële proxy's blokkeren? Vereist het Security-abonnement. True = Ja; False = Nee [Standaard]."
+ ip2locationio_block_tor: "Verzoeken van Tor-exitnodes blokkeren? Vereist het Security-abonnement (bij andere abonnementen wordt Tor gedekt door de proxy-instelling). True = Ja [Standaard]; False = Nee."
+ ip2locationio_block_vpn: "Verzoeken van VPN's blokkeren? Vereist het Security-abonnement (vanaf het Plus-abonnement worden VPN's gedekt door de proxy-instelling). True = Ja; False = Nee [Standaard]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -376,8 +383,19 @@ config: !lazy
  verification_other: "Controles voor het verifiëren van andere soorten verzoeken waar mogelijk."
  verification_search_engines: "Controles voor het verifiëren van verzoeken van zoekmachines."
  verification_social_media: "Controles voor het verifiëren van verzoeken van sociale mediaplatforms."
+ vpndetection: "Configuratie voor de VPNDetection-module (biedt detectie van VPN's, Tor en privérelays, evenals een opzoekfunctie voor ASN's en landcodes voor CIDRAM)."
+ vpndetection_api_key: "Optioneel. Opzoekingen werken ook zonder API-sleutel, maar de VPN-vlag wordt alleen consistent beantwoord met een sleutel (een gratis sleutel volstaat)."
+ vpndetection_block_hosting: "Verzoeken van hosting- en datacenternetwerken blokkeren? Wordt alleen beantwoord met een betaalde sleutel. True = Ja; False = Nee [Standaard]."
+ vpndetection_block_relay: "Verzoeken van privérelays zoals iCloud Private Relay blokkeren (vooral gewone Safari-gebruikers)? True = Ja; False = Nee [Standaard]."
+ vpndetection_block_tor: "Verzoeken van Tor-relays blokkeren? True = Ja [Standaard]; False = Nee."
+ vpndetection_block_vpn: "Verzoeken van VPN's blokkeren? True = Ja [Standaard]; False = Nee."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "Hoe lang een zoekresultaat moet worden gecachet wanneer de VPN-vlag niet is beantwoord of de opzoeking is mislukt. Standaard = 1 uur."
+ vpndetection_expire_good: "Hoe lang een zoekresultaat moet worden gecachet wanneer de VPN-vlag is beantwoord. Standaard = 1 dag."
+ vpndetection_lookup_strategy: "Wanneer moeten VPNDetection-opzoekingen worden uitgevoerd?"
+ vpndetection_options: "Toe te passen CAPTCHA-opties wanneer de module een verzoek blokkeert."
+ vpndetection_timeout_rl: "Hoe lang zoekopdrachten moeten worden opgeschort nadat de limiet is overschreden (HTTP 429) of de API-sleutel is geweigerd. Standaard = 1 uur."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:

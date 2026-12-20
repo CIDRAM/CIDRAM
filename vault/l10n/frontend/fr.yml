@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: French language data for the front-end (last modified: 2026.12.18).
+# This file: French language data for the front-end (last modified: 2026.12.20).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -286,6 +286,13 @@ config: !lazy
  general_time_format: "Le format de notation de la date/heure utilisé par CIDRAM. Des options supplémentaires peuvent être ajoutées sur demande."
  general_time_offset: "Décalage horaire en minutes."
  general_timezone: "Ceci est utilisé pour spécifier le fuseau horaire à utiliser (par exemple, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc.). Spécifiez «\_SYSTEM\_» pour laisser PHP gérer cela automatiquement pour vous."
+ ip2locationio: "Configuration du module IP2Location.io (assure la détection des proxys et de Tor, ainsi qu'une fonction de recherche d'ASN et de codes pays pour CIDRAM)."
+ ip2locationio_api_key: "Facultatif. Les recherches fonctionnent sans clé d'API, mais sont limitées à 1\_000 par jour. Une clé d'API gratuite porte la limite à 50\_000 par mois."
+ ip2locationio_block_data_center: "Bloquer les requêtes provenant d'hébergeurs, de centres de données et de réseaux de diffusion de contenu\_? Nécessite le forfait Security. True = Oui\_; False = Non [Défaut]."
+ ip2locationio_block_proxy: "Bloquer les requêtes provenant de proxys publics et de proxys web\_? True = Oui [Défaut]\_; False = Non. Sans le forfait Security, cela s'applique aussi à tout ce que couvre l'indicateur de proxy combiné de l'API pour votre forfait (Tor avec le forfait Free, ainsi que les VPN à partir du forfait Plus)."
+ ip2locationio_block_residential: "Bloquer les requêtes provenant de proxys résidentiels\_? Nécessite le forfait Security. True = Oui\_; False = Non [Défaut]."
+ ip2locationio_block_tor: "Bloquer les requêtes provenant de nœuds de sortie Tor\_? Nécessite le forfait Security (avec les autres forfaits, Tor est couvert par le paramètre de proxy). True = Oui [Défaut]\_; False = Non."
+ ip2locationio_block_vpn: "Bloquer les requêtes provenant de VPN\_? Nécessite le forfait Security (à partir du forfait Plus, les VPN sont couverts par le paramètre de proxy). True = Oui\_; False = Non [Défaut]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -370,7 +377,7 @@ config: !lazy
  shodandb_api_base: "L'URL de base pour les recherches Shodan InternetDB (ou un point de terminaison compatible). Défaut = <code class=\"s\">https://internetdb.shodan.io</code>."
  shodandb_api_header: "En-tête HTTP facultatif à envoyer avec les requêtes de recherche (par exemple, pour l'authentification auprès d'un point de terminaison auto-hébergé ou proxy). Laisser vide si ce n'est pas nécessaire."
  shodandb_expire_bad: "Durée de mise en cache du résultat d'une recherche ShodanDB lorsqu'aucun port n'a été trouvé. Défaut = 1 heure."
- shodandb_expire_good: "Durée de mise en cache du résultat d'une recherche ShodanDB lorsqu'aucun des ports ont été détectés. Défaut = 1 jour."
+ shodandb_expire_good: "Durée de mise en cache du résultat d'une recherche ShodanDB lorsque des ports ont été trouvés. Défaut = 1 jour."
  shodandb_lookup_strategy: "Quand faut-il effectuer des recherches dans ShodanDB\_?"
  shodandb_noteworthy_ports: "Une liste, séparée par des virgules, de ports (et/ou de plages de ports, par exemple, 3389-3395) jugés notables ou à haut risque lorsqu'ils sont détectés comme ouverts sur une adresse IP requérante (par exemple, ports d'administration à distance, IoT, bases de données)."
  shodandb_options: "Options de CAPTCHA à appliquer lorsqu'un port ouvert est détecté, conformément aux indications figurant en <code class=\"s\">ports_action</code>."
@@ -416,8 +423,19 @@ config: !lazy
   fr-CA: "Contrôles pour vérifier d'autres types de requêtes lorsque c'est possible."
  verification_search_engines: "Contrôles pour vérifier les requêtes des moteurs de recherche."
  verification_social_media: "Contrôles pour vérifier les requêtes des plateformes de médias sociaux."
+ vpndetection: "Configuration du module VPNDetection (assure la détection des VPN, de Tor et des relais privés, ainsi qu'une fonction de recherche d'ASN et de codes pays pour CIDRAM)."
+ vpndetection_api_key: "Facultatif. Les recherches fonctionnent sans clé d'API, mais l'indicateur VPN n'obtient une réponse cohérente qu'avec une clé (une clé gratuite suffit)."
+ vpndetection_block_hosting: "Bloquer les requêtes provenant de réseaux d'hébergement et de centres de données\_? Réponse fournie uniquement avec une clé payante. True = Oui\_; False = Non [Défaut]."
+ vpndetection_block_relay: "Bloquer les requêtes provenant de relais privés tels qu'iCloud Private Relay (principalement des utilisateurs ordinaires de Safari)\_? True = Oui\_; False = Non [Défaut]."
+ vpndetection_block_tor: "Bloquer les requêtes provenant de relais Tor\_? True = Oui [Défaut]\_; False = Non."
+ vpndetection_block_vpn: "Bloquer les requêtes provenant de VPN\_? True = Oui [Défaut]\_; False = Non."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "Durée de mise en cache du résultat d'une recherche lorsque l'indicateur VPN n'a pas obtenu de réponse ou que la recherche a échoué. Défaut = 1 heure."
+ vpndetection_expire_good: "Durée de mise en cache du résultat d'une recherche lorsque l'indicateur VPN a obtenu une réponse. Défaut = 1 jour."
+ vpndetection_lookup_strategy: "Quand faut-il effectuer des recherches VPNDetection\_?"
+ vpndetection_options: "Options de CAPTCHA à appliquer lorsque le module bloque une requête."
+ vpndetection_timeout_rl: "Durée de suspension des recherches après le dépassement de la limite de recherches (HTTP 429) ou le refus de la clé d'API. Défaut = 1 heure."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:

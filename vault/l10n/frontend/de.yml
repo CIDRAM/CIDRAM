@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: German language data for the front-end (last modified: 2026.12.18).
+# This file: German language data for the front-end (last modified: 2026.12.20).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -270,6 +270,13 @@ config: !lazy
  general_time_format: "Das von CIDRAM verwendete Datumsformat. Zusätzliche Optionen können auf Anfrage hinzugefügt werden."
  general_time_offset: "Zeitzonenversatz in Minuten."
  general_timezone: "Gibt an, welche Zeitzone verwendet werden soll (z. B. Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam usw.). Damit PHP dies automatisch für Sie erledigt, geben Sie „SYSTEM“ an."
+ ip2locationio: "Konfiguration für das IP2Location.io-Modul (bietet eine Erkennung von Proxys und Tor sowie eine ASN und Ländercode Suchfunktion für CIDRAM)."
+ ip2locationio_api_key: "Optional. Abfragen funktionieren auch ohne API-Schlüssel, sind dann aber auf 1.000 pro Tag begrenzt. Ein kostenloser API-Schlüssel erhöht das Limit auf 50.000 pro Monat."
+ ip2locationio_block_data_center: "Anfragen von Hosting-Anbietern, Rechenzentren und Content-Delivery-Netzwerken blockieren? Erfordert den Security-Tarif. True = Ja; False = Nein [Standardeinstellung]."
+ ip2locationio_block_proxy: "Anfragen von öffentlichen Proxys und Web-Proxys blockieren? True = Ja [Standardeinstellung]; False = Nein. Ohne den Security-Tarif gilt dies auch für alles andere, was das kombinierte Proxy-Flag der API für Ihren Tarif abdeckt (Tor im Free-Tarif, zusätzlich VPNs ab dem Plus-Tarif)."
+ ip2locationio_block_residential: "Anfragen von Residential-Proxys blockieren? Erfordert den Security-Tarif. True = Ja; False = Nein [Standardeinstellung]."
+ ip2locationio_block_tor: "Anfragen von Tor-Ausgangsknoten blockieren? Erfordert den Security-Tarif (in anderen Tarifen wird Tor durch die Proxy-Einstellung abgedeckt). True = Ja [Standardeinstellung]; False = Nein."
+ ip2locationio_block_vpn: "Anfragen von VPNs blockieren? Erfordert den Security-Tarif (ab dem Plus-Tarif werden VPNs durch die Proxy-Einstellung abgedeckt). True = Ja; False = Nein [Standardeinstellung]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -376,8 +383,19 @@ config: !lazy
  verification_other: "Einstellungen für die Verifizierung anderer Arten von Anfragen, sofern möglich."
  verification_search_engines: "Einstellungen für die Verifizierung von Anfragen von Suchmaschinen."
  verification_social_media: "Einstellungen für die Verifizierung von Anfragen von Social-Media-Plattformen."
+ vpndetection: "Konfiguration für das VPNDetection-Modul (bietet eine Erkennung von VPNs, Tor und privaten Relays sowie eine ASN und Ländercode Suchfunktion für CIDRAM)."
+ vpndetection_api_key: "Optional. Abfragen funktionieren auch ohne API-Schlüssel, aber das VPN-Flag wird nur mit einem Schlüssel zuverlässig beantwortet (ein kostenloser Schlüssel genügt)."
+ vpndetection_block_hosting: "Anfragen aus Hosting- und Rechenzentrumsnetzwerken blockieren? Wird nur mit einem kostenpflichtigen Schlüssel beantwortet. True = Ja; False = Nein [Standardeinstellung]."
+ vpndetection_block_relay: "Anfragen von privaten Relays wie iCloud Private Relay blockieren (überwiegend normale Safari-Nutzer)? True = Ja; False = Nein [Standardeinstellung]."
+ vpndetection_block_tor: "Anfragen von Tor-Relays blockieren? True = Ja [Standardeinstellung]; False = Nein."
+ vpndetection_block_vpn: "Anfragen von VPNs blockieren? True = Ja [Standardeinstellung]; False = Nein."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "Wie lange das Ergebnis einer Abfrage zwischengespeichert werden soll wenn das VPN-Flag nicht beantwortet wurde oder die Abfrage fehlgeschlagen ist. Standardeinstellung = 1 Stunde."
+ vpndetection_expire_good: "Wie lange das Ergebnis einer Abfrage zwischengespeichert werden soll wenn das VPN-Flag beantwortet wurde. Standardeinstellung = 1 Tag."
+ vpndetection_lookup_strategy: "Wann sollten VPNDetection-Abfragen durchgeführt werden?"
+ vpndetection_options: "Anzuwendende CAPTCHA-Optionen wenn das Modul eine Anfrage blockiert."
+ vpndetection_timeout_rl: "Wie lange Suchanfragen nach Überschreiten des Limits (HTTP 429) oder nach Ablehnung des API-Schlüssels ausgesetzt werden sollen. Standardeinstellung = 1 Stunde."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:

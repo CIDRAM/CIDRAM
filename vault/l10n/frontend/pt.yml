@@ -388,6 +388,25 @@ config: !lazy
  general_timezone:
   pt-BR: "Isso serve para especificar o fuso horário a ser usado (por exemplo, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc.). Especifique "SYSTEM" para permitir que o PHP lide com isso automaticamente."
   pt-PT: "Isto é utilizado para especificar o fuso horário a utilizar (por exemplo, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc.). Especifique "SYSTEM" para permitir que o PHP lide com isto automaticamente."
+ ip2locationio:
+  pt-BR: "Configuração do módulo IP2Location.io (fornece detecção de proxies e do Tor, além de uma funcionalidade de consulta de ASN e código de país para o CIDRAM)."
+  pt-PT: "Configuração do módulo IP2Location.io (fornece deteção de proxies e do Tor, bem como uma funcionalidade de consulta de ASN e código de país para o CIDRAM)."
+ ip2locationio_api_key: "Opcional. As consultas funcionam sem chave de API, mas são limitadas a 1.000 por dia. Uma chave de API gratuita eleva o limite para 50.000 por mês."
+ ip2locationio_block_data_center:
+  pt-BR: "Bloquear solicitações de provedores de hospedagem, data centers e redes de distribuição de conteúdo? Requer o plano Security. True = Sim; False = Não [Padrão]."
+  pt-PT: "Bloquear pedidos de fornecedores de alojamento, centros de dados e redes de distribuição de conteúdos? Requer o plano Security. True = Sim; False = Não [Predefinido]."
+ ip2locationio_block_proxy:
+  pt-BR: "Bloquear solicitações de proxies públicos e proxies web? True = Sim [Padrão]; False = Não. Sem o plano Security, isto também se aplica a tudo o mais que o indicador de proxy combinado da API cobre para o seu plano (Tor no plano Free, além de VPNs a partir do plano Plus)."
+  pt-PT: "Bloquear pedidos de proxies públicos e proxies web? True = Sim [Predefinido]; False = Não. Sem o plano Security, isto também se aplica a tudo o mais que o indicador de proxy combinado da API abrange para o seu plano (Tor no plano Free, além de VPNs a partir do plano Plus)."
+ ip2locationio_block_residential:
+  pt-BR: "Bloquear solicitações de proxies residenciais? Requer o plano Security. True = Sim; False = Não [Padrão]."
+  pt-PT: "Bloquear pedidos de proxies residenciais? Requer o plano Security. True = Sim; False = Não [Predefinido]."
+ ip2locationio_block_tor:
+  pt-BR: "Bloquear solicitações de nós de saída do Tor? Requer o plano Security (nos outros planos, o Tor é coberto pela configuração de proxy). True = Sim [Padrão]; False = Não."
+  pt-PT: "Bloquear pedidos de nós de saída do Tor? Requer o plano Security (nos outros planos, o Tor é abrangido pela configuração de proxy). True = Sim [Predefinido]; False = Não."
+ ip2locationio_block_vpn:
+  pt-BR: "Bloquear solicitações de VPNs? Requer o plano Security (a partir do plano Plus, as VPNs são cobertas pela configuração de proxy). True = Sim; False = Não [Padrão]."
+  pt-PT: "Bloquear pedidos de VPNs? Requer o plano Security (a partir do plano Plus, as VPNs são abrangidas pela configuração de proxy). True = Sim; False = Não [Predefinido]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -574,8 +593,37 @@ config: !lazy
  verification_social_media:
   pt-BR: "Controles para verificar solicitações de plataformas de mídias sociais."
   pt-PT: "Controlos para verificar pedidos de plataformas de media social."
+ vpndetection:
+  pt-BR: "Configuração do módulo VPNDetection (fornece detecção de VPNs, do Tor e de relays privados, além de uma funcionalidade de consulta de ASN e código de país para o CIDRAM)."
+  pt-PT: "Configuração do módulo VPNDetection (fornece deteção de VPNs, do Tor e de relays privados, bem como uma funcionalidade de consulta de ASN e código de país para o CIDRAM)."
+ vpndetection_api_key: "Opcional. As consultas funcionam sem chave de API, mas o indicador de VPN só obtém resposta consistente com uma (uma chave gratuita é suficiente)."
+ vpndetection_block_hosting:
+  pt-BR: "Bloquear solicitações de redes de hospedagem e data centers? Só obtém resposta com uma chave paga. True = Sim; False = Não [Padrão]."
+  pt-PT: "Bloquear pedidos de redes de alojamento e centros de dados? Só obtém resposta com uma chave paga. True = Sim; False = Não [Predefinido]."
+ vpndetection_block_relay:
+  pt-BR: "Bloquear solicitações de relays privados como o iCloud Private Relay (principalmente usuários comuns do Safari)? True = Sim; False = Não [Padrão]."
+  pt-PT: "Bloquear pedidos de relays privados como o iCloud Private Relay (principalmente utilizadores comuns do Safari)? True = Sim; False = Não [Predefinido]."
+ vpndetection_block_tor:
+  pt-BR: "Bloquear solicitações de relays do Tor? True = Sim [Padrão]; False = Não."
+  pt-PT: "Bloquear pedidos de relays do Tor? True = Sim [Predefinido]; False = Não."
+ vpndetection_block_vpn:
+  pt-BR: "Bloquear solicitações de VPNs? True = Sim [Padrão]; False = Não."
+  pt-PT: "Bloquear pedidos de VPNs? True = Sim [Predefinido]; False = Não."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad:
+  pt-BR: "Por quanto tempo armazenar em cache o resultado de uma consulta quando o indicador de VPN não obteve resposta ou a consulta falhou. Padrão = 1 hora."
+  pt-PT: "Durante quanto tempo manter em cache o resultado de uma consulta quando o indicador de VPN não obteve resposta ou a consulta falhou. Predefinição = 1 hora."
+ vpndetection_expire_good:
+  pt-BR: "Por quanto tempo armazenar em cache o resultado de uma consulta quando o indicador de VPN obteve resposta. Padrão = 1 dia."
+  pt-PT: "Durante quanto tempo manter em cache o resultado de uma consulta quando o indicador de VPN obteve resposta. Predefinição = 1 dia."
+ vpndetection_lookup_strategy: "Quando as consultas ao VPNDetection devem ser realizadas?"
+ vpndetection_options:
+  pt-BR: "Opções de CAPTCHA a serem aplicadas quando o módulo bloquear uma solicitação."
+  pt-PT: "Opções de CAPTCHA a aplicar quando o módulo bloquear um pedido."
+ vpndetection_timeout_rl:
+  pt-BR: "Por quanto tempo suspender as consultas após o limite de consultas ter sido excedido (HTTP 429) ou a chave de API ter sido recusada. Padrão = 1 hora."
+  pt-PT: "Durante quanto tempo suspender as consultas depois de o limite de consultas ser excedido (HTTP 429) ou de a chave de API ser recusada. Predefinição = 1 hora."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:

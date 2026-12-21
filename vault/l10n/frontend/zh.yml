@@ -377,6 +377,27 @@ config: !lazy
  general_timezone:
   zh-Hans: "用于指定要使用的时区（例如 Africa/Cairo、America/New_York、Asia/Tokyo、Australia/Perth、Europe/Berlin、Pacific/Guam 等）。 指定“SYSTEM”可让 PHP 自动为您处理。"
   zh-Hant: "用於指定要使用的時區（例如 Africa/Cairo、America/New_York、Asia/Tokyo、Australia/Perth、Europe/Berlin、Pacific/Guam 等）。 指定「SYSTEM」可讓 PHP 自動為您處理。"
+ ip2locationio:
+  zh-Hans: "IP2Location.io 模块的配置（提供代理和 Tor 检测，并为 CIDRAM 提供 ASN 和国家/地区代码查找功能）。"
+  zh-Hant: "IP2Location.io 模組的設定（提供代理與 Tor 偵測，並為 CIDRAM 提供 ASN 和國家/地區代碼查找功能）。"
+ ip2locationio_api_key:
+  zh-Hans: "可选。 无需 API 密钥即可进行查询，但每天的查询次数限制为 1,000 次。 免费 API 密钥可将该上限提高到每月 50,000 次。"
+  zh-Hant: "選填。 無需 API 金鑰即可進行查詢，但每天的查詢次數限制為 1,000 次。 免費 API 金鑰可將此上限提高至每月 50,000 次。"
+ ip2locationio_block_data_center:
+  zh-Hans: "是否阻止来自托管服务提供商、数据中心和内容分发网络的请求？ 需要 Security 套餐。 True（真） = 是； False（假） = 否【默认】。"
+  zh-Hant: "是否阻止來自託管服務提供商、資料中心和內容傳遞網路的請求？ 需要 Security 方案。 True（真） = 是； False（假） = 否【預設】。"
+ ip2locationio_block_proxy:
+  zh-Hans: "是否阻止来自公共代理和 Web 代理的请求？ True（真） = 是【默认】； False（假） = 否。 如果没有 Security 套餐，此项也适用于 API 的综合代理标志针对您的套餐所涵盖的其他所有内容（Free 套餐中的 Tor，以及在 Plus 及以上套餐中的 VPN）。"
+  zh-Hant: "是否阻止來自公用代理與 Web 代理的請求？ True（真） = 是【預設】； False（假） = 否。 如果沒有 Security 方案，此項也適用於 API 的綜合代理旗標針對您的方案所涵蓋的其他所有內容（Free 方案中的 Tor，以及在 Plus 及以上方案中的 VPN）。"
+ ip2locationio_block_residential:
+  zh-Hans: "是否阻止来自住宅代理的请求？ 需要 Security 套餐。 True（真） = 是； False（假） = 否【默认】。"
+  zh-Hant: "是否阻止來自住宅代理的請求？ 需要 Security 方案。 True（真） = 是； False（假） = 否【預設】。"
+ ip2locationio_block_tor:
+  zh-Hans: "是否阻止来自 Tor 出口节点的请求？ 需要 Security 套餐（在其他套餐中，Tor 包含在代理设置中）。 True（真） = 是【默认】； False（假） = 否。"
+  zh-Hant: "是否阻止來自 Tor 出口節點的請求？ 需要 Security 方案（在其他方案中，Tor 包含在代理設定中）。 True（真） = 是【預設】； False（假） = 否。"
+ ip2locationio_block_vpn:
+  zh-Hans: "是否阻止来自 VPN 的请求？ 需要 Security 套餐（在 Plus 及以上套餐中，VPN 包含在代理设置中）。 True（真） = 是； False（假） = 否【默认】。"
+  zh-Hant: "是否阻止來自 VPN 的請求？ 需要 Security 方案（在 Plus 及以上方案中，VPN 包含在代理設定中）。 True（真） = 是； False（假） = 否【預設】。"
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -531,8 +552,41 @@ config: !lazy
  verification_other: {"zh-Hans": "在可能的情况下，用于验证其他类型请求的控件。", "zh-Hant": "在可能的情況下，用於驗證其他類型請求的控制項。"}
  verification_search_engines: {"zh-Hans": "用于验证来自搜索引擎的请求的控件。", "zh-Hant": "用於驗證來自搜尋引擎的請求的控制項。"}
  verification_social_media: {"zh-Hans": "用于验证来自社交媒体平台的请求的控件。", "zh-Hant": "用於驗證來自社交媒體平台的請求的控制項。"}
+ vpndetection:
+  zh-Hans: "VPNDetection 模块的配置（提供 VPN、Tor 和私人中继检测，并为 CIDRAM 提供 ASN 和国家/地区代码查找功能）。"
+  zh-Hant: "VPNDetection 模組的設定（提供 VPN、Tor 和私人中繼偵測，並為 CIDRAM 提供 ASN 和國家/地區代碼查找功能）。"
+ vpndetection_api_key:
+  zh-Hans: "可选。 无需 API 密钥即可进行查询，但只有在提供密钥时，VPN 标志才能返回一致的结果（免费密钥即可）。"
+  zh-Hant: "選填。 無需 API 金鑰即可進行查詢，但只有在提供金鑰時，VPN 旗標才能傳回一致的結果（免費金鑰即可）。"
+ vpndetection_block_hosting:
+  zh-Hans: "是否阻止来自托管网络和数据中心网络的请求？ 仅在使用付费密钥时才会返回结果。 True（真） = 是； False（假） = 否【默认】。"
+  zh-Hant: "是否阻止來自託管網路和資料中心網路的請求？ 僅在使用付費金鑰時才會傳回結果。 True（真） = 是； False（假） = 否【預設】。"
+ vpndetection_block_relay:
+  zh-Hans: "是否阻止来自 iCloud Private Relay 等私人中继的请求（大部分为普通 Safari 用户）？ True（真） = 是； False（假） = 否【默认】。"
+  zh-Hant: "是否阻止來自 iCloud Private Relay 等私人中繼的請求（大部分為一般 Safari 使用者）？ True（真） = 是； False（假） = 否【預設】。"
+ vpndetection_block_tor:
+  zh-Hans: "是否阻止来自 Tor 中继的请求？ True（真） = 是【默认】； False（假） = 否。"
+  zh-Hant: "是否阻止來自 Tor 中繼的請求？ True（真） = 是【預設】； False（假） = 否。"
+ vpndetection_block_vpn:
+  zh-Hans: "是否阻止来自 VPN 的请求？ True（真） = 是【默认】； False（假） = 否。"
+  zh-Hant: "是否阻止來自 VPN 的請求？ True（真） = 是【預設】； False（假） = 否。"
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad:
+  zh-Hans: "当 VPN 标志未返回结果或查询失败时，查询结果应缓存多长时间。 默认值 = 1 小时。"
+  zh-Hant: "當 VPN 旗標未傳回結果或查詢失敗時，查詢結果應快取多長時間。 預設值 = 1 小時。"
+ vpndetection_expire_good:
+  zh-Hans: "当 VPN 标志返回结果时，查询结果应缓存多长时间。 默认值 = 1 天。"
+  zh-Hant: "當 VPN 旗標傳回結果時，查詢結果應快取多長時間。 預設值 = 1 天。"
+ vpndetection_lookup_strategy:
+  zh-Hans: "应在何时执行 VPNDetection 查询？"
+  zh-Hant: "應在何時執行 VPNDetection 查詢？"
+ vpndetection_options:
+  zh-Hans: "当模块阻止请求时应采用的验证码选项。"
+  zh-Hant: "當模組阻止請求時應套用的驗證碼選項。"
+ vpndetection_timeout_rl:
+  zh-Hans: "在超出查询限制（HTTP 429）或 API 密钥被拒绝后，应暂停查询多长时间。 默认值 = 1 小时。"
+  zh-Hant: "在超出查詢限制（HTTP 429）或 API 金鑰被拒絕後，應暫停查詢多長時間。 預設值 = 1 小時。"
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:

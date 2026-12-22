@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Malay language data for the front-end (last modified: 2026.12.18).
+# This file: Malay language data for the front-end (last modified: 2026.12.22).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -181,11 +181,11 @@ config: !lazy
  frontend_custom_footer: "Disisipkan sebagai HTML pada penghujung semua halaman bahagian hadapan. Ini mungkin berguna sekiranya anda ingin menyertakan notis undang-undang, pautan hubungan, maklumat perniagaan, dll pada semua halaman tersebut."
  frontend_custom_header: "Disisipkan sebagai HTML pada permulaan semua halaman bahagian hadapan. Ini mungkin berguna sekiranya anda ingin menyertakan logo tapak web, pengepala diperibadikan, skrip, dll pada semua halaman tersebut."
  frontend_enable_two_factor: "Arahan ini menentukan apakah untuk menggunakan 2FA untuk akaun bahagian hadapan."
- frontend_frontend_log: "Fail untuk mengelog percubaan log masuk bahagian hadapan. Tentukan nama fail, atau biarkan kosong untuk nyahaktifkan."
+ frontend_frontend_log: "Fail untuk mengelog percubaan log masuk bahagian hadapan. Nyatakan nama fail, atau biarkan kosong untuk nyahaktifkannya."
  frontend_magnification: &MagnifDesc "Pembesaran fon. Lalai = 1."
  frontend_max_login_attempts: "Jumlah maksimum percubaan log masuk bahagian hadapan. Lalai = 5."
  frontend_remotes: "Senarai alamat yang digunakan oleh pengemas kini untuk mengambil metadata komponen. Ini mungkin perlu dilaraskan apabila menaik taraf kepada versi utama baharu, atau apabila memperoleh sumber baharu untuk kemas kini, tetapi dalam keadaan biasa harus dibiarkan begitu sahaja."
- frontend_signatures_update_event_log: "Fail untuk pengelogan apabila tandatangan dikemas kini melalui bahagian hadapan. Tentukan nama fail, atau biarkan kosong untuk nyahaktifkan."
+ frontend_signatures_update_event_log: "Fail untuk pengelogan apabila tandatangan dikemas kini melalui bahagian hadapan. Nyatakan nama fail, atau biarkan kosong untuk nyahaktifkannya."
  frontend_theme: "Tema yang akan digunakan untuk bahagian hadapan."
  frontend_theme_mode: "Mod untuk tema yang akan digunakan untuk bahagian hadapan."
  general: "Konfigurasi generik (sebarang konfigurasi teras yang bukan tergolong dalam kategori lain)."
@@ -203,7 +203,7 @@ config: !lazy
  general_fields: "Kawalan untuk medan semasa acara sekat (apabila permintaan disekat)."
  general_force_hostname_lookup: "Kuatkuasakan carian nama hos? True = Ya; False = Tidak [Lalai]. Carian nama hos biasanya dilakukan atas dasar "seperti yang diperlukan", tetapi boleh dipaksa untuk semua permintaan. Melakukannya mungkin berguna sebagai cara menyediakan maklumat yang lebih terperinci dalam fail log, tetapi mungkin juga mempunyai kesan negatif sedikit pada prestasi."
  general_http_response_header_code: "Mesej status HTTP manakah yang harus dihantar oleh CIDRAM apabila menyekat permintaan?"
- general_ipaddr: "Dimana untuk mencari alamat IP daripada permintaan penyambungan? Berguna untuk perkhidmatan seperti Cloudflare. Lalai = REMOTE_ADDR. AMARAN: Jangan ganti ini melainkan anda tahu apa yang anda lakukan!"
+ general_ipaddr: "Di manakah boleh ditemui alamat IP bagi permintaan penyambungan? Berguna untuk perkhidmatan seperti Cloudflare. Lalai = REMOTE_ADDR. AMARAN: Jangan ganti ini melainkan anda tahu apa yang anda lakukan!"
  general_lang: "Tentukan bahasa lalai untuk CIDRAM."
  general_lang_override: "Setempatkan mengikut HTTP_ACCEPT_LANGUAGE apabila boleh? True = Ya [Lalai]; False = Tidak."
  general_numbers: "Bagaimanakah anda lebih suka nombor untuk dipaparkan? Pilih contoh yang kelihatan paling betul untuk anda."
@@ -239,27 +239,27 @@ config: !lazy
  legal_privacy_policy: "Alamat kepada dasar privasi yang akan dipaparkan dalam pengaki mana-mana halaman yang dijana. Tentukan URL, atau biarkan kosong untuk menyahaktifkan."
  legal_pseudonymise_ip_addresses: "Pseudonimisasikan alamat IP apabila mengelog? True = Ya [Lalai]; False = Tidak."
  logging: "Konfigurasi yang berkaitan dengan pengelogan (tidak termasuk yang berkenaan dengan kategori lain)."
- logging_apache_style_log: "Fail dalam gaya Apache untuk log semua percubaan akses yang disekat. Tentukan nama fail, atau biarkan kosong untuk nyahaktifkan."
- logging_error_log: "Fail untuk mengelog sebarang ralat bukan maut yang dikesan. Tentukan nama fail, atau biarkan kosong untuk nyahaktifkan."
+ logging_apache_style_log: "Fail dalam gaya Apache untuk log semua percubaan akses yang disekat. Nyatakan nama fail, atau biarkan kosong untuk nyahaktifkannya."
+ logging_error_log: "Fail untuk mengelog sebarang ralat bukan maut yang dikesan. Nyatakan nama fail, atau biarkan kosong untuk nyahaktifkannya."
  logging_log_banned_ips: "Sertakan permintaan yang disekat daripada IP yang dilarang dalam log? True = Ya [Lalai]; False = Tidak."
  logging_log_rotation_action: "Putaran log mengehadkan bilangan fail log yang sepatutnya wujud pada satu-satu masa. Apabila fail log baharu dicipta, jika jumlah bilangan fail log melebihi had yang ditentukan, tindakan yang ditentukan akan dilakukan. Anda boleh menentukan tindakan yang diingini disini."
  logging_log_rotation_limit: "Putaran log mengehadkan bilangan fail log yang sepatutnya wujud pada satu-satu masa. Apabila fail log baharu dicipta, jika jumlah bilangan fail log melebihi had yang ditentukan, tindakan yang ditentukan akan dilakukan. Anda boleh menentukan had yang dikehendaki disini. Nilai 0 akan menyahaktifkan putaran log."
  logging_log_sanitisation: "Apabila menggunakan halaman log untuk melihat data log, CIDRAM sanitasikan data log sebelum memaparkannya, untuk melindungi pengguna daripada serangan XSS dan potensi ancaman lain yang boleh dibendung dalam data log tersebut. Walau bagaimanapun, secara lalai, data tidak disanitasikan semasa pengelogan. Ini adalah untuk memastikan data log dipelihara dengan tepat, untuk membantu sebarang analisis heuristik atau forensik yang mungkin diperlukan pada masa hadapan. Walau bagaimanapun, sekiranya pengguna cuba membaca data log menggunakan alat luaran, dan jika alat luaran tersebut tidak melakukan proses sanitasi mereka sendiri, pengguna boleh terdedah kepada serangan XSS. Jika perlu, anda boleh menukar tingkah laku lalai menggunakan arahan konfigurasi ini. True = Sanitasikan data semasa mengelognya (data dipelihara kurang tepat, tetapi risiko XSS ia kurang). False = Jangan sanitasikan data semasa mengelognya (data dipelihara dengan lebih tepat, tetapi risiko XSS lebih) [Lalai]."
- logging_outbound_request_log: "Fail untuk mengelog hasil sebarang permintaan keluar. Tentukan nama fail, atau biarkan kosong untuk nyahaktifkan."
- logging_report_log: "Fail untuk mengelog sebarang laporan yang dihantar ke API luaran. Tentukan nama fail, atau biarkan kosong untuk nyahaktifkan."
- logging_serialised_log: "Fail bersiri untuk mengelog semua percubaan akses yang disekat. Tentukan nama fail, atau biarkan kosong untuk nyahaktifkan."
- logging_standard_log: "Fail yang boleh dibaca oleh manusia untuk mengelog semua percubaan akses yang disekat. Tentukan nama fail, atau biarkan kosong untuk nyahaktifkan."
+ logging_outbound_request_log: "Fail untuk mengelog hasil sebarang permintaan keluar. Nyatakan nama fail, atau biarkan kosong untuk nyahaktifkannya."
+ logging_report_log: "Fail untuk mengelog sebarang laporan yang dihantar ke API luaran. Nyatakan nama fail, atau biarkan kosong untuk nyahaktifkannya."
+ logging_serialised_log: "Fail bersiri untuk mengelog semua percubaan akses yang disekat. Nyatakan nama fail, atau biarkan kosong untuk nyahaktifkannya."
+ logging_standard_log: "Fail yang boleh dibaca oleh manusia untuk mengelog semua percubaan akses yang disekat. Nyatakan nama fail, atau biarkan kosong untuk nyahaktifkannya."
  logging_truncate: "Memotong fail log apabila ia mencapai saiz tertentu? Nilai ialah saiz maksimum dalam B/KB/MB/GB/TB yang fail log boleh berkembang sebelum dipotong. Nilai lalai 0KB nyahaktifkan pemotongan (fail log boleh berkembang selama-lamanya). Perhatikan: Terpakai pada fail log individu! Saiz fail log tidak dipertimbangkan secara kolektif."
  phpmailer: "Konfigurasi untuk PHPMailer (digunakan untuk pengesahan dua-faktor dan untuk pemberitahuan e-mel)."
  phpmailer_add_reply_to_address: "Alamat balasan yang dipetik semasa menghantar e-mel melalui SMTP."
  phpmailer_add_reply_to_name: "Nama balasan yang dipetik semasa menghantar e-mel melalui SMTP."
- phpmailer_event_log: "Fail untuk mengelog semua acara berkaitan dengan PHPMailer. Tentukan nama fail, atau biarkan kosong untuk nyahaktifkan."
+ phpmailer_event_log: "Fail untuk mengelog semua acara berkaitan dengan PHPMailer. Nyatakan nama fail, atau biarkan kosong untuk nyahaktifkannya."
  phpmailer_host: "Hos SMTP yang digunakan untuk e-mel keluar."
  phpmailer_password: "Kata laluan yang digunakan semasa menghantar e-mel melalui SMTP."
  phpmailer_port: "Nombor port yang digunakan untuk e-mel keluar. Lalai = 587."
  phpmailer_set_from_address: "Alamat penghantar yang dipetik semasa menghantar e-mel melalui SMTP."
  phpmailer_set_from_name: "Nama penghantar yang dipetik semasa menghantar e-mel melalui SMTP."
- phpmailer_skip_auth_process: "Menetapkan arahan ini kepada <code>true</code> mengarahkan PHPMailer untuk melangkau proses pengesahan yang biasanya berlaku semasa menghantar e-mel melalui SMTP. Ini harus dielakkan, kerana melangkau proses ini boleh mendedahkan e-mel keluar kepada serangan MITM, tetapi mungkin diperlukan dalam kes dimana proses ini menghalang PHPMailer daripada menyambung ke pelayan SMTP."
+ phpmailer_skip_auth_process: "Menetapkan arahan ini kepada <code>true</code> mengarahkan PHPMailer untuk melangkau proses pengesahan yang biasanya berlaku semasa menghantar e-mel melalui SMTP. Ini harus dielakkan, kerana melangkau proses ini boleh mendedahkan e-mel keluar kepada serangan MITM, tetapi mungkin diperlukan dalam kes di mana proses ini menghalang PHPMailer daripada menyambung ke pelayan SMTP."
  phpmailer_smtp_auth: "Arahan ini menentukan sama ada untuk mengesahkan sesi SMTP (selalunya harus dibiarkan begitu sahaja)."
  phpmailer_smtp_secure: "Protokol yang digunakan semasa menghantar e-mel melalui SMTP (TLS atau SSL)."
  phpmailer_username: "Nama pengguna yang digunakan semasa menghantar e-mel melalui SMTP."
@@ -435,7 +435,7 @@ hints_shorthand:
  1.: "Tiada fail tandatangan lalai menggunakan ini, tetapi ia tetap disokong sekiranya ia mungkin berguna untuk sesetengah pengguna."
  2.: "Jika anda memerlukan pengguna untuk mengakses tapak web anda melalui proksi, jangan sekat ini. Jika tidak, anda boleh menyekat ini."
  3.: "Penggunaan langsung dalam tandatangan tidak disokong, tetapi ia mungkin dipanggil dengan cara lain dalam keadaan tertentu."
- 4.: "Merujuk kepada kes dimana perkataan pendek tidak digunakan sama sekali, atau tidak dikenali oleh CIDRAM."
+ 4.: "Merujuk kepada kes di mana perkataan pendek tidak digunakan sama sekali, atau tidak dikenali oleh CIDRAM."
  Satu setiap tandatangan.: "Tandatangan boleh memanggilkan berbilang profil, tetapi hanya boleh menggunakan satu perkataan pendek. Ada kemungkinan bahawa beberapa perkataan pendek mungkin sesuai, tetapi kerana hanya satu boleh digunakan, kami menyasarkan untuk sentiasa menggunakan yang paling sesuai sahaja."
  Keutamaan.: "Pilihan yang dipilih sentiasa diutamakan daripada pilihan yang tidak dipilih. Cth., jika berbilang perkataan pendek tersedia, tetapi hanya satu daripadanya ditetapkan sebagai disekat, permintaan akan tetap disekat."
  Titik akhir manusia dan perkhidmatan pengkomputeran awan.: "Perkhidmatan pengkomputeran awan mungkin merujuk kepada penyedia pengehosan web, ladang pelayan, pusat data, atau sebarang perkara lain. Titik akhir manusia merujuk kepada cara manusia mengakses internet, seperti melalui penyedia perkhidmatan internet. Rangkaian biasanya menyediakan hanya satu atau lain, tetapi kadangkala mungkin menyediakan kedua-duanya. Kami menyasarkan untuk tidak mengenal pasti titik akhir manusia berpotensi sebagai perkhidmatan pengkomputeran awan. Justeru, perkhidmatan pengkomputeran awan boleh dikenal pasti sebagai sesuatu yang lain jika julatnya dikongsi oleh titik akhir manusia diketahui. Dengan cara yang sama, kami menyasarkan untuk sentiasa mengenal pasti perkhidmatan pengkomputeran awan, yang julatnya tidak dikongsi oleh mana-mana titik akhir manusia diketahui, sebagai perkhidmatan pengkomputeran awan. Akibatnya, permintaan yang dikenal pasti secara eksplisit sebagai perkhidmatan pengkomputeran awan kemungkinan besar tidak berkongsi julatnya dengan mana-mana titik akhir manusia diketahui. Begitu juga, permintaan yang dikenal pasti secara eksplisit oleh serangan atau oleh risiko spam kemungkinan besar berkongsi julatnya. Walau bagaimanapun, internet sentiasa berubah-ubah, tujuan rangkaian berubah dari semasa ke semasa, dan julat sentiasa dibeli atau dijual, jadi kekal sedar dan berwaspada dalam hal positif palsu."
@@ -463,8 +463,8 @@ hints_usemode:
  2: "Permintaan boleh "ditanda untuk digunakan" melalui peraturan tambahan."
  3: "Sama ada permintaan dianggap sebagai "sensitif" ditentukan oleh {{Links.ConfigRef.sensitive}}."
 hints_verification:
- "Apakah "positif" dan "negatif"?": "Apabila mengesahkan identiti yang dibentangkan oleh permintaan, hasil yang berjaya boleh digambarkan sebagai "positif" atau "negatif". Sekiranya identiti yang dibentangkan disahkan sebagai identiti sebenar, ia akan disifatkan sebagai "positif". Sekiranya identiti yang dibentangkan disahkan sebagai dipalsukan, ia akan disifatkan sebagai "negatif". Walau bagaimanapun, hasil yang tidak berjaya (cth., pengesahan gagal, atau kesahihan identiti yang dibentangkan tidak dapat ditentukan) tidak akan digambarkan sebagai "positif" atau "negatif". Sebaliknya, hasil yang tidak berjaya akan digambarkan hanya sebagai tidak disahkan. Apabila tiada percubaan untuk mengesahkan identiti yang dibentangkan oleh permintaan, permintaan tersebut juga akan disifatkan sebagai tidak disahkan. Istilah tersebut masuk akal hanya dalam konteks dimana identiti yang dibentangkan oleh permintaan diiktiraf, dan jadi, dimana pengesahan kemungkinan. Dalam kes dimana identiti yang dibentangkan tidak sepadan dengan pilihan yang disediakan di atas, atau dimana tiada identiti dibentangkan, pilihan yang disediakan di atas menjadi tidak relevan."
- "Apakah "pintasan satu pukulan"?": "Dalam sesetengah kes, permintaan yang disahkan sebagai positif mungkin masih disekat akibat daripada fail tandatangan, modul, atau syarat lain daripada permintaan, dan pintasan mungkin diperlukan untuk mengelakkan positif palsu. Dalam kes dimana pintasan bertujuan menangani tepat satu pelanggaran, tidak lebih dan tidak kurang, pintasan sedemikian boleh digambarkan sebagai "pintasan satu pukulan"."
+ "Apakah "positif" dan "negatif"?": "Apabila mengesahkan identiti yang dibentangkan oleh permintaan, hasil yang berjaya boleh digambarkan sebagai "positif" atau "negatif". Sekiranya identiti yang dibentangkan disahkan sebagai identiti sebenar, ia akan disifatkan sebagai "positif". Sekiranya identiti yang dibentangkan disahkan sebagai dipalsukan, ia akan disifatkan sebagai "negatif". Walau bagaimanapun, hasil yang tidak berjaya (cth., pengesahan gagal, atau kesahihan identiti yang dibentangkan tidak dapat ditentukan) tidak akan digambarkan sebagai "positif" atau "negatif". Sebaliknya, hasil yang tidak berjaya akan digambarkan hanya sebagai tidak disahkan. Apabila tiada percubaan untuk mengesahkan identiti yang dibentangkan oleh permintaan, permintaan tersebut juga akan disifatkan sebagai tidak disahkan. Istilah tersebut masuk akal hanya dalam konteks di mana identiti yang dibentangkan oleh permintaan diiktiraf, dan jadi, di mana pengesahan kemungkinan. Dalam kes di mana identiti yang dibentangkan tidak sepadan dengan pilihan yang disediakan di atas, atau di mana tiada identiti dibentangkan, pilihan yang disediakan di atas menjadi tidak relevan."
+ "Apakah "pintasan satu pukulan"?": "Dalam sesetengah kes, permintaan yang disahkan sebagai positif mungkin masih disekat akibat daripada fail tandatangan, modul, atau syarat lain daripada permintaan, dan pintasan mungkin diperlukan untuk mengelakkan positif palsu. Dalam kes di mana pintasan bertujuan menangani tepat satu pelanggaran, tidak lebih dan tidak kurang, pintasan sedemikian boleh digambarkan sebagai "pintasan satu pukulan"."
 hints_want_to_block: "!! Kebanyakan pengguna mungkin mahu ini disekat, tidak kira sama ada ia benar atau dipalsukan. Ini boleh dicapai dengan tidak memilih "cuba untuk mengesahkan" dan memilih "sekat permintaan yang tidak disahkan". Walau bagaimanapun, kerana sesetengah pengguna mungkin mahu dapat mengesahkan permintaan sedemikian (untuk menyekat negatif sambil membenarkan yang positif), bukannya menyekat permintaan tersebut melalui modul, pilihan untuk mengendalikan permintaan sedemikian disediakan disini."
 info_cli: !lazy
  by_default_ips: |
@@ -1069,7 +1069,7 @@ tip:
  When available, the value of the country code lookup: "Apabila tersedia, nilai carian kod negara ialah kod negara 2 digit {{Links.ISO.3166}}. Cth., US untuk Amerika Syarikat, RU untuk Rusia, CN untuk China, dsb."
 warning: !lazy
  API_Rate_Limited: "Amaran: Akses kepada %s API nampaknya pada masa ini adalah kadar terhad."
- Cookies: "Nota: CIDRAM menggunakan kuki untuk mengesahkan log masuk. Apabila anda log masuk, anda memberikan persetujuan anda untuk kuki dibuat dan disimpan oleh penyemak imbas anda."
+ Cookies: "Nota: CIDRAM menggunakan kuki untuk mengesahkan log masuk. Dengan melog masuk, anda memberikan persetujuan agar kuki dibuat dan disimpan oleh penyemak imbas anda."
  Editing PHP files: "Amaran: Beberapa penyelesaian keselamatan pengehosan web diketahui melarang alamat IP secara automatik apabila mengesan teg PHP dalam permintaan (cth., apabila mengedit fail PHP melalui penyemak imbas). CIDRAM tidak mempunyai cara untuk mengetahui sama ada perkhidmatan pengehosan web anda menggunakan penyelesaian keselamatan sedemikian. Untuk mengelakkan masalah sedemikian, disyorkan jangan mengedit fail PHP dengan cara sedemikian apabila boleh."
  Extremely common passwords should be avoided: "Amaran: Kata laluan yang terlalu lazim harus dielakkan."
  IP tests are disabled: "Amaran: Ujian IP dinyahaktifkan! Fail tandatangan tidak boleh digunakan sehingga perkara ini diselesaikan."

@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Swedish language data for the front-end (last modified: 2026.12.18).
+# This file: Swedish language data for the front-end (last modified: 2026.12.22).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -52,7 +52,7 @@ Abuse category: !lazy
  Webapp attacks: "Webapp attacker (söka efter sårbarheter eller utnyttjande, eller försöka utnyttja installerade webbappar, CMS, eller e-handelslösningar, t.ex., WordPress, Drupal, phpMyAdmin, osv)."
 Extended Description: !lazy
  AbuseIPDB module: "Blockerar förfrågningar från IP-adresser som listas på AbuseIPDB."
- BGPView module: "Använder {{Links.BGPView}}-API-et för att tillhandahålla sökfunktioner för ASNer och landskoder för CIDRAM, så att ASNer och länder kan blockeras eller listas med vitlista via CIDRAM-konfigurationen, och tillhandahålla ett sätt för verifiering av socialt nätverk för att verifiera Facebook-förfrågningar. (Om du använder den här modulen, du inte behöver använda IP-API-modulen, eftersom de tjänar samma syfte)."
+ BGPView module: "Använder {{Links.BGPView}}-API:et för att tillhandahålla sökfunktioner för ASN:er och landskoder för CIDRAM, så att ASN:er och länder kan blockeras eller listas med vitlista via CIDRAM-konfigurationen, och tillhandahålla ett sätt för verifiering av socialt nätverk för att verifiera Facebook-förfrågningar. (Om du använder den här modulen, du inte behöver använda IP-API-modulen, eftersom de tjänar samma syfte)."
  Bad TLDs blocker module: "Blockerar värdar som tillhör toppdomäner som ofta används av spammare, hackare och andra skändlig enheter."
  Bad hosts blocker module: "Blockar värdar som ofta används av spammare, hackare och andra skändlig enheter."
  Bot user agents module: "Blockerar användaragenter associerade med oönskade bots och nöjesaktivitet."
@@ -61,12 +61,12 @@ Extended Description: !lazy
  Chart.js: "Gör det möjligt för framsidan att generera cirkeldiagram.<br />{{Links.Chart.js}} är tillgänglig via {{Links.MIT}}-licensen."
  Cookie scanner module: "Ger vissa begränsade skydd mot farliga cookies."
  HTTP version checker module: "Gör det möjligt att blockera specifika protokoll och HTTP-versioner genom CIDRAM-konfigurationen."
- IP-API module: "Använder {{Links.IP-API}}-API-et för att tillhandahålla sökfunktioner för ASNer och landskoder för CIDRAM, så att ASNer och länder kan blockeras eller listas med vitlista via CIDRAM-konfigurationen, och tillhandahålla ett sätt för verifiering av socialt nätverk för att verifiera Facebook-förfrågningar. (Om du använder den här modulen, du inte behöver använda BGPView-modulen, eftersom de tjänar samma syfte)."
+ IP-API module: "Använder {{Links.IP-API}}-API:et för att tillhandahålla sökfunktioner för ASN:er och landskoder för CIDRAM, så att ASN:er och länder kan blockeras eller listas med vitlista via CIDRAM-konfigurationen, och tillhandahålla ett sätt för verifiering av socialt nätverk för att verifiera Facebook-förfrågningar. (Om du använder den här modulen, du inte behöver använda BGPView-modulen, eftersom de tjänar samma syfte)."
  IPv4: &ExtDesCloud "Blockerar oönskade molntjänster och icke-mänskliga ändpunkter."
- IPv4-Bogons: &ExtDesBogons "Blockerar bogon/martian CIDRer."
+ IPv4-Bogons: &ExtDesBogons "Blockerar bogon/martian CIDR:er."
  IPv4-ISPs: &ExtDesISPs "Blockerar farliga och spammiga internetleverantörer (inkluderar multiplay-nätverk, som kan innehålla både mänskliga och icke-mänskliga slutpunkter)."
  IPv4-Nonblocking: &ExtDesNonblocking "Användbar för profilering, men blockerar inte något i sig."
- IPv4-Other: &ExtDesOther "Blockerar CIDRer för proxytjänster, VPNer och andra diverse oönskade tjänster."
+ IPv4-Other: &ExtDesOther "Blockerar CIDR:er för proxytjänster, VPN:er och andra diverse oönskade tjänster."
  IPv6: *ExtDesCloud
  IPv6-Bogons: *ExtDesBogons
  IPv6-ISPs: *ExtDesISPs
@@ -96,12 +96,12 @@ Name: !lazy
  IPv4-Bogons: "IPv4 (bogons)."
  IPv4-ISPs: "IPv4 (spammiga internetleverantörer)."
  IPv4-Nonblocking: "IPv4-icke-blockerande signaturer."
- IPv4-Other: "IPv4 (proxytjänster, VPNer, osv)."
+ IPv4-Other: "IPv4 (proxytjänster, VPN:er, osv)."
  IPv6: "IPv6 (molntjänster och värdtjänster)."
  IPv6-Bogons: "IPv6 (bogons)."
  IPv6-ISPs: "IPv6 (spammiga internetleverantörer)."
  IPv6-Nonblocking: "IPv6-icke-blockerande signaturer."
- IPv6-Other: "IPv6 (proxytjänster, VPNer, osv)."
+ IPv6-Other: "IPv6 (proxytjänster, VPN:er, osv)."
  Optional security extras module: "Valfri säkerhetstillbehörsmodul."
  Project Honeypot module: "Project Honeypot modul."
  Protocol blocker module: "Protokollblockeringsmodul."
@@ -134,16 +134,16 @@ checkbox:
 config: !lazy
  abuseipdb: "Konfiguration för AbuseIPDB-modulen."
  abuseipdb_api_key: &EnterAPIKey "Ange din API-nyckel här."
- abuseipdb_build_profiles_from_usage_type: "Bygga profiler med användningstypen som returneras av APIet? False = Nej. True = Ja. Standard = True."
+ abuseipdb_build_profiles_from_usage_type: "Bygga profiler med användningstypen som returneras av API:et? False = Nej. True = Ja. Standard = True."
  abuseipdb_max_age_in_days: "Den maximala åldern i dagar för vilken rapporter kommer att beaktas vid sökningar (måste vara ett tal mellan 1 och 365). Standard = 365."
  abuseipdb_max_cs_for_captcha: "Det maximala konfidenspoäng som tillåts för att få en CAPTCHA (måste vara ett tal mellan 0 och 100). Standard = 10."
  abuseipdb_minimum_confidence_score: "Det minsta konfidenspoäng som krävs för att CIDRAM ska blockera en IP-adress (måste vara ett tal mellan 0 och 100). Standard = 50."
  abuseipdb_minimum_total_reports: "Det minsta antalet totala rapporter som krävs för att CIDRAM ska blockera en IP-adress. Standard = 1."
  abuseipdb_report_back: "Tillåta CIDRAM att rapportera upptäckt dåligt beteende tillbaka till AbuseIPDB med din API-nyckel?"
  bgpview: "Konfiguration för BGPView-modulen (tillhandahåller en ASN- och landskodsökningsfunktion för CIDRAM)."
- bgpview_blocked_asns: &ConfigBlockedASNs "En lista över ASNer som ska blockeras när de matchas av modulen."
+ bgpview_blocked_asns: &ConfigBlockedASNs "En lista över ASN:er som ska blockeras när de matchas av modulen."
  bgpview_blocked_ccs: &ConfigBlockedCCs "En lista över länder (identifieras med sina tvåsiffriga {{Links.ISO.3166}}-landskoder) som ska blockeras när de matchas av modulen."
- bgpview_whitelisted_asns: &ConfigWhitelistedASNs "En lista över ASNer som ska vitlistas när de matchas av modulen."
+ bgpview_whitelisted_asns: &ConfigWhitelistedASNs "En lista över ASN:er som ska vitlistas när de matchas av modulen."
  bgpview_whitelisted_ccs: &ConfigWhitelistedCCs "En lista över länder (identifieras med sina tvåsiffriga {{Links.ISO.3166}}-landskoder) som ska vitlistas när de matchas av modulen."
  bobuam: "Konfiguration för den valfria "modul för användaragenter för bots eller webbläsare", som upptäcker oönskade bots, gamla webbläsare, och utför vissa säkerhetskontroller."
  bobuam_chrome: "Lägsta tillåtna version av "Chrome/Chromium"-token. Rekommenderad: {{BOBUAM Token.Chrome}}."
@@ -176,7 +176,7 @@ config: !lazy
  extras_signatures_empty_ua: "Tomma användaragenter."
  extras_signatures_query: "Signaturer baserade på förfrågningar."
  extras_signatures_raw: "Signaturer baserade på obearbetad begäran."
- extras_signatures_ruri: "Signaturer baserade på rekonstruerade URIer."
+ extras_signatures_ruri: "Signaturer baserade på rekonstruerade URI:er."
  frontend: "Konfiguration för front-enden."
  frontend_custom_footer: "Infogas som HTML i slutet av alla front-end-sidor. Detta kan vara användbart om du vill inkludera ett juridiskt meddelande, kontaktlänk, företagsinformation, eller liknande på alla sådana sidor."
  frontend_custom_header: "Infogas som HTML i början av alla front-end-sidor. Detta kan vara användbart om du vill inkludera en webbplatslogotyp, personlig rubrik, skript, eller liknande på alla sådana sidor."
@@ -246,7 +246,7 @@ config: !lazy
  logging_log_rotation_limit: "Loggrotering begränsar antalet loggfiler som ska existera vid en gång. När nya loggfiler skapas, om det totala antalet loggfiler överstiger den angivna gränsen, den angivna åtgärden kommer att utföras. Du kan ange önskad gräns här. Ett värde på 0 kommer att inaktivera loggroteringen."
  logging_log_sanitisation: "När du använder loggningssidan för att visa loggdata, CIDRAM sanerar loggdata innan den visas, för att skydda användare mot XSS-attacker och andra potentiella hot som loggdata kan innehålla. Men som standard, data saneras inte under loggning. Det här är för att säkerställa att loggdata bevaras exakt, för att hjälpa någon heuristisk analys som kan vara nödvändig i framtiden. Men om en användare försöker läsa loggdata med hjälp av externa verktyg, och om dessa externa verktyg inte utför sin egen saneringsprocess, användaren kan utsättas för XSS-attacker. Om det behövs kan du ändra standardbeteendet med det här konfigurationsdirektivet. True = Sanera data när loggar data (uppgifterna bevaras mindre exakt, men XSS-risken är lägre). False = Sanera inte data när loggar data (uppgifterna bevaras mer exakt, men XSS-risken är högre) [Standard]."
  logging_outbound_request_log: "En fil för att logga resultaten av eventuella utgående förfrågningar. Ange ett filnamn, eller lämna tomt för att inaktivera."
- logging_report_log: "En fil för att logga alla rapporter som skickas till externa APIer. Ange ett filnamn, eller lämna tomt för att inaktivera."
+ logging_report_log: "En fil för att logga alla rapporter som skickas till externa API:er. Ange ett filnamn, eller lämna tomt för att inaktivera."
  logging_serialised_log: "Serialiserad fil för att logga alla blockerade åtkomstförsök. Ange ett filnamn, eller lämna tomt för att inaktivera."
  logging_standard_log: "Mänsklig läsbar fil för att logga in alla blockerade åtkomstförsök. Ange ett filnamn, eller lämna tomt för att inaktivera."
  logging_truncate: "Avkorta loggfiler när de når en viss storlek? Värdet är den maximala storleken i B/KB/MB/GB/TB som en loggfil kan växa till innan den trunkeras. Standardvärdet på 0KB inaktiverar avkortning (loggfiler kan växa i obestämd tid). Notera: Gäller enskilda loggfiler! Loggfiler storlek anses inte kollektivt."
@@ -366,8 +366,8 @@ field:
  False (False): "False (Falsk)"
  File: "Fil"
  Filename: "Filnamn:"
- Generate output as CIDRs: "Generera utgång som CIDR"
- Generate output as netmasks: "Generera utgång som nätmasker"
+ Generate output as CIDRs: "Generera utdata som CIDR-block"
+ Generate output as netmasks: "Generera utdata som nätmasker"
  Immediately: "Omedelbart."
  Install: "Installera"
  Latest version: "Senaste versionen"
@@ -468,7 +468,7 @@ hints_verification:
 hints_want_to_block: "!! De flesta användare kommer förmodligen att vilja att detta blockeras, oavsett om det är verkligt eller förfalskat. Detta kan uppnås genom att inte välja "försök att verifiera" och välja "blockera icke-verifierade förfrågningar". Men eftersom vissa användare kanske vill kunna verifiera sådana förfrågningar (för att blockera negativa samtidigt som de tillåter positiva), istället för att blockera sådana förfrågningar via moduler, finns alternativ för att hantera sådana förfrågningar här."
 info_cli: !lazy
  by_default_ips: |
-  Som standard testas IPer mot alla signaturfiler, alla moduler, alla
+  Som standard testas IP:er mot alla signaturfiler, alla moduler, alla
   hjälpregler, samt verifiering av sociala medier och sökmotorer.
   --no-sig    Förhindrar testning mot signaturfiler.
   --no-mod    Förhindrar testning mot moduler.
@@ -492,7 +492,7 @@ info_cli: !lazy
  to_calculate_c: "För att beräkna CIDR från en IP-adress:"
  to_test_whethe: "För att testar om en IP-adress är blockerad av CIDRAM:"
  to_quit_type_q: "För att avsluta, skriv "q", "quit", eller "exit", och tryck sedan på enter."
- you_can_also_a: "Du kan också aggregera IPer och CIDRer såhär:"
+ you_can_also_a: "Du kan också aggregera IP:er och CIDR:er såhär:"
  you_can_also_c: |
   Du kan också koppla ihop kommandon (exemplet läser från vissa filer,
   aggregerar deras innehåll, och skriver sedan den aggregerade datan till
@@ -527,10 +527,10 @@ Some useful links: |+
        <li><span class="comCat" role="region" aria-controls="menuOUTRS" aria-expanded="false">Andra användbara verktyg, resurser, tjänster, osv.</span>
          <ul class="comSub" id="menuOUTRS">
            <li>{{Links.SFS}} – Hanterar en databas med kända forumspammare. Användbar för att skydda webbplatser och forum mot spammare.</li>
-           <li><a href="https://bgp.he.net/" hreflang="en-US" rel="noopener noreferrer external" target="_blank">Hurricane Electric BGP Toolkit</a> – Få CIDRer från ASNer, bestäm ASN-relationer, upptäck ASNer baserat på nätverksnamn, osv.</li>
-           <li>{{Links.BGPView}} – Få CIDRer från ASNer, bestäm ASN-relationer, upptäck ASNer baserat på nätverksnamn, osv.</li>
-           <li><a href="https://radar.qrator.net/" hreflang="en" rel="noopener noreferrer external" target="_blank">Radar av Qrator</a> – Användbart verktyg för att kontrollera ASN-anslutningar samt för annan information om ASNer.</li>
-           <li><a href="https://www.spamhaus.org/statistics/botnet-asn/" rel="noopener noreferrer external" target="_blank">Spamhausprojektet</a> – Visar rapporter om botnätinfektionshastigheter för ASNer.</li>
+           <li><a href="https://bgp.he.net/" hreflang="en-US" rel="noopener noreferrer external" target="_blank">Hurricane Electric BGP Toolkit</a> – Få CIDR:er från ASN:er, bestäm ASN-relationer, upptäck ASN:er baserat på nätverksnamn, osv.</li>
+           <li>{{Links.BGPView}} – Få CIDR:er från ASN:er, bestäm ASN-relationer, upptäck ASN:er baserat på nätverksnamn, osv.</li>
+           <li><a href="https://radar.qrator.net/" hreflang="en" rel="noopener noreferrer external" target="_blank">Radar av Qrator</a> – Användbart verktyg för att kontrollera ASN-anslutningar samt för annan information om ASN:er.</li>
+           <li><a href="https://www.spamhaus.org/statistics/botnet-asn/" rel="noopener noreferrer external" target="_blank">Spamhausprojektet</a> – Visar rapporter om botnätinfektionshastigheter för ASN:er.</li>
            <li>{{Links.AbuseIPDB}} – Upprätthåller en databas med kända kränkande IP-adresser; Ger ett API för kontroll och rapportering av IP-adresser.</li>
            <li>{{Links.IP-API}} – Få information om IP-adresser eller värdnamn som landskod, regionnamn, longitud, latitud, organisationsnamn, osv.</li>
          </ul>
@@ -688,7 +688,7 @@ label:
  Requests blocked: "Förfrågningar blockerade"
  Requests for sensitive pages only: "Förfrågningar endast för känsliga sidor (t.ex., inloggningssidor, registreringsformulär, osv).\nMindre stränga och noggranna, men mer konservativa när det gäller kvoter och gränser, och mindre sannolikt att det påverkar resultatet negativt. Den rekommenderade strategin i de flesta fall."
  Requests passed: "Förfrågningar godkända"
- Requests reported to external APIs: "Förfrågningar som rapporteras till externa APIer"
+ Requests reported to external APIs: "Förfrågningar som rapporteras till externa API:er"
  Required: "Nödvändig:"
  SAPI used: "SAPI som används:"
  Safety mechanisms: "Säkerhetsmekanismer"
@@ -1056,14 +1056,14 @@ tip:
  Accounts: "Du kan styra vem som har tillgång till CIDRAM front-end på kontosidan."
  Actions menu: "Blockera lägger till 1 till antalet signaturer. Bypassera drar av 1 från antalet signaturer. Vitlista ställer in antalet signaturer till 0 och avslutar bearbetningen, vilket hoppar över alla efterföljande regler helt. Grålista ställer in antalet signaturer till 0, men avslutar inte bearbetningen. Profilera påverkar inte antalet signaturer, men är användbar när mer komplex logik kan behövas för att avgöra om andra typer av åtgärder ska utföras, eftersom genererade profiler kan vara kopplade till villkoren i efterföljande regler. Om antalet signaturer är 1 eller högre efter bearbetning kommer begäran att blockeras."
  Aggregator: "Du kan aggregera IP-adresser, subnät, och nätmasker till deras minsta möjliga uttryck med hjälp av aggregatorn. Ange data som ska aggregeras och tryck på "OK"."
- An accepted value is any CIDR with a range that covers the IP address of the request: "Ett godkänt värde är valfri CIDR med ett intervall som täcker begäranens IP-adress. T.ex., skulle 1.2.3.0/24, 1.2.0.0/16, 1.0.0.0/8, etc accepteras för 1.2.3.4. För att undvika falska positivat är smalare intervall (t.ex., 1.2.3.4/32) i allmänhet att föredra framför bredare intervall (t.ex., 0.0.0.0/1). Kalkylatorn kan användas för att hitta vilka CIDRer som har intervall som täcker en specifik IP-adress."
+ An accepted value is any CIDR with a range that covers the IP address of the request: "Ett godkänt värde är valfri CIDR med ett intervall som täcker begäranens IP-adress. T.ex., skulle 1.2.3.0/24, 1.2.0.0/16, 1.0.0.0/8, etc accepteras för 1.2.3.4. För att undvika falska positivat är smalare intervall (t.ex., 1.2.3.4/32) i allmänhet att föredra framför bredare intervall (t.ex., 0.0.0.0/1). Kalkylatorn kan användas för att hitta vilka CIDR:er som har intervall som täcker en specifik IP-adress."
  Auxiliary Rules Modes: "I visningsläget visas hjälpregler som en kompakt lista för enkel läsning. Regler i listan kan utökas och ytterligare detaljer visas genom att klicka på dem. Alternativ för att exportera eller ta bort en regel visas när du klickar på trigrammet (☰). Regler kan ändra ordning via dra-och-släpp, genom att dra en regel från dess befintliga position till önskad position. Redigeringsläge krävs för att modifiera hjälpregler, redigerbara fält och alternativ för att lägga till nya villkor, webhooks, eller annan logik till reglerna efter behov som anges på sidan. Nya hjälpregler kan skapas via båda lägena."
  Auxiliary Rules Priority: "Prioritet (högsta➡(likvärdig🔄ekvivalent)➡lägst):"
  Auxiliary Rules Webhooks: "När en regel utlöses, CIDRAM kommer att försöka meddela alla anslutna webhooks om händelsen. En webhook är en URL som kan ta emot POST-data, och kan vara användbar om det finns en extern tjänst, app, skript osv som finns på ett helt annat nätverk än CIDRAM, och där du vill att data som genereras av CIDRAM om begäran ska hanteras."
  Auxiliary Rules: "Du kan använda den här sidan för att skapa, ta bort och ändra hjälpregler för CIDRAM."
  Backup: "Den här sidan kan användas för att importera/exportera din konfiguration, hjälpregler, osv. Detta kan vara användbart om du behöver migrera data över olika installationer eller olika större versioner."
  Cache Data: "Här kan du granska innehållet i cacheminnet."
- Calculator: "Kalkylatorn låter dig beräkna CIDRer och nätmasker för en IP-adress."
+ Calculator: "Kalkylatorn låter dig beräkna CIDR:er och nätmasker för en IP-adress."
  Click the component name for more details: "Klicka på komponentnamnet för mer information."
  Configuration: "Du kan ändra konfigurationen för CIDRAM från front-enden konfigurationssida."
  Enter IP address here: "Ange IP-adress här."
@@ -1084,7 +1084,7 @@ tip:
  If a request connects from an IPv6 address belonging to a range used by an IPv6 transition mechanism: "Om en begäran ansluter från en IPv6-adress som tillhör ett intervall som används av en IPv6-övergångsmekanism (t.ex., 6to4, Teredo, ISATAP, osv), kommer fältet "IP-adress (löst)" att fyllas i med den IPv4-adress som den IPv6-adressen översätts till under den IPv6-övergångsmekanismen (t.ex., om IP-adressen är "2002:c0a8:1::", kommer IP-adressen (löst) att vara "192.168.0.1"). I alla andra fall kommer fälten "IP-adress (löst)" och "IP-adress" att vara desamma."
  Intersector: "Korsningen kan användas för att bestämma de gemensamma faktorerna från två uppsättningar av intervall."
  Logs: "Välj en loggfil från listan nedan för att se innehållet i den loggfilen."
- Number of seconds until it expires: "Antal sekunder till utgången."
+ Number of seconds until it expires: "Antal sekunder tills det upphör att gälla."
  Numeric comparison: "För att använda numerisk jämförelse, välj direkt strängjämförelse eller automatisk metoddetektering, se till att villkorets värde är numeriskt, och prefix det med önskad operator.<br />T.ex., för "lika" villkor, &gt;=2 ger ≥2, &lt;=2 ger ≤2, för "inte lika" villkor, &gt;=2 ger ≱2, &lt;=2 ger ≰2, osv."
  Range Tables: "Den här sidan visar några grundläggande statistiska uppgifter om de signaturer som omfattas av de aktuella aktiva signaturfilerna."
  Rate Limiting: "Den här sidan visar den aktuella kvotanvändningen och tillgängligheten när det gäller hastighetsbegränsning."
@@ -1098,7 +1098,7 @@ tip:
  Specify a value, or leave blank to disregard: "Ange ett värde, eller lämna tomt för att ignorera."
  Statistics tracking is currently disabled: "Notera: Statistikspårning är för närvarande inaktiverad, men kan aktiveras via konfigurationssidan."
  Statistics: "Den här sidan visar en viss användarstatistik för din CIDRAM-installation."
- Subtractor: "Subtraktoren kan användas för att subtrahera intervaller av IPer/CIDRer/nätmasker från ett annat."
+ Subtractor: "Subtraktoren kan användas för att subtrahera intervaller av IP:er/CIDR:er/nätmasker från ett annat."
  Updates: "Du kan installera, avinstallera och uppdatera de olika komponenterna i CIDRAM (kärnpaketet, signaturer, L10N-filer, osv) med hjälp av uppdateringssidan."
  When available, the value of the country code lookup: "När det är tillgängligt, värdet för landskodssökningen är en {{Links.ISO.3166}}-landskod med två siffror. T.ex., US för USA, RU för Ryssland, CN för Kina, osv."
 warning: !lazy

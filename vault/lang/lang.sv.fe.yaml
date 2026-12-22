@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Swedish language data for the front-end (last modified: 2026.12.18).
+# This file: Swedish language data for the front-end (last modified: 2026.12.22).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -27,10 +27,10 @@
 Extended Description Bypasses: "Standard-signatur-bypass-filer som normalt ingår i huvudpaketet."
 Extended Description Chart.js: "Gör det möjligt för framsidan att generera cirkeldiagram.<br />{{Links.Chart.js}} är tillgänglig via {{Links.MIT}}-licensen."
 Extended Description IPv4: &ExtDesCloud "Blockerar oönskade molntjänster och icke-mänskliga ändpunkter."
-Extended Description IPv4-Bogons: &ExtDesBogons "Blockerar bogon/martian CIDRer."
+Extended Description IPv4-Bogons: &ExtDesBogons "Blockerar bogon/martian CIDR:er."
 Extended Description IPv4-ISPs: &ExtDesISPs "Blockerar farliga och spammiga internetleverantörer (inkluderar multiplay-nätverk, som kan innehålla både mänskliga och icke-mänskliga slutpunkter)."
 Extended Description IPv4-Nonblocking: &ExtDesNonblocking "Användbar för profilering, men blockerar inte något i sig."
-Extended Description IPv4-Other: &ExtDesOther "Blockerar CIDRer för proxytjänster, VPNer och andra diverse oönskade tjänster."
+Extended Description IPv4-Other: &ExtDesOther "Blockerar CIDR:er för proxytjänster, VPN:er och andra diverse oönskade tjänster."
 Extended Description IPv6: *ExtDesCloud
 Extended Description IPv6-Bogons: *ExtDesBogons
 Extended Description IPv6-ISPs: *ExtDesISPs
@@ -43,7 +43,7 @@ Extended Description module_abuseipdb.php: "Blockerar förfrågningar från IP-a
 Extended Description module_badhosts.php: "Blockar värdar som ofta används av spammare, hackare och andra skändlig enheter."
 Extended Description module_badhosts_isps.php: "Blockerar värdar som tillhör internetleverantörer som ofta används av spammare, hackare och andra skändlig enheter."
 Extended Description module_badtlds.php: "Blockerar värdar som tillhör toppdomäner som ofta används av spammare, hackare och andra skändlig enheter."
-Extended Description module_bgpview.php: "Använder {{Links.BGPView}}-API-et för att tillhandahålla sökfunktioner för ASNer och landskoder för CIDRAM, så att ASNer och länder kan blockeras eller listas med vitlista via CIDRAM-konfigurationen, och tillhandahålla ett sätt för verifiering av socialt nätverk för att verifiera Facebook-förfrågningar."
+Extended Description module_bgpview.php: "Använder {{Links.BGPView}}-API:et för att tillhandahålla sökfunktioner för ASN:er och landskoder för CIDRAM, så att ASN:er och länder kan blockeras eller listas med vitlista via CIDRAM-konfigurationen, och tillhandahålla ett sätt för verifiering av socialt nätverk för att verifiera Facebook-förfrågningar."
 Extended Description module_botua.php: "Blockerar användaragenter associerade med oönskade bots och nöjesaktivitet."
 Extended Description module_cookies.php: "Ger vissa begränsade skydd mot farliga kakor."
 Extended Description module_extras.php: "Ger vissa begränsade skydd mot olika angreppsvektorer som vanligen används i förfrågningar."
@@ -57,12 +57,12 @@ Name IPv4: "IPv4 (molntjänster och värdtjänster)."
 Name IPv4-Bogons: "IPv4 (bogons)."
 Name IPv4-ISPs: "IPv4 (spammiga internetleverantörer)."
 Name IPv4-Nonblocking: "IPv4-icke-blockerande signaturer."
-Name IPv4-Other: "IPv4 (proxytjänster, VPNer, osv)."
+Name IPv4-Other: "IPv4 (proxytjänster, VPN:er, osv)."
 Name IPv6: "IPv6 (molntjänster och värdtjänster)."
 Name IPv6-Bogons: "IPv6 (bogons)."
 Name IPv6-ISPs: "IPv6 (spammiga internetleverantörer)."
 Name IPv6-Nonblocking: "IPv6-icke-blockerande signaturer."
-Name IPv6-Other: "IPv6 (proxytjänster, VPNer, osv)."
+Name IPv6-Other: "IPv6 (proxytjänster, VPN:er, osv)."
 Name KR_cidram.inc: "Sydkoreas IPv4-blocklista."
 Name Search engines blocker module: "Blockeringsmodul för sökmotorer."
 Name compat_bunnycdn.php: "BunnyCDN-kompatibilitetsmodul."
@@ -185,14 +185,14 @@ config_recaptcha_signature_limit: *CaptchaSignatureLimit
 config_recaptcha_sitekey: *CaptchaDashboard
 config_recaptcha_usemode: *CaptchaUseMode
 config_signatures: "Konfiguration för signaturer, signaturfiler, moduler, osv."
-config_signatures_block_attacks: "Blockera CIDRer i samband med attacker och annan onormal trafik? T.ex., portskanningar, hackning, undersökning av sårbarheter, osv. Om du inte upplever problem när du gör det, bör det alltid vara true."
-config_signatures_block_bogons: "Blockera bogon/martian CIDRer? Om du förväntar dig anslutningar till din webbplats från ditt lokala nätverk, från localhost eller från ditt LAN, detta direktiv borde vara false. Om du inte förväntar dig sådana anslutningar, detta direktiv borde vara true."
-config_signatures_block_cloud: "Blockera CIDRer identifierade som tillhör webbhotell/molntjänster? Om du använder en API-tjänst från din webbplats eller om du förväntar dig att andra webbplatser ska ansluta till din webbplats, detta direktiv borde vara false. Annars, detta direktiv borde vara true."
-config_signatures_block_generic: "Blockera CIDRer rekommenderas generellt för svartlistning? Detta omfattar alla signaturer som inte är markerade som en del av någon av de andra mer specifika signaturkategorierna."
-config_signatures_block_legal: "Blockera CIDRer som svar på juridiska skyldigheter? Detta direktiv borde normalt inte ha någon effekt, eftersom CIDRAM inte som standard kopplar samman några CIDR med "juridiska skyldigheter", men det finns ändå som en extra kontrollåtgärd till förmån för eventuella anpassade signaturfiler eller moduler som kan existera av juridiska skäl."
-config_signatures_block_malware: "Blockera CIDRer i samband med skadlig kod? Detta inkluderar C&C-servrar, infekterade maskiner, maskiner som är involverade i distribution av skadlig kod, osv."
-config_signatures_block_proxies: "Blockera CIDRer identifierade som tillhör proxytjänster eller VPNer? Om du behöver att användare ska kunna komma åt din webbplats från proxytjänster och VPNer, detta direktiv borde vara false. Annars, om du inte behöver proxytjänster eller VPNer, detta direktiv borde vara true som ett sätt att förbättra säkerheten."
-config_signatures_block_spam: "Blockera CIDRer identifierade som högrisk för spam? Om du inte upplever problem när du gör det, bör det alltid vara true."
+config_signatures_block_attacks: "Blockera CIDR:er i samband med attacker och annan onormal trafik? T.ex., portskanningar, hackning, undersökning av sårbarheter, osv. Om du inte upplever problem när du gör det, bör det alltid vara true."
+config_signatures_block_bogons: "Blockera bogon/martian CIDR:er? Om du förväntar dig anslutningar till din webbplats från ditt lokala nätverk, från localhost eller från ditt LAN, detta direktiv borde vara false. Om du inte förväntar dig sådana anslutningar, detta direktiv borde vara true."
+config_signatures_block_cloud: "Blockera CIDR:er identifierade som tillhör webbhotell/molntjänster? Om du använder en API-tjänst från din webbplats eller om du förväntar dig att andra webbplatser ska ansluta till din webbplats, detta direktiv borde vara false. Annars, detta direktiv borde vara true."
+config_signatures_block_generic: "Blockera CIDR:er rekommenderas generellt för svartlistning? Detta omfattar alla signaturer som inte är markerade som en del av någon av de andra mer specifika signaturkategorierna."
+config_signatures_block_legal: "Blockera CIDR:er som svar på juridiska skyldigheter? Detta direktiv borde normalt inte ha någon effekt, eftersom CIDRAM inte som standard kopplar samman några CIDR med "juridiska skyldigheter", men det finns ändå som en extra kontrollåtgärd till förmån för eventuella anpassade signaturfiler eller moduler som kan existera av juridiska skäl."
+config_signatures_block_malware: "Blockera CIDR:er i samband med skadlig kod? Detta inkluderar C&C-servrar, infekterade maskiner, maskiner som är involverade i distribution av skadlig kod, osv."
+config_signatures_block_proxies: "Blockera CIDR:er identifierade som tillhör proxytjänster eller VPN:er? Om du behöver att användare ska kunna komma åt din webbplats från proxytjänster och VPN:er, detta direktiv borde vara false. Annars, om du inte behöver proxytjänster eller VPN:er, detta direktiv borde vara true som ett sätt att förbättra säkerheten."
+config_signatures_block_spam: "Blockera CIDR:er identifierade som högrisk för spam? Om du inte upplever problem när du gör det, bör det alltid vara true."
 config_signatures_default_tracktime: "Hur många sekunder spåra IP-adresser som är förbjudna av moduler. Standard = 604800 (1 vecka)."
 config_signatures_infraction_limit: "Maximalt antal infraktions som en IP får medföra innan den är förbjuden av IP-spårning. Standard = 10."
 config_signatures_ipv4: "En lista över de IPv4 signaturfiler som CIDRAM ska försöka analysera, avgränsas av kommatecken."
@@ -234,7 +234,7 @@ field_add_webhook: "Lägg till en webhook"
 field_asnlookup: "ASN-uppslag"
 field_blocked: "Blockerad"
 field_cclookup: "Landskod-uppslag"
-field_cidr: "Generera utgång som CIDR"
+field_cidr: "Generera utdata som CIDR-block"
 field_clear: "Rensa"
 field_clear_all: "Rensa alla"
 field_clickable_link: "Klickbar länk"
@@ -262,7 +262,7 @@ field_latest_version: "Senaste versionen"
 field_log_in: "Logga in"
 field_log_rotation_archive: "För det första, arkivera, och sedan radera de äldsta loggfilerna, tills gränsen inte längre överskrids."
 field_log_rotation_delete: "Radera de äldsta loggfilerna, tills gränsen inte längre överskrids."
-field_netmask: "Generera utgång som nätmasker"
+field_netmask: "Generera utdata som nätmasker"
 field_new_name: "Nytt namn:"
 field_nonclickable_text: "Icke-klickbar text"
 field_not_tracking: "Spårar inte."
@@ -332,10 +332,10 @@ info_some_useful_links: |+
        <li><span class="comCat" role="region" aria-controls="menuOUTRS" aria-expanded="false">Andra användbara verktyg, resurser, tjänster, osv.</span>
          <ul class="comSub" id="menuOUTRS">
            <li>{{Links.SFS}} – Hanterar en databas med kända forumspammare. Användbar för att skydda webbplatser och forum mot spammare.</li>
-           <li><a href="https://bgp.he.net/" hreflang="en-US" rel="noopener noreferrer external" target="_blank">Hurricane Electric BGP Toolkit</a> – Få CIDRer från ASNer, bestäm ASN-relationer, upptäck ASNer baserat på nätverksnamn, osv.</li>
-           <li>{{Links.BGPView}} – Få CIDRer från ASNer, bestäm ASN-relationer, upptäck ASNer baserat på nätverksnamn, osv.</li>
-           <li><a href="https://radar.qrator.net/" hreflang="en" rel="noopener noreferrer external" target="_blank">Radar av Qrator</a> – Användbart verktyg för att kontrollera ASN-anslutningar samt för annan information om ASNer.</li>
-           <li><a href="https://www.spamhaus.org/statistics/botnet-asn/" rel="noopener noreferrer external" target="_blank">Spamhausprojektet</a> – Visar rapporter om botnätinfektionshastigheter för ASNer.</li>
+           <li><a href="https://bgp.he.net/" hreflang="en-US" rel="noopener noreferrer external" target="_blank">Hurricane Electric BGP Toolkit</a> – Få CIDR:er från ASN:er, bestäm ASN-relationer, upptäck ASN:er baserat på nätverksnamn, osv.</li>
+           <li>{{Links.BGPView}} – Få CIDR:er från ASN:er, bestäm ASN-relationer, upptäck ASN:er baserat på nätverksnamn, osv.</li>
+           <li><a href="https://radar.qrator.net/" hreflang="en" rel="noopener noreferrer external" target="_blank">Radar av Qrator</a> – Användbart verktyg för att kontrollera ASN-anslutningar samt för annan information om ASN:er.</li>
+           <li><a href="https://www.spamhaus.org/statistics/botnet-asn/" rel="noopener noreferrer external" target="_blank">Spamhausprojektet</a> – Visar rapporter om botnätinfektionshastigheter för ASN:er.</li>
            <li>{{Links.AbuseIPDB}} – Upprätthåller en databas med kända kränkande IP-adresser; Ger ett API för kontroll och rapportering av IP-adresser.</li>
            <li>{{Links.IP-API}} – Få information om IP-adresser eller värdnamn som landskod, regionnamn, longitud, latitud, organisationsnamn, osv.</li>
          </ul>
@@ -470,7 +470,7 @@ label_php: "PHP-version som används:"
 label_preferred_source: "Föredragen källa:"
 label_previous: "Tidigare:"
 label_remember: "Ihåg"
-label_reported: "Förfrågningar som rapporteras till externa APIer"
+label_reported: "Förfrågningar som rapporteras till externa API:er"
 label_reporting_allow: "Tillåt."
 label_reporting_allow_blocked: "Tillåt, men bara när den också är blockerad."
 label_reporting_deny: "Förneka."
@@ -719,7 +719,7 @@ tip_custom_ua: "Ange användaragent här (valfritt)."
 tip_enter_input_here: "Ange inmatning här."
 tip_enter_ip_here: "Ange IP-adress här."
 tip_enter_ips_here: "Ange IP-adresser här."
-tip_expiry_placeholder: "Antal sekunder till utgången."
+tip_expiry_placeholder: "Antal sekunder tills det upphör att gälla."
 tip_fe_cookie_warning: "Notera: CIDRAM använder en cookie för att autentisera inloggningar. Genom att logga in, ger du ditt samtycke till att en cookie ska skapas och lagras av din webbläsare."
 tip_file_manager: "Hallå, {username}.<br />Du kan radera, redigera, ladda upp och ladda ner filer med hjälp av filhanteraren. Använd med försiktighet (du kan bryta din installation med detta)."
 tip_fixer: "Hallå, {username}.<br />Signaturfilfixaren ger ett sätt att upptäcka och åtgärda eventuella problem i signaturfiler."
@@ -733,7 +733,7 @@ tip_number_of_infractions: "Hur många överträdelser som ska tillämpas."
 tip_numeric_comparison: "För att använda numerisk jämförelse, välj direkt strängjämförelse eller automatisk metoddetektering, se till att villkorets värde är numeriskt, och prefix det med önskad operator.<br />T.ex., för "lika" villkor, &gt;=2 ger ≥2, &lt;=2 ger ≤2, för "inte lika" villkor, &gt;=2 ger ≱2, &lt;=2 ger ≰2, osv."
 tip_range: "Hallå, {username}.<br />Den här sidan visar några grundläggande statistiska uppgifter om de signaturer som omfattas av de aktuella aktiva signaturfilerna."
 tip_range_intersector: "Hallå, {username}.<br />Range korsning kan användas för att bestämma de gemensamma faktorerna från två uppsättningar av intervall."
-tip_range_subtractor: "Hallå, {username}.<br />Subtraktoren kan användas för att subtrahera ett intervall av IPer/CIDRer från ett annat."
+tip_range_subtractor: "Hallå, {username}.<br />Subtraktoren kan användas för att subtrahera ett intervall av IP:er/CIDR:er från ett annat."
 tip_rate_limiting: "Hallå, {username}.<br />Den här sidan visar den aktuella kvotanvändningen och tillgängligheten när det gäller hastighetsbegränsning."
 tip_rate_limiting_disabled: "Notera: Hastighetsbegränsning är för närvarande inaktiverad, men kan aktiveras via konfigurationssidan."
 tip_sections_list: "Hallå, {username}.<br />Den här sidan visar vilka sektioner som finns i de aktuella aktiva signaturfilerna."

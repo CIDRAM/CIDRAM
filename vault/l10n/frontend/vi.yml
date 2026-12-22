@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Vietnamese language data for the front-end (last modified: 2026.12.18).
+# This file: Vietnamese language data for the front-end (last modified: 2026.12.21).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -269,6 +269,13 @@ config: !lazy
  general_time_format: "Định dạng ngày/giờ tháng sử dụng bởi CIDRAM. Tùy chọn bổ sung có thể được bổ sung theo yêu cầu."
  general_time_offset: "Múi giờ bù đắp trong phút."
  general_timezone: "Điều này được sử dụng để chỉ định múi giờ sử dụng (ví dụ, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, vv). Chỉ định "SYSTEM" để cho phép PHP tự động xử lý việc này cho bạn."
+ ip2locationio: "Cấu hình cho mô-đun IP2Location.io (cung cấp tính năng phát hiện proxy và Tor, cũng như công cụ tra cứu ASN và mã quốc gia cho CIDRAM)."
+ ip2locationio_api_key: "Không bắt buộc. Các lượt tra cứu vẫn hoạt động mà không cần khóa API, nhưng bị giới hạn ở mức 1.000 lượt mỗi ngày. Khóa API miễn phí sẽ nâng giới hạn này lên 50.000 lượt mỗi tháng."
+ ip2locationio_block_data_center: "Chặn các yêu cầu từ nhà cung cấp dịch vụ lưu trữ, trung tâm dữ liệu và mạng phân phối nội dung? Yêu cầu gói Security. True = Vâng; False = Không [Mặc định]."
+ ip2locationio_block_proxy: "Chặn các yêu cầu từ proxy công cộng và proxy web? True = Vâng [Mặc định]; False = Không. Nếu không có gói Security, điều này cũng áp dụng cho tất cả các tính năng khác nằm trong phạm vi của tùy chọn proxy tổng hợp dành cho gói của bạn (bao gồm Tor đối với gói Free, cùng với VPN đối với gói Plus trở lên)."
+ ip2locationio_block_residential: "Chặn các yêu cầu từ proxy dân cư? Yêu cầu gói Security. True = Vâng; False = Không [Mặc định]."
+ ip2locationio_block_tor: "Chặn các yêu cầu từ các nút thoát của mạng Tor? Yêu cầu gói Security (ở các gói khác, Tor được hỗ trợ thông qua cài đặt proxy). True = Vâng [Mặc định]; False = Không."
+ ip2locationio_block_vpn: "Chặn các yêu cầu từ VPN? Yêu cầu gói Security (đối với gói Plus trở lên, các VPN được bao gồm trong thiết lập proxy). True = Vâng; False = Không [Mặc định]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -375,8 +382,19 @@ config: !lazy
  verification_other: "Điều khiển cho xác minh các loại yêu cầu khác nếu có thể."
  verification_search_engines: "Điều khiển cho xác minh các yêu cầu từ các máy tìm kiếm."
  verification_social_media: "Điều khiển cho xác minh các yêu cầu từ các nền tảng truyền thông xã hội."
+ vpndetection: "Cấu hình cho mô-đun VPNDetection (cung cấp tính năng phát hiện VPN, Tor và chuyển tiếp riêng tư, cùng với công cụ tra cứu ASN và mã quốc gia dành cho CIDRAM)."
+ vpndetection_api_key: "Không bắt buộc. Các truy vấn vẫn hoạt động mà không cần khóa API, nhưng thông tin về VPN sẽ chỉ được phản hồi một cách nhất quán nếu có khóa API (bạn có thể sử dụng khóa miễn phí)."
+ vpndetection_block_hosting: "Chặn các yêu cầu từ mạng lưu trữ và trung tâm dữ liệu? Chỉ được giải đáp nếu có khóa trả phí. True = Vâng; False = Không [Mặc định]."
+ vpndetection_block_relay: "Chặn các yêu cầu từ các dịch vụ chuyển tiếp riêng tư như iCloud Private Relay (phần lớn là người dùng Safari thông thường)? True = Vâng; False = Không [Mặc định]."
+ vpndetection_block_tor: "Chặn các yêu cầu từ các nút chuyển tiếp Tor? True = Vâng [Mặc định]; False = Không."
+ vpndetection_block_vpn: "Chặn các yêu cầu từ VPN? True = Vâng [Mặc định]; False = Không."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "Thời gian lưu vào bộ nhớ đệm đối với kết quả tra cứu trong trường hợp không nhận được phản hồi về cờ VPN hoặc quá trình tra cứu bị lỗi. Mặc định = 1 giờ."
+ vpndetection_expire_good: "Thời gian lưu vào bộ nhớ đệm cho kết quả tra cứu về thời điểm xác định trạng thái VPN. Mặc định = 1 ngày."
+ vpndetection_lookup_strategy: "Khi nào nên thực hiện các truy vấn VPNDetection?"
+ vpndetection_options: "Các tùy chọn CAPTCHA được áp dụng khi mô-đun chặn một yêu cầu."
+ vpndetection_timeout_rl: "Thời gian tạm dừng các yêu cầu tra cứu sau khi vượt quá giới hạn tra cứu (HTTP 429) hoặc khi khóa API bị từ chối. Mặc định = 1 giờ."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
@@ -468,7 +486,7 @@ hints_cclookup: "** Yêu cầu chức năng tra cứu mã quốc gia (v.d., thô
 hints_client_hints: "!! Đây là gợi ý khách hàng có entropy thấp. Gợi ý khách hàng là một công nghệ web thử nghiệm mới, chưa được hỗ trợ rộng rãi trên tất cả các trình duyệt và khách hàng lớn. <em>Nhìn thấy: {{Links.MDN.Client hints}}.</em> Mặc dù gợi ý khách hàng có thể hữu ích cho việc lấy dấu vân tay, vì chúng không được hỗ trợ rộng rãi, không nên giả định hay dựa vào sự hiện diện của chúng trong các yêu cầu (tức là, chặn dựa trên sự vắng mặt của họ là một ý tưởng tồi)."
 hints_client_honour: "Bất kể chúng tôi hướng dẫn khách hàng như thế nào, điều quan trọng cần nhớ là cuối cùng chúng tôi không kiểm soát được những gì khách hàng chọn làm, và không có gì đảm bảo rằng khách hàng sẽ tôn trọng hướng dẫn của chúng tôi."
 hints_default_dns:
- Câu hỏi thường gặp.: "<em><a href="{{Links.CIDRAM.Docs Base Path}}readme.vi.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS" hreflang="vi-VN">Những gì tôi có thể sử dụng cho "default_dns"?</a></em>"
+ Câu hỏi thường gặp.: "<em><a href=\"{{Links.CIDRAM.Docs Base Path}}readme.vi.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS\" hreflang=\"vi-VN\">Những gì tôi có thể sử dụng cho "default_dns"?</a></em>"
 hints_duration:
  SI.: "Khoảng thời gian có thể được mô tả bằng cách sử dụng "hệ thống đơn vị quốc tế". V.d., <strong>1d2h3min4s</strong> hoặc <strong>1d 2h 3min 4s</strong> cho một ngày, hai giờ, ba phút, bốn giây, hoặc <strong>5min</strong> cho chỉ năm phút."
  Thời gian góc.: "Khoảng thời gian có thể được mô tả bằng cách sử dụng thời gian góc. V.d., <strong>1d2°3′4″</strong> cho một ngày, hai giờ, ba phút, bốn giây, hoặc <strong>5″</strong> cho chỉ năm giây."

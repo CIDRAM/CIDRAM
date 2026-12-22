@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Afrikaans language data for the front-end (last modified: 2026.12.18).
+# This file: Afrikaans language data for the front-end (last modified: 2026.12.21).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -268,6 +268,13 @@ config: !lazy
  general_time_format: "Die datum/tyd-notasieformaat wat deur CIDRAM gebruik word. Bykomende opsies kan op versoek bygevoeg word."
  general_time_offset: "Tydsone verskil in minute."
  general_timezone: "Dit word gebruik om die tydsone te spesifiseer (bv., Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, ens). Spesifiseer "SYSTEM" om PHP dit outomaties vir jou te laat hanteer."
+ ip2locationio: "Konfigurasie vir die IP2Location.io module (bied opsporing van instaanbedieners en Tor, sowel as 'n opsoekfasiliteit vir ASN- en landkodes vir CIDRAM)."
+ ip2locationio_api_key: "Opsioneel. Navrae werk sonder 'n API-sleutel, maar is beperk tot 1 000 per dag. 'n Gratis API-sleutel verhoog die limiet na 50 000 per maand."
+ ip2locationio_block_data_center: "Blokkeer versoeke van gasheerverskaffers, datasentrums en inhoudleweringsnetwerke? Vereis die Sekuriteitsplan. True = Ja; False = Nee [Verstek]."
+ ip2locationio_block_proxy: "Blokkeer versoeke van openbare instaanbedieners en web-instaanbedieners? True = Ja [Verstek]; False = Nee. Sonder die Sekuriteitsplan geld dit ook vir alles anders wat die API se gekombineerde instaanbediener-vlag vir jou plan dek (Tor op die Gratis plan, plus VPN's op die Plus-plan en hoër)."
+ ip2locationio_block_residential: "Blokkeer versoeke vanaf residensiële instaanbedieners? Vereis die Sekuriteitsplan. True = Ja; False = Nee [Verstek]."
+ ip2locationio_block_tor: "Blokkeer versoeke vanaf Tor-uitgangsknooppunte? Vereis die Sekuriteitsplan (in ander planne word Tor deur die instaanbediener-instelling gedek). True = Ja [Verstek]; False = Nee."
+ ip2locationio_block_vpn: "Blokkeer versoeke vanaf VPN's? Vereis die Sekuriteitsplan (op die Plus-plan en hoër word VPN's deur die instaanbediener-instelling gedek). True = Ja; False = Nee [Verstek]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -374,8 +381,19 @@ config: !lazy
  verification_other: "Kontroles om ander soorte versoeke waar moontlik te verifieer."
  verification_search_engines: "Kontroles vir die verifikasie van versoeke vanaf soekenjins."
  verification_social_media: "Kontroles vir die verifikasie van versoeke vanaf sosiale media-platforms."
+ vpndetection: "Konfigurasie vir die VPNDetection module (bied opsporing van VPN, Tor en private aflosdienste, sowel as 'n opsoekfasiliteit vir ASN- en landkodes vir CIDRAM)."
+ vpndetection_api_key: "Opsioneel. Opsoeke werk sonder 'n API-sleutel, maar die VPN-vlag word slegs konsekwent verskaf indien 'n sleutel gebruik word ('n gratis sleutel is voldoende)."
+ vpndetection_block_hosting: "Blokkeer versoeke vanaf gasheer- en datasentrumnetwerke? Slegs beskikbaar met 'n betaalde sleutel. True = Ja; False = Nee [Verstek]."
+ vpndetection_block_relay: "Blokkeer versoeke vanaf privaat-relês soos iCloud Private Relay (hoofsaaklik gewone Safari-gebruikers)? True = Ja; False = Nee [Verstek]."
+ vpndetection_block_tor: "Blokkeer versoeke vanaf Tor-relais? True = Ja [Verstek]; False = Nee."
+ vpndetection_block_vpn: "Blokkeer versoeke vanaf VPN's? True = Ja [Verstek]; False = Nee."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "Hoe lank om 'n opsoekresultaat in die kas te hou in gevalle waar die VPN-vlag nie beantwoord is nie of die opsoek misluk het. Verstek = 1 uur."
+ vpndetection_expire_good: "Hoe lank om 'n opsoekresultaat te kas wat aandui wanneer die VPN-vlag beantwoord is. Verstek = 1 dag."
+ vpndetection_lookup_strategy: "Wanneer moet VPNDetection-opsoeke uitgevoer word?"
+ vpndetection_options: "CAPTCHA-opsies om toe te pas wanneer die module 'n versoek blokkeer."
+ vpndetection_timeout_rl: "Hoe lank soektogte opgeskort moet word nadat die soeklimiet oorskry is (HTTP 429) of die API-sleutel geweier is. Verstek = 1 uur."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
@@ -467,7 +485,7 @@ hints_cclookup: "** Vereis landkode-opsoekfasiliteit (bv., via die IP-API of BGP
 hints_client_hints: "!! Dit is 'n lae-entropie kliëntwenk. Kliëntwenke is 'n nuwe, eksperimentele webtegnologie wat nog nie wyd deur alle blaaiers en groot kliënte ondersteun word nie. <em>Sien: {{Links.MDN.Client hints}}.</em> Alhoewel kliëntwenke nuttig kan wees vir vingerafdrukke, aangesien dit nie wyd ondersteun word nie, moet hul teenwoordigheid in versoeke nie veronderstel of staatgemaak word nie (dit wil sê, blokkering op grond van hul afwesigheid is 'n slegte idee)."
 hints_client_honour: "Ongeag hoe ons die kliënt opdrag gee, is dit belangrik om te onthou dat ons uiteindelik geen beheer het oor wat die kliënt kies om te doen nie, en daar is geen waarborg dat die kliënt ons instruksies sal nakom nie."
 hints_default_dns:
- Gereelde vrae.: "<em><a href="{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS" hreflang="en-AU">Wat kan ek gebruik vir "default_dns"?</a></em>"
+ Gereelde vrae.: "<em><a href=\"{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS\" hreflang=\"en-AU\">Wat kan ek gebruik vir "default_dns"?</a></em>"
 hints_duration:
  SI.: "Tydsduur kan beskryf word deur die "Internasionale Stelsel van Eenhede" te gebruik. Bv., <strong>1d2h3min4s</strong> of <strong>1d 2h 3min 4s</strong> vir een dag, twee uur, drie minute, vier sekondes, of <strong>5min</strong> vir net vyf minute."
  Boogtyd.: "Tydsduur kan beskryf word met behulp van boogtyd-notasie. Bv., <strong>1d2°3′4″</strong> vir een dag, twee uur, drie minute, vier sekondes, of <strong>5″</strong> vir net vyf sekondes."

@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Bulgarian language data for the front-end (last modified: 2026.12.18).
+# This file: Bulgarian language data for the front-end (last modified: 2026.12.22).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -267,6 +267,13 @@ config: !lazy
  general_time_format: "Форматът за нотиране на дата/час, използван от CIDRAM. Допълнителни опции могат да бъдат добавени при поискване."
  general_time_offset: "Отместване на часовата зона в минути."
  general_timezone: "Това се използва за указване на часовата зона, която да се използва (напр., Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, и т.н). Посочете „SYSTEM“, за да позволите на PHP да се справи с това автоматично."
+ ip2locationio: "Конфигурация за IP2Location.io модула (предоставя възможност за откриване на прокси и Tor, както и функционалност за проверка на ASN и код на държава за CIDRAM)."
+ ip2locationio_api_key: "По избор. Заявките работят без API ключ, но са ограничени до 1000 на ден. Безплатен API ключ увеличава лимита до 50 000 на месец."
+ ip2locationio_block_data_center: "Да се ​​блокират ли заявките от хостинг доставчици, центрове за данни и мрежи за доставка на съдържание? Изисква плана „Security“. True (Вярно) = Да; False (Невярно) = Не [Стандарт]."
+ ip2locationio_block_proxy: "Блокиране на заявки от публични проксита и уеб проксита? True (Вярно) = Да [Стандарт]; False (Невярно) = Не. Без плана „Security“, това важи и за всичко останало, което обхваща флагът за комбинирано прокси на API-то за вашия план (Tor в безплатния план, както и VPN услуги в план „Plus“ и по-високите планове)."
+ ip2locationio_block_residential: "Блокиране на заявки от резидентни проксита? Изисква плана „Security“. True (Вярно) = Да; False (Невярно) = Не [Стандарт]."
+ ip2locationio_block_tor: "Блокиране на заявки от изходни възли на Tor? Изисква плана „Security“ (при други планове Tor се обхваща от настройката за прокси). True (Вярно) = Да [Стандарт]; False (Невярно) = Не."
+ ip2locationio_block_vpn: "Блокиране на заявки от VPN мрежи? Изисква плана „Security“ (при план Plus и по-високите планове, VPN услугите се обхващат от настройката за прокси). True (Вярно) = Да; False (Невярно) = Не [Стандарт]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -373,8 +380,19 @@ config: !lazy
  verification_other: "Контроли за проверка на други видове заявки, където е възможно."
  verification_search_engines: "Контроли за проверка на заявки от търсачките."
  verification_social_media: "Контроли за проверка на заявки от социални медийни платформи."
+ vpndetection: "Конфигурация за VPNDetection модула (предоставя възможност за откриване на VPN, Tor и частни релейни връзки, както и функционалност за справка по ASN и код на държава за CIDRAM)."
+ vpndetection_api_key: "По избор. Проверките работят и без API ключ, но информацията за VPN се предоставя надеждно само при наличие на такъв (може да се използва и безплатен ключ)."
+ vpndetection_block_hosting: "Блокиране на заявки от мрежи на хостинг доставчици и центрове за данни? Отговорът е достъпен само с платен ключ. True (Вярно) = Да; False (Невярно) = Не [Стандарт]."
+ vpndetection_block_relay: "Блокиране на заявки от частни релейни услуги, като например iCloud Private Relay (предимно обикновени потребители на Safari)? True (Вярно) = Да; False (Невярно) = Не [Стандарт]."
+ vpndetection_block_tor: "Блокиране на заявки от Tor релета? True (Вярно) = Да [Стандарт]; False (Невярно) = Не."
+ vpndetection_block_vpn: "Блокиране на заявки от VPN мрежи? True (Вярно) = Да [Стандарт]; False (Невярно) = Не."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "Колко дълго да се кешира резултатът от проверка в случаите, когато не е получен отговор относно VPN флага или самата проверка е била неуспешна. Стандарт = 1 час."
+ vpndetection_expire_good: "Колко дълго да се съхранява в кеша резултатът от проверката за това кога е получен отговорът относно VPN флага. Стандарт = 1 ден."
+ vpndetection_lookup_strategy: "Кога трябва да се извършват проверки чрез VPNDetection?"
+ vpndetection_options: "Опции за CAPTCHA, които да се приложат, когато модулът блокира заявка."
+ vpndetection_timeout_rl: "За какъв период от време да се преустановят заявките, след като лимитът за заявки бъде надвишен (HTTP 429) или API ключът бъде отхвърлен. Стандарт = 1 час."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
@@ -473,7 +491,7 @@ hints_cclookup: "** Изисква функционалност за търсе�
 hints_client_hints: "!! Това е съвет за клиент с ниска ентропия. Клиентските съвети са нова, експериментална уеб технология, която все още не се поддържа широко във всички браузъри и големи клиенти. <em>Вижте: {{Links.MDN.Client hints}}.</em> Въпреки че клиентските съвети могат да бъдат полезни за пръстови отпечатъци, тъй като те не се поддържат широко, тяхното присъствие в заявките не трябва да се предполага, нито да се разчита на него (т.е., блокирането въз основа на тяхното отсъствие е лоша идея)."
 hints_client_honour: "Без значение как инструктираме клиента, важно е да запомните, че в крайна сметка нямаме контрол върху това което клиентът избира да направи, и няма нулева гаранция, че клиентът ще спази нашите инструкции."
 hints_default_dns:
- ЧЗВ.: "<em><a href="{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS" hreflang="en-AU">Какво мога да използвам за „default_dns“?</a></em>"
+ ЧЗВ.: "<em><a href=\"{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS\" hreflang=\"en-AU\">Какво мога да използвам за „default_dns“?</a></em>"
 hints_duration:
  SI.: "Продължителността може да бъде описана с помощта на „Международната система от единици“. Напр., <strong>1d2h3min4s</strong> или <strong>1d 2h 3min 4s</strong> за един ден, два часа, три минути, четири секунди, или <strong>5min</strong> за само пет минути."
  Арктайм.: "Продължителността може да бъде описана с помощта на нотация за арктайм. Напр., <strong>1d2°3′4″</strong> за един ден, два часа, три минути, четири секунди, или <strong>5″</strong> за само пет секунди."

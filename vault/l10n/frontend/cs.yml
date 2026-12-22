@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Czech language data for the front-end (last modified: 2026.12.18).
+# This file: Czech language data for the front-end (last modified: 2026.12.21).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -269,6 +269,13 @@ config: !lazy
  general_time_format: "Formát zápisu data/času používaný CIDRAM. Další možnosti mohou být přidáno na žádostí."
  general_time_offset: "Posun časového pásma v minutách."
  general_timezone: "Slouží k určení časového pásma, které se má použít (např., Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, atd). Zadejte „SYSTEM“, aby to PHP zpracovalo za vás automaticky."
+ ip2locationio: "Konfigurace pro modul IP2Location.io (poskytuje detekci proxy a sítě Tor, a také funkci pro vyhledávání ASN a kódu země pro systém CIDRAM)."
+ ip2locationio_api_key: "Volitelný. Vyhledávání fungují i ​​bez API klíče, jsou však omezeny na 1 000 dotazů denně. Bezplatný API klíč zvyšuje tento limit na 50 000 dotazů měsíčně."
+ ip2locationio_block_data_center: "Blokovat požadavky od poskytovatelů hostingu, datových center a sítí pro doručování obsahu? Vyžaduje plán Security. True (Pravdivé) = Ano; False (Nepravdivé) = Ne [Standardní]."
+ ip2locationio_block_proxy: "Blokovat požadavky z veřejných proxy serverů a webových proxy serverů? True (Pravdivé) = Ano [Standardní]; False (Nepravdivé) = Ne. Bez plánu Security se to vztahuje i na vše ostatní, co v rámci vašeho plánu pokrývá příznak proxy rozhraní API (Tor v plánu Free a dále VPN v plánech Plus a vyšších)."
+ ip2locationio_block_residential: "Blokovat požadavky z rezidenčních proxy serverů? Vyžaduje plán Security. True (Pravdivé) = Ano; False (Nepravdivé) = Ne [Standardní]."
+ ip2locationio_block_tor: "Blokovat požadavky z výstupních uzlů sítě Tor? Vyžaduje plán Security (v ostatních plánech je Tor zahrnut v nastavení proxy). True (Pravdivé) = Ano [Standardní]; False (Nepravdivé) = Ne."
+ ip2locationio_block_vpn: "Blokovat požadavky z VPN? Vyžaduje plán Security (v rámci plánu Plus a vyšších jsou VPN zahrnuty pod nastavení proxy). True (Pravdivé) = Ano; False (Nepravdivé) = Ne [Standardní]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -375,8 +382,19 @@ config: !lazy
  verification_other: "Ovládací prvky pro ověřování jiných druhů požadavků."
  verification_search_engines: "Ovládací prvky pro ověřování požadavků z vyhledávačů."
  verification_social_media: "Ovládací prvky pro ověřování požadavků z platforem sociálních médií."
+ vpndetection: "Konfigurace pro modul VPNDetection (poskytuje detekci VPN, sítě Tor a služby soukromý přenos, a také funkci pro vyhledávání ASN a kódu země pro systém CIDRAM)."
+ vpndetection_api_key: "Volitelný. Vyhledávání fungují i ​​bez API klíče, ale příznak VPN je spolehlivě poskytován pouze s ním (postačí i bezplatný klíč)."
+ vpndetection_block_hosting: "Blokovat požadavky ze sítí hostingů a datových center? Odpověď je k dispozici pouze s placeným klíčem. True (Pravdivé) = Ano; False (Nepravdivé) = Ne [Standardní]."
+ vpndetection_block_relay: "Blokovat požadavky ze soukromých přenosových služeb, jako je iCloud Private Relay (převážně běžní uživatelé prohlížeče Safari)? True (Pravdivé) = Ano; False (Nepravdivé) = Ne [Standardní]."
+ vpndetection_block_tor: "Blokovat požadavky z uzlů sítě Tor? True (Pravdivé) = Ano [Standardní]; False (Nepravdivé) = Ne."
+ vpndetection_block_vpn: "Blokovat požadavky z VPN? True (Pravdivé) = Ano [Standardní]; False (Nepravdivé) = Ne."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "Jak dlouho uchovávat v mezipaměti výsledek vyhledávání v případech, kdy nebyla získána odpověď ohledně příznaku VPN nebo kdy vyhledávání selhalo. Nepravdivé = 1 hodina."
+ vpndetection_expire_good: "Jak dlouho uchovávat v mezipaměti výsledek zjišťování toho, zda byl příznak VPN potvrzen. Nepravdivé = 1 den."
+ vpndetection_lookup_strategy: "Kdy by se měla provádět vyhledávání v rámci VPNDetection?"
+ vpndetection_options: "Možnosti CAPTCHA, které se uplatní, když modul zablokuje požadavek."
+ vpndetection_timeout_rl: "Jak dlouho pozastavit vyhledávání poté, co byl překročen limit pro vyhledávání (HTTP 429) nebo byl odmítnut klíč API. Nepravdivé = 1 hodina."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
@@ -471,7 +489,7 @@ hints_cclookup: "** Vyžaduje funkčnost vyhledávání kódu země (např., př
 hints_client_hints: "!! Toto je nápověda klienta s nízkou entropií. Klientské rady jsou nová, experimentální webová technologie, která zatím není široce podporována všemi prohlížeči a hlavními klienty. <em>Vidět: {{Links.MDN.Client hints}}.</em> I když klientské rady mohou být užitečné pro digitální otisky prstů, protože nejsou široce podporovány, jejich přítomnost v požadavcích by se neměla předpokládat ani spoléhat na (t.j., blokování na základě jejich nepřítomnosti je špatný nápad)."
 hints_client_honour: "Bez ohledu na to, jak dáváme klientovi pokyny, je důležité mít na paměti, že v konečném důsledku nemáme žádnou kontrolu nad tím, co se klient rozhodne udělat, a neexistuje žádná záruka, že klient bude respektovat naše pokyny."
 hints_default_dns:
- FAQ.: "<em><a href="{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS" hreflang="en-AU">Co mohu použít pro „default_dns“?</a></em>"
+ FAQ.: "<em><a href=\"{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS\" hreflang=\"en-AU\">Co mohu použít pro „default_dns“?</a></em>"
 hints_duration:
  SI.: "Trvání lze popsat pomocí „Mezinárodního systému jednotek“. Např., <strong>1d2h3min4s</strong> nebo <strong>1d 2h 3min 4s</strong> pro jeden den, dvě hodiny, tři minuty, čtyři sekundy, nebo <strong>5min</strong> pro jen pět minut."
  Obloukový čas.: "Trvání lze popsat pomocí notace obloukového času. Např., <strong>1d2°3′4″</strong> pro jeden den, dvě hodiny, tři minuty, čtyři sekundy, nebo <strong>5″</strong> pro jen pět sekund."

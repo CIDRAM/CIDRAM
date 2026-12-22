@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Norwegian language data for the front-end (last modified: 2026.12.18).
+# This file: Norwegian language data for the front-end (last modified: 2026.12.22).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -269,6 +269,13 @@ config: !lazy
  general_time_format: "Dato/tid notasjonsformat som brukes av CIDRAM. Ytterligere alternativer kan legges på forespørsel."
  general_time_offset: "Tidssone forskjøvet i minutter."
  general_timezone: "Dette brukes til å spesifisere tidssonen som skal brukes (f.eks., Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, osv). Spesifiser «SYSTEM» for å la PHP håndtere dette for deg automatisk."
+ ip2locationio: "Konfigurasjon for IP2Location.io-modulen (tilbyr deteksjon av proxy og Tor, samt en funksjon for oppslag av ASN og landskode for CIDRAM)."
+ ip2locationio_api_key: "Valgfri. Oppslag fungerer uten API-nøkkel, men er begrenset til 1 000 per dag. En gratis API-nøkkel øker grensen til 50 000 per måned."
+ ip2locationio_block_data_center: "Blokkere forespørsler fra hostingtilbydere, datasentre og nettverk for innholdslevering? Krever Security-planen. True = Ja; False = Nei [Standardverdi]."
+ ip2locationio_block_proxy: "Blokkere forespørsler fra offentlige proxyer og webproxyer? True = Ja [Standardverdi]; False = Nei. Uten Security-planen gjelder dette også alt annet som API-ets kombinerte proxy-flagg dekker for din plan (Tor i gratisplanen, samt VPN-er i Plus-planen og oppover)."
+ ip2locationio_block_residential: "Blokkere forespørsler fra boligproxyer? Krever Security-planen. True = Ja; False = Nei [Standardverdi]."
+ ip2locationio_block_tor: "Blokkere forespørsler fra Tor-utgangsnoder? Krever Security-planen (i andre abonnementer er Tor dekket av proxy-innstillingen). True = Ja [Standardverdi]; False = Nei."
+ ip2locationio_block_vpn: "Blokkere forespørsler fra VPN-er? Krever Security-planen (i Plus-abonnementet og oppover dekkes VPN-er av proxy-innstillingen). True = Ja; False = Nei [Standardverdi]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -375,8 +382,19 @@ config: !lazy
  verification_other: "Kontroller for å verifisere andre typer forespørsler der det er mulig."
  verification_search_engines: "Kontroller for å verifisere forespørsler fra søkemotorer."
  verification_social_media: "Kontroller for å verifisere forespørsler fra sosiale medieplattformer."
+ vpndetection: "Konfigurasjon for VPNDetection-modulen (tilbyr deteksjon av VPN, Tor og privat videresending, samt en funksjon for oppslag av ASN og landskode for CIDRAM)."
+ vpndetection_api_key: "Valgfri. Oppslag fungerer uten API-nøkkel, men VPN-indikatoren returneres kun konsekvent dersom man har en nøkkel (en gratis nøkkel fungerer fint)."
+ vpndetection_block_hosting: "Blokkere forespørsler fra nettverk tilhørende hosting- og datasenterselskaper? Svaret er kun tilgjengelig med en betalt nøkkel. True = Ja; False = Nei [Standardverdi]."
+ vpndetection_block_relay: "Blokkere forespørsler fra private videresendingstjenester, som iCloud Private Relay (hovedsakelig vanlige Safari-brukere)? True = Ja; False = Nei [Standardverdi]."
+ vpndetection_block_tor: "Blokkere forespørsler fra Tor-reléer? True = Ja [Standardverdi]; False = Nei."
+ vpndetection_block_vpn: "Blokkere forespørsler fra VPN-er? True = Ja [Standardverdi]; False = Nei."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "Hvor lenge et oppslagsresultat skal mellomlagres i tilfeller der VPN-flagget ikke ble besvart, eller oppslaget mislyktes. Standardverdi = 1 time."
+ vpndetection_expire_good: "Hvor lenge et oppslagsresultat (som angir når VPN-flagget ble besvart) skal mellomlagres. Standardverdi = 1 dag."
+ vpndetection_lookup_strategy: "Når bør oppslag mot VPNDetection utføres?"
+ vpndetection_options: "CAPTCHA-alternativer som skal brukes når modulen blokkerer en forespørsel."
+ vpndetection_timeout_rl: "Hvor lenge oppslag skal settes på pause etter at grensen for antall oppslag er overskredet (HTTP 429), eller API-nøkkelen har blitt avvist. Standardverdi = 1 time."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
@@ -468,7 +486,7 @@ hints_cclookup: "** Krever landskodeoppslagsfunksjonalitet (f.eks., via IP-API-m
 hints_client_hints: "!! Dette er et klienthint med lav entropi. Klienthints er en ny, eksperimentell nettteknologi som ennå ikke støttes bredt på tvers av alle nettlesere og større klienter. <em>Se: {{Links.MDN.Client hints}}.</em> Klienthints kan være nyttige for fingeravtrykk, men siden de ikke er allment støttet, bør deres tilstedeværelse i forespørsler ikke antas eller stoles på (dvs., blokkering basert på deres fravær er en dårlig idé)."
 hints_client_honour: "Uansett hvordan vi instruerer klienten, er det viktig å huske at vi til syvende og sist ikke har kontroll over hva klienten velger å gjøre, og det er ingen garanti for at klienten vil respektere instruksjonene våre."
 hints_default_dns:
- FAQ.: "<em><a href="{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS" hreflang="en-AU">Hva kan jeg bruke for «default_dns»?</a></em>"
+ FAQ.: "<em><a href=\"{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS\" hreflang=\"en-AU\">Hva kan jeg bruke for «default_dns»?</a></em>"
 hints_duration:
  SI.: "Varighet kan beskrives ved hjelp av «International System of Units». F.eks., <strong>1d2h3min4s</strong> eller <strong>1d 2h 3min 4s</strong> for én dag, to timer, tre minutter, fire sekunder, eller <strong>5min</strong> for bare fem minutter."
  Buetid.: "Varighet kan beskrives ved bruk av buetidsnotasjon. F.eks., <strong>1d2°3′4″</strong> for én dag, to timer, tre minutter, fire sekunder, eller <strong>5″</strong> for bare fem sekunder."

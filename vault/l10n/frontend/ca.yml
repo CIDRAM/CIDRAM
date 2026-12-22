@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Catalan language data for the front-end (last modified: 2026.12.18).
+# This file: Catalan language data for the front-end (last modified: 2026.12.21).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -270,6 +270,13 @@ config: !lazy
  general_time_format: "El format de notació de data/hora utilitzat per CIDRAM. Es poden afegir opcions addicionals a petició."
  general_time_offset: "Desplaçament de la zona horària en minuts."
  general_timezone: "S'utilitza per especificar la zona horària a utilitzar (per exemple, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc). Especifiqueu "SYSTEM" per tal que PHP ho gestioni automàticament."
+ ip2locationio: "Configuració del mòdul IP2Location.io (ofereix detecció de proxies i Tor, així com una funcionalitat de consulta d'ASN i codi de país per a CIDRAM)."
+ ip2locationio_api_key: "Opcional. Les consultes funcionen sense una clau d'API, però estan limitades a 1.000 al dia. Una clau d'API gratuïta augmenta el límit a 50.000 al mes."
+ ip2locationio_block_data_center: "Bloquejar les sol·licituds procedents de proveïdors d'allotjament, centres de dades i xarxes de distribució de contingut? Requereix el pla de Seguretat. True/Cert = Sí; False/Fals = No [Predeterminat]."
+ ip2locationio_block_proxy: "Bloquejar les sol·licituds provinents de servidors intermediaris públics i web? True/Cert = Sí [Predeterminat]; False/Fals = No. Sense el pla de Seguretat, això també s'aplica a tota la resta que cobreix el paràmetre de «proxy» combinat de l'API per al teu pla (Tor en el pla gratuït, a més de VPN en el pla Plus i superiors)."
+ ip2locationio_block_residential: "Bloquejar les sol·licituds procedents de servidors intermediaris residencials? Requereix el pla de Seguretat. True/Cert = Sí; False/Fals = No [Predeterminat]."
+ ip2locationio_block_tor: "Bloquejar les sol·licituds procedents de nodes de sortida de Tor? Requereix el pla de Seguretat (en altres plans, Tor està cobert per la configuració de servidor intermediari). True/Cert = Sí [Predeterminat]; False/Fals = No."
+ ip2locationio_block_vpn: "Bloquejar les sol·licituds procedents de VPN? Requereix el pla Security (en el pla Plus i superiors, les VPN estan cobertes per la configuració de servidor intermediari). True/Cert = Sí; False/Fals = No [Predeterminat]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -376,8 +383,19 @@ config: !lazy
  verification_other: "Controls per verificar altres tipus de sol·licituds sempre que sigui possible."
  verification_search_engines: "Controls per verificar les sol·licituds dels motors de cerca."
  verification_social_media: "Controls per verificar les sol·licituds de les plataformes de xarxes socials."
+ vpndetection: "Configuració del mòdul VPNDetection (ofereix detecció de VPN, Tor i relé privat, així com una eina de consulta d'ASN i codi de país per a CIDRAM)."
+ vpndetection_api_key: "Opcional. Les consultes funcionen sense una clau d'API, però la indicació de VPN només s'obté de manera fiable si se'n fa servir una (una clau gratuïta és suficient)."
+ vpndetection_block_hosting: "Bloquejar les sol·licituds procedents de xarxes d'allotjament i centres de dades? Resposta disponible només amb una clau de pagament. True/Cert = Sí; False/Fals = No [Predeterminat]."
+ vpndetection_block_relay: "Bloquejar les sol·licituds procedents de repetidors privats, com ara iCloud Private Relay (principalment usuaris habituals del Safari)? True/Cert = Sí; False/Fals = No [Predeterminat]."
+ vpndetection_block_tor: "Bloquejar les sol·licituds procedents de repetidors Tor? True/Cert = Sí [Predeterminat]; False/Fals = No."
+ vpndetection_block_vpn: "Bloquejar les sol·licituds procedents de VPN? True/Cert = Sí [Predeterminat]; False/Fals = No."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "Durant quant de temps s'ha de mantenir a la memòria cau un resultat de consulta en els casos en què no s'ha obtingut resposta sobre l'indicador VPN o la consulta ha fallat. Predeterminat = 1 hora."
+ vpndetection_expire_good: "Durant quant de temps s'ha de mantenir a la memòria cau el resultat d'una consulta sobre quan es va obtenir la resposta per a l'indicador VPN. Predeterminat = 1 dia."
+ vpndetection_lookup_strategy: "Quan s'haurien de dur a terme les consultes de VPNDetection?"
+ vpndetection_options: "Opcions de CAPTCHA a aplicar quan el mòdul bloqueja una sol·licitud."
+ vpndetection_timeout_rl: "Durada de la suspensió de les consultes després d'haver superat el límit de consultes (HTTP 429) o en cas de rebuig de la clau de l'API. Predeterminat = 1 hora."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
@@ -468,7 +486,7 @@ hints_cclookup: "** Requereix la funcionalitat de cerca del codi de país (per e
 hints_client_hints: "!! Aquesta és una suggeriment del client de baixa entropia. Els suggeriments de client són una tecnologia web nova i experimental que encara no és àmpliament compatible amb tots els navegadors i clients principals. <em>Vegeu: {{Links.MDN.Client hints}}.</em> Els suggeriments dels clients poden ser útils per a la presa d'empremtes digitals, però com que no tenen un gran suport, la seva presència a les sol·licituds no s'ha d'assumir ni confiar en ella (és a dir, bloquejar en funció de la seva absència és una mala idea)."
 hints_client_honour: "Independentment de com donem instruccions al client, és important recordar que, en definitiva, no tenim control sobre el que el client decideix fer, i no hi ha cap garantia que el client compleixi les nostres instruccions."
 hints_default_dns:
- FAQ.: "<em><a href="{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS" hreflang="en-AU">Què puc utilitzar per a "default_dns"?</a></em>"
+ FAQ.: "<em><a href=\"{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS\" hreflang=\"en-AU\">Què puc utilitzar per a "default_dns"?</a></em>"
 hints_duration:
  SI.: "La durada es pot descriure mitjançant el "Sistema Internacional d'Unitats". Per exemple, <strong>1d2h3min4s</strong> o <strong>1d 2h 3min 4s</strong> per significar un dia, dues hores, tres minuts, quatre segons, o <strong>5min</strong> per significar només cinc minuts."
  Temps d'arc.: "La durada es pot descriure mitjançant la notació de temps d'arc. Per exemple, <strong>1d2°3′4″</strong> per significar un dia, dues hores, tres minuts, quatre segons, o <strong>5″</strong> per significar només 5 segons."

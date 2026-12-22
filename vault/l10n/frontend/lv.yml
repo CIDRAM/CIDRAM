@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Latvian language data for the front-end (last modified: 2026.12.18).
+# This file: Latvian language data for the front-end (last modified: 2026.12.21).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -269,6 +269,13 @@ config: !lazy
  general_time_format: "CIDRAM izmantotais datuma/laika apzīmējuma formāts. Pēc pieprasījuma var tikt pievienotas papildu iespējas."
  general_time_offset: "Laika joslas nobīde minūtēs."
  general_timezone: "To izmanto, lai norādītu izmantojamo laika joslu (piemēram, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, utt). Norādiet “SYSTEM”, lai PHP varētu rīkoties ar to automātiski."
+ ip2locationio: "IP2Location.io moduļa konfigurācija (nodrošina starpniekserveru un Tor noteikšanu, kā arī ASN un valsts koda noskaidrošanas iespēju sistēmai CIDRAM)."
+ ip2locationio_api_key: "Neobligāts. Vaicājumi darbojas bez API atslēgas, taču to skaits ir ierobežots līdz 1000 dienā. Bezmaksas API atslēga palielina šo limitu līdz 50 000 mēnesī."
+ ip2locationio_block_data_center: "Vai bloķēt pieprasījumus no mitināšanas pakalpojumu sniedzējiem, datu centriem un satura piegādes tīkliem? Nepieciešams Security plāns. True (Patiess) = Jā; False (Nepatiess) = Nē [Noklusējuma]."
+ ip2locationio_block_proxy: "Vai bloķēt pieprasījumus no publiskiem starpniekserveriem un tīmekļa starpniekserveriem? True (Patiess) = Jā [Noklusējuma]; False (Nepatiess) = Nē. Ja nav aktivizēts Security plāns, tas attiecas arī uz visu pārējo, ko ietver API apvienotā starpniekservera pazīme (Tor Free plānā, kā arī VPN Plus plānā un augstākos plānos)."
+ ip2locationio_block_residential: "Vai bloķēt pieprasījumus no dzīvojamo zonu starpniekserveriem? Nepieciešams Security plāns. True (Patiess) = Jā; False (Nepatiess) = Nē [Noklusējuma]."
+ ip2locationio_block_tor: "Vai bloķēt pieprasījumus no Tor izejas mezgliem? Nepieciešams Security plāns (citos plānos Tor tiek ietverts starpniekservera iestatījumos). True (Patiess) = Jā [Noklusējuma]; False (Nepatiess) = Nē."
+ ip2locationio_block_vpn: "Vai bloķēt pieprasījumus no VPN? Nepieciešams Security plāns (Plus plānā un augstākos plānos VPN tiek ietverti starpniekservera iestatījumos). True (Patiess) = Jā; False (Nepatiess) = Nē [Noklusējuma]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -375,8 +382,19 @@ config: !lazy
  verification_other: "Kontroles cita veida pieprasījumu pārbaudei, ja iespējams."
  verification_search_engines: "Kontroles meklētājprogrammas pieprasījumu pārbaudei."
  verification_social_media: "Kontroles sociālo mediju platformas pieprasījumu pārbaudei."
+ vpndetection: "VPNDetection moduļa konfigurācija (nodrošina VPN, Tor un privātā starpniekmezgla noteikšanu, kā arī ASN un valsts koda noskaidrošanas iespēju sistēmai CIDRAM)."
+ vpndetection_api_key: "Neobligāts. Vaicājumi darbojas bez API atslēgas, taču VPN pazīme tiek konsekventi norādīta tikai tad, ja tāda ir (der arī bezmaksas atslēga)."
+ vpndetection_block_hosting: "Vai bloķēt pieprasījumus no mitināšanas un datu centru tīkliem? Atbilde pieejama tikai ar maksas atslēgu. True (Patiess) = Jā; False (Nepatiess) = Nē [Noklusējuma]."
+ vpndetection_block_relay: "Vai bloķēt pieprasījumus no privātajiem starpniekmezgliem, piemēram, “iCloud Private Relay” (galvenokārt parastie Safari lietotāji)? True (Patiess) = Jā; False (Nepatiess) = Nē [Noklusējuma]."
+ vpndetection_block_tor: "Vai bloķēt pieprasījumus no Tor relejiem? True (Patiess) = Jā [Noklusējuma]; False (Nepatiess) = Nē."
+ vpndetection_block_vpn: "Vai bloķēt pieprasījumus no VPN? True (Patiess) = Jā [Noklusējuma]; False (Nepatiess) = Nē."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "Cik ilgi saglabāt kešatmiņā meklēšanas rezultātu gadījumos, kad netika saņemta atbilde par VPN pazīmi vai meklēšana neizdevās. Noklusējuma = 1 stunda."
+ vpndetection_expire_good: "Cik ilgi saglabāt kešatmiņā meklēšanas rezultātu par to, kad tika saņemta atbilde attiecībā uz VPN pazīmi. Noklusējuma = 1 diena."
+ vpndetection_lookup_strategy: "Kad būtu jāveic VPNDetection pārbaudes?"
+ vpndetection_options: "CAPTCHA opcijas, ko piemērot, kad modulis bloķē pieprasījumu."
+ vpndetection_timeout_rl: "Cik ilgi apturēt vaicājumus pēc tam, kad ir pārsniegts vaicājumu limits (HTTP 429) vai API atslēga ir noraidīta. Noklusējuma = 1 stunda."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
@@ -470,7 +488,7 @@ hints_cclookup: "** Nepieciešama valsts koda uzmeklēšanas funkcionalitāte (p
 hints_client_hints: "!! Šis ir zemas entropijas klienta padoms. Klientu padomi ir jauna, eksperimentāla tīmekļa tehnoloģija, kas vēl netiek plaši atbalstīta visās pārlūkprogrammās un galvenajos klientos. <em>Skatīt: {{Links.MDN.Client hints}}.</em> Lai gan klientu padomi var būt noderīgi pirkstu nospiedumu noņemšanai, jo tie netiek plaši atbalstīti, nevajadzētu pieņemt, ka pieprasījumos ir to klātbūtne, un uz to nevajadzētu paļauties (i., bloķēšana, pamatojoties uz viņu prombūtni, ir slikta ideja)."
 hints_client_honour: "Neatkarīgi no tā, kā mēs instruējam klientu, ir svarīgi atcerēties, ka galu galā mēs nevaram kontrolēt to, ko klients izvēlas darīt, un nav nekādas garantijas, ka klients ievēros mūsu norādījumus."
 hints_default_dns:
- FAQ.: "<em><a href="{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS" hreflang="en-AU">Ko es varu izmantot “default_dns”-m?</a></em>"
+ FAQ.: "<em><a href=\"{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS\" hreflang=\"en-AU\">Ko es varu izmantot “default_dns”-m?</a></em>"
 hints_duration:
  SI.: "Ilgumu var aprakstīt, izmantojot “Starptautisko mērvienību sistēmu”. Piemēram, <strong>1d2h3min4s</strong> vai <strong>1d 2h 3min 4s</strong> vienu dienu, divas stundas, trīs minūtes, četras sekundes, vai <strong>5min</strong> tikai piecas minūtes."
  Loka laiks.: "Ilgumu var aprakstīt, izmantojot loka laika apzīmējumu. Piemēram, <strong>1d2°3′4″</strong> vienu dienu, divas stundas, trīs minūtes, četras sekundes, vai <strong>5″</strong> tikai piecas sekundes."

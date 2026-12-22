@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Indonesian language data for the front-end (last modified: 2026.12.18).
+# This file: Indonesian language data for the front-end (last modified: 2026.12.21).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -270,6 +270,13 @@ config: !lazy
  general_time_format: "Format notasi tanggal/waktu yang digunakan oleh CIDRAM. Opsi tambahan dapat ditambahkan atas permintaan."
  general_time_offset: "Offset zona waktu dalam hitungan menit."
  general_timezone: "Ini digunakan untuk menentukan zona waktu yang akan digunakan (misalnya, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, dsb). Menentukan "SYSTEM" untuk membiarkan PHP menangani ini untuk Anda secara otomatis."
+ ip2locationio: "Konfigurasi untuk modul IP2Location.io (menyediakan deteksi proxy dan Tor, serta fasilitas pencarian ASN dan kode negara untuk CIDRAM)."
+ ip2locationio_api_key: "Opsional. Pencarian dapat dilakukan tanpa kunci API, namun dibatasi hingga 1.000 kali per hari. Kunci API gratis akan meningkatkan batas tersebut menjadi 50.000 kali per bulan."
+ ip2locationio_block_data_center: "Blokir permintaan dari penyedia layanan hosting, pusat data, dan jaringan pengiriman konten? Memerlukan paket Security. True = Ya; False = Tidak [Default]."
+ ip2locationio_block_proxy: "Blokir permintaan dari proksi publik dan proksi web? True = Ya [Default]; False = Tidak. Tanpa paket Security, ketentuan ini juga berlaku untuk semua hal lain yang dicakup oleh fitur gabungan API untuk paket Anda (Tor pada paket Gratis, serta VPN pada paket Plus ke atas)."
+ ip2locationio_block_residential: "Blokir permintaan dari proksi residensial? Memerlukan paket Security. True = Ya; False = Tidak [Default]."
+ ip2locationio_block_tor: "Blokir permintaan dari node keluar Tor? Memerlukan paket Security (pada paket-paket lain, Tor tercakup dalam pengaturan proksi). True = Ya [Default]; False = Tidak."
+ ip2locationio_block_vpn: "Blokir permintaan dari VPN? Memerlukan paket Security (pada paket Plus ke atas, VPN tercakup dalam pengaturan proksi). True = Ya; False = Tidak [Default]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -376,8 +383,19 @@ config: !lazy
  verification_other: "Kontrol untuk memverifikasi jenis permintaan lain jika/bila memungkinkan."
  verification_search_engines: "Kontrol untuk memverifikasi permintaan dari mesin pencari."
  verification_social_media: "Kontrol untuk memverifikasi permintaan dari platform media sosial."
+ vpndetection: "Konfigurasi untuk modul VPNDetection (menyediakan deteksi VPN, Tor, dan relai pribadi, serta fasilitas pencarian ASN dan kode negara untuk CIDRAM)."
+ vpndetection_api_key: "Opsional. Pencarian dapat dilakukan tanpa kunci API, namun penanda VPN hanya akan diberikan secara konsisten jika menggunakan kunci API (kunci gratis pun sudah cukup)."
+ vpndetection_block_hosting: "Blokir permintaan dari jaringan hosting dan pusat data? Dijawab hanya dengan kunci berbayar. True = Ya; False = Tidak [Default]."
+ vpndetection_block_relay: "Blokir permintaan dari relai pribadi seperti iCloud Private Relay (sebagian besar digunakan oleh pengguna Safari pada umumnya)? True = Ya; False = Tidak [Default]."
+ vpndetection_block_tor: "Blokir permintaan dari relai Tor? True = Ya [Default]; False = Tidak."
+ vpndetection_block_vpn: "Blokir permintaan dari VPN? True = Ya [Default]; False = Tidak."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "Berapa lama hasil pencarian harus di-cache jika status VPN tidak terjawab atau pencarian mengalami kegagalan. Default = 1 jam."
+ vpndetection_expire_good: "Berapa lama hasil pencarian mengenai kapan penanda VPN diberikan harus disimpan dalam cache. Default = 1 hari."
+ vpndetection_lookup_strategy: "Kapan pemeriksaan VPNDetection sebaiknya dilakukan?"
+ vpndetection_options: "Opsi CAPTCHA yang akan diterapkan saat modul memblokir permintaan."
+ vpndetection_timeout_rl: "Berapa lama penangguhan pencarian harus diberlakukan setelah batas pencarian terlampaui (HTTP 429) atau kunci API ditolak. Default = 1 jam."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
@@ -469,7 +487,7 @@ hints_cclookup: "** Memerlukan fungsionalitas pencarian kode negara (misalnya, m
 hints_client_hints: "!! Ini adalah petunjuk klien dengan entropi rendah. Petunjuk klien adalah teknologi web eksperimental baru yang belum didukung secara luas di semua browser dan klien utama. <em>Melihat: {{Links.MDN.Client hints}}.</em> Meskipun petunjuk klien dapat berguna untuk sidik jari, karena petunjuk tersebut tidak didukung secara luas, kehadiran petunjuk klien tersebut dalam permintaan tidak boleh diasumsikan atau diandalkan (yaitu, memblokir berdasarkan ketidakhadiran mereka adalah ide yang buruk)."
 hints_client_honour: "Terlepas dari bagaimana kita menginstruksikan klien, penting untuk diingat bahwa pada akhirnya kita tidak memiliki kendali atas apa yang klien pilih untuk dilakukan, dan tidak ada jaminan bahwa klien akan menghormati instruksi kita."
 hints_default_dns:
- FAQ.: "<em><a href="{{Links.CIDRAM.Docs Base Path}}readme.id.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS" hreflang="id-ID">Apa yang bisa saya gunakan untuk "default_dns"?</a></em>"
+ FAQ.: "<em><a href=\"{{Links.CIDRAM.Docs Base Path}}readme.id.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS\" hreflang=\"id-ID\">Apa yang bisa saya gunakan untuk "default_dns"?</a></em>"
 hints_duration:
  SI.: "Durasi dapat dideskripsikan dengan menggunakan "Sistem Satuan Internasional". Misalnya, <strong>1d2h3min4s</strong> atau <strong>1d 2h 3min 4s</strong> untuk satu hari, dua jam, tiga menit, empat detik, atau <strong>5min</strong> untuk hanya lima menit."
  Waktu busur.: "Durasi dapat dideskripsikan dengan menggunakan notasi waktu busur. Misalnya, <strong>1d2°3′4″</strong> untuk satu hari, dua jam, tiga menit, empat detik, atau <strong>5″</strong> untuk hanya lima detik."

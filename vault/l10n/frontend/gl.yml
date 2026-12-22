@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Galician language data for the front-end (last modified: 2026.12.18).
+# This file: Galician language data for the front-end (last modified: 2026.12.21).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -267,6 +267,13 @@ config: !lazy
  general_time_format: "O formato de notación de data/hora utilizado por CIDRAM. Pódense engadir opcións adicionais previa solicitude."
  general_time_offset: "Desfase de fuso horario en minutos."
  general_timezone: "Utilízase para especificar o fuso horario a utilizar (por exemplo, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc). Especifique "SYSTEM" para que PHP se ocupe de isto automaticamente."
+ ip2locationio: "Configuración para o módulo IP2Location.io (ofrece detección de proxies e Tor, así como unha funcionalidade de consulta de ASN e código de país para CIDRAM)."
+ ip2locationio_api_key: "Opcional. As consultas funcionan sen unha clave de API, pero están limitadas a 1.000 ao día. Unha clave de API gratuíta aumenta o límite a 50.000 ao mes."
+ ip2locationio_block_data_center: "Bloquear as solicitudes procedentes de provedores de aloxamento, centros de datos e redes de entrega de contido? Require o plan de Seguridade. True/Verdadeiro = Si; False/Falso = Non [Predeterminado]."
+ ip2locationio_block_proxy: "Bloquear as solicitudes procedentes de proxies públicos e proxies web? True/Verdadeiro = Si [Predeterminado]; False/Falso = Non. Sen o plan de Seguridade, isto tamén se aplica a todo o demais que a opción de proxy combinado da API abrangue no teu plan (Tor no plan Gratuíto, ademais de VPN no plan Plus e superiores)."
+ ip2locationio_block_residential: "Bloquear as solicitudes procedentes de proxies residenciais? Require o plan de Seguridade. True/Verdadeiro = Si; False/Falso = Non [Predeterminado]."
+ ip2locationio_block_tor: "Bloquear as solicitudes procedentes de nodos de saída de Tor? Require o plan de Seguridade (noutros plans, Tor está cuberto pola configuración de proxy). True/Verdadeiro = Si [Predeterminado]; False/Falso = Non."
+ ip2locationio_block_vpn: "Bloquear as solicitudes procedentes de VPN? Require o plan Seguridade (nos plans Plus e superiores, as VPN están cubertas pola configuración de proxy). True/Verdadeiro = Si; False/Falso = Non [Predeterminado]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -373,8 +380,19 @@ config: !lazy
  verification_other: "Controis para verificar outro tipo de solicitudes sempre que sexa posible."
  verification_search_engines: "Controis para verificar solicitudes dos buscadores."
  verification_social_media: "Controis para verificar solicitudes das plataformas de redes sociais."
+ vpndetection: "Configuración para o módulo VPNDetection (ofrece detección de VPN, Tor e retransmisión privada, así como unha funcionalidade de consulta de ASN e código de país para CIDRAM)."
+ vpndetection_api_key: "Opcional. As consultas funcionan sen unha clave de API, pero o indicador de VPN só se proporciona de forma consistente se se dispón dunha (abonda cunha clave gratuíta)."
+ vpndetection_block_hosting: "Bloquear as solicitudes procedentes de redes de aloxamento e centros de datos? Resposta dispoñible só cunha chave de pago. True/Verdadeiro = Si; False/Falso = Non [Predeterminado]."
+ vpndetection_block_relay: "Bloquear as solicitudes procedentes de retransmisións privadas, como iCloud Private Relay (principalmente usuarios habituais de Safari)? True/Verdadeiro = Si; False/Falso = Non [Predeterminado]."
+ vpndetection_block_tor: "Bloquear as solicitudes procedentes de nodos de retransmisión de Tor? True/Verdadeiro = Si [Predeterminado]; False/Falso = Non."
+ vpndetection_block_vpn: "Bloquear as solicitudes procedentes de VPN? True/Verdadeiro = Si [Predeterminado]; False/Falso = Non."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "Durante canto tempo almacenar en caché un resultado de busca nos casos en que non se obtivo resposta sobre o indicador VPN ou a busca fallou. Predeterminado = 1 hora."
+ vpndetection_expire_good: "Durante canto tempo almacenar en caché o resultado dunha consulta sobre cando se obtivo a resposta relativa ao indicador VPN. Predeterminado = 1 día."
+ vpndetection_lookup_strategy: "Cando se deberían realizar as consultas de VPNDetection?"
+ vpndetection_options: "Opcións de CAPTCHA que se aplicarán cando o módulo bloquee unha solicitude."
+ vpndetection_timeout_rl: "Durante canto tempo suspender as consultas despois de superar o límite de consultas (HTTP 429) ou de que se rexeitase a clave da API. Predeterminado = 1 hora."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
@@ -465,7 +483,7 @@ hints_cclookup: "** Require a funcionalidade de busca de códigos do país (por 
 hints_client_hints: "!! Esta é unha suxestión de cliente de baixa entropía. As suxestións de clientes son unha tecnoloxía web nova e experimental que aínda non é amplamente compatibles en todos os navegadores e clientes principais. <em>Ver: {{Links.MDN.Client hints}}.</em> Aínda que as suxestións do cliente poden ser útiles para a toma de pegadas dixitais, xa que non son amplamente compatibles, non se debe asumir nin confiar na súa presenza nas solicitudes (é dicir, o bloqueo en función da súa ausencia é unha mala idea)."
 hints_client_honour: "Non importa como instruímos ao cliente, é importante lembrar que, en última instancia, non temos control sobre o que elixe facer o cliente e non hai ningunha garantía de que o cliente cumpra as nosas instrucións."
 hints_default_dns:
- FAQ.: "<em><a href="{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS" hreflang="en-AU">Que podo usar para "default_dns"?</a></em>"
+ FAQ.: "<em><a href=\"{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS\" hreflang=\"en-AU\">Que podo usar para "default_dns"?</a></em>"
 hints_duration:
  SI.: "A duración pódese describir mediante o "Sistema Internacional de Unidades". Por exemplo, <strong>1d2h3min4s</strong> ou <strong>1d 2h 3min 4s</strong> para significar un día, dúas horas, tres minutos, catro segundos, ou <strong>5min</strong> para significar só cinco minutos."
  Tempo de arco.: "A duración pódese describir usando a notación de tempo de arco. Por exemplo, <strong>1d2°3′4″</strong> para significar un día, dúas horas, tres minutos, catro segundos, ou <strong>5″</strong> para significar só 5 segundos."

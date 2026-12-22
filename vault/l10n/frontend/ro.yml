@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Romanian language data for the front-end (last modified: 2026.12.18).
+# This file: Romanian language data for the front-end (last modified: 2026.12.21).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -61,7 +61,7 @@ Extended Description: !lazy
  Cookie scanner module: "Oferă unele protecții limitate împotriva cookie-urilor periculoase."
  HTTP version checker module: "Face posibilă blocarea anumitor protocoale și versiuni HTTP prin configurația CIDRAM."
  IP-API module: "Utilizează API-ul {{Links.IP-API}} pentru a oferi o facilitate de căutare ASN și cod de țară pentru CIDRAM, permițând blocarea sau înscrierea în lista albă a ASN-urilor și a țărilor prin configurația CIDRAM, și oferind un mijloc de verificare a rețelelor sociale pentru a verifica solicitările Facebook. Dacă utilizați acest modul, nu va mai fi nevoie să folosiți modulele BGPView, IP2Location.io sau VPNDetection pentru interogări legate de ASN sau codul țării."
- IP2Location.io module: "Utilizează API-ul {{Links.IP2LocationIO}} pentru a asigura detectarea serverelor proxy și a rețelei Tor, precum și o funcție de interogare a codurilor ASN și a codurilor de țară pentru CIDRAM. Acest lucru permite blocarea sau includerea în lista albă a serverelor proxy, a rețelei Tor, a anumitor ASN-uri și țări prin intermediul configurației CIDRAM, oferind totodată un mecanism de verificare prin intermediul rețelelor sociale pentru validarea cererilor provenite de la Facebook. Funcționează fără o cheie API, iar o cheie API gratuită mărește limita de interogări. Dacă utilizați acest modul, nu va mai fi nevoie să folosiți modulele BGPView, IP-API sau VPNDetection pentru interogări legate de ASN sau codul țării."
+ IP2Location.io module: "Utilizează API-ul {{Links.IP2LocationIO}} pentru a asigura detectarea serverelor proxy și a rețelei Tor, precum și o funcție de interogare a codurilor ASN și a codurilor de țară pentru CIDRAM. Acest lucru permite blocarea sau includerea în lista albă a serverelor proxy, a rețelei Tor, a anumitor ASN-uri și țări prin intermediul configurației CIDRAM, oferind totodată un mecanism de verificare prin intermediul rețelelor sociale pentru validarea solicitărilor provenite de la Facebook. Funcționează fără o cheie API, iar o cheie API gratuită mărește limita de interogări. Dacă utilizați acest modul, nu va mai fi nevoie să folosiți modulele BGPView, IP-API sau VPNDetection pentru interogări legate de ASN sau codul țării."
  IPv4: &ExtDesCloud "Blochează serviciile cloud nedorite și punctele finale non-umane."
  IPv4-Bogons: &ExtDesBogons "Blochează CIDR-urile bogon/martian."
  IPv4-ISPs: &ExtDesISPs "Blochează ISP-urile periculoase și spam (include rețele multiplay, care pot conține atât puncte finale umane, cât și non-umane)."
@@ -267,6 +267,13 @@ config: !lazy
  general_time_format: "Formatul de notație dată/ora utilizat de CIDRAM. Opțiuni suplimentare pot fi adăugate la cerere."
  general_time_offset: "Compensarea fusului orar în minute."
  general_timezone: "Acesta este folosit pentru a specifica fusul orar de utilizat (de exemplu, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc). Specificați „SISTEM” pentru a lăsa PHP să se ocupe de asta în mod automat."
+ ip2locationio: "Configurare pentru modulul IP2Location.io (oferă detectarea utilizării de proxy și Tor, precum și o funcționalitate de interogare a ASN-ului și a codului de țară pentru CIDRAM)."
+ ip2locationio_api_key: "Opțional. Interogările funcționează fără o cheie API, dar sunt limitate la 1.000 pe zi. O cheie API gratuită ridică limita la 50.000 pe lună."
+ ip2locationio_block_data_center: "Blocarea solicitărilor de la furnizori de găzduire, centre de date și rețele de livrare a conținutului? Necesită planul Security. True = Da; False = Nu [Implicit]."
+ ip2locationio_block_proxy: "Blocarea solicitărilor de la proxy-uri publice și proxy-uri web? True = Da [Implicit]; False = Nu. Fără planul Security, acest lucru se aplică și la orice altceva acoperit de opțiunea de proxy combinat a API-ului pentru planul tău (Tor în planul Free, plus VPN-uri în planul Plus și în cele superioare)."
+ ip2locationio_block_residential: "Blocarea solicitărilor de la proxy-uri rezidențiale? Necesită planul Security. True = Da; False = Nu [Implicit]."
+ ip2locationio_block_tor: "Blocarea solicitărilor de la nodurile de ieșire Tor? Necesită planul Security (în cadrul altor planuri, Tor este acoperit de setarea pentru proxy). True = Da [Implicit]; False = Nu."
+ ip2locationio_block_vpn: "Blocarea solicitărilor de la VPN-uri? Necesită planul Security (în planul Plus și în cele superioare, VPN-urile sunt acoperite de setarea pentru proxy). True = Da; False = Nu [Implicit]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -373,8 +380,19 @@ config: !lazy
  verification_other: "Controale pentru verificarea altor tipuri de solicitări acolo unde este posibil."
  verification_search_engines: "Controale pentru verificarea solicitărilor de la motoarele de căutare."
  verification_social_media: "Controale pentru verificarea solicitărilor de pe platformele de social media."
+ vpndetection: "Configurare pentru modulul VPNDetection (oferă detectarea VPN-urilor, a rețelei Tor și a serviciilor de tip „private relay”, precum și o funcționalitate de interogare a ASN-ului și a codului de țară pentru CIDRAM)."
+ vpndetection_api_key: "Opțional. Interogările funcționează fără o cheie API, însă indicatorul VPN este furnizat în mod constant doar dacă se utilizează o astfel de cheie (o cheie gratuită este suficientă)."
+ vpndetection_block_hosting: "Blocarea solicitărilor provenite din rețele de găzduire și centre de date? Răspuns disponibil doar cu o cheie plătită. True = Da; False = Nu [Implicit]."
+ vpndetection_block_relay: "Blocarea solicitărilor provenite de la relee private, precum iCloud Private Relay (în mare parte utilizatori obișnuiți de Safari)? True = Da; False = Nu [Implicit]."
+ vpndetection_block_tor: "Blocarea solicitărilor de la relee Tor? True = Da [Implicit]; False = Nu."
+ vpndetection_block_vpn: "Blocarea solicitărilor de la VPN-uri? True = Da [Implicit]; False = Nu."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "Cât timp să fie stocat în cache rezultatul unei interogări în cazul în care nu a fost primit un răspuns privind indicatorul VPN sau dacă interogarea a eșuat. Implicit = 1 oră."
+ vpndetection_expire_good: "Pentru cât timp să se stocheze în cache rezultatul unei interogări privind momentul în care a fost primit răspunsul referitor la indicatorul VPN. Implicit = 1 zi."
+ vpndetection_lookup_strategy: "Când ar trebui efectuate interogările VPNDetection?"
+ vpndetection_options: "Opțiuni CAPTCHA de aplicat atunci când modulul blochează o solicităre."
+ vpndetection_timeout_rl: "Durata suspendării interogărilor după depășirea limitei de interogare (HTTP 429) sau în cazul în care cheia API a fost respinsă. Implicit = 1 oră."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
@@ -474,7 +492,7 @@ hints_cclookup: "** Necesită funcționalitatea de căutare a codului de țară 
 hints_client_hints: "!! Acesta este un indiciu de client cu entropie scăzută. Indiciile de clienți sunt o tehnologie web nouă, experimentală, care nu este încă acceptată pe scară largă în toate browserele și clienții majori. <em>Vedea: {{Links.MDN.Client hints}}.</em> Deși indiciile de clienților pot fi utile pentru amprentarea, deoarece nu sunt acceptate pe scară largă, prezența lor în solicitări nu ar trebui să fie presupusă sau bazată pe (adică, blocarea pe baza absenței lor este o idee proastă)."
 hints_client_honour: "Indiferent de modul în care instruim clientul, este important să ne amintim că în cele din urmă nu avem control asupra a ceea ce alege clientul să facă și nu există nicio garanție că clientul va onora instrucțiunile noastre."
 hints_default_dns:
- FAQ.: "<em><a href="{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS" hreflang="en-AU">Ce pot folosi pentru „default_dns”?</a></em>"
+ FAQ.: "<em><a href=\"{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS\" hreflang=\"en-AU\">Ce pot folosi pentru „default_dns”?</a></em>"
 hints_duration:
  SI.: "Durata poate fi descrisă folosind „Sistemul internațional de unități”. De exemplu, <strong>1d2h3min4s</strong> sau <strong>1d 2h 3min 4s</strong> pentru o zi, două ore, trei minute, patru secunde, sau <strong>5min</strong> pentru doar cinci minute."
  Arctime.: "Durata poate fi descrisă folosind notația arctime. De exemplu, <strong>1d2°3′4″</strong> pentru o zi, două ore, trei minute, patru secunde, sau <strong>5″</strong> pentru doar cinci secunde."

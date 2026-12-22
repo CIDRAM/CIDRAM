@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Farsi language data for the front (last modified: 2026.12.18).
+# This file: Farsi language data for the front (last modified: 2026.12.22).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -268,6 +268,13 @@ config: !lazy
  general_time_format: "قالب نماد تاریخ/زمان استفاده شده توسط CIDRAM. در صورت درخواست ممکن است گزینه های اضافی اضافه شود."
  general_time_offset: "تغییر منطقه زمانی در دقیقه."
  general_timezone: "این برای تعیین منطقه زمانی استفاده می شود (به عنوان مثال، Africa/Cairo ،America/New_York ،Asia/Tokyo، Australia/Perth ،Europe/Berlin ،Pacific/Guam، و غیره). «SYSTEM» را مشخص کنید تا PHP به طور خودکار این کار را برای شما انجام دهد."
+ ip2locationio: "پیکربندی ماژول IP2Location.io (امکان تشخیص پروکسی و Tor، و همچنین قابلیت استعلام ASN و کد کشور را برای CIDRAM فراهم می‌کند)."
+ ip2locationio_api_key: "اختیاری. استعلام‌ها بدون کلید API نیز کار می‌کنند، اما به ۱۰۰۰ مورد در روز محدود هستند. با داشتن یک کلید API رایگان، این سقف به ۵۰,۰۰۰ مورد در ماه افزایش می‌یابد."
+ ip2locationio_block_data_center: "مسدودسازی درخواست‌های ارسالی از سوی ارائه‌دهندگان خدمات میزبانی، مراکز داده و شبکه‌های توزیع محتوا؟ نیازمند طرح «Security» است. True = آره؛ False = نکن [پیش فرض]."
+ ip2locationio_block_proxy: "مسدودسازی درخواست‌های ارسالی از پروکسی‌های عمومی و پروکسی‌های تحت وب؟ True = آره [پیش فرض]؛ False = نکن. بدون طرح «Security»، این موضوع شامل تمام موارد دیگری نیز می‌شود که پرچم پروکسیِ ترکیبیِ API برای طرح شما پوشش می‌دهد (مانند Tor در طرح رایگان، و VPNها در طرح Plus و بالاتر)."
+ ip2locationio_block_residential: "مسدودسازی درخواست‌های ارسالی از پروکسی‌های مسکونی؟ نیازمند طرح «Security» است. True = آره؛ False = نکن [پیش فرض]."
+ ip2locationio_block_tor: "مسدودسازی درخواست‌های ارسالی از گره‌های خروجی شبکه Tor؟ نیازمند طرح «Security» است (در سایر طرح‌ها، Tor تحت پوشش تنظیمات پروکسی قرار می‌گیرد). True = آره [پیش فرض]؛ False = نکن."
+ ip2locationio_block_vpn: "مسدودسازی درخواست‌های ارسالی از طریق VPNها؟ نیازمند طرح «Security» است (در طرح «Plus» و بالاتر، VPNها تحت پوشش تنظیمات پروکسی قرار می‌گیرند). True = آره؛ False = نکن [پیش فرض]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -374,8 +381,19 @@ config: !lazy
  verification_other: "کنترل‌هایی برای تأیید انواع دیگر درخواست ها در صورت امکان."
  verification_search_engines: "کنترل‌هایی برای تأیید درخواست‌های موتورهای جستجو."
  verification_social_media: "کنترل‌هایی برای تأیید درخواست ها از سیستم عامل های رسانه های اجتماعی."
+ vpndetection: "پیکربندی ماژول VPNDetection (امکان تشخیص VPN، Tor و رله‌های خصوصی، و همچنین قابلیت استعلام ASN و کد کشور را برای CIDRAM فراهم می‌کند)."
+ vpndetection_api_key: "اختیاری. استعلام‌ها بدون کلید API کار می‌کنند، اما دریافت پاسخِ قابل‌اطمینان در مورد وضعیت VPN، تنها با داشتن کلید API امکان‌پذیر است (استفاده از یک کلید رایگان نیز کفایت می‌کند)."
+ vpndetection_block_hosting: "مسدودسازی درخواست‌های ارسالی از شبکه‌های میزبانی و مراکز داده؟ پاسخ تنها با استفاده از کلید پولی ارائه می‌شود. True = آره؛ False = نکن [پیش فرض]."
+ vpndetection_block_relay: "مسدودسازی درخواست‌های ارسالی از طریق سرویس‌های رلهٔ خصوصی (نظیر iCloud Private Relay) که عمدتاً توسط کاربران عادی مرورگر Safari استفاده می‌شوند؟ True = آره؛ False = نکن [پیش فرض]."
+ vpndetection_block_tor: "مسدودسازی درخواست‌های ارسالی از رله‌های Tor؟ True = آره [پیش فرض]؛ False = نکن."
+ vpndetection_block_vpn: "مسدودسازی درخواست‌های ارسالی از طریق VPNها؟ True = آره [پیش فرض]؛ False = نکن."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "مدت زمان کش کردن نتیجه‌ی جستجو در مواردی که پاسخی برای پرچم VPN دریافت نشده یا جستجو با شکست مواجه شده است. پیش فرض = ۱ ساعت."
+ vpndetection_expire_good: "مدت زمان کش کردن نتیجه‌ی جستجو در مورد اینکه چه زمانی به پرسشِ مربوط به پرچم VPN پاسخ داده شده است. پیش فرض = ۱ روز."
+ vpndetection_lookup_strategy: "جستجوهای VPNDetection چه زمانی باید انجام شوند؟"
+ vpndetection_options: "گزینه‌های CAPTCHA که هنگام مسدود شدن یک درخواست توسط ماژول، اعمال می‌شوند."
+ vpndetection_timeout_rl: "مدت زمان تعلیق جستجوها پس از عبور از حد مجاز جستجو (خطای HTTP 429) یا در صورت رد شدن کلید API. پیش فرض = ۱ ساعت."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
@@ -472,7 +490,7 @@ hints_cclookup: "** به عملکرد جستجوی کد کشور نیاز دار
 hints_client_hints: "!! این یک اشاره مشتری کم آنتروپی است. نکات مشتری یک فناوری وب جدید و آزمایشی است که هنوز به طور گسترده در همه مرورگرها و مشتریان اصلی پشتیبانی نشده است. <em>دیدن: {{Links.MDN.Client hints}}.</em> اگرچه نکات مشتری می تواند برای انگشت نگاری مفید باشد، زیرا به طور گسترده پشتیبانی نمی شود، حضور آنها در درخواست ها نباید فرض شود و یا بر آنها تکیه شود (یعنی، مسدود کردن بر اساس عدم حضور آنها ایده بدی است)."
 hints_client_honour: "صرف نظر از اینکه چگونه به مشتری دستور می دهیم، مهم است که به خاطر داشته باشید که ما در نهایت هیچ کنترلی بر کاری که مشتری برای انجام انتخاب می‌کند نداریم، و هیچ تضمینی وجود ندارد که مشتری دستورالعمل های ما را رعایت کند."
 hints_default_dns:
- سوالات متداول.: "<em><a href="{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS" hreflang="en-AU">برای «default_dns» از چه چیزی می توانم استفاده کنم؟</a></em>"
+ سوالات متداول.: "<em><a href=\"{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS\" hreflang=\"en-AU\">برای «default_dns» از چه چیزی می توانم استفاده کنم؟</a></em>"
 hints_duration:
  SI.: "مدت زمان را می توان با استفاده از "سیستم بین المللی واحدها" توصیف کرد. به عنوان مثال، <strong dir="ltr">1d2h3min4s</strong> یا <strong dir="ltr">1d 2h 3min 4s</strong> برای نشان دادن یک روز، دو ساعت، سه دقیقه، چهار ثانیه، یا <strong dir="ltr">5min</strong> برای نشان دادن فقط پنج دقیقه."
  زمان زاویه ای.: "مدت زمان را می توان با استفاده از زمان زاویه ای توصیف کرد. به عنوان مثال، <strong dir="ltr">1d2°3′4″</strong> برای نشان دادن یک روز، دو ساعت، سه دقیقه، چهار ثانیه، یا <strong dir="ltr">5″</strong> برای نشان دادن فقط پنج ثانیه."

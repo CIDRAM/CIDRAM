@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Ukrainian language data for the front-end (last modified: 2026.12.18).
+# This file: Ukrainian language data for the front-end (last modified: 2026.12.24).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -270,6 +270,13 @@ config: !lazy
  general_time_format: "Формат позначення дати/часу, який використовується CIDRAM. Додаткові опції можуть бути додані за запитом."
  general_time_offset: "Зміщення часового поясу в хвилинах."
  general_timezone: "Часовий пояс для використання (наприклад, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, тощо). Вкажіть «SYSTEM», щоб PHP автоматично обробив це за вас."
+ ip2locationio: "Конфігурація для модуля IP2Location.io (забезпечує виявлення проксі-серверів і Tor, а також можливість визначення ASN і коду країни для CIDRAM)."
+ ip2locationio_api_key: "Необов'язково. Запити працюють без ключа API, але їх кількість обмежена 1000 на день. Безкоштовний ключ API збільшує цей ліміт до 50 000 на місяць."
+ ip2locationio_block_data_center: "Блокувати запити від хостинг-провайдерів, дата-центрів і мереж доставки контенту? Потрібен план «Security». True = Так; False = Ні [Стандарт]."
+ ip2locationio_block_proxy: "Блокувати запити від публічних проксі-серверів і веб-проксі? True = Так [Стандарт]; False = Ні. Без плану «Security» це також стосується всього іншого, що охоплює прапорець об'єднаного проксі-сервера в API для вашого плану (Tor у безкоштовному плані, а також VPN у плані «Plus» і вищих)."
+ ip2locationio_block_residential: "Блокувати запити з резидентних проксі? Потрібен план «Security». True = Так; False = Ні [Стандарт]."
+ ip2locationio_block_tor: "Блокувати запити з вихідних вузлів Tor? Потрібен план «Security» (в інших планах Tor охоплюється налаштуваннями проксі). True = Так [Стандарт]; False = Ні."
+ ip2locationio_block_vpn: "Блокувати запити від VPN? Потрібен план «Security» (у тарифному плані «Plus» і вище VPN охоплюються налаштуваннями проксі). True = Так; False = Ні [Стандарт]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -376,8 +383,19 @@ config: !lazy
  verification_other: "Елементи керування для перевірки інших видів запитів, де це можливо."
  verification_search_engines: "Елементи керування для перевірки запитів від пошукових систем."
  verification_social_media: "Елементи керування для перевірки запитів із платформ соціальних мереж."
+ vpndetection: "Конфігурація для модуля VPNDetection module (забезпечує виявлення VPN, Tor і приватних ретрансляторів, а також надає для CIDRAM можливість визначення ASN і коду країни)."
+ vpndetection_api_key: "Необов'язково. Запити працюють без API-ключа, але інформація про використання VPN надається стабільно лише за його наявності (підійде й безкоштовний ключ)."
+ vpndetection_block_hosting: "Блокувати запити з мереж хостингів і дата-центрів? Відповідь доступна лише за наявності платного ключа. True = Так; False = Ні [Стандарт]."
+ vpndetection_block_relay: "Блокувати запити від приватних ретрансляторів, таких як iCloud Private Relay (переважно від звичайних користувачів Safari)? True = Так; False = Ні [Стандарт]."
+ vpndetection_block_tor: "Блокувати запити від реле Tor? True = Так [Стандарт]; False = Ні."
+ vpndetection_block_vpn: "Блокувати запити від VPN? True = Так [Стандарт]; False = Ні."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "Як довго зберігати в кеші результат перевірки у випадках, коли відповідь щодо прапорця VPN не була отримана або сама перевірка завершилася невдачею. Стандарт = 1 година."
+ vpndetection_expire_good: "Як довго зберігати в кеші результат перевірки того, коли було отримано відповідь щодо прапорця VPN. Стандарт = 1 день."
+ vpndetection_lookup_strategy: "Коли слід виконувати перевірки через VPNDetection?"
+ vpndetection_options: "Параметри CAPTCHA, що застосовуються, коли модуль блокує запит."
+ vpndetection_timeout_rl: "Як довго призупиняти виконання запитів після перевищення ліміту запитів (HTTP 429) або в разі відхилення ключа API. Стандарт = 1 година."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
@@ -477,7 +495,7 @@ hints_cclookup: "** Потрібна функціональність пошук
 hints_client_hints: "!! Це підказка клієнта з низькою ентропією. Це нова експериментальна веб-технологія, яка ще не широко підтримується в усіх браузерах і основних клієнтах. <em>Побачити: {{Links.MDN.Client hints}}.</em> Хоча клієнтські підказки можуть бути корисними для зняття відбитків пальців, оскільки вони не широко підтримуються, не слід припускати чи покладатися на їхню присутність у запитах (тобто, блокування через їх відсутність – погана ідея)."
 hints_client_honour: "Незалежно від того, як ми інструктуємо клієнта, важливо пам'ятати, що зрештою ми не маємо контролю над тим, що клієнт вирішить зробити, і немає нульової гарантії, що клієнт виконає наші інструкції."
 hints_default_dns:
- FAQ.: "<em><a href="{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS" hreflang="en-AU">Що я можу використовувати для «default_dns»?</a></em>"
+ FAQ.: "<em><a href=\"{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS\" hreflang=\"en-AU\">Що я можу використовувати для «default_dns»?</a></em>"
 hints_duration:
  SI.: "Тривалість можна описати за допомогою «Міжнародної системи одиниць». Наприклад, <strong>1d2°3′4″</strong> або <strong>1d 2h 3min 4s</strong> для одного дня, двох годин, трьох хвилин, чотирьох секунд, або <strong>5min</strong> для лише п'яти хвилин."
  Кутовий час.: "Тривалість можна описати за допомогою кутового часу. Наприклад, <strong>1d2°3′4″</strong> для один день, дві години, три хвилини, чотири секунди, або <strong>5″</strong> лише на п'ять секунд."

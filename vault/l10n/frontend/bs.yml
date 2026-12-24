@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Bosnian language data for the front-end (last modified: 2026.12.18).
+# This file: Bosnian language data for the front-end (last modified: 2026.12.24).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -268,6 +268,13 @@ config: !lazy
  general_time_format: "Format notacije datuma/vremena koji koristi CIDRAM. Dodatne opcije se mogu dodati na zahtjev."
  general_time_offset: "Pomak vremenske zone u minutama."
  general_timezone: "Vremenska zona koju treba koristiti (npr., Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc). Odredite "SYSTEM" da dozvolite PHP-u da to automatski obavi umjesto vas."
+ ip2locationio: "Konfiguracija za IP2Location.io modul (omogućava detekciju proxyja i Tor-a, kao i funkciju za provjeru ASN-a i koda države za CIDRAM)."
+ ip2locationio_api_key: "Opcionalno. Pretrage funkcionišu i bez API ključa, ali su ograničene na 1.000 dnevno. Besplatan API ključ povećava to ograničenje na 50.000 mjesečno."
+ ip2locationio_block_data_center: "Blokirati zahtjeve od pružalaca usluga hostinga, podatkovnih centara i mreža za isporuku sadržaja? Zahtijeva Security plan. True/Istinito = Da; False/Lažno = Ne [Zadano]."
+ ip2locationio_block_proxy: "Blokirati zahtjeve s javnih proxyja i web proxyja? True/Istinito = Da [Zadano]; False/Lažno = Ne. Bez Security plana, ovo se također odnosi na sve ostalo što API-jeva objedinjena proxy opcija pokriva u okviru vašeg plana (Tor u besplatnom planu, te VPN-ovi u planu Plus i višim planovima)."
+ ip2locationio_block_residential: "Blokirati zahtjeve sa rezidencijalnih proksija? Zahtijeva Security plan. True/Istinito = Da; False/Lažno = Ne [Zadano]."
+ ip2locationio_block_tor: "Blokirati zahtjeve s Tor izlaznih čvorova? Zahtijeva Security plan (kod drugih planova, Tor je obuhvaćen postavkom za proxy). True/Istinito = Da [Zadano]; False/Lažno = Ne."
+ ip2locationio_block_vpn: "Blokirati zahtjeve s VPN-ova? Zahtijeva Security plan (na paketu Plus i višim paketima, VPN-ovi su obuhvaćeni postavkom za proxy). True/Istinito = Da; False/Lažno = Ne [Zadano]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -374,8 +381,19 @@ config: !lazy
  verification_other: "Kontrole za provjeru drugih vrsta zahtjeva gdje je to moguće."
  verification_search_engines: "Kontrole za provjeru zahtjeva iz tražilica."
  verification_social_media: "Kontrole za provjeru zahtjeva sa platformi društvenih medija."
+ vpndetection: "Konfiguracija za VPNDetection modul (omogućava detekciju VPN-a, Tor-a i privatnog releja, kao i funkciju za pretragu ASN-a i koda države za CIDRAM)."
+ vpndetection_api_key: "Opcionalno. Provjere funkcionišu i bez API ključa, ali se informacija o tome da li je riječ o VPN-u pouzdano dobija samo uz njega (može poslužiti i besplatni ključ)."
+ vpndetection_block_hosting: "Blokirati zahtjeve sa mreža hosting provajdera i podatkovnih centara? Odgovor dostupan samo uz plaćeni ključ. True/Istinito = Da; False/Lažno = Ne [Zadano]."
+ vpndetection_block_relay: "Blokirati zahtjeve koji dolaze putem privatnih releja, kao što je iCloud Private Relay (uglavnom od strane običnih korisnika preglednika Safari)? True/Istinito = Da; False/Lažno = Ne [Zadano]."
+ vpndetection_block_tor: "Blokirati zahtjeve sa Tor releja? True/Istinito = Da [Zadano]; False/Lažno = Ne."
+ vpndetection_block_vpn: "Blokirati zahtjeve s VPN-ova? True/Istinito = Da [Zadano]; False/Lažno = Ne."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "Koliko dugo treba čuvati u kešu rezultat pretrage u slučajevima kada nije dobijen odgovor za VPN oznaku ili kada pretraga nije uspjela. Zadano = 1 sat."
+ vpndetection_expire_good: "Koliko dugo treba čuvati u predmemoriji rezultat provjere o tome kada je dobijen odgovor za VPN oznaku. Zadano = 1 dan."
+ vpndetection_lookup_strategy: "Kada treba vršiti provjere putem VPNDetection-a?"
+ vpndetection_options: "CAPTCHA opcije koje se primjenjuju kada modul blokira zahtjev."
+ vpndetection_timeout_rl: "Koliko dugo treba obustaviti upite nakon što se prekorači ograničenje broja upita (HTTP 429) ili ako je API ključ odbijen. Zadano = 1 sat."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
@@ -470,7 +488,7 @@ hints_cclookup: "** Zahtijeva funkcionalnost za traženje kodova zemalja (npr., 
 hints_client_hints: "!! Ovo je savjet klijenta s niskom entropijom. Ovo je nova, eksperimentalna web tehnologija koja još nije široko podržana. <em>Vidi: {{Links.MDN.Client hints}}.</em> Iako savjeti klijenta mogu biti korisni za uzimanje otisaka prstiju, budući da nisu široko podržani, njihovo prisustvo u zahtjevima ne treba pretpostavljati niti se na njih oslanjati (tj., blokiranje na osnovu njihovog odsustva je loša ideja)."
 hints_client_honour: "Bez obzira na to kako dajemo instrukcije klijentu, važno je zapamtiti da u konačnici nemamo kontrolu nad onim što klijent odabere da uradi, i nema garancije da će klijent poštovati naša uputstva."
 hints_default_dns:
- Čpp.: "<em><a href="{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS" hreflang="en-AU">Šta mogu koristiti za "default_dns"?</a></em>"
+ Čpp.: "<em><a href=\"{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS\" hreflang=\"en-AU\">Šta mogu koristiti za "default_dns"?</a></em>"
 hints_duration:
  SI.: "Trajanje se može opisati korištenjem "međunarodnog sistema jedinica". Npr., <strong>1d2h3min4s</strong> ili <strong>1d 2h 3min 4s</strong> za jedan dan, dva sata, tri minute, četiri sekunde, ili <strong>5min</strong> za samo pet minuta."
  Lučnog vremena.: "Trajanje se može opisati pomoću notacije lučnog vremena. Npr., <strong>1d2°3′4″</strong> za jedan dan, dva sata, tri minute, četiri sekunde, ili <strong>5″</strong> za samo pet sekundi."

@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Portuguese language data for the front-end (last modified: 2026.12.21).
+# This file: Portuguese language data for the front-end (last modified: 2026.12.24).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -57,7 +57,9 @@ Abuse category: !lazy
  Web spam: "Spam da web (spam de comentários/fórum, spam de referência HTTP, ou outro spam de CMS)."
  Webapp attacks: "Ataques de aplicativos da web (sondar vulnerabilidades ou explorações, ou tentar explorar aplicativos da web, CMS, ou soluções de comércio eletrônico instalados, por exemplo, WordPress, Drupal, phpMyAdmin, etc.)."
 Extended Description: !lazy
- AbuseIPDB module: "Bloqueia solicitações de IPs listados no AbuseIPDB."
+ AbuseIPDB module:
+  pt-BR: "Bloqueia solicitações de IPs listados no AbuseIPDB."
+  pt-PT: "Bloqueia pedidos de IPs listados no AbuseIPDB."
  BGPView module:
   pt-BR: "Utiliza a API de {{Links.BGPView}} para fornecer funcionalidade de pesquisa para ASNs e códigos de país para o CIDRAM, permitindo que ASNs e países sejam bloqueados ou incluídos na lista branca por meio da configuração da CIDRAM, e fornecer um meio de verificação de rede social para verificar solicitações do Facebook. Se você usar este módulo, não precisará recorrer aos módulos IP-API, IP2Location.io ou VPNDetection para consultas de ASN ou de código de país."
   pt-PT: "Utiliza a API de {{Links.BGPView}} para fornecer funcionalidade de pesquisa para ASNs e códigos de país para o CIDRAM, a permitir que ASNs e países sejam bloqueados ou incluídos na lista branca por meio da configuração da CIDRAM, e fornecer um meio de verificação de rede social para verificar pedidos do Facebook. Se utilizar este módulo, não precisará de recorrer aos módulos IP-API, IP2Location.io ou VPNDetection para consultas de ASN ou de código de país."
@@ -348,7 +350,9 @@ config: !lazy
  general_emailaddr_display_style:
   pt-BR: "Como você prefere que o endereço de e-mail seja apresentado aos usuários?"
   pt-PT: "Como prefere que o endereço de e-mail seja apresentado aos utilizadores?"
- general_fields: "Controles para os campos durante eventos de bloqueio (quando uma solicitação é bloqueada)."
+ general_fields:
+  pt-BR: "Controles para os campos durante eventos de bloqueio (quando uma solicitação é bloqueada)."
+  pt-PT: "Controlos para os campos durante eventos de bloqueio (quando um pedido é bloqueada)."
  general_force_hostname_lookup:
   pt-BR: "Forçar pesquisas de nome de host? True = Sim; False = Não [Padrão]. As pesquisas de nome de host normalmente são realizadas apenas quando necessário, mas podem ser forçadas para todas as solicitações. Isso pode ser útil como forma de fornecer informações mais detalhadas nos arquivos de log, mas também pode ter um efeito ligeiramente negativo sobre o desempenho."
   pt-PT: "Forçar pesquisas de nome de anfitrião? True = Sim; False = Não [Predefinido]. As pesquisas de nome de anfitrião normalmente são realizadas com base na necessidade, mas podem ser forçadas para todos os pedidos. Isto pode ser útil como forma de fornecer informações mais detalhadas nos ficheiros de log, mas também pode ter um efeito ligeiramente negativo no desempenho."
@@ -489,7 +493,9 @@ config: !lazy
  projecthoneypot_max_age_in_days: "A idade máxima em dias das denúncias que serão considerados ao realizar pesquisas. Padrão = 365."
  projecthoneypot_max_ts_for_captcha: "A pontuação máxima de ameaça permitida para receber um CAPTCHA (deve ser um número entre 1 e 100). Padrão = 10."
  projecthoneypot_minimum_threat_score: "A pontuação mínima de ameaça necessária para que o CIDRAM bloqueie um endereço IP (deve ser um número entre 1 e 100). Padrão = 10."
- projecthoneypot_type_of_visitor: "Controles para bloqueio ou perfil com base no tipo de visitante, conforme determinado pelo Projeto Honeypot."
+ projecthoneypot_type_of_visitor:
+  pt-BR: "Controles para bloqueio ou perfil com base no tipo de visitante, conforme determinado pelo Projeto Honeypot."
+  pt-PT: "Controlos para bloqueio ou perfil com base no tipo de visitante, conforme determinado pelo Projeto Honeypot."
  protocol: "Configuração para o módulo bloqueador de protocolo."
  protocol_blocked: "Os protocolos selecionados serão bloqueados."
  protocol_reason_message: "A mensagem de motivo exibida quando tais solicitações são bloqueados."
@@ -586,10 +592,18 @@ config: !lazy
   pt-BR: "O modo para o tema a ser usado para eventos de bloqueio e solicitações CAPTCHA."
   pt-PT: "O modo para o tema a utilizar para eventos de bloqueio e pedidos CAPTCHA."
  tor: "Configuração para o módulo bloqueador do Tor."
- verification: "Configuração para verificar a origem das solicitações."
- verification_adjust: "Controles para ajustar outros recursos no contexto de verificação."
- verification_other: "Controles para verificar outros tipos de solicitações sempre que possível."
- verification_search_engines: "Controles para verificar solicitações de motores de busca."
+ verification:
+  pt-BR: "Configuração para verificar a origem das solicitações."
+  pt-PT: "Configuração para verificar a origem dos pedidos."
+ verification_adjust:
+  pt-BR: "Controles para ajustar outros recursos no contexto de verificação."
+  pt-PT: "Controlos para ajustar outros recursos no contexto de verificação."
+ verification_other:
+  pt-BR: "Controles para verificar outros tipos de solicitações sempre que possível."
+  pt-PT: "Controlos para verificar outros tipos de pedidos sempre que possível."
+ verification_search_engines:
+  pt-BR: "Controles para verificar solicitações de motores de busca."
+  pt-PT: "Controlos para verificar pedidos de motores de busca."
  verification_social_media:
   pt-BR: "Controles para verificar solicitações de plataformas de mídias sociais."
   pt-PT: "Controlos para verificar pedidos de plataformas de media social."
@@ -696,7 +710,9 @@ field:
  True (True): "True (Verdadeiro)"
  Uninstall: "Desinstalar"
  Update all: "Atualizar tudo"
- Update signature files: {"pt-BR": "Atualizar arquivos de assinaturas", "pt-PT": "Atualizar ficheiros de assinaturas"}
+ Update signature files:
+  pt-BR: "Atualizar arquivos de assinaturas"
+  pt-PT: "Atualizar ficheiros de assinaturas"
  Update: "Atualizar"
  Upload new file: {"pt-BR": "Carregar um novo arquivo", "pt-PT": "Carregar um novo ficheiro"}
  Use system default timezone: "Usar o fuso horário padrão do sistema."
@@ -1022,7 +1038,9 @@ label:
  Bandwidth: "Largura de banda usada: %s – Largura de banda disponível: %s"
  Branch latest stable: "Mais novo de estável de branch:"
  CAPTCHA attempts: "CAPTCHA tentativas"
- CIDRAM version used: "Versão do CIDRAM usada:"
+ CIDRAM version used:
+  pt-BR: "Versão do CIDRAM usada:"
+  pt-PT: "Versão do CIDRAM utilizada:"
  Cache data and temporary files: "Dados de cache e arquivos temporários"
  Cancel: "Cancelar"
  Characters left: "Caracteres restantes"
@@ -1127,15 +1145,23 @@ label:
  Only those not installed: "Somente aqueles não instalados."
  Only when blocked, specially marked for use, within the signature limit, and not banned: "Somente quando bloqueado, especialmente marcado para uso, dentro do limite de assinaturas, e não banido."
  Only when blocked, within the signature limit, and not banned: "Somente quando bloqueado, dentro do limite de assinaturas, e não banido."
- Only when not blocked, at sensitive page requests: "Somente quando não está bloqueado, em solicitações de páginas confidenciais."
+ Only when not blocked, at sensitive page requests:
+  pt-BR: "Somente quando não está bloqueado, em solicitações de páginas confidenciais."
+  pt-PT: "Somente quando não está bloqueado, em pedidos de páginas confidenciais."
  Only when not blocked, or when specially marked for use, within the signature limit, and not banned: "Somente quando não está bloqueado, ou quando especialmente marcado para uso, dentro do limite de assinaturas, e não banido."
  Only when not blocked: "Somente quando não está bloqueado."
  Only when within the signature limit, and not banned (regardless of whether blocked): "Somente quando dentro do limite de assinaturas, e não banido (independentemente de estar bloqueado)."
- Operating system used: "Sistema operacional usada:"
+ Operating system used:
+  pt-BR: "Sistema operacional usada:"
+  pt-PT: "Sistema operativo utilizado:"
  Operator: "Operador"
- Other rules, signature files, etc: "Outras regras, arquivos de assinaturas, etc"
+ Other rules, signature files, etc:
+  pt-BR: "Outras regras, arquivos de assinaturas, etc"
+  pt-PT: "Outras regras, ficheiros de assinaturas, etc"
  Other: "Outros"
- PHP version used: "Versão do PHP usada:"
+ PHP version used:
+  pt-BR: "Versão do PHP usada:"
+  pt-PT: "Versão do PHP utilizada:"
  Page request completed in %s seconds: "Solicitação de página concluída em %s segundos."
  Paginate: "Paginar"
  Partial access: "Acesso parcial"
@@ -1149,13 +1175,19 @@ label:
  Range tools: "Ferramentas de alcances"
  Remember: "Lembrar"
  Report to AbuseIPDB: "Denunciar ao AbuseIPDB"
- Requests banned: "Solicitações banidas"
- Requests blocked: "Solicitações bloqueadas"
- Requests for sensitive pages only: "Solicitações apenas para páginas confidenciais (por exemplo, páginas de login, formulários de registro, etc.).\nMenos rigoroso e completo, mas mais conservador em termos de cotas e limites, e menos propenso a afetar negativamente o desempenho do site. A estratégia recomendada na maioria dos casos."
- Requests passed: "Solicitações aprovadas"
- Requests reported to external APIs: "Solicitações denunciadas a APIs externas"
+ Requests banned: {"pt-BR": "Solicitações banidas", "pt-PT": "Pedidos banidos"}
+ Requests blocked: {"pt-BR": "Solicitações bloqueadas", "pt-PT": "Pedidos bloqueados"}
+ Requests for sensitive pages only:
+  pt-BR: "Solicitações apenas para páginas confidenciais (por exemplo, páginas de login, formulários de registro, etc.).\nMenos rigoroso e completo, mas mais conservador em termos de cotas e limites, e menos propenso a afetar negativamente o desempenho do site. A estratégia recomendada na maioria dos casos."
+  pt-PT: "Pedidos apenas para páginas confidenciais (por exemplo, páginas de início de sessão, formulários de registo, etc.).\nMenos rigoroso e completo, mas mais conservador em termos de cotas e limites, e menos propenso a afetar negativamente o desempenho do site. A estratégia recomendada na maioria dos casos."
+ Requests passed: {"pt-BR": "Solicitações aprovadas", "pt-PT": "Pedidos aprovados"}
+ Requests reported to external APIs:
+  pt-BR: "Solicitações denunciadas a APIs externas"
+  pt-PT: "Pedidos denunciados a APIs externas"
  Required: "Requisitos:"
- SAPI used: "SAPI usada:"
+ SAPI used:
+  pt-BR: "SAPI usada:"
+  pt-PT: "SAPI utilizada:"
  Safety mechanisms: "Mecanismos de segurança"
  Sanity check: "Verificação de sanidade"
  Search Engine: "Motor de pesquisa"
@@ -1194,8 +1226,12 @@ label:
  Unignore this: {"pt-BR": "Não ignore isso", "pt-PT": "Não ignore isto"}
  Values for IP tracking: {"pt-BR": "Valores para o rastreamento de IP", "pt-PT": "Valores para a monitorização IP"}
  Whitelist the request: "Trate a solicitação como na lista branca.\nRedefine o número de assinaturas desencadeadas, e aborta qualquer processamento adicional da solicitação."
- Your IP address: {"pt-BR": "Seu endereço IP:", "pt-PT": "O seu endereço IP:"}
- Your user agent: {"pt-BR": "Seu agente de usuário:", "pt-PT": "O seu agente de utilizador:"}
+ Your IP address:
+  pt-BR: "Seu endereço IP:"
+  pt-PT: "O seu endereço IP:"
+ Your user agent:
+  pt-BR: "Seu agente de usuário:"
+  pt-PT: "O seu agente de utilizador:"
  aux:
   A name for the new rule: "Um nome para a nova regra:"
   Additional instructions: "Instruções adicionais (a ser executado apenas após a implementação da ação da regra):"
@@ -1273,17 +1309,25 @@ label:
  expire_good:
   pt-BR: "Desde o momento de sua criação, o período de tempo que os dados válidos armazenados em cache por este módulo podem permanecer antes de expirarem."
   pt-PT: "Desde o momento da sua criação, o período de tempo que os dados válidos armazenados em cache por este módulo podem permanecer antes de expirarem."
- lookup_strategy: "Para quais solicitações as pesquisas devem ser realizadas?"
+ lookup_strategy:
+  pt-BR: "Para quais solicitações as pesquisas devem ser realizadas?"
+  pt-PT: "Para que pedidos devem ser realizadas as pesquisas?"
  options: "Opções a serem ativadas quando assinaturas ou eventos de bloqueio são desencadeados por este módulo."
  results: "Resultados (%s entrada – %s rejeitado – %s aceito – %s mesclado – %s saída):"
- rl_requests: "Solicitações enviadas: %s – Solicitações disponíveis: %s"
+ rl_requests:
+  pt-BR: "Solicitações enviadas: %s – Solicitações disponíveis: %s"
+  pt-PT: "Pedidos enviados: %s – Pedidos disponíveis: %s"
  rl_when: "Registro mais recente: %s (Expira: %s).<br />Registro mais antigo: %s (Expira: %s)."
  risk:
   High: "Alto"
   Low: "Baixo"
   Medium: "Médio"
- timeout_limit: "Este módulo executa solicitações externas. Aqui você pode especificar o tempo limite para essas solicitações (em segundos)."
- timeout_rl: "A quantidade de tempo necessária antes de retomar as solicitações externas após a limitação de taxa."
+ timeout_limit:
+  pt-BR: "Este módulo executa solicitações externas. Aqui você pode especificar o tempo limite para essas solicitações (em segundos)."
+  pt-PT: "Este módulo executa pedidos externos. Aqui pode especificar o tempo limite para estes pedidos (em segundos)."
+ timeout_rl:
+  pt-BR: "A quantidade de tempo necessária antes de retomar as solicitações externas após a limitação de taxa."
+  pt-PT: "A quantidade de tempo necessária antes de retomar os pedidos externos após a limitação de taxa."
 link:
  Accounts: "Contas"
  Aggregator: "Agregador"
@@ -1472,7 +1516,9 @@ response:
  Password field empty: "Entrada de senha vazio!"
  Password successfully updated: "Senha atualizada com sucesso!"
  Payment required at the upstream: "Pagamento requerido no upstream."
- Permissions not adequate to perform asynchronous requests: "Permissões não adequadas para executar solicitações assíncronas. Tente fazer o login novamente."
+ Permissions not adequate to perform asynchronous requests:
+  pt-BR: "Permissões não adequadas para executar solicitações assíncronas. Tente fazer o login novamente."
+  pt-PT: "Permissões não adequadas para executar pedidos assíncronos. Tente fazer o login novamente."
  Please select at least one category: "Por favor, selecione pelo menos uma categoria!"
  Rate limited by the upstream: "Taxa limitada pelo upstream."
  Ready to install: "Pronto para instalar."
@@ -1526,8 +1572,12 @@ response:
  release_notes: "<a href=\"%s\"><span class=\"navicon link\"></span>Notas de lançamento para %s.</a>"
 stages: !lazy
  Check whether banned: "Verificar se está banido"
- Deploy CAPTCHAs (blocked requests): "Implantar CAPTCHAs (solicitações bloqueadas)"
- Deploy CAPTCHAs (non-blocked requests): "Implantar CAPTCHAs (solicitações não bloqueadas)"
+ Deploy CAPTCHAs (blocked requests):
+  pt-BR: "Implantar CAPTCHAs (solicitações bloqueadas)"
+  pt-PT: "Implementar CAPTCHAs (pedidos bloqueados)"
+ Deploy CAPTCHAs (non-blocked requests):
+  pt-BR: "Implantar CAPTCHAs (solicitações não bloqueadas)"
+  pt-PT: "Implementar CAPTCHAs (pedidos não bloqueados)"
  Execute IP tracking: {"pt-BR": "Executar o rastreamento de IP", "pt-PT": "Executar a monitorização IP"}
  Execute auxiliary rules: "Executar regras auxiliares"
  Execute modules: "Executar módulos"
@@ -1538,23 +1588,31 @@ stages: !lazy
  Execute signature files tests:
   pt-BR: "Executar testes para os arquivos de assinaturas"
   pt-PT: "Executar testes para os ficheiros de assinaturas"
- Execute social media verification: {"pt-BR": "Executar a verificação de mídias sociais", "pt-PT": "Executar verificação de media social"}
+ Execute social media verification:
+  pt-BR: "Executar a verificação de mídias sociais"
+  pt-PT: "Executar verificação de media social"
  Execute webhooks: "Executar webhooks"
- Generate output (blocked requests): "Gerar saída (solicitações bloqueadas)"
+ Generate output (blocked requests):
+  pt-BR: "Gerar saída (solicitações bloqueadas)"
+  pt-PT: "Gerar saída (pedidos bloqueados)"
  Prepare fields for output and logs: "Preparar campos para saída e logs"
  Process email trigger notification queue: "Processar a fila de notificações de desencadeamento por e-mail"
  Redirect according to auxiliary rules: "Redirecionar de acordo com regras auxiliares"
- Terminate the request (blocked requests): "Encerrar a solicitação (solicitações bloqueadas)"
+ Terminate the request (blocked requests):
+  pt-BR: "Encerrar a solicitação (solicitações bloqueadas)"
+  pt-PT: "Encerrar o pedido (pedidos bloqueados)"
  Update statistics: "Atualizar estatísticas"
- Write to logs (blocked requests): "Gravar nos logs (solicitações bloqueadas)"
+ Write to logs (blocked requests):
+  pt-BR: "Gravar nos logs (solicitações bloqueadas)"
+  pt-PT: "Gravar nos logs (pedidos bloqueados)"
 state_fixer: "%s %s."
 state_fixer_changed:
  - "Fez %s alteração"
  - "Fez %s alterações"
 state_fixer_seconds: "em %s segundos"
 state_sl_totals:
- pt-BR: "Totais (Assinaturas: %s – Seções de assinatura: %s – Arquivos de assinatura: %s – Etiquetas de seção único: %s)."
- pt-PT: "Totais (Assinaturas: %s – Secções de assinatura: %s – Ficheiros de assinatura: %s – Etiquetas de secção único: %s)."
+ pt-BR: "Totais (Assinaturas: %s – Seções de assinaturas: %s – Arquivos de assinaturas: %s – Etiquetas de seção único: %s)."
+ pt-PT: "Totais (Assinaturas: %s – Secções de assinaturas: %s – Ficheiros de assinaturas: %s – Etiquetas de secção único: %s)."
 state_tracking:
  - {"pt-BR": "Atualmente monitorando %s endereço IP.", "pt-PT": "Atualmente a monitorizar %s endereço IP."}
  - {"pt-BR": "Atualmente monitorando %s endereços IP.", "pt-PT": "Atualmente a monitorizar %s endereços IP."}
@@ -1741,7 +1799,9 @@ warning: !lazy
  Operating in maintenance mode:
   pt-BR: "Atenção: Operando em modo de manutenção! Enquanto no modo de manutenção, nada é verificado, registrado, ou bloqueado."
   pt-PT: "Atenção: Funcionamento em modo de manutenção! Enquanto no modo de manutenção, nada é verificado, registado, ou bloqueado."
- Page termination is disabled: "Atenção: O encerramento da página está desativado! As solicitações não podem ser bloqueadas corretamente até que isso seja resolvido."
+ Page termination is disabled:
+  pt-BR: "Atenção: O encerramento da página está desativado! As solicitações não podem ser bloqueadas corretamente até que isso seja resolvido."
+  pt-PT: "Atenção: O encerramento da página está desativado! Os pedidos não podem ser bloqueados corretamente até que isso seja resolvido."
  Proceeding will log out all users:
   pt-BR: "Atenção: Todos os usuários serão desconectados se você continuar."
   pt-PT: "Atenção: A sessão de todos os utilizadores será terminada se continuar."

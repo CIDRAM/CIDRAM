@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: German language data for the front-end (last modified: 2026.12.22).
+# This file: German language data for the front-end (last modified: 2026.12.23).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -542,7 +542,7 @@ hints_usemode:
  1: "Außerdem: CAPTCHAs können eine nützliche zusätzliche Schutzebene gegen Bots und verschiedene Arten böswilliger automatisierter Anfragen bieten, bieten aber keinen Schutz gegen böswillige Menschen."
  2: "Anfragen können über Hilfsregeln „zur Verwendung markiert“ werden."
  3: "Ob eine Anfrage als „sensibel“ eingestuft wird, hängt von {{Links.ConfigRef.sensitive}} ab."
- 4: "Die „Signaturgrenze“ wird durch {{Links.ConfigRef.signature_limit}} bestimmt."
+ 4: "Die „Signaturlimit“ wird durch {{Links.ConfigRef.signature_limit}} bestimmt."
 hints_verification:
  "Was sind „Positive“ und „Negative“?": "Das erfolgreiche Ergebnis der Verifizierung der durch eine Anfrage präsentierten Identität könnte als „positiv“ oder „negativ“ beschrieben werden. Wird die präsentierte Identität als die wahre Identität bestätigt, wird sie als „positiv“ bezeichnet. Wird die präsentierte Identität als gefälscht bestätigt, wird sie als „negativ“ bezeichnet. Ein erfolgloses Ergebnis (z. B. die Verifizierung schlägt fehl oder die Echtheit der präsentierten Identität kann nicht festgestellt werden) würde jedoch weder als „positiv“ noch als „negativ“ beschrieben, sondern einfach als nicht verifiziert. Wenn kein Versuch unternommen wird, die durch eine Anfrage präsentierte Identität zu verifizieren, würde die Anfrage ebenfalls als nicht verifiziert beschrieben. Die Begriffe sind nur in dem Kontext sinnvoll, in dem die durch eine Anfrage präsentierte Identität anerkannt wird und daher verifiziert werden kann. Entspricht die präsentierte Identität nicht den oben bereitgestellten Optionen oder wird keine Identität präsentiert, sind die oben bereitgestellten Optionen irrelevant."
  "Was sind „Single-Hit-Bypässe“?": "In einigen Fällen kann eine positiv verifizierte Anfrage aufgrund der Signaturdateien, Module oder anderer Bedingungen immer noch blockiert werden, und Bypässe können erforderlich sein, um Falsch-Positive zu vermeiden. Ist ein Bypass dazu gedacht, genau einen Verstoß zu behandeln, könnte er als „Single-Hit-Bypass“ beschrieben werden."
@@ -757,12 +757,12 @@ label:
  Only those with updates available: "Nur diejenigen mit verfügbaren Aktualisierungen."
  Only those installed: "Nur die installierten."
  Only those not installed: "Nur die nicht installierten."
- Only when blocked, specially marked for use, within the signature limit, and not banned: "Nur wenn blockiert, speziell für die Verwendung markiert, innerhalb der Signaturgrenze und nicht verbannt."
- Only when blocked, within the signature limit, and not banned: "Nur wenn blockiert, innerhalb der Signaturgrenze und nicht verbannt."
+ Only when blocked, specially marked for use, within the signature limit, and not banned: "Nur wenn blockiert, speziell für die Verwendung markiert, innerhalb des Signaturlimits und nicht verbannt."
+ Only when blocked, within the signature limit, and not banned: "Nur wenn blockiert, innerhalb des Signaturlimits und nicht verbannt."
  Only when not blocked, at sensitive page requests: "Nur wenn nicht blockiert, bei Anfragen für sensible Seiten."
- Only when not blocked, or when specially marked for use, within the signature limit, and not banned: "Nur wenn nicht blockiert oder wenn speziell für die Verwendung markiert, innerhalb der Signaturgrenze und nicht verbannt."
+ Only when not blocked, or when specially marked for use, within the signature limit, and not banned: "Nur wenn nicht blockiert oder wenn speziell für die Verwendung markiert, innerhalb des Signaturlimits und nicht verbannt."
  Only when not blocked: "Nur wenn nicht blockiert."
- Only when within the signature limit, and not banned (regardless of whether blocked): "Nur wenn innerhalb der Signaturgrenze und nicht verbannt (unabhängig davon, ob blockiert)."
+ Only when within the signature limit, and not banned (regardless of whether blocked): "Nur wenn innerhalb des Signaturlimits und nicht verbannt (unabhängig davon, ob blockiert)."
  Operating system used: "Betriebssystem verwendet:"
  Operator: "Operator"
  Other rules, signature files, etc: "Andere Regeln, Signaturdateien, usw."

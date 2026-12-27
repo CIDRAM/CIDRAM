@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Malay language data for the front-end (last modified: 2026.12.24).
+# This file: Malay language data for the front-end (last modified: 2026.12.27).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -338,10 +338,10 @@ config: !lazy
  shodandb_expire_bad: "Tempoh masa untuk menyimpan dalam cache hasil carian ShodanDB apabila tiada port ditemui. Lalai = 1 jam."
  shodandb_expire_good: "Tempoh masa untuk menyimpan dalam cache hasil carian ShodanDB bagi port yang ditemui. Lalai = 1 hari."
  shodandb_lookup_strategy: "Bilakah carian ShodanDB patut dilakukan?"
- shodandb_noteworthy_ports: "Senarai port (dan/atau julat port, contohnya, 3389-3395) yang dipisahkan dengan koma, yang dianggap penting atau berisiko tinggi apabila didapati terbuka pada alamat IP pemohon (contohnya, port pentadbiran jarak jauh, IoT, pangkalan data)."
+ shodandb_noteworthy_ports: "Senarai port (dan/atau julat port, cth., 3389-3395) yang dipisahkan dengan koma, yang dianggap penting atau berisiko tinggi apabila didapati terbuka pada alamat IP pemohon (contohnya, port pentadbiran jarak jauh, IoT, pangkalan data)."
  shodandb_options: "Pilihan CAPTCHA untuk digunakan apabila port terbuka dikesan, seperti yang ditandakan pada <code class=\"s\">ports_action</code>."
  shodandb_ports_action: "Apakah tindakan yang perlu diambil apabila IP pemohon mempunyai satu atau lebih "port yang penting" atau "port proksi" yang telah dikonfigurasikan dalam keadaan terbuka (atau, jika mana-mana pilihan "sebarang port" dipilih, sebarang port yang terbuka, kecuali port yang ditetapkan sebagai "tr069_ports")."
- shodandb_proxy_ports: "Senarai port (dan/atau julat port, contohnya, 3389-3395) yang dipisahkan dengan koma, yang biasanya dikaitkan dengan proksi terbuka, pelayan SOCKS, atau geganti penyahnama lain."
+ shodandb_proxy_ports: "Senarai port (dan/atau julat port, cth., 3389-3395) yang dipisahkan dengan koma, yang biasanya dikaitkan dengan proksi terbuka, pelayan SOCKS, atau geganti penyahnama lain."
  shodandb_timeout_rl: "Berapa lama carian perlu digantung selepas had carian dilampaui (HTTP 429). Lalai = 1 jam."
  shodandb_tr069_ports: "Senarai port TR-069/CWMP (CPE WAN Management Protocol) dan/atau julat port lain yang dipisahkan dengan koma, yang perlu dikecualikan daripada sebarang bentuk padanan atau tindakan yang akan dilaksanakan oleh modul ini. Lalai = 7547 (port CWMP standard/didaftarkan dengan IANA) dan 30005 (port alternatif bukan standard yang lazim digunakan oleh sesetengah ISP/peranti). Kebanyakan ISP kediaman menguruskan penghala pelanggan dari jauh melalui CWMP (biasanya menggunakan port 7547), dan oleh itu, adalah perkara biasa dan dijangkakan jika penghala membiarkan port tersebut terbuka."
  signatures: "Konfigurasi untuk tandatangan, fail tandatangan, modul, dll."
@@ -477,10 +477,10 @@ field:
   bytes: "bait"
 hint:
  This value can be found in the dashboard for your CAPTCHA service: "Nilai ini boleh didapati dalam papan pemuka untuk perkhidmatan CAPTCHA anda."
-hints_asnlookup: "** Memerlukan kefungsian carian ASN (cth., melalui modul IP-API atau BGPView)."
+hints_asnlookup: "** Memerlukan kefungsian carian ASN (cth., melalui modul BGPView, IP-API, IP2Location.io atau VPNDetection)."
 hints_aux_stats: "Nota: Sama ada untuk menjejak statistik untuk peraturan tambahan boleh dikawal dari halaman peraturan tambahan."
 hints_cause_fp: "*!! Kemungkinan tinggi menyebabkan positif palsu kerana %s."
-hints_cclookup: "** Memerlukan kefungsian carian kod negara (cth., melalui modul IP-API atau BGPView)."
+hints_cclookup: "** Memerlukan kefungsian carian kod negara (cth., melalui modul BGPView, IP-API, IP2Location.io atau VPNDetection)."
 hints_client_hints: "!! Ini adalah petunjuk pelanggan dengan entropi rendah. Petunjuk pelanggan ialah teknologi web percubaan baharu yang belum lagi disokong secara meluas merentas semua penyemak imbas dan pelanggan utama. <em>Lihat: {{Links.MDN.Client hints}}.</em> Walaupun petunjuk pelanggan boleh berguna untuk cap jari, kerana ia tidak disokong secara meluas, kehadiran mereka dalam permintaan tidak boleh diandaikan atau bergantung kepada (iaitu, menyekat berdasarkan ketiadaan mereka adalah idea yang tidak baik)."
 hints_client_honour: "Tidak kira cara kita mengarahkan pelanggan, adalah penting untuk diingat bahawa kita akhirnya tidak mempunyai kawalan ke atas perkara yang pelanggan pilih untuk lakukan, dan tiada jaminan bahawa pelanggan akan mematuhi arahan kita."
 hints_default_dns:

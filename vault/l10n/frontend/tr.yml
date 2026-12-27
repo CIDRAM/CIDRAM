@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Turkish language data for the front-end (last modified: 2026.12.18).
+# This file: Turkish language data for the front-end (last modified: 2026.12.27).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -270,6 +270,13 @@ config: !lazy
  general_time_format: "CIDRAM tarafından kullanılan tarih/saat gösterimi biçimi. İsteğe bağlı olarak ek seçenekler eklenebilir."
  general_time_offset: "Dakika cinsinden zaman dilimi farkı."
  general_timezone: "Kullanılacak saat dilimini belirtir (örneğin, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, vb). PHP'nin bunu sizin için otomatik olarak yapmasına izin vermek için "SYSTEM" i belirtin."
+ ip2locationio: "IP2Location.io modülü için yapılandırma (CIDRAM için vekil sunucu ve Tor tespiti ile ASN ve ülke kodu sorgulama imkânı sağlar)."
+ ip2locationio_api_key: "İsteğe bağlı. Sorgulamalar API anahtarı olmadan da çalışır, ancak günlük 1.000 sorgu ile sınırlıdır. Ücretsiz bir API anahtarı, bu sınırı aylık 50.000 sorguya çıkarır."
+ ip2locationio_block_data_center: "Barındırma sağlayıcılarından, veri merkezlerinden ve içerik dağıtım ağlarından gelen istekler engellensin mi istiyorsunuz? Bu özellik, Security planını gerektirir. Doğru/True = Evet; Yanlış/False = Hayır [Varsayılan]."
+ ip2locationio_block_proxy: "Herkese açık vekil sunuculardan ve web vekil sunucularından gelen istekler engellensin mi? Doğru/True = Evet [Varsayılan]; Yanlış/False = Hayır. Security planı hariç tutulduğunda, bu durum API'nin birleşik vekil sunucu işaretinin planınız kapsamında kapsadığı diğer her şey için de geçerlidir (Free planda Tor; Plus planı ve üzerindeki planlarda ise VPN'ler)."
+ ip2locationio_block_residential: "Konut vekil sunucularından gelen istekler engellensin mi? Bu özellik, Security planını gerektirir. Doğru/True = Evet; Yanlış/False = Hayır [Varsayılan]."
+ ip2locationio_block_tor: "Tor çıkış düğümlerinden gelen istekler engellensin mi? Bu özellik, Security planını gerektirir (diğer planlarda Tor, proxy ayarı kapsamındadır). Doğru/True = Evet [Varsayılan]; Yanlış/False = Hayır."
+ ip2locationio_block_vpn: "VPN'lerden gelen istekler engellensin mi? Bu özellik, Security planını gerektirir (Plus planı ve üzerindeki planlarda, VPN'ler proxy ayarı kapsamındadır). Doğru/True = Evet; Yanlış/False = Hayır [Varsayılan]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -376,8 +383,19 @@ config: !lazy
  verification_other: "Mümkün olduğunda diğer türdeki istekleri doğrulamak için kontroller."
  verification_search_engines: "Arama motorlarından gelen istekleri doğrulamak için kontroller."
  verification_social_media: "Sosyal medya platformlarından gelen istekleri doğrulamak için kontroller."
+ vpndetection: "VPNDetection modülü için yapılandırma (CIDRAM için VPN, Tor ve özel geçiş tespiti ile ASN ve ülke kodu sorgulama imkânı sağlar)."
+ vpndetection_api_key: "İsteğe bağlı. Sorgulamalar API anahtarı olmadan da çalışır, ancak VPN bayrağına tutarlı bir yanıt alabilmek için bir API anahtarı gereklidir (ücretsiz bir anahtar yeterlidir)."
+ vpndetection_block_hosting: "Barındırma ve veri merkezi ağlarından gelen istekler engellensin mi? Yalnızca ücretli bir anahtarla yanıtlanır. Doğru/True = Evet; Yanlış/False = Hayır [Varsayılan]."
+ vpndetection_block_relay: "iCloud Private Relay (çoğunlukla sıradan Safari kullanıcıları) gibi özel aktarıcılar üzerinden gelen istekleri engelleyin mi? Doğru/True = Evet; Yanlış/False = Hayır [Varsayılan]."
+ vpndetection_block_tor: "Tor aktarıcılarından gelen istekler engellensin mi? Doğru/True = Evet [Varsayılan]; Yanlış/False = Hayır."
+ vpndetection_block_vpn: "VPN'lerden gelen istekler engellensin mi? Doğru/True = Evet [Varsayılan]; Yanlış/False = Hayır."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "VPN işaretine yanıt alınamadığı veya sorgulamanın başarısız olduğu durumlarda, sorgu sonucunun ne kadar süreyle önbellekte tutulacağı. Varsayılan = 1 saat."
+ vpndetection_expire_good: "VPN işaretinin yanıtlandığı bir sorgulama sonucunun ne kadar süreyle önbellekte tutulacağı. Varsayılan = 1 gün."
+ vpndetection_lookup_strategy: "VPNDetection sorguları ne zaman gerçekleştirilmelidir?"
+ vpndetection_options: "Modül bir isteği engellediğinde uygulanacak CAPTCHA seçenekleri."
+ vpndetection_timeout_rl: "Sorgu sınırı aşıldığında (HTTP 429) veya API anahtarı reddedildiğinde, sorguların ne kadar süreyle askıya alınacağı. Varsayılan = 1 saat."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:
@@ -462,14 +480,14 @@ field:
   bytes: "bayt"
 hint:
  This value can be found in the dashboard for your CAPTCHA service: "Bu değer, CAPTCHA hizmetinizin kontrol panelinde bulunabilir."
-hints_asnlookup: "** ASN arama işlevini gerektirir (örneğin, IP-API veya BGPView modülü aracılığıyla)."
+hints_asnlookup: "** ASN arama işlevini gerektirir (örneğin, BGPView, IP-API, IP2Location.io veya VPNDetection modülü aracılığıyla)."
 hints_aux_stats: "Not: Yardımcı kurallar için istatistiklerin izlenip izlenemeyeceği yardımcı kurallar sayfasından kontrol edilebilir."
 hints_cause_fp: "*!! %s nedeniyle yanlış pozitiflere neden olma olasılığı yüksektir."
-hints_cclookup: "** Ülke kodu arama işlevini gerektirir (örneğin, IP-API veya BGPView modülü aracılığıyla)."
+hints_cclookup: "** Ülke kodu arama işlevini gerektirir (örneğin, BGPView, IP-API, IP2Location.io veya VPNDetection modülü aracılığıyla)."
 hints_client_hints: "!! Bu düşük entropili bir istemci ipucudur. İstemci ipuçları, henüz tüm tarayıcılarda ve büyük istemcilerde yaygın olarak desteklenmeyen yeni, deneysel bir web teknolojisidir. <em>Ayrıca bakınız: {{Links.MDN.Client hints}}.</em> İstemci ipuçları dijital parmak izi için faydalı olabilir, ancak geniş çapta desteklenmediklerinden, isteklerdeki varlıkları varsayılmamalı ve bunlara güvenilmemelidir (yani onların yokluğuna dayalı olarak engellemek kötü bir fikirdir)."
 hints_client_honour: "Müşteriye nasıl talimat verirsek verelim, müşterinin ne yapmayı seçtiği üzerinde nihai olarak hiçbir kontrole sahip olmadığımızı ve müşterinin talimatlarımızı yerine getireceğine dair sıfır garanti olduğunu unutmamak önemlidir."
 hints_default_dns:
- FAQ.: "<em><a href="{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS" hreflang="en-AU">"default_dns" için ne kullanabilirim?</a></em>"
+ FAQ.: "<em><a href=\"{{Links.CIDRAM.Docs Base Path}}readme.en.md\#user-content-WHAT_CAN_I_USE_FOR_DEFAULT_DNS\" hreflang=\"en-AU\">"default_dns" için ne kullanabilirim?</a></em>"
 hints_duration:
  SI.: "Süre, "Uluslararası Birimler Sistemi" kullanılarak tanımlanabilir. Örneğin, <strong>1d2h3min4s</strong> veya <strong>1d 2h 3min 4s</strong> bir gün, iki saat, üç dakika, dört saniye için, veya <strong>5min</strong> sadece beş dakika için."
  Açısal zaman.: "Süre, açısal zaman gösterimi kullanılarak tanımlanabilir. Örneğin, <strong>1d2°3′4″</strong> bir gün, iki saat, üç dakika, dört saniye için, veya <strong>5″</strong> sadece beş saniye için."

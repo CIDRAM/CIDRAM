@@ -627,6 +627,7 @@
 - [2026.12.13]: Calling `manuallyTrigger` without first calling `initialiseCache` would cause a fatal error; Fixed.
 - [2026.12.13]: Text captured by auxiliary rule regular expressions was inserted into rule names and block reasons without being escaped, allowing request data to inject HTML into the block page and email notifications; Fixed.
 - [2026.12.15]: At the updates page, extended description strings containing dots didn't parse properly because the dots weren't escaped; Fixed.
+- [2026.12.27]: An auxiliary rule's "Additional instructions" pointing at a non-public property (e.g., `Cache.Modified`) would cause a fatal error for any request matching the rule; Fixed (failures in additional instructions are now contained, and no longer break the request).
 
 #### Other changes.
 - [2026.12.14]: Added a new module for VPNDetection (#692).

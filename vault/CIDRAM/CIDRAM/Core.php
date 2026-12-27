@@ -8,7 +8,7 @@
  * License: GNU/GPLv2
  * @see LICENSE.txt
  *
- * This file: The CIDRAM core (last modified: 2026.12.13).
+ * This file: The CIDRAM core (last modified: 2026.12.27).
  */
 
 namespace CIDRAM\CIDRAM;
@@ -2546,7 +2546,7 @@ class Core
                                         }
                                         $ReturnImmediately = $this->auxAction($Mode, $Name, $Reason, $Target, $StatusCode, $Webhooks, $Flags, $Run);
                                         if (isset($Data['Additional instructions'])) {
-                                            $this->OperationHandler->set($this, $Data['Additional instructions'], true);
+                                            $this->auxInstructions($Data['Additional instructions']);
                                         }
                                         if ($ReturnImmediately) {
                                             return;
@@ -2591,7 +2591,7 @@ class Core
                                 }
                                 $ReturnImmediately = $this->auxAction($Mode, $Name, $Reason, $Target, $StatusCode, $Webhooks, $Flags, $Run);
                                 if (isset($Data['Additional instructions'])) {
-                                    $this->OperationHandler->set($this, $Data['Additional instructions'], true);
+                                    $this->auxInstructions($Data['Additional instructions']);
                                 }
                                 if ($ReturnImmediately) {
                                     return;
@@ -2624,7 +2624,7 @@ class Core
                     }
                     $ReturnImmediately = $this->auxAction($Mode, $Name, $Reason, $Target, $StatusCode, $Webhooks, $Flags, $Run);
                     if (isset($Data['Additional instructions'])) {
-                        $this->OperationHandler->set($this, $Data['Additional instructions'], true);
+                        $this->auxInstructions($Data['Additional instructions']);
                     }
                     if ($ReturnImmediately) {
                         return;
@@ -3300,6 +3300,25 @@ class Core
                 $Path
             )
         );
+    }
+
+    /**
+     * Applies the "Additional instructions" of an auxiliary rule.
+     *
+     * Any failure (e.g., an instruction that points at a non-public property, or that isn't a string)
+     * mustn't be allowed to break the request, because that could, for example, lock a user out of
+     * their own website if the rule happened to match their own requests.
+     *
+     * @param mixed $Instructions The instructions to apply.
+     * @return void
+     */
+    private function auxInstructions($Instructions): void
+    {
+        try {
+            $this->OperationHandler->set($this, $Instructions, true);
+        } catch (\Throwable $Error) {
+            return;
+        }
     }
 
     /**

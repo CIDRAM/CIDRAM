@@ -631,4 +631,5 @@
 #### Other changes.
 - [2026.12.14]: Added a new module for VPNDetection (#692).
 - [2026.12.15]: Added a new module for IP2Location.io (#692).
+- [2026.12.27]: Verification updated.
 - *Plus all the regular signature updates.*

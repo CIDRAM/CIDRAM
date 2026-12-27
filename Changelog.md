@@ -605,4 +605,5 @@
 - [2026.12.15]: At the updates page, extended description strings containing dots didn't parse properly because the dots weren't escaped; Fixed.
 
 #### Other changes.
+- [2026.12.27]: Verification updated.
 - *Plus all the regular signature updates.*

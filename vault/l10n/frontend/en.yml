@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: English language data for the front-end (last modified: 2026.12.18).
+# This file: English language data for the front-end (last modified: 2026.12.29).
 ##/
 
 Abuse category: !lazy
@@ -268,7 +268,7 @@ config: !lazy
  phpmailer_port: "The port number to use for outbound email. Default = 587."
  phpmailer_set_from_address: "The sender address to cite when sending email via SMTP."
  phpmailer_set_from_name: "The sender name to cite when sending email via SMTP."
- phpmailer_skip_auth_process: "Setting this directive to <code>true</code> instructs PHPMailer to skip the normal authentication process that normally occurs when sending email via SMTP. This should be avoided, because skipping this process may expose outbound email to MITM attacks, but may be necessary in cases where this process prevents PHPMailer from connecting to an SMTP server."
+ phpmailer_skip_auth_process: "Setting this directive to <code>true</code> instructs PHPMailer to skip the authentication process that normally occurs when sending email via SMTP. This should be avoided, because skipping this process may expose outbound email to MITM attacks, but may be necessary in cases where this process prevents PHPMailer from connecting to an SMTP server."
  phpmailer_smtp_auth: "This directive determines whether to authenticate SMTP sessions (should usually be left alone)."
  phpmailer_smtp_secure: "The protocol to use when sending email via SMTP (TLS or SSL)."
  phpmailer_username: "The username to use when sending email via SMTP."

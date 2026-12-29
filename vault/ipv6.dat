@@ -1,8 +1,8 @@
 # IPv6 signatures file (unwanted cloud services and non-human endpoints).
 # Canonical link to the online version of this file: https://github.com/CIDRAM/CIDRAM/blob/v4/vault/signatures/ipv6.dat
 
-# Version: 2026.348.0
-# Last modified: 2026.12.15
+# Version: 2026.362.0
+# Last modified: 2026.12.29
 
 # False positive risk (an approximate, rough estimate only):
 # Standard usage (i.e., used with standard CIDRAM features, default bypasses, etc): « [x]Low [ ]Medium [ ]High »
@@ -766,11 +766,12 @@ Tag: Inter Connects Inc
 
 # ASN 24961 ("WIIT AG").
 # Caught trying to DDoS SFS.
-# Stop Forum Spam (SFS) listings: 734.
-# Updated: 2025.08.12
+# Stop Forum Spam (SFS) listings: 8.
+# Updated: 2026.12.29
 
 2a0e:97c0:3e1::/48 Deny Cloud
 Origin: CH
+2001:678:10e8::/48 Deny Cloud
 2001:4ba0::/31 Deny Cloud
 2001:4ba3::/32 Deny Cloud
 2001:4ba4::/32 Deny Cloud
@@ -780,7 +781,6 @@ Origin: CH
 2a0a:db80:2000::/40 Deny Cloud
 2a0a:db80:8000::/40 Deny Cloud
 2a0a:db80:c000::/36 Deny Cloud
-2a0d:b700::/32 Deny Cloud
 2a0e:4680::/32 Deny Cloud
 Origin: DE
 Profile: Dedicated;Infrastructure/Transit;Tor endpoints here;Webhosting
@@ -1299,13 +1299,14 @@ Tag: Pulsant
 
 
 # ASN 51852 ("Private Layer INC").
-# Stop Forum Spam (SFS) listings: 3,096.
-# Updated: 2022.09.19 / Checked: 2025.08.13
+# Updated: 2026.12.29
 
 2a02:29b8::/32 Deny Cloud
 Origin: PA
 2a09:4d45::/32 Deny Cloud
 Origin: RU
+2a0f:dd40::/29 Deny Cloud
+Origin: SC
 Profile: Dedicated;Infrastructure/Transit;Tor endpoints here;Webhosting
 Tag: Private Layer INC
 
@@ -5235,8 +5236,7 @@ Tag: EVANZO GmbH
 
 
 # ASN 27715 ("Locaweb Servios de Internet S/A").
-# Stop Forum Spam (SFS) listings: 4.
-# Updated: 2025.08.12
+# Updated: 2025.08.12 / Checked: 2026.12.29
 
 2804:218::/32 Deny Cloud
 Origin: BR
@@ -6021,16 +6021,15 @@ Tag: Cloud Sigma
 
 
 # ASNs 52048, 60567, 202920, 203557 ("DataClub S.A").
-# Stop Forum Spam (SFS) listings: 66 (AS52048), 3 (AS60567), 3 (AS203557).
-# Updated: 2025.08.13
+# Updated: 2026.12.29
 
 2a02:4840::/47 Deny Cloud
 2a02:4840:2::/48 Deny Cloud
+2a02:4840:101::/48 Deny Cloud
 2a02:4840:200::/47 Deny Cloud
 2a02:4840:1000::/48 Deny Cloud
-Origin: LV
 2a09:d000::/48 Deny Cloud
-Origin: RU
+Origin: LV
 Profile: Dedicated;Infrastructure/Transit;Webhosting
 Tag: DataClub S.A
 
@@ -7262,8 +7261,7 @@ Tag: Namecheap, Inc
 
 
 # ASN 47674 ("NETSOLUTIONS").
-# Stop Forum Spam (SFS) listings: 34.
-# Updated: 2023.09.11 / Checked: 2025.08.14
+# Updated: 2023.09.11 / Checked: 2026.12.29
 
 2a00:1c60::/32 Deny Cloud
 Origin: PT
@@ -7318,10 +7316,9 @@ Tag: Servers.com
 
 
 # ASNs 48635, 205631 ("CLDIN B.V").
-# Stop Forum Spam (SFS) listings: 45 (AS48635).
-# Updated: 2025.08.14
+# Updated: 2026.12.29
 
-2001:678:3a4::/48 Deny Cloud
+2001:678:76c::/48 Deny Cloud
 2001:67c:28fc::/48 Deny Cloud
 2001:1460::/32 Deny Cloud
 2a00:f10::/29 Deny Cloud
@@ -7333,7 +7330,6 @@ Tag: Servers.com
 2a02:40c1::/32 Deny Cloud
 2a03:3060::/29 Deny Cloud
 2a04:1cc0::/29 Deny Cloud
-2a04:6bc0::/36 Deny Cloud
 2a05:1500::/29 Deny Cloud
 2a06:4040::/29 Deny Cloud
 2a0b:7280::/29 Deny Cloud
@@ -7517,16 +7513,6 @@ Origin: LV
 Origin: NL
 Profile: Dedicated;Webhosting;Tor endpoints here
 Tag: 3W Infra B.V
-
-
-# ASN 58073 ("YISP B.V").
-# Server farm and a source of spam and tor endpoints.
-# Updated: 2023.09.12 / Checked: 2025.08.21
-
-2a02:2a38::/32 Deny Cloud
-Origin: NL
-Profile: Tor endpoints here;Webhosting
-Tag: YISP B.V
 
 
 # ASNs 3267, 8790, 48693 ("The federal state autonomous educational
@@ -12779,13 +12765,18 @@ Profile: Infrastructure/Transit;Multiplay;Tor endpoints here;Webhosting
 Tag: ONLINE S.A.S
 
 
-# ASNs 939, 24875, 198969, 204601, 209445, 215224, 402133 ("NovoServe B.V").
+# ASNs 939, 24875, 58073, 198969, 204601, 209445, 215224, 402133 ("NovoServe B.V").
 # Brute-force, webapp, and honeypot attacks, port scans, hacking, malware, and
 # spam detected from here.
-# Updated: 2026.07.13
+# Updated: 2026.12.29
 
+2a0f:9405::/32 Deny Cloud
+Origin: GB
+2a13:4ac0:3c::/48 Deny Cloud
+Origin: LV
 2001:968::/29 Deny Cloud
 2a00:11f8::/29 Deny Cloud
+2a02:2a38::/32 Deny Cloud
 2a07:5980::/29 Deny Cloud
 Origin: NL
 2606:f180:6::/48 Deny Cloud
@@ -19626,18 +19617,9 @@ Tag: Soluciones web
 # ASN 151858 ("INTERDIGI JOINT STOCK COMPANY").
 # Brute-force, SSH, WordPress/XMLRPC, and webapp attacks, hacking, and spam
 # detected from here.
-# Stop Forum Spam (SFS) listings: 14.
-# Updated: 2025.08.21
+# Updated: 2026.12.29
 
-2001:df3:53c0::/48 Deny Cloud
-2001:df4:e40::/48 Deny Cloud
-2001:df4:5740::/48 Deny Cloud
-2400:6ea0::/48 Deny Cloud
-2400:eea0::/48 Deny Cloud
-2401:1e60::/48 Deny Cloud
 2401:2b20::/48 Deny Cloud
-2407:66c0::/48 Deny Cloud
-2407:9940::/48 Deny Cloud
 2407:f140::/48 Deny Cloud
 Origin: VN
 Profile: Restricted/Unidentifiable

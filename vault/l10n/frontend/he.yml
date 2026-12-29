@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Hebrew language data for the front-end (last modified: 2026.12.27).
+# This file: Hebrew language data for the front-end (last modified: 2026.12.29).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -268,6 +268,13 @@ config: !lazy
  general_time_format: "פורמט סימון התאריך/שעה המשמש את CIDRAM. ניתן להוסיף אפשרויות נוספות לפי בקשה."
  general_time_offset: "קיזוז אזור הזמן בדקות."
  general_timezone: "זה משמש כדי לציין את אזור הזמן לשימוש (למשל., Africa/Cairo ,America/New_York ,Asia/Tokyo ,Australia/Perth ,Europe/Berlin ,Pacific/Guam, וכו'). ציין "SYSTEM" כדי לאפשר ל-PHP לטפל בזה עבורך באופן אוטומטי."
+ ip2locationio: "תצורה עבור מודול IP2Location.io (מספק זיהוי של פרוקסי ו-Tor, וכן אפשרות לאיתור ASN וקוד מדינה עבור CIDRAM)."
+ ip2locationio_api_key: "אופציונלי. ניתן לבצע שאילתות ללא מפתח API, אך הן מוגבלות ל-1,000 ביום. מפתח API חינמי מעלה את המגבלה ל-50,000 בחודש."
+ ip2locationio_block_data_center: "האם לחסום בקשות מספקי אחסון, מרכזי נתונים ורשתות להפצת תוכן? דורש את תוכנית Security. True = כן; False = לא [סטנדרטי]."
+ ip2locationio_block_proxy: "לחסום בקשות מפרוקסי ציבוריים ומפרוקסי מבוססי-רשת? True = כן [סטנדרטי]; False = לא. ללא תוכנית ה-Security, הדבר חל גם על כל שאר המרכיבים המכוסים על ידי דגל ה-proxy המשולב ב-API עבור התוכנית שלך (Tor בתוכנית ה-Free, וכן VPN בתוכנית ה-Plus ומעלה)."
+ ip2locationio_block_residential: "לחסום בקשות שמגיעות משרתי פרוקסי ביתיים? דורש את תוכנית Security. True = כן; False = לא [סטנדרטי]."
+ ip2locationio_block_tor: "לחסום בקשות מנקודות יציאה של Tor? דורש את תוכנית Security (בתוכניות אחרות, Tor מכוסה על ידי הגדרת ה-proxy). True = כן [סטנדרטי]; False = לא."
+ ip2locationio_block_vpn: "לחסום בקשות מ-VPN? דורש את תוכנית Security (בתוכנית Plus ומעלה, שירותי VPN נכללים תחת הגדרת ה-proxy). True = כן; False = לא [סטנדרטי]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -374,8 +381,19 @@ config: !lazy
  verification_other: "בקרות לאימות סוגים אחרים של בקשות במידת האפשר."
  verification_search_engines: "בקרות לאימות בקשות ממנועי חיפוש."
  verification_social_media: "בקרות לאימות בקשות מפלטפורמות מדיה חברתית."
+ vpndetection: "תצורה עבור מודול VPNDetection (מספק זיהוי של VPN,‏ Tor וממסר פרטי, וכן מנגנון לאיתור ASN וקוד מדינה עבור CIDRAM)."
+ vpndetection_api_key: "אופציונלי. בדיקות פועלות גם ללא מפתח API, אך הזיהוי של שימוש ב-VPN מסופק באופן עקבי רק כאשר קיים מפתח (ניתן להשתמש במפתח חינמי)."
+ vpndetection_block_hosting: "לחסום בקשות מרשתות של שירותי אירוח ומרכזי נתונים? ניתן לקבל מענה רק באמצעות מפתח בתשלום. True = כן; False = לא [סטנדרטי]."
+ vpndetection_block_relay: "האם לחסום בקשות המגיעות דרך שירותי ממסר פרטיים, כגון iCloud Private Relay (המשמשים בעיקר משתמשי Safari רגילים)? True = כן; False = לא [סטנדרטי]."
+ vpndetection_block_tor: "לחסום בקשות מממסרי Tor? True = כן [סטנדרטי]; False = לא."
+ vpndetection_block_vpn: "לחסום בקשות מ-VPN? True = כן [סטנדרטי]; False = לא."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "למשך כמה זמן לשמור במטמון תוצאת בדיקה במקרים שבהם לא התקבלה תשובה לגבי דגל ה-VPN, או שהבדיקה נכשלה. סטנדרטי = שעה אחת."
+ vpndetection_expire_good: "למשך כמה זמן לשמור במטמון את תוצאת הבדיקה לגבי המועד שבו התקבלה התשובה בנוגע לדגל ה-VPN. סטנדרטי = יום אחד."
+ vpndetection_lookup_strategy: "מתי יש לבצע בדיקות VPNDetection?"
+ vpndetection_options: "אפשרויות CAPTCHA להחלה כאשר המודול חוסם בקשה."
+ vpndetection_timeout_rl: "למשך כמה זמן להשהות את ביצוע הבדיקות לאחר חריגה ממכסת הבדיקות (HTTP 429) או במקרה שבו מפתח ה-API נדחה. סטנדרטי = שעה אחת."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:

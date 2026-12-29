@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Gujarati language data for the front-end (last modified: 2026.12.27).
+# This file: Gujarati language data for the front-end (last modified: 2026.12.29).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -267,6 +267,13 @@ config: !lazy
  general_time_format: "CIDRAM દ્વારા વપરાતું તારીખ/સમય નોટેશન ફોર્મેટ. વિનંતી પર વધારાના વિકલ્પો ઉમેરી શકાય છે."
  general_time_offset: "ટાઈમઝોન મિનિટમાં ઓફસેટ."
  general_timezone: "કયા ટાઈમઝોનનો ઉપયોગ કરવો (દા.ત., Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, વગેરે). PHP ને તમારા માટે આને આપમેળે હેન્ડલ કરવા દેવા માટે "SYSTEM" નો ઉલ્લેખ કરો."
+ ip2locationio: "IP2Location.io મોડ્યુલ માટે રૂપરેખાંકન (CIDRAM માટે પ્રોક્સી અને Tor શોધવાની સુવિધા, તેમજ ASN અને દેશનો કોડ તપાસવાની સુવિધા પૂરી પાડે છે)."
+ ip2locationio_api_key: "વૈકલ્પિક. લુકઅપ્સ API કી વિના કાર્ય કરે છે, પરંતુ તે દરરોજ 1,000 સુધી મર્યાદિત છે. મફત API કી દર મહિને મર્યાદા વધારીને 50,000 કરે છે."
+ ip2locationio_block_data_center: "હોસ્ટિંગ પ્રદાતાઓ, ડેટા સેન્ટરો અને કન્ટેન્ટ ડિલિવરી નેટવર્ક્સની વિનંતીઓને અવરોધિત કરીએ? Security પ્લાનની જરૂર છે. True/સાચું = હા; False/ખોટા = ના [ડિફૉલ્ટ]."
+ ip2locationio_block_proxy: "શું પબ્લિક પ્રોક્સીઓ અને વેબ પ્રોક્સીઓ તરફથી આવતી વિનંતીઓને બ્લોક કરવી? True/સાચું = હા [ડિફૉલ્ટ]; False/ખોટા = ના. Security પ્લાન વિના, આ તે દરેક બાબતને પણ લાગુ પડે છે જેને તમારા પ્લાન માટે API નો કમ્બાઈન્ડ પ્રોક્સી ફ્લેગ આવરી લે છે (Free પ્લાન પર Tor, તેમજ Plus અને તેનાથી ઉપરના પ્લાન પર VPN)."
+ ip2locationio_block_residential: "રહેણાંક પ્રોક્સીઓ તરફથી આવતી વિનંતીઓને અવરોધિત કરીએ? Security પ્લાનની જરૂર છે. True/સાચું = હા; False/ખોટા = ના [ડિફૉલ્ટ]."
+ ip2locationio_block_tor: "Tor એક્ઝિટ નોડ્સ તરફથી આવતી વિનંતીઓને બ્લોક કરવી? Security પ્લાનની જરૂર છે (અન્ય પ્લાન્સ પર, Tor પ્રોક્સી સેટિંગ દ્વારા આવરી લેવામાં આવે છે). True/સાચું = હા [ડિફૉલ્ટ]; False/ખોટા = ના."
+ ip2locationio_block_vpn: "VPN તરફથી આવતી વિનંતીઓને અવરોધિત કરવી? Security પ્લાનની જરૂર છે (Plus પ્લાન અને તેનાથી ઉપરના પ્લાન પર, VPN પ્રોક્સી સેટિંગ દ્વારા આવરી લેવામાં આવે છે). True/સાચું = હા; False/ખોટા = ના [ડિફૉલ્ટ]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -373,8 +380,19 @@ config: !lazy
  verification_other: "જ્યાં શક્ય હોય ત્યાં અન્ય પ્રકારની વિનંતીઓ ચકાસવા માટેના નિયંત્રણો."
  verification_search_engines: "સર્ચ એન્જિનો તરફથી વિનંતીઓ ચકાસવા માટેના નિયંત્રણો."
  verification_social_media: "સોશિયલ મીડિયા પ્લેટફોર્મ પરથી વિનંતીઓ ચકાસવા માટેના નિયંત્રણો."
+ vpndetection: "VPNDetection મોડ્યુલ માટે રૂપરેખાંકન (CIDRAM માટે VPN, Tor અને પ્રાઇવેટ રિલે શોધવાની સુવિધા, તેમજ ASN અને દેશનો કોડ તપાસવાની સુવિધા પૂરી પાડે છે)."
+ vpndetection_api_key: "વૈકલ્પિક. લુકઅપ્સ API કી વિના કામ કરે છે, પરંતુ VPN ફ્લેગ અંગેની માહિતી માત્ર API કી હોય તો જ સતત અને સચોટ રીતે મળે છે (આ માટે મફત કી પણ ચાલે છે)."
+ vpndetection_block_hosting: "હોસ્ટિંગ અને ડેટાસેન્ટર નેટવર્ક્સ તરફથી વિનંતીઓ અવરોધિત કરો છો? ફક્ત પેઇડ કીથી જ જવાબ આપ્યો. True/સાચું = હા; False/ખોટા = ના [ડિફૉલ્ટ]."
+ vpndetection_block_relay: "iCloud Private Relay (મુખ્યત્વે સામાન્ય Safari વપરાશકર્તાઓ) જેવી પ્રાઇવેટ રિલે તરફથી આવતી વિનંતીઓને બ્લોક કરવી? True/સાચું = હા; False/ખોટા = ના [ડિફૉલ્ટ]."
+ vpndetection_block_tor: "Tor રિલે તરફથી આવતી વિનંતીઓને બ્લોક કરવી? True/સાચું = હા [ડિફૉલ્ટ]; False/ખોટા = ના."
+ vpndetection_block_vpn: "VPN તરફથી આવતી વિનંતીઓને અવરોધિત કરવી? True/સાચું = હા [ડિફૉલ્ટ]; False/ખોટા = ના."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "જ્યારે VPN ફ્લેગનો જવાબ ન મળ્યો હોય અથવા લુકઅપ નિષ્ફળ ગયું હોય, ત્યારે તે લુકઅપ પરિણામને કેટલા સમય સુધી કેશ કરવું જોઈએ? ડિફૉલ્ટ = ૧ કલાક."
+ vpndetection_expire_good: "VPN ફ્લેગ અંગેના લુકઅપ પરિણામને કેટલા સમય સુધી કેશ કરવું. ડિફૉલ્ટ = ૧ દિવસ."
+ vpndetection_lookup_strategy: "VPNDetection લુકઅપ્સ ક્યારે કરવા જોઈએ?"
+ vpndetection_options: "જ્યારે મોડ્યુલ કોઈ વિનંતીને અવરોધે કરે ત્યારે લાગુ કરવા માટેના CAPTCHA વિકલ્પો."
+ vpndetection_timeout_rl: "લુકઅપ મર્યાદા વટાવી ગયા પછી (HTTP 429) અથવા API કી નકારવામાં આવી હોય ત્યારે, કેટલા સમય સુધી લુકઅપ્સ સ્થગિત રાખવા. ડિફૉલ્ટ = ૧ કલાક."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:

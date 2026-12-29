@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Hindi language data for the front-end (last modified: 2026.12.27).
+# This file: Hindi language data for the front-end (last modified: 2026.12.29).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -268,6 +268,13 @@ config: !lazy
  general_time_format: "CIDRAM द्वारा इस्तेमाल की तिथियाँ प्रपत्र। अतिरिक्त विकल्प आवेदन शामिल किया जा सकता है।"
  general_time_offset: "समय क्षेत्र मिनट में ऑफसेट।"
  general_timezone: "उपयोग करने के लिए समय क्षेत्र निर्दिष्ट करता है (उदाहरण के लिए, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, आदि)। "SYSTEM" निर्दिष्ट करें कि PHP को आपके लिए यह स्वचालित रूप से संभालने दें।"
+ ip2locationio: "IP2Location.io मॉड्यूल के लिए कॉन्फ़िगरेशन (CIDRAM के लिए प्रॉक्सी और Tor डिटेक्शन के साथ-साथ ASN और कंट्री कोड लुकअप की सुविधा प्रदान करता है)।"
+ ip2locationio_api_key: "वैकल्पिक। लुकअप बिना API की के काम करते हैं, लेकिन इनकी सीमा प्रतिदिन 1,000 तक सीमित है। एक मुफ्त API की लेने पर यह सीमा बढ़कर प्रति माह 50,000 हो जाती है।"
+ ip2locationio_block_data_center: "क्या होस्टिंग प्रोवाइडर्स, डेटा सेंटर्स और कंटेंट डिलीवरी नेटवर्क्स से आने वाले अनुरोधों को ब्लॉक करें? इसके लिए Security प्लान की आवश्यकता है. True (सत्य) = हाँ; False (असत्य) = नहीं [डिफ़ॉल्ट]।"
+ ip2locationio_block_proxy: "क्या पब्लिक प्रॉक्सी और वेब प्रॉक्सी से आने वाले अनुरोधों को ब्लॉक करें? True (सत्य) = हाँ [डिफ़ॉल्ट]; False (असत्य) = नहीं। Security प्लान के बिना, यह उन अन्य सभी चीज़ों पर भी लागू होता है जिन्हें आपके प्लान के लिए API का कंबाइंड प्रॉक्सी फ़्लैग कवर करता है (Free प्लान पर Tor, और Plus प्लान या उससे ऊपर के प्लान पर VPN)।"
+ ip2locationio_block_residential: "क्या रेजिडेंशियल प्रॉक्सी से आने वाले अनुरोधों को ब्लॉक करें? इसके लिए Security प्लान की आवश्यकता है. True (सत्य) = हाँ; False (असत्य) = नहीं [डिफ़ॉल्ट]।"
+ ip2locationio_block_tor: "क्या Tor एग्जिट नोड्स से आने वाले अनुरोधों को ब्लॉक करें? इसके लिए Security प्लान की आवश्यकता है (अन्य प्लान्स में, Tor प्रॉक्सी सेटिंग के अंतर्गत आता है)। True (सत्य) = हाँ [डिफ़ॉल्ट]; False (असत्य) = नहीं।"
+ ip2locationio_block_vpn: "क्या VPN से आने वाले अनुरोधों को ब्लॉक करें? इसके लिए Security प्लान की आवश्यकता है (प्लस प्लान और उससे ऊपर के प्लान में, VPN प्रॉक्सी सेटिंग के अंतर्गत आते हैं)। True (सत्य) = हाँ; False (असत्य) = नहीं [डिफ़ॉल्ट]।"
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -374,8 +381,19 @@ config: !lazy
  verification_other: "जहां संभव हो अन्य प्रकार के अनुरोधों को सत्यापित करने के लिए नियंत्रण।"
  verification_search_engines: "खोज इंजन से अनुरोध सत्यापित करने के लिए नियंत्रण।"
  verification_social_media: "सोशल मीडिया प्लेटफॉर्म से अनुरोधों को सत्यापित करने के लिए नियंत्रण।"
+ vpndetection: "VPNDetection मॉड्यूल के लिए कॉन्फ़िगरेशन (CIDRAM के लिए VPN, Tor और प्राइवेट रिले का पता लगाने की सुविधा, साथ ही ASN और कंट्री कोड देखने की सुविधा प्रदान करता है)।"
+ vpndetection_api_key: "वैकल्पिक। लुकअप बिना API की के काम करते हैं, लेकिन VPN फ्लैग की जानकारी सही तरीके से पाने के लिए API की का होना ज़रूरी है (एक मुफ़्त API की भी चलेगी)।"
+ vpndetection_block_hosting: "क्या होस्टिंग और डेटासेंटर नेटवर्क से आने वाले अनुरोधों को ब्लॉक करना है? इसका जवाब केवल पेड की के साथ मिलेगा। True (सत्य) = हाँ; False (असत्य) = नहीं [डिफ़ॉल्ट]।"
+ vpndetection_block_relay: "क्या iCloud प्राइवेट रिले (मुख्य रूप से सामान्य Safari उपयोगकर्ताओं) जैसे प्राइवेट रिले से आने वाले अनुरोधों को ब्लॉक करें? True (सत्य) = हाँ; False (असत्य) = नहीं [डिफ़ॉल्ट]।"
+ vpndetection_block_tor: "क्या Tor रिले से आने वाले अनुरोधों को ब्लॉक करें? True (सत्य) = हाँ [डिफ़ॉल्ट]; False (असत्य) = नहीं।"
+ vpndetection_block_vpn: "क्या VPN से आने वाले अनुरोधों को ब्लॉक करें? True (सत्य) = हाँ [डिफ़ॉल्ट]; False (असत्य) = नहीं।"
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "जब VPN फ़्लैग का कोई जवाब न मिला हो या लुकअप विफल हो गया हो, तो उस स्थिति में लुकअप परिणाम को कितने समय तक कैश करके रखना चाहिए। डिफ़ॉल्ट = 1 घंटा।"
+ vpndetection_expire_good: "VPN फ़्लैग के जवाब वाले लुकअप रिज़ल्ट को कितने समय तक कैश करके रखना है। डिफ़ॉल्ट = 1 दिन।"
+ vpndetection_lookup_strategy: "VPNDetection लुकअप कब किए जाने चाहिए?"
+ vpndetection_options: "जब मॉड्यूल किसी अनुरोध को रोकता है, तो लागू किए जाने वाले CAPTCHA विकल्प।"
+ vpndetection_timeout_rl: "लुकअप लिमिट पार हो जाने (HTTP 429) या API की अस्वीकार कर दिए जाने के बाद, कितने समय तक लुकअप को सस्पेंड रखना चाहिए। डिफ़ॉल्ट = 1 घंटा।"
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:

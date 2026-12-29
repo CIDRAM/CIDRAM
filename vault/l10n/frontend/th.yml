@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Thai language data for the front-end (last modified: 2026.12.27).
+# This file: Thai language data for the front-end (last modified: 2026.12.29).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -268,6 +268,13 @@ config: !lazy
  general_time_format: "รูปแบบสัญกรณ์สำหรับวันและเวลาใช้โดย CIDRAM. ตัวเลือกเพิ่มเติมอาจเพิ่มเมื่อมีการร้องขอ."
  general_time_offset: "เขตเวลาชดเชยในนาที."
  general_timezone: "ใช้เพื่อระบุเขตเวลาที่จะใช้ (เช่น., Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, ฯลฯ). ระบุ "SYSTEM" เพื่อให้ PHP จัดการสิ่งนี้ให้คุณโดยอัตโนมัติ."
+ ip2locationio: "การกำหนดค่าสำหรับโมดูล IP2Location.io (มีฟังก์ชันสำหรับตรวจจับพร็อกซีและ Tor รวมถึงบริการตรวจสอบ ASN และรหัสประเทศสำหรับ CIDRAM)."
+ ip2locationio_api_key: "ไม่จำเป็น. การสืบค้นสามารถทำได้โดยไม่ต้องใช้ API key แต่จะจำกัดจำนวนไว้ที่ 1,000 ครั้งต่อวัน หากใช้ API key แบบฟรี จะสามารถเพิ่มขีดจำกัดเป็น 50,000 ครั้งต่อเดือนได้."
+ ip2locationio_block_data_center: "บล็อกคำขอที่มาจากผู้ให้บริการโฮสติ้ง ศูนย์ข้อมูล และเครือข่ายนำส่งเนื้อหาหรือไม่? จำเป็นต้องใช้แผน Security. True = ใช่. False = ไม่ [ค่าเริ่มต้น]."
+ ip2locationio_block_proxy: "บล็อกคำขอจากพร็อกซีสาธารณะและเว็บพร็อกซีหรือไม่? True = ใช่ [ค่าเริ่มต้น]. False = ไม่. หากไม่มีแผน Security เงื่อนไขนี้จะครอบคลุมถึงสิ่งอื่น ๆ ทั้งหมดที่อยู่ภายใต้การตั้งค่าพร็อกซีของ API สำหรับแผนของคุณด้วย (ได้แก่ Tor ในแผน Free รวมถึง VPN ในแผน Plus ขึ้นไป)."
+ ip2locationio_block_residential: "บล็อกคำขอจากพร็อกซีที่อยู่อาศัยหรือไม่? จำเป็นต้องใช้แผน Security. True = ใช่. False = ไม่ [ค่าเริ่มต้น]."
+ ip2locationio_block_tor: "บล็อกคำขอจากโหนดทางออกของ Tor หรือไม่? จำเป็นต้องใช้แผน Security (สำหรับแผนบริการอื่น ๆ Tor จะอยู่ภายใต้การตั้งค่าพร็อกซี). True = ใช่ [ค่าเริ่มต้น]. False = ไม่."
+ ip2locationio_block_vpn: "บล็อกคำขอจาก VPN หรือไม่? จำเป็นต้องใช้แผน Security (สำหรับแผน Plus ขึ้นไป การใช้งาน VPN จะอยู่ภายใต้การตั้งค่าพร็อกซี). True = ใช่. False = ไม่ [ค่าเริ่มต้น]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -374,8 +381,19 @@ config: !lazy
  verification_other: "การควบคุมสำหรับสอบคำขอประเภทอื่นๆ ที่เป็นไปได้."
  verification_search_engines: "การควบคุมสำหรับการตรวจสอบคำขอจากเครื่องมือค้นหา."
  verification_social_media: "การควบคุมสำหรับการตรวจสอบคำขอจากแพลตฟอร์มโซเชียลมีเดีย."
+ vpndetection: "การกำหนดค่าสำหรับโมดูล VPNDetection (มีฟังก์ชันสำหรับตรวจจับ VPN, Tor และรีเลย์ส่วนตัวรวมถึงเครื่องมือสำหรับตรวจสอบ ASN และรหัสประเทศสำหรับ CIDRAM)."
+ vpndetection_api_key: "ไม่จำเป็น. การตรวจสอบข้อมูลสามารถทำได้โดยไม่ต้องใช้คีย์ API แต่การระบุสถานะ VPN จะให้ผลลัพธ์ที่แม่นยำสม่ำเสมอก็ต่อเมื่อมีการใช้คีย์ API เท่านั้น (สามารถใช้คีย์แบบฟรีได้)."
+ vpndetection_block_hosting: "ต้องการบล็อกคำขอจากเครือข่ายโฮสติ้งและศูนย์ข้อมูลใช่หรือไม่? คำตอบสำหรับเรื่องนี้มีให้เฉพาะผู้ที่ใช้คีย์แบบเสียค่าบริการเท่านั้น. True = ใช่. False = ไม่ [ค่าเริ่มต้น]."
+ vpndetection_block_relay: "บล็อกคำขอที่มาจากบริการส่งต่อข้อมูลส่วนตัวเช่น iCloud Private Relay (ซึ่งส่วนใหญ่เป็นผู้ใช้งาน Safari ทั่วไป) หรือไม่? True = ใช่. False = ไม่ [ค่าเริ่มต้น]."
+ vpndetection_block_tor: "บล็อกคำขอจากโหนดรีเลย์ของ Torหรือไม่? True = ใช่ [ค่าเริ่มต้น]. False = ไม่."
+ vpndetection_block_vpn: "บล็อกคำขอจาก VPN หรือไม่? True = ใช่ [ค่าเริ่มต้น]. False = ไม่."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "ระยะเวลาในการแคชผลลัพธ์การตรวจสอบ ในกรณีที่ไม่ได้รับคำตอบเกี่ยวกับสถานะ VPN หรือการตรวจสอบล้มเหลว. ค่าเริ่มต้น = 1 ชั่วโมง."
+ vpndetection_expire_good: "ควรเก็บผลลัพธ์การตรวจสอบสถานะ VPN ไว้ในแคชเป็นเวลานานเท่าใด. ค่าเริ่มต้น = 1 วัน."
+ vpndetection_lookup_strategy: "ควรดำเนินการตรวจสอบด้วย VPNDetection เมื่อใด?"
+ vpndetection_options: "ตัวเลือก CAPTCHA ที่จะนำมาใช้เมื่อโมดูลบล็อกคำขอ."
+ vpndetection_timeout_rl: "ระยะเวลาที่จะระงับการเรียกใช้งานหลังจากเกินขีดจำกัดที่กำหนดไว้ (HTTP 429) หรือในกรณีที่คีย์ API ถูกปฏิเสธการใช้งาน. ค่าเริ่มต้น = 1 ชั่วโมง."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:

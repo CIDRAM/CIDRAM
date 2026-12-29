@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Tamil language data for the front-end (last modified: 2026.12.27).
+# This file: Tamil language data for the front-end (last modified: 2026.12.29).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -270,6 +270,10 @@ config: !lazy
  ip2locationio: "IP2Location.io தொகுதிக்கான உள்ளமைவு (CIDRAM-க்காக ப்ராக்ஸி மற்றும் Tor கண்டறிதல், அத்துடன் ASN மற்றும் நாட்டு குறியீடு தேடல் வசதி ஆகியவற்றை வழங்குகிறது)."
  ip2locationio_api_key: "இது விருப்பத்திற்குரியது. API சாவி இல்லாமலேயே தேடல்களைச் செய்ய முடியும், ஆனால் ஒரு நாளைக்கு 1,000 தேடல்கள் மட்டுமே அனுமதிக்கப்படும். இலவச API சாவியைப் பெற்றால், இந்த வரம்பு மாதத்திற்கு 50,000 தேடல்கள் வரை உயரும்."
  ip2locationio_block_data_center: "ஹோஸ்டிங் வழங்குநர்கள், தரவு மையங்கள் மற்றும் உள்ளடக்க விநியோக வலைப்பின்னல்களிலிருந்து வரும் கோரிக்கைகளைத் தடுக்க வேண்டுமா? இதற்கு Security திட்டம் தேவைப்படுகிறது. True (உண்மை) = ஆம்; False (தவறான) = இல்லை [இயல்புநிலை]."
+ ip2locationio_block_proxy: "பொது ப்ராக்ஸிகள் மற்றும் வலை ப்ராக்ஸிகளிலிருந்து வரும் கோரிக்கைகளைத் தடுப்பதா? True (உண்மை) = ஆம் [இயல்புநிலை]; False (தவறான) = இல்லை. Security திட்டம் இல்லையெனில், உங்கள் திட்டத்திற்கு API-ன் ஒருங்கிணைந்த ப்ராக்ஸி கொடி மூலம் உள்ளடக்கப்பட்ட மற்ற அனைத்து அம்சங்களுக்கும் இது பொருந்தும் (Free திட்டத்தில் Tor, மற்றும் Plus திட்டம் அல்லது அதற்கு மேற்பட்ட திட்டங்களில் VPN-கள்)."
+ ip2locationio_block_residential: "ரெசிடென்ஷியல் ப்ராக்ஸிகளிடமிருந்து வரும் கோரிக்கைகளைத் தடுப்பதா? இதற்கு Security திட்டம் தேவைப்படுகிறது. True (உண்மை) = ஆம்; False (தவறான) = இல்லை [இயல்புநிலை]."
+ ip2locationio_block_tor: "Tor வெளியேறும் முனையங்களிலிருந்து வரும் கோரிக்கைகளைத் தடுக்கவா? இதற்கு Security திட்டம் தேவைப்படுகிறது (பிற திட்டங்களில், Tor ஆனது ப்ராக்ஸி அமைப்பின் கீழ் உள்ளடங்கும்.). True (உண்மை) = ஆம் [இயல்புநிலை]; False (தவறான) = இல்லை."
+ ip2locationio_block_vpn: "VPN-களிலிருந்து வரும் கோரிக்கைகளைத் தடுக்கவா? இதற்கு Security திட்டம் தேவைப்படுகிறது (Plus திட்டம் மற்றும் அதற்கு மேற்பட்ட திட்டங்களில், VPN-கள் ப்ராக்ஸி அமைப்பின் கீழ் வருகின்றன). True (உண்மை) = ஆம்; False (தவறான) = இல்லை [இயல்புநிலை]."
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -376,8 +380,19 @@ config: !lazy
  verification_other: "முடிந்தவரை பிற வகையான கோரிக்கைகளைச் சரிபார்ப்பதற்கான கட்டுப்பாட்டு வழிமுறை."
  verification_search_engines: "தேடுபொறிகளில் இருந்து கோரிக்கைகளை சரிபார்ப்பதற்கான கட்டுப்பாட்டு வழிமுறை."
  verification_social_media: "சமூக ஊடக தளங்களில் இருந்து கோரிக்கைகளை சரிபார்ப்பதற்கான கட்டுப்பாட்டு வழிமுறை."
+ vpndetection: "VPNDetection தொகுதிக்கான உள்ளமைவு (CIDRAM-க்காக VPN, Tor மற்றும் பிரைவேட் ரிலே ஆகியவற்றைக் கண்டறியும் வசதியையும், அத்துடன் ASN மற்றும் நாட்டு குறியீட்டை கண்டறியும் வசதியையும் வழங்குகிறது)."
+ vpndetection_api_key: "இது விருப்பத்திற்குரியது. API சாவி இல்லாமலேயே தேடல்களைச் செய்ய முடியும், ஆனால் VPN குறித்த குறியீடு சரியாகக் கிடைக்க வேண்டுமானால், API சாவி கட்டாயம் தேவைப்படும் (இலவசச் சாவியே போதுமானது)."
+ vpndetection_block_hosting: "ஹோஸ்டிங் மற்றும் தரவு மைய நெட்வொர்க்குகளிலிருந்து வரும் கோரிக்கைகளைத் தடுப்பதா? கட்டணத் திறவுகோல் இருந்தால் மட்டுமே பதிலளிக்கப்படும். True (உண்மை) = ஆம்; False (தவறான) = இல்லை [இயல்புநிலை]."
+ vpndetection_block_relay: "iCloud Private Relay (பெரும்பாலும் சாதாரண Safari பயனர்கள்) போன்ற பிரைவேட் ரிலே சேவைகளிலிருந்து வரும் கோரிக்கைகளைத் தடுக்க வேண்டுமா? True (உண்மை) = ஆம்; False (தவறான) = இல்லை [இயல்புநிலை]."
+ vpndetection_block_tor: "Tor ரிலேக்களிலிருந்து வரும் கோரிக்கைகளைத் தடுக்கவா? True (உண்மை) = ஆம் [இயல்புநிலை]; False (தவறான) = இல்லை."
+ vpndetection_block_vpn: "VPN-களிலிருந்து வரும் கோரிக்கைகளைத் தடுக்கவா? True (உண்மை) = ஆம் [இயல்புநிலை]; False (தவறான) = இல்லை."
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "VPN கொடி குறித்த பதில் கிடைக்காதபோது அல்லது தேடல் தோல்வியுற்றபோது, ​​அந்தத் தேடல் முடிவை எவ்வளவு காலத்திற்குத் தற்காலிகச் சேமிப்பில் வைத்திருக்க வேண்டும்? இயல்புநிலை = 1 மணிநேரம்."
+ vpndetection_expire_good: "VPN கொடி குறித்த தேடல் முடிவை எவ்வளவு காலத்திற்குத் தற்காலிகச் சேமிப்பில் வைத்திருக்க வேண்டும். இயல்புநிலை = 1 நாள்."
+ vpndetection_lookup_strategy: "VPNDetection தேடல்களை எப்போது மேற்கொள்ள வேண்டும்?"
+ vpndetection_options: "தொகுதி ஒரு கோரிக்கையைத் தடுக்கும்போது பயன்படுத்த வேண்டிய CAPTCHA விருப்பங்கள்."
+ vpndetection_timeout_rl: "தேடல் வரம்பு மீறப்பட்ட பிறகு (HTTP 429) அல்லது API விசை நிராகரிக்கப்பட்ட பிறகு, எவ்வளவு காலத்திற்குத் தேடல்களை இடைநிறுத்தி வைக்க வேண்டும். இயல்புநிலை = 1 மணிநேரம்."
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:

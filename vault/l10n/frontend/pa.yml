@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Punjabi language data for the front-end (last modified: 2026.12.27).
+# This file: Punjabi language data for the front-end (last modified: 2026.12.29).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -267,6 +267,13 @@ config: !lazy
  general_time_format: "CIDRAM ਦੁਆਰਾ ਵਰਤਿਆ ਜਾਣ ਵਾਲਾ ਮਿਤੀ/ਸਮਾਂ ਨੋਟੇਸ਼ਨ ਫਾਰਮੈਟ। ਬੇਨਤੀ ਕਰਨ 'ਤੇ ਵਾਧੂ ਵਿਕਲਪ ਸ਼ਾਮਲ ਕੀਤੇ ਜਾ ਸਕਦੇ ਹਨ।"
  general_time_offset: "ਟਾਈਮ ਜ਼ੋਨ ਮਿੰਟਾਂ ਵਿੱਚ ਔਫਸੈੱਟ।"
  general_timezone: "ਇਹ ਵਰਤਣ ਲਈ ਸਮਾਂ ਖੇਤਰ ਨਿਰਧਾਰਤ ਕਰਨ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ (ਉਦਾਹਰਨ ਲਈ, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, ਆਦਿ)। PHP ਨੂੰ ਤੁਹਾਡੇ ਲਈ ਇਸਨੂੰ ਆਪਣੇ ਆਪ ਸੰਭਾਲਣ ਦੇਣ ਲਈ "SYSTEM" ਨਿਸ਼ਚਿਤ ਕਰੋ।"
+ ip2locationio: "IP2Location.io ਮੋਡੀਊਲ ਲਈ ਕੌਂਫਿਗਰੇਸ਼ਨ (CIDRAM ਲਈ ਪ੍ਰੌਕੀ ਅਤੇ Tor ਦੀ ਪਛਾਣ ਕਰਨ ਦੇ ਨਾਲ-ਨਾਲ, ASN ਅਤੇ ਦੇਸ਼ ਕੋਡ ਦੀ ਜਾਣਕਾਰੀ ਲੱਭਣ ਦੀ ਸਹੂਲਤ ਪ੍ਰਦਾਨ ਕਰਦਾ ਹੈ)।"
+ ip2locationio_api_key: "ਵਿਕਲਪਿਕ। ਲੁੱਕਅੱਪ ਬਿਨਾਂ API ਕੁੰਜੀ ਦੇ ਕੰਮ ਕਰਦੇ ਹਨ, ਪਰ ਇਹ ਪ੍ਰਤੀ ਦਿਨ 1,000 ਤੱਕ ਸੀਮਤ ਹਨ। ਇੱਕ ਮੁਫ਼ਤ API ਕੁੰਜੀ ਇਸ ਸੀਮਾ ਨੂੰ ਵਧਾ ਕੇ ਪ੍ਰਤੀ ਮਹੀਨਾ 50,000 ਕਰ ਦਿੰਦੀ ਹੈ।"
+ ip2locationio_block_data_center: "ਕੀ ਹੋਸਟਿੰਗ ਪ੍ਰੋਵਾਈਡਰਾਂ, ਡਾਟਾ ਸੈਂਟਰਾਂ ਅਤੇ ਕੰਟੈਂਟ ਡਿਲੀਵਰੀ ਨੈੱਟਵਰਕਾਂ ਤੋਂ ਆਉਣ ਵਾਲੀਆਂ ਬੇਨਤੀਆਂ ਨੂੰ ਬਲੌਕ ਕਰਨਾ ਹੈ? Security ਪਲਾਨ ਦੀ ਲੋੜ ਹੈ। True = ਹਾਂ; False = ਨਹੀਂ [ਡਿਫਾਲਟ]।"
+ ip2locationio_block_proxy: "ਕੀ ਜਨਤਕ ਪ੍ਰੌਕਸੀਆਂ ਅਤੇ ਵੈੱਬ ਪ੍ਰੌਕਸੀਆਂ ਤੋਂ ਬੇਨਤੀਆਂ ਨੂੰ ਬਲੌਕ ਕਰਨਾ ਹੈ? True = ਹਾਂ [ਡਿਫਾਲਟ]; False = ਨਹੀਂ। Security ਪਲਾਨ ਤੋਂ ਬਿਨਾਂ, ਇਹ ਉਸ ਹਰ ਚੀਜ਼ 'ਤੇ ਵੀ ਲਾਗੂ ਹੁੰਦਾ ਹੈ ਜੋ ਤੁਹਾਡੇ ਪਲਾਨ ਲਈ API ਦੇ ਸੰਯੁਕਤ ਪ੍ਰੌਕਸੀ ਫਲੈਗ ਦੇ ਅਧੀਨ ਆਉਂਦੀ ਹੈ (Free ਪਲਾਨ 'ਤੇ Tor, ਅਤੇ ਨਾਲ ਹੀ Plus ਪਲਾਨ ਅਤੇ ਇਸ ਤੋਂ ਉੱਪਰਲੇ ਪਲਾਨਾਂ 'ਤੇ VPN)।"
+ ip2locationio_block_residential: "ਰਿਹਾਇਸ਼ੀ ਪ੍ਰੌਕਸੀਆਂ ਤੋਂ ਬੇਨਤੀਆਂ ਨੂੰ ਬਲੌਕ ਕਰਨਾ ਹੈ? Security ਪਲਾਨ ਦੀ ਲੋੜ ਹੈ। True = ਹਾਂ; False = ਨਹੀਂ [ਡਿਫਾਲਟ]।"
+ ip2locationio_block_tor: "ਕੀ Tor ਐਗਜ਼ਿਟ ਨੋਡਾਂ ਤੋਂ ਆਉਣ ਵਾਲੀਆਂ ਬੇਨਤੀਆਂ ਨੂੰ ਬਲੌਕ ਕਰਨਾ ਹੈ? Security ਪਲਾਨ ਦੀ ਲੋੜ ਹੈ (ਹੋਰ ਯੋਜਨਾਵਾਂ 'ਤੇ, Tor ਪ੍ਰੌਕਸੀ ਸੈਟਿੰਗ ਦੇ ਅਧੀਨ ਆਉਂਦਾ ਹੈ)। True = ਹਾਂ [ਡਿਫਾਲਟ]; False = ਨਹੀਂ।"
+ ip2locationio_block_vpn: "ਕੀ VPN ਤੋਂ ਆਉਣ ਵਾਲੀਆਂ ਬੇਨਤੀਆਂ ਨੂੰ ਬਲੌਕ ਕਰਨਾ ਹੈ? Security ਪਲਾਨ ਦੀ ਲੋੜ ਹੈ (Plus ਪਲਾਨ ਅਤੇ ਇਸ ਤੋਂ ਉੱਪਰਲੇ ਪਲਾਨਾਂ 'ਤੇ, VPN ਪ੍ਰੌਕਸੀ ਸੈਟਿੰਗ ਦੇ ਅਧੀਨ ਆਉਂਦੇ ਹਨ)। True = ਹਾਂ; False = ਨਹੀਂ [ਡਿਫਾਲਟ]।"
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -373,8 +380,19 @@ config: !lazy
  verification_other: "ਜਿੱਥੇ ਵੀ ਸੰਭਵ ਹੋਵੇ, ਹੋਰ ਕਿਸਮ ਦੀਆਂ ਬੇਨਤੀਆਂ ਦੀ ਪੁਸ਼ਟੀ ਕਰਨ ਲਈ ਨਿਯੰਤਰਣ।"
  verification_search_engines: "ਖੋਜ ਇੰਜਣਾਂ ਤੋਂ ਬੇਨਤੀਆਂ ਦੀ ਪੁਸ਼ਟੀ ਕਰਨ ਲਈ ਨਿਯੰਤਰਣ।"
  verification_social_media: "ਸੋਸ਼ਲ ਮੀਡੀਆ ਪਲੇਟਫਾਰਮਾਂ ਤੋਂ ਬੇਨਤੀਆਂ ਦੀ ਪੁਸ਼ਟੀ ਕਰਨ ਲਈ ਨਿਯੰਤਰਣ।"
+ vpndetection: "VPNDetection ਮੋਡੀਊਲ ਲਈ ਕੌਂਫਿਗਰੇਸ਼ਨ (CIDRAM ਲਈ VPN, Tor ਅਤੇ ਪ੍ਰਾਈਵੇਟ ਰਿਲੇਅ ਦੀ ਪਛਾਣ ਕਰਨ ਦੇ ਨਾਲ-ਨਾਲ, ASN ਅਤੇ ਦੇਸ਼ ਕੋਡ ਦੀ ਜਾਂਚ ਕਰਨ ਦੀ ਸਹੂਲਤ ਪ੍ਰਦਾਨ ਕਰਦਾ ਹੈ)।"
+ vpndetection_api_key: "ਵਿਕਲਪਿਕ। ਲੁੱਕਅੱਪ ਬਿਨਾਂ API ਕੁੰਜੀ ਦੇ ਕੰਮ ਕਰਦੇ ਹਨ, ਪਰ VPN ਫਲੈਗ ਬਾਰੇ ਸਹੀ ਅਤੇ ਨਿਰੰਤਰ ਜਾਣਕਾਰੀ ਸਿਰਫ਼ API ਕੁੰਜੀ ਹੋਣ 'ਤੇ ਹੀ ਮਿਲਦੀ ਹੈ (ਇਸ ਲਈ ਇੱਕ ਮੁਫ਼ਤ ਕੁੰਜੀ ਵੀ ਕਾਫ਼ੀ ਹੈ)।"
+ vpndetection_block_hosting: "ਕੀ ਹੋਸਟਿੰਗ ਅਤੇ ਡੇਟਾਸੈਂਟਰ ਨੈੱਟਵਰਕਾਂ ਤੋਂ ਆਉਣ ਵਾਲੀਆਂ ਬੇਨਤੀਆਂ ਨੂੰ ਬਲੌਕ ਕਰਨਾ ਹੈ? ਇਸ ਦਾ ਜਵਾਬ ਸਿਰਫ਼ ਪੇਡ ਕੁੰਜੀ ਨਾਲ ਹੀ ਮਿਲਦਾ ਹੈ। True = ਹਾਂ; False = ਨਹੀਂ [ਡਿਫਾਲਟ]।"
+ vpndetection_block_relay: "ਕੀ iCloud Private Relay ਵਰਗੀਆਂ ਨਿੱਜੀ ਰੀਲੇਅ (ਜੋ ਮੁੱਖ ਤੌਰ 'ਤੇ ਆਮ Safari ਵਰਤੋਂਕਾਰਾਂ ਦੁਆਰਾ ਵਰਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ) ਤੋਂ ਆਉਣ ਵਾਲੀਆਂ ਬੇਨਤੀਆਂ ਨੂੰ ਬਲੌਕ ਕੀਤਾ ਜਾਵੇ? True = ਹਾਂ; False = ਨਹੀਂ [ਡਿਫਾਲਟ]।"
+ vpndetection_block_tor: "Tor ਰੀਲੇਅ ਤੋਂ ਬੇਨਤੀਆਂ ਨੂੰ ਬਲੌਕ ਕਰਨਾ ਹੈ? True = ਹਾਂ [ਡਿਫਾਲਟ]; False = ਨਹੀਂ।"
+ vpndetection_block_vpn: "ਕੀ VPN ਤੋਂ ਆਉਣ ਵਾਲੀਆਂ ਬੇਨਤੀਆਂ ਨੂੰ ਬਲੌਕ ਕਰਨਾ ਹੈ? True = ਹਾਂ [ਡਿਫਾਲਟ]; False = ਨਹੀਂ।"
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "ਜਦੋਂ VPN ਫਲੈਗ ਬਾਰੇ ਕੋਈ ਜਵਾਬ ਨਹੀਂ ਮਿਲਿਆ ਜਾਂ ਖੋਜ ਅਸਫਲ ਰਹੀ, ਤਾਂ ਅਜਿਹੇ ਖੋਜ ਨਤੀਜੇ ਨੂੰ ਕਿੰਨੀ ਦੇਰ ਤੱਕ ਕੈਸ਼ ਕਰਕੇ ਰੱਖਣਾ ਚਾਹੀਦਾ ਹੈ? ਡਿਫਾਲਟ = 1 ਘੰਟਾ।"
+ vpndetection_expire_good: "VPN ਫਲੈਗ ਬਾਰੇ ਮਿਲੇ ਜਵਾਬ ਦੇ ਖੋਜ ਨਤੀਜੇ ਨੂੰ ਕਿੰਨੀ ਦੇਰ ਤੱਕ ਕੈਸ਼ ਕਰਕੇ ਰੱਖਣਾ ਹੈ। ਡਿਫਾਲਟ = 1 ਦਿਨ।"
+ vpndetection_lookup_strategy: "VPNDetection ਖੋਜਾਂ ਕਦੋਂ ਕੀਤੀਆਂ ਜਾਣੀਆਂ ਚਾਹੀਦੀਆਂ ਹਨ?"
+ vpndetection_options: "ਜਦੋਂ ਮੋਡੀਊਲ ਕਿਸੇ ਬੇਨਤੀ ਨੂੰ ਰੋਕਦਾ ਹੈ, ਤਾਂ ਲਾਗੂ ਕਰਨ ਲਈ CAPTCHA ਵਿਕਲਪ।"
+ vpndetection_timeout_rl: "ਜਦੋਂ ਖੋਜ ਸੀਮਾ ਪਾਰ ਹੋ ਜਾਵੇ (HTTP 429) ਜਾਂ API ਕੁੰਜੀ ਨੂੰ ਅਸਵੀਕਾਰ ਕਰ ਦਿੱਤਾ ਜਾਵੇ, ਤਾਂ ਕਿੰਨੀ ਦੇਰ ਲਈ ਖੋਜਾਂ ਨੂੰ ਮੁਅੱਤਲ ਰੱਖਣਾ ਚਾਹੀਦਾ ਹੈ। ਡਿਫਾਲਟ = 1 ਘੰਟਾ।"
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:

@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Bangla language data for the front-end (last modified: 2026.12.27).
+# This file: Bangla language data for the front-end (last modified: 2026.12.29).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -269,6 +269,12 @@ config: !lazy
  general_time_offset: "টাইমজোন মিনিটে অফসেট।"
  general_timezone: "ব্যবহারের সময় অঞ্চল নির্দিষ্ট করে (যেমন, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, ইত্যাদি)। আপনার জন্য স্বয়ংক্রিয়ভাবে PHP এটি পরিচালনা করতে "SYSTEM" নির্দিষ্ট করুন।"
  ip2locationio: "IP2Location.io মডিউলের জন্য কনফিগারেশন (CIDRAM-এর জন্য প্রক্সি ও টর শনাক্তকরণ, এবং সেই সাথে ASN ও কান্ট্রি কোড খোঁজার সুবিধা প্রদান করে)।"
+ ip2locationio_api_key: "ঐচ্ছিক। API কি ছাড়াও লুকআপ করা যায়, তবে সেক্ষেত্রে প্রতিদিন সর্বোচ্চ ১,০০০টি লুকআপের সীমাবদ্ধতা থাকে। একটি ফ্রি API কি ব্যবহার করলে এই সীমা বেড়ে প্রতি মাসে ৫০,০০০ পর্যন্ত হয়।"
+ ip2locationio_block_data_center: "হোস্টিং প্রোভাইডার, ডেটা সেন্টার এবং কন্টেন্ট ডেলিভারি নেটওয়ার্ক থেকে আসা অনুরোধগুলো কি ব্লক করবেন? Security প্ল্যান প্রয়োজন। True = হাঁ; False = না [ডিফল্ট]।"
+ ip2locationio_block_proxy: "পাবলিক প্রক্সি এবং ওয়েব প্রক্সি থেকে আসা অনুরোধগুলো কি ব্লক করবেন? True = হাঁ [ডিফল্ট]; False = না। Security প্ল্যানটি না থাকলে, API-এর যৌথ প্রক্সি ফ্ল্যাগটি আপনার প্ল্যানের ক্ষেত্রে যা যা কভার করে (যেমন Free প্ল্যানের ক্ষেত্রে Tor, অথবা Plus ও তার ওপরের প্ল্যানগুলোর ক্ষেত্রে VPN) সেগুলোর সবকিছুর জন্যই এই বিষয়টি প্রযোজ্য হবে।"
+ ip2locationio_block_residential: "রেসিডেন্সিয়াল প্রক্সি থেকে আসা অনুরোধগুলো কি ব্লক করবেন? Security প্ল্যান প্রয়োজন। True = হাঁ; False = না [ডিফল্ট]।"
+ ip2locationio_block_tor: "Tor এক্সিট নোড থেকে আসা অনুরোধগুলো কি ব্লক করা হবে? Security প্ল্যান প্রয়োজন (অন্যান্য প্ল্যানের ক্ষেত্রে, প্রক্সি সেটিংসের মাধ্যমে Tor অন্তর্ভুক্ত থাকে)। True = হাঁ [ডিফল্ট]; False = না।"
+ ip2locationio_block_vpn: "VPN থেকে আসা অনুরোধগুলো কি ব্লক করবেন? Security প্ল্যান প্রয়োজন (Plus প্ল্যান এবং তার ওপরের প্ল্যানগুলোতে, VPN-এর বিষয়টি প্রক্সি সেটিংসের আওতাভুক্ত থাকে)। True = হাঁ; False = না [ডিফল্ট]।"
  ip2locationio_blocked_asns: *ConfigBlockedASNs
  ip2locationio_blocked_ccs: *ConfigBlockedCCs
  ip2locationio_whitelisted_asns: *ConfigWhitelistedASNs
@@ -375,9 +381,19 @@ config: !lazy
  verification_other: "যেখানে সম্ভব অন্য ধরনের অনুরোধ যাচাই করার জন্য নিয়ন্ত্রণ।"
  verification_search_engines: "সার্চ ইঞ্জিন থেকে অনুরোধ যাচাই করার জন্য নিয়ন্ত্রণ।"
  verification_social_media: "সোশ্যাল মিডিয়া প্ল্যাটফর্ম থেকে অনুরোধ যাচাই করার জন্য নিয়ন্ত্রণ।"
- vpndetection: "Configuration মডিউলের জন্য কনফিগারেশন (provides VPN, Tor, and private relay detection, as well as an ASN and country code lookup facility for CIDRAM)।"
+ vpndetection: "Configuration মডিউলের জন্য কনফিগারেশন (CIDRAM-এর জন্য এটি VPN, Tor এবং প্রাইভেট রিলে শনাক্তকরণের পাশাপাশি ASN ও কান্ট্রি কোড খোঁজার সুবিধা প্রদান করে)।"
+ vpndetection_api_key: "ঐচ্ছিক। লুকআপগুলো API কি ছাড়াই কাজ করে, তবে VPN ফ্ল্যাগটির ক্ষেত্রে নির্ভরযোগ্য ফলাফল পেতে হলে একটি API কি থাকা প্রয়োজন (বিনামূল্যে পাওয়া কি-ই যথেষ্ট)।"
+ vpndetection_block_hosting: "হোস্টিং এবং ডেটাসেন্টার নেটওয়ার্ক থেকে আসা অনুরোধগুলো কি ব্লক করা যাবে? এর উত্তর কেবল একটি পেইড কি অর্থপ্রদত্ত কিএর মাধ্যমেই পাওয়া যাবে। True = হাঁ; False = না [ডিফল্ট]।"
+ vpndetection_block_relay: "iCloud Private Relay-এর মতো প্রাইভেট রিলে (মূলত সাধারণ Safari ব্যবহারকারী) থেকে আসা অনুরোধগুলো কি ব্লক করবেন? True = হাঁ; False = না [ডিফল্ট]।"
+ vpndetection_block_tor: "Tor রিলে থেকে আসা অনুরোধগুলো কি ব্লক করবেন? True = হাঁ [ডিফল্ট]; False = না।"
+ vpndetection_block_vpn: "VPN থেকে আসা অনুরোধগুলো কি ব্লক করবেন? True = হাঁ [ডিফল্ট]; False = না।"
  vpndetection_blocked_asns: *ConfigBlockedASNs
  vpndetection_blocked_ccs: *ConfigBlockedCCs
+ vpndetection_expire_bad: "VPN ফ্ল্যাগ সম্পর্কে কোনো উত্তর পাওয়া না গেলে বা লুকআপ ব্যর্থ হলে, সেই লুকআপ ফলাফলটি কতক্ষণ ক্যাশে করে রাখা হবে। ডিফল্ট = ১ ঘণ্টা।"
+ vpndetection_expire_good: "VPN ফ্ল্যাগ-সংক্রান্ত অনুসন্ধানের ফলাফল কতক্ষণ ক্যাশে করে রাখা হবে। ডিফল্ট = ১ দিন।"
+ vpndetection_lookup_strategy: "VPNDetection লুকআপগুলো কখন করা উচিত?"
+ vpndetection_options: "মডিউলটি কোনো অনুরোধ আটকে দিলে যে CAPTCHA বিকল্পগুলো প্রয়োগ করতে হবে।"
+ vpndetection_timeout_rl: "লুকআপের সীমা অতিক্রম করা হলে (HTTP 429) অথবা API কি প্রত্যাখ্যাত হলে, কত সময়ের জন্য লুকআপ স্থগিত রাখতে হবে। ডিফল্ট = ১ ঘণ্টা।"
  vpndetection_whitelisted_asns: *ConfigWhitelistedASNs
  vpndetection_whitelisted_ccs: *ConfigWhitelistedCCs
 confirm:

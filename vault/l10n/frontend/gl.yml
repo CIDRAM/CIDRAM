@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Galician language data for the front-end (last modified: 2026.12.18).
+# This file: Galician language data for the front-end (last modified: 2026.12.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -192,7 +192,7 @@ config: !lazy
  general_allow_gethostbyaddr_lookup: "Permitir buscas mediante gethostbyaddr cando UDP non estea dispoñible? True/Verdadeiro = Si [Predeterminado]; False/Falso = Non."
  general_ban_override: "Substitúe "http_response_header_code" cando se supere "infraction_limit"? 200 = Non substituír [Predeterminado]. Outros valores son os mesmos que os valores dispoñibles para "http_response_header_code"."
  general_default_algo: "Define que algoritmo usar para todos os contrasinais e sesións futuras."
- general_default_dns: "Unha lista de servidores DNS para usar para buscar nomes de host. AVISO: Non cambies isto a menos que saibas o que estás facendo!"
+ general_default_dns: "Unha lista de servidores DNS para usar para buscar nomes de host. AVISO: Non cambies isto a menos que entendas as consecuencias."
  general_default_timeout: "Tempo de espera predeterminado para usar para solicitudes externas? Predeterminado = 12 segundos."
  general_disabled_channels: "Pódese usar para evitar que CIDRAM use determinadas canles ao enviar solicitudes (por exemplo, ao actualizar, ao obter metadatos de compoñentes, etc)."
  general_email_notification_address: "Se optou por recibir notificacións de CIDRAM por correo electrónico, por exemplo, cando se desencadean regras auxiliares específicas, pode especificar aquí o enderezo do destinatario para esas notificacións."
@@ -203,7 +203,7 @@ config: !lazy
  general_fields: "Controis para os campos durante eventos de bloqueo (cando se bloquea unha solicitude)."
  general_force_hostname_lookup: "Forzar buscas de nomes de host? True/Verdadeiro = Si; False/Falso = Non [Predeterminado]. As buscas de nomes de host normalmente realízanse "según sexa necesario", pero pódense forzar para todas as solicitudes. Facelo pode ser útil como medio para proporcionar información máis detallada nos ficheiros de rexistro, pero tamén pode ter un efecto lixeiramente negativo no rendemento."
  general_http_response_header_code: "Que mensaxe de estado HTTP debe enviar CIDRAM ao bloquear solicitudes?"
- general_ipaddr: "Onde atopar o enderezo IP das solicitudes de conexión? Útil para servizos como Cloudflare. Predeterminado = REMOTE_ADDR. AVISO: Non cambies isto a menos que saibas o que estás facendo!"
+ general_ipaddr: "Onde atopar o enderezo IP das solicitudes de conexión? Útil para servizos como Cloudflare. Predeterminado = REMOTE_ADDR. AVISO: Non cambies isto a menos que entendas as consecuencias."
  general_lang: "Especifique o idioma predeterminado para CIDRAM."
  general_lang_override: "Localizar segundo HTTP_ACCEPT_LANGUAGE sempre que sexa posible? True/Verdadeiro = Si [Predeterminado]; False/Falso = Non."
  general_numbers: "Como prefires que se mostren os números? Selecciona o exemplo que che pareza máis correcto."

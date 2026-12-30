@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Turkish language data for the front-end (last modified: 2026.12.16).
+# This file: Turkish language data for the front-end (last modified: 2026.12.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -192,7 +192,7 @@ config: !lazy
  general_allow_gethostbyaddr_lookup: "UDP kullanılamadığında gethostbyaddr aramalarına izin verilsin mi? Doğru/True = Evet [Varsayılan]; Yanlış/False = Hayır."
  general_ban_override: ""infraction_limit" aşıldığında "http_response_header_code"u geçersiz kıl? 200 = [Varsayılan] değerini geçersiz kılmayın. Diğer değerler "http_response_header_code" için mevcut değerler ile aynıdır."
  general_default_algo: "Gelecekteki tüm şifreler ve oturumlar için hangi algoritmayı kullanacağını tanımlar."
- general_default_dns: "Ana makine adı aramalarda kullanılacak DNS sunucuları listesi. UYARI: Ne yaptığınızı bilmiyorsanız bunu değiştirmeyin!"
+ general_default_dns: "Ana makine adı aramalarda kullanılacak DNS sunucuları listesi. UYARI: Sonuçlarını anlamıyorsanız bunu değiştirmeyin."
  general_default_timeout: "Harici istekler için kullanılacak varsayılan zaman aşımı? Varsayılan = 12 saniye."
  general_disabled_channels: "Bu, istek gönderirken CIDRAM'ın belirli kanalları kullanmasını önlemek için kullanılabilir (örneğin, güncelleme yaparken, bileşen meta verileri alınırken, vb)."
  general_email_notification_address: "CIDRAM'dan e-posta yoluyla bildirim almayı tercih ettiyseniz, örneğin, belirli yardımcı kurallar tetiklendiğinde, bu bildirimler için alıcı adresini burada belirtebilirsiniz."
@@ -203,7 +203,7 @@ config: !lazy
  general_fields: "Blok olayları sırasında alanlar için kontroller (bir istek engellendiğinde)."
  general_force_hostname_lookup: "Hostname aramayı zorla? Doğru/True = Evet; Yanlış/False = Hayır [Varsayılan]. Hostname aramaları normal olarak ihtiyaçlara göre yapılır, ancak tüm istekler için zorla çalıştırılabilir. Bu, günlük dosyalarında daha ayrıntılı bilgi sağlama aracı olarak kullanışlı olabilir, ancak performans üzerinde de olumsuz bir etkisi olabilir."
  general_http_response_header_code: "İstekleri engellerken CIDRAM hangi HTTP durum mesajını göndermelidir?"
- general_ipaddr: "Bağlama isteklerinin IP adresi nerede bulunur? (Cloudflare gibi hizmetler için yararlıdır). Varsayılan = REMOTE_ADDR. UYARI: Ne yaptığınızı bilmiyorsanız bunu değiştirmeyin!"
+ general_ipaddr: "Bağlama isteklerinin IP adresi nerede bulunur? (Cloudflare gibi hizmetler için yararlıdır). Varsayılan = REMOTE_ADDR. UYARI: Sonuçlarını anlamıyorsanız bunu değiştirmeyin."
  general_lang: "CIDRAM için varsayılan dili belirleyin."
  general_lang_override: "Mümkün olduğunda, HTTP_ACCEPT_LANGUAGE uyarınca yerelleştirilsin mi? Doğru/True = Evet [Varsayılan]; Yanlış/False = Hayır."
  general_numbers: "Numaraların görüntülenmesini nasıl tercih edersiniz? Size en uygun görünen örneği seçin."

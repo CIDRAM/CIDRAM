@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Ukrainian language data for the front-end (last modified: 2026.12.16).
+# This file: Ukrainian language data for the front-end (last modified: 2026.12.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -192,7 +192,7 @@ config: !lazy
  general_allow_gethostbyaddr_lookup: "Дозволити пошук gethostbyaddr, коли UDP недоступний? True = Так [Стандарт]; False = Ні."
  general_ban_override: "Замінити «http_response_header_code», коли перевищено «infraction_limit»? 200 = Не перевизначати [Стандарт]. Інші значення збігаються з доступними значеннями для «http_response_header_code»."
  general_default_algo: "Визначає, який алгоритм використовувати для всіх майбутніх паролів і сеансів."
- general_default_dns: "Список DNS-серверів для пошуку імен хостів. УВАГА: Не змінюйте це, якщо ви не знаєте що робите!"
+ general_default_dns: "Список DNS-серверів для пошуку імен хостів. УВАГА: УВАГА: Не змінюйте це, якщо ви не розумієте наслідків."
  general_default_timeout: "Стандартний час очікування використовувати для зовнішніх запитів? Стандарт = 12 секунд."
  general_disabled_channels: "Це можна використовувати, щоб запобігти CIDRAM використовувати певні канали під час надсилання запитів (наприклад, під час оновлення, під час отримання метаданих компонентів, тощо)."
  general_email_notification_address: "Якщо ви вибрали отримання сповіщень від CIDRAM електронною поштою, наприклад, коли запускаються певні допоміжні правила, тут можна вказати адресу одержувача цих сповіщень."
@@ -203,7 +203,7 @@ config: !lazy
  general_fields: "Елементи керування полями під час подій блоку (коли запит заблоковано)."
  general_force_hostname_lookup: "Примусово шукати ім'я хоста? True = Так; False = Ні [Стандарт]. Пошук імен хостів зазвичай виконується «за потребою», але може бути примусовим для всіх запитів. Це може бути корисним для надання більш детальної інформації у файлах журналу, але також може мати дещо негативний вплив на продуктивність."
  general_http_response_header_code: "Яке повідомлення про статус HTTP має надсилати CIDRAM під час блокування запитів?"
- general_ipaddr: "Де знайти IP-адресу вхідних запитів? (Корисно для таких служб як Cloudflare). Стандарт = REMOTE_ADDR. УВАГА: Не змінюйте це, якщо ви не знаєте що робите!"
+ general_ipaddr: "Де знайти IP-адресу вхідних запитів? (Корисно для таких служб як Cloudflare). Стандарт = REMOTE_ADDR. УВАГА: УВАГА: Не змінюйте це, якщо ви не розумієте наслідків."
  general_lang: "Укажіть мову для CIDRAM."
  general_lang_override: "За можливості локалізувати відповідно до HTTP_ACCEPT_LANGUAGE? True = Так [Стандарт]; False = Ні."
  general_numbers: "Як ви віддаєте перевагу відображенню чисел? Виберіть приклад, який вам здається найбільш правильним."

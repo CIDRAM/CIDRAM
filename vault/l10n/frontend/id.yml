@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Indonesian language data for the front-end (last modified: 2026.12.24).
+# This file: Indonesian language data for the front-end (last modified: 2026.12.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -192,7 +192,7 @@ config: !lazy
  general_allow_gethostbyaddr_lookup: "Izinkan menggunakan gethostbyaddr saat UDP tidak tersedia? True = Ya [Default]; False = Tidak."
  general_ban_override: "Mengesampingkan "http_response_header_code" ketika "infraction_limit" adalah melampaui? 200 = Jangan mengesampingkan [Default]. Nilai lainnya sama dengan nilai yang tersedia untuk "http_response_header_code"."
  general_default_algo: "Mendefinisikan algoritma mana yang akan digunakan untuk semua kata sandi dan sesi di masa depan."
- general_default_dns: "Daftar server DNS yang digunakan untuk pencarian nama host. PERINGATAN: Jangan ganti ini kecuali Anda tahu apa yang Anda lakukan!"
+ general_default_dns: "Daftar server DNS yang digunakan untuk pencarian nama host. PERINGATAN: Jangan ganti ini kecuali Anda memahami konsekuensinya."
  general_default_timeout: "Batas waktu default yang digunakan untuk permintaan eksternal? Default = 12 detik."
  general_disabled_channels: "Ini dapat digunakan untuk mencegah CIDRAM dari menggunakan saluran tertentu saat mengirim permintaan (misalnya, saat memperbarui, saat mengambil metadata komponen, dll)."
  general_email_notification_address: "Jika Anda memilih untuk menerima notifikasi dari CIDRAM melalui email, misalnya, ketika aturan tambahan tertentu dipicu, Anda dapat menentukan alamat penerima untuk notifikasi tersebut di sini."
@@ -203,7 +203,7 @@ config: !lazy
  general_fields: "Kontrol untuk bidang selama acara blokir (ketika permintaan diblokir)."
  general_force_hostname_lookup: "Paksa pemeriksaan untuk nama host? True = Ya; False = Tidak [Default]. Pemeriksaan nama host biasanya dilakukan sesuai kebutuhan, tetapi bisa dipaksakan untuk semua permintaan. Melakukan hal tersebut mungkin berguna sebagai sarana untuk memberikan informasi lebih rinci di log, tetapi mungkin juga memiliki sedikit efek negatif pada kinerja."
  general_http_response_header_code: "Pesan status HTTP mana yang harus dikirim oleh CIDRAM ketika memblokir permintaan?"
- general_ipaddr: "Di mana menemukan alamat IP dari permintaan yang terhubung? Berguna untuk layanan seperti Cloudflare. Default = REMOTE_ADDR. PERINGATAN: Jangan ganti ini kecuali Anda tahu apa yang Anda lakukan!"
+ general_ipaddr: "Di mana menemukan alamat IP dari permintaan yang terhubung? Berguna untuk layanan seperti Cloudflare. Default = REMOTE_ADDR. PERINGATAN: Jangan ganti ini kecuali Anda memahami konsekuensinya."
  general_lang: "Tentukan bahasa default untuk CIDRAM."
  general_lang_override: "Melokalisasikan sesuai dengan HTTP_ACCEPT_LANGUAGE jika/bila memungkinkan? True = Ya [Default]; False = Tidak."
  general_numbers: "Bagaimana Anda ingin nomor ditampilkan? Pilih contoh yang paling sesuai untuk Anda."

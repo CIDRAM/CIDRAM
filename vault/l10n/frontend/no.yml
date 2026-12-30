@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Norwegian language data for the front-end (last modified: 2026.12.18).
+# This file: Norwegian language data for the front-end (last modified: 2026.12.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -192,7 +192,7 @@ config: !lazy
  general_allow_gethostbyaddr_lookup: "Tillat gethostbyaddr oppslag når UDP er utilgjengelig? True = Ja [Standardverdi]; False = Nei."
  general_ban_override: "Overstyr «http_response_header_code» når «infraction_limit» overskrides? 200 = Ikke overstyre [Standardverdi]. Andre verdier er de samme som tilgjengelige verdier for «http_response_header_code»."
  general_default_algo: "Definerer hvilken algoritme som skal brukes for alle fremtidige passord og økter."
- general_default_dns: "En liste over DNS-servere som skal brukes til vertsnavn-oppslag. ADVARSEL: Ikke endre dette med mindre du vet hva du gjør!"
+ general_default_dns: "En liste over DNS-servere som skal brukes til vertsnavn-oppslag. ADVARSEL: Ikke endre dette med mindre du forstår konsekvensene."
  general_default_timeout: "Standard tidsavbrudd for eksterne forespørsler? Standardverdi = 12 sekunder."
  general_disabled_channels: "Dette kan brukes til å forhindre CIDRAM i å bruke bestemte kanaler når du sender forespørsler (f.eks., når du oppdaterer, når du henter komponentmetadata, osv)."
  general_email_notification_address: "Hvis du har valgt å motta varsler fra CIDRAM via e-post, f.eks., når spesifikke tilleggsregler utløses, du kan angi mottakeradressen for disse varslene her."
@@ -203,7 +203,7 @@ config: !lazy
  general_fields: "Kontroller for feltene under blokkeringshendelser (når en forespørsel er blokkert)."
  general_force_hostname_lookup: "Håndheve vertsnavn-oppslag? True = Ja; False = Nei [Standardverdi]. Vertsnavn-oppslag utføres normalt på en «etter behov» basis, men kan håndheves for alle forespørsler. Å gjøre det kan være nyttig som et middel til å gi mer detaljert informasjon i loggfilene, men kan også ha en litt negativ effekt på ytelsen."
  general_http_response_header_code: "Hvilken HTTP-statusmelding skal CIDRAM sende når blokkerer forespørsler?"
- general_ipaddr: "Hvor finner jeg IP-adressen til å koble til forespørsler? Nyttig for tjenester som Cloudflare. Standardverdi = REMOTE_ADDR. ADVARSEL: Ikke endre dette med mindre du vet hva du gjør!"
+ general_ipaddr: "Hvor finner jeg IP-adressen til å koble til forespørsler? Nyttig for tjenester som Cloudflare. Standardverdi = REMOTE_ADDR. ADVARSEL: Ikke endre dette med mindre du forstår konsekvensene."
  general_lang: "Angi standardspråket for CIDRAM."
  general_lang_override: "Lokaliser i henhold til HTTP_ACCEPT_LANGUAGE når det er mulig? True = Ja [Standardverdi]; False = Nei."
  general_numbers: "Hvordan foretrekker du at tall vises? Velg eksempelet som passer best for deg."

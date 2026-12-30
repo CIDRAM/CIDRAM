@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Malay language data for the front-end (last modified: 2026.12.24).
+# This file: Malay language data for the front-end (last modified: 2026.12.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -192,7 +192,7 @@ config: !lazy
  general_allow_gethostbyaddr_lookup: "Benarkan menggunakan gethostbyaddr apabila UDP tidak tersedia? True = Ya [Lalai]; False = Tidak."
  general_ban_override: "Mengatasi "http_response_header_code" apabila "infraction_limit" melebihi? 200 = Jangan mengatasikan [Lalai]. Nilai lain adalah sama dengan nilai yang tersedia untuk "http_response_header_code"."
  general_default_algo: "Mentakrifkan algoritma yang hendak digunakan untuk semua kata laluan dan sesi masa depan."
- general_default_dns: "Senarai pelayan DNS yang digunakan untuk carian nama hos. AMARAN: Jangan ganti ini melainkan anda tahu apa yang anda lakukan!"
+ general_default_dns: "Senarai pelayan DNS yang digunakan untuk carian nama hos. AMARAN: Jangan ganti ini melainkan anda memahami akibatnya."
  general_default_timeout: "Tamat masa lalai yang digunakan untuk permintaan luaran? Lalai = 12 saat."
  general_disabled_channels: "Ini boleh digunakan untuk menghalang CIDRAM daripada menggunakan saluran tertentu semasa menghantar permintaan (cth., semasa mengemas kini, semasa mengambil metadata komponen, dll)."
  general_email_notification_address: "Jika anda telah memilih untuk menerima pemberitahuan daripada CIDRAM melalui e-mel, cth., apabila peraturan tambahan tertentu dicetuskan, anda boleh menentukan alamat penerima untuk pemberitahuan tersebut di sini."
@@ -203,7 +203,7 @@ config: !lazy
  general_fields: "Kawalan untuk medan semasa acara sekat (apabila permintaan disekat)."
  general_force_hostname_lookup: "Kuatkuasakan carian nama hos? True = Ya; False = Tidak [Lalai]. Carian nama hos biasanya dilakukan atas dasar "seperti yang diperlukan", tetapi boleh dipaksa untuk semua permintaan. Melakukannya mungkin berguna sebagai cara menyediakan maklumat yang lebih terperinci dalam fail log, tetapi mungkin juga mempunyai kesan negatif sedikit pada prestasi."
  general_http_response_header_code: "Mesej status HTTP manakah yang harus dihantar oleh CIDRAM apabila menyekat permintaan?"
- general_ipaddr: "Di manakah boleh ditemui alamat IP bagi permintaan penyambungan? Berguna untuk perkhidmatan seperti Cloudflare. Lalai = REMOTE_ADDR. AMARAN: Jangan ganti ini melainkan anda tahu apa yang anda lakukan!"
+ general_ipaddr: "Di manakah boleh ditemui alamat IP bagi permintaan penyambungan? Berguna untuk perkhidmatan seperti Cloudflare. Lalai = REMOTE_ADDR. AMARAN: Jangan ganti ini melainkan anda memahami akibatnya."
  general_lang: "Tentukan bahasa lalai untuk CIDRAM."
  general_lang_override: "Setempatkan mengikut HTTP_ACCEPT_LANGUAGE apabila boleh? True = Ya [Lalai]; False = Tidak."
  general_numbers: "Bagaimanakah anda lebih suka nombor untuk dipaparkan? Pilih contoh yang kelihatan paling betul untuk anda."

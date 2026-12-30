@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Farsi language data for the front (last modified: 2026.12.18).
+# This file: Farsi language data for the front (last modified: 2026.12.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -192,7 +192,7 @@ config: !lazy
  general_allow_gethostbyaddr_lookup: "وقتی UDP در دسترس نیست، جستجوی gethostbyaddr مجاز باشد؟ True = آره [پیش فرض]؛ False = نکن."
  general_ban_override: "وقتی از «infraction_limit» فراتر رفت، «http_response_header_code» جایگزین شود؟ 200 = تعویض نکنید [پیش فرض]. مقادیر دیگر مانند مقادیر موجود برای «http_response_header_code» هستند."
  general_default_algo: "تعریف می‌کند که از کدام الگوریتم برای همه گذرواژه ها و جلسات آینده استفاده شود."
- general_default_dns: "لیستی از سرورهای DNS برای استفاده برای جستجوی نام میزبان. هشدار: این را تغییر ندهید مگر اینکه بدانید دارید چه کار می کنید!"
+ general_default_dns: "لیستی از سرورهای DNS برای استفاده برای جستجوی نام میزبان. هشدار: این را تغییر ندهید مگر اینکه عواقب را درک کنید."
  general_default_timeout: "مهلت پیش‌فرض برای استفاده برای درخواست‌های خارجی؟ پیش فرض = ۱۲ ثانیه."
  general_disabled_channels: "این می تواند برای جلوگیری از استفاده CIDRAM از کانال های خاص هنگام ارسال درخواست استفاده شود (به عنوان مثال، هنگام به‌روزرسانی، هنگام واکشی متادیتای مؤلفه و غیره)."
  general_email_notification_address: "اگر انتخاب کرده اید که اعلان ها را از طریق ایمیل از CIDRAM دریافت کنید، به عنوان مثال، زمانی که قوانین کمکی خاصی فعال می شوند، می توانید آدرس گیرنده آن اعلان ها را در اینجا مشخص کنید."
@@ -203,7 +203,7 @@ config: !lazy
  general_fields: "کنترل فیلدهای رویدادهای بلوک (هنگامی که یک درخواست مسدود می شود)."
  general_force_hostname_lookup: "جستجوی نام میزبان اجباری شود؟ True = آره؛ False = نکن [پیش فرض]. جستجوی نام میزبان معمولاً بر اساس «در صورت نیاز» انجام می شود، اما می تواند برای همه درخواست ها اجباری شود. انجام این کار ممکن است به‌عنوان وسیله‌ای برای ارائه اطلاعات دقیق‌تر در فایل‌های گزارش مفید باشد، اما ممکن است تأثیر کمی منفی بر عملکرد داشته باشد."
  general_http_response_header_code: "CIDRAM هنگام مسدود کردن درخواست‌ها، کدام پیام وضعیت HTTP را باید ارسال کند؟"
- general_ipaddr: "آدرس IP درخواست های ورودی را از کجا پیدا کنیم؟ برای سرویس‌هایی مانند Cloudflare مفید است. پیش فرض = REMOTE_ADDR. هشدار: این را تغییر ندهید مگر اینکه بدانید دارید چه کار می کنید!"
+ general_ipaddr: "آدرس IP درخواست های ورودی را از کجا پیدا کنیم؟ برای سرویس‌هایی مانند Cloudflare مفید است. پیش فرض = REMOTE_ADDR. هشدار: این را تغییر ندهید مگر اینکه عواقب را درک کنید."
  general_lang: "زبان پیش فرض CIDRAM را مشخص کنید."
  general_lang_override: "هر زمان ممکن است بر اساس HTTP_ACCEPT_LANGUAGE بومی سازی شود؟ True = آره [پیش فرض]؛ False = نکن."
  general_numbers: "ترجیح می دهید اعداد چگونه نمایش داده شوند؟? مثالی را که به نظر شما صحیح تر است را انتخاب کنید."

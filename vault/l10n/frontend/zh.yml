@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Chinese language data for the front-end (last modified: 2026.12.29).
+# This file: Chinese language data for the front-end (last modified: 2026.12.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -343,7 +343,9 @@ config: !lazy
  general: {"zh-Hans": "常规配置（任何不属于其他类别的核心配置）。", "zh-Hant": "一般設定（任何不屬於其他類別的核心設定）。"}
  general_allow_gethostbyaddr_lookup: {"zh-Hans": "当 UDP 不可用时，是否允许 gethostbyaddr 查询？ True（真） = 是【默认】； False（假） = 否。", "zh-Hant": "當 UDP 不可用時，是否允許 gethostbyaddr 查詢？ True（真） = 是【預設】； False（假） = 否。"}
  general_default_algo: {"zh-Hans": "定义今后所有密码和会话要使用的算法。", "zh-Hant": "定義今後所有密碼和工作階段要使用的演算法。"}
- general_default_dns: {"zh-Hans": "用于主机名查询的 DNS 服务器列表。 警告：除非您了解这样做的后果，否则请勿更改此项！", "zh-Hant": "用於主機名稱查詢的 DNS 伺服器列表。 警告：除非您了解這樣做的後果，否則請勿變更此項！"}
+ general_default_dns:
+  zh-Hans: "用于主机名查询的 DNS 服务器列表。 警告：除非您了解这样做的后果，否则请勿更改此项。"
+  zh-Hant: "用於主機名稱查詢的 DNS 伺服器列表。 警告：除非您了解這樣做的後果，否則請勿變更此項。"
  general_default_timeout: {"zh-Hans": "用于外部请求的默认超时？ 默认 = 12 秒。", "zh-Hant": "用於外部請求的預設逾時？ 預設 = 12 秒。"}
  general_disabled_channels: {"zh-Hans": "这可用于阻止 CIDRAM 在发送请求时使用特定通道（例如，在更新时、在获取组件元数据时等）。", "zh-Hant": "這可用於阻止 CIDRAM 在傳送請求時使用特定通道（例如，在更新時、在取得元件中繼資料時等）。"}
  general_email_notification_address: {"zh-Hans": "如果您选择通过电子邮件接收 CIDRAM 的通知（例如，当特定的辅助规则被触发时），可以在此处指定这些通知的收件人地址。", "zh-Hant": "如果您選擇透過電子郵件接收 CIDRAM 的通知（例如，當特定的輔助規則被觸發時），可以在此指定這些通知的收件者位址。"}
@@ -359,8 +361,8 @@ config: !lazy
   zh-Hant: "強制進行主機名稱查詢？ True（真） = 是； False（假） = 否【預設】。 主機名稱查詢通常以「按需」方式執行，但可以對所有請求強制進行。 這樣做可能有助於在日誌檔案中提供更詳細的資訊，但也可能對效能產生輕微的負面影響。"
  general_http_response_header_code: {"zh-Hans": "阻止请求时，CIDRAM 应发送哪个 HTTP 状态消息？", "zh-Hant": "阻止請求時，CIDRAM 應傳送哪個 HTTP 狀態訊息？"}
  general_ipaddr:
-  zh-Hans: "应从哪里获取连接请求的 IP 地址？对 Cloudflare 等服务有用。 默认值 = REMOTE_ADDR。 警告：除非您了解这样做的后果，否则请勿更改此项！"
-  zh-Hant: "應從哪裡取得連線請求的 IP 位址？對 Cloudflare 等服務有用。 預設值 = REMOTE_ADDR。 警告：除非您了解這樣做的後果，否則請勿變更此項！"
+  zh-Hans: "应从哪里获取连接请求的 IP 地址？对 Cloudflare 等服务有用。 默认值 = REMOTE_ADDR。 警告：除非您了解这样做的后果，否则请勿更改此项。"
+  zh-Hant: "應從哪裡取得連線請求的 IP 位址？對 Cloudflare 等服務有用。 預設值 = REMOTE_ADDR。 警告：除非您了解這樣做的後果，否則請勿變更此項。"
  general_lang: {"zh-Hans": "指定 CIDRAM 的默认语言。", "zh-Hant": "指定 CIDRAM 的預設語言。"}
  general_lang_override: {"zh-Hans": "尽可能根据 HTTP_ACCEPT_LANGUAGE 进行本地化？ True（真） = 是【默认】； False（假） = 否。", "zh-Hant": "盡可能根據 HTTP_ACCEPT_LANGUAGE 進行在地化？ True（真） = 是【預設】； False（假） = 否。"}
  general_numbers: {"zh-Hans": "您希望如何显示数字？请选择在您看来最正确的示例。", "zh-Hant": "您希望如何顯示數字？請選擇在您看來最正確的範例。"}

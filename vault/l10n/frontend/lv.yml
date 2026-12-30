@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Latvian language data for the front-end (last modified: 2026.12.27).
+# This file: Latvian language data for the front-end (last modified: 2026.12.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -243,7 +243,7 @@ config: !lazy
  general: "Vispārējā konfigurācija (jebkura pamata konfigurācija, kas nepieder citām kategorijām)."
  general_allow_gethostbyaddr_lookup: "Vai atļaut meklēt ar gethostbyaddr, kad UDP nav pieejams? True (Patiess) = Jā [Noklusējuma]; False (Nepatiess) = Nē."
  general_default_algo: "Definē, kuru algoritmu izmantot visām turpmākajām parolēm un sesijām."
- general_default_dns: "DNS serveru saraksts, ko izmantot resursdatora nosaukuma meklēšanā. BRĪDINĀJUMS: Nemainiet to, ja vien nezināt, ko darāt!"
+ general_default_dns: "DNS serveru saraksts, ko izmantot resursdatora nosaukuma meklēšanā. BRĪDINĀJUMS: Nemainiet to, ja vien nesaprotat sekas."
  general_default_timeout: "Kādu noklusējuma taimautu izmantot ārējiem pieprasījumiem? Noklusējuma = 12 sekundes."
  general_disabled_channels: "To var izmantot, lai neļautu CIDRAM izmantot noteiktus kanālus nosūtot pieprasījumus (piemēram, atjauninot, ienesot komponentu metadatus, utt)."
  general_email_notification_address: "Ja esat izvēlējies saņemt paziņojumus no CIDRAM pa e-pastu, piemēram, kad tiek aktivizēti īpaši palīgnoteikumi, šeit varat norādīt šo paziņojumu adresāta adresi."
@@ -254,7 +254,7 @@ config: !lazy
  general_fields: "Kontroles mehānisms laukiem bloka notikumu laikā (kad pieprasījums ir bloķēts)."
  general_force_hostname_lookup: "Vai piespiest resursdatora nosaukuma meklēšanu? True (Patiess) = Jā; False (Nepatiess) = Nē [Noklusējuma]. Resursdatora nosaukuma meklēšana parasti tiek veikta pēc vajadzības, taču to var piespiest visiem pieprasījumiem. Šāda rīcība var būt noderīga, lai žurnālfailos sniegtu detalizētāku informāciju, taču tā var arī nedaudz negatīvi ietekmēt veiktspēju."
  general_http_response_header_code: "Kurš HTTP statusa ziņojums būtu jāsūta CIDRAM, bloķējot pieprasījumus?"
- general_ipaddr: "Kur atrast savienojošo pieprasījumu IP adresi? Noderīga tādiem pakalpojumiem kā Cloudflare. Noklusējuma = REMOTE_ADDR. BRĪDINĀJUMS: Nemainiet to, ja vien nezināt, ko darāt!"
+ general_ipaddr: "Kur atrast savienojošo pieprasījumu IP adresi? Noderīga tādiem pakalpojumiem kā Cloudflare. Noklusējuma = REMOTE_ADDR. BRĪDINĀJUMS: Nemainiet to, ja vien nesaprotat sekas."
  general_lang: "Norādiet CIDRAM noklusējuma valodu."
  general_lang_override: "Ja iespējams, lokalizēt saskaņā ar HTTP_ACCEPT_LANGUAGE? True (Patiess) = Jā [Noklusējuma]; False (Nepatiess) = Nē."
  general_numbers: "Kā jūs izvēlaties skaitļu parādīšanu? Atlasiet piemēru, kas jums šķiet vispareizākais."

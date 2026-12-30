@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Catalan language data for the front-end (last modified: 2026.12.27).
+# This file: Catalan language data for the front-end (last modified: 2026.12.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -244,7 +244,7 @@ config: !lazy
  general: "Configuració general (qualsevol configuració bàsica que no pertanyi a altres categories)."
  general_allow_gethostbyaddr_lookup: "Permetre cerques mitjançant gethostbyaddr quan UDP no està disponible? True/Cert = Sí [Predeterminat]; False/Fals = No."
  general_default_algo: "Defineix quin algorisme utilitzar per a totes les contrasenyes i sessions futures."
- general_default_dns: "Una llista de servidors DNS que s'utilitzen per a les cerques de noms d'amfitrió. ADVERTIMENT: No canvieu això tret que sàpigues què estàs fent!"
+ general_default_dns: "Una llista de servidors DNS que s'utilitzen per a les cerques de noms d'amfitrió. ADVERTIMENT: No canvieu això tret que entengueu les conseqüències."
  general_default_timeout: "Temps d'espera predeterminat per utilitzar per a sol·licituds externes? Predeterminat = 12 segons."
  general_disabled_channels: "Això es pot utilitzar per evitar que CIDRAM utilitzi canals concrets quan s'envien sol·licituds (per exemple, en actualitzar, en obtenir metadades de components, etc)."
  general_email_notification_address: "Si heu optat per rebre notificacions de CIDRAM per correu electrònic, per exemple, quan es desencadenen regles auxiliars específiques, podeu especificar l'adreça del destinatari d'aquestes notificacions aquí."
@@ -255,7 +255,7 @@ config: !lazy
  general_fields: "Controls dels camps durant els esdeveniments de bloqueig (quan es bloqueja una sol·licitud)."
  general_force_hostname_lookup: "Forçar les cerques de noms d'amfitrió? True/Cert = Sí; False/Fals = No [Predeterminat]. Les cerques de noms d'amfitrió normalment es realitzen "segons sigui necessari", però es poden forçar per a totes les sol·licituds. Fer-ho pot ser útil com a mitjà per proporcionar informació més detallada als fitxers de registre, però també pot tenir un efecte lleugerament negatiu en el rendiment."
  general_http_response_header_code: "Quin missatge d'estat HTTP hauria d'enviar CIDRAM quan es bloquegen les sol·licituds?"
- general_ipaddr: "On trobar l'adreça IP de les sol·licituds de connexió? Útil per a serveis com Cloudflare. Predeterminat = REMOTE_ADDR. ADVERTIMENT: No canvieu això tret que sàpigues què estàs fent!"
+ general_ipaddr: "On trobar l'adreça IP de les sol·licituds de connexió? Útil per a serveis com Cloudflare. Predeterminat = REMOTE_ADDR. ADVERTIMENT: No canvieu això tret que entengueu les conseqüències."
  general_lang: "Especifiqueu l'idioma predeterminat per a CIDRAM."
  general_lang_override: "Localitzar segons HTTP_ACCEPT_LANGUAGE sempre que sigui possible? True/Cert = Sí [Predeterminat]; False/Fals = No."
  general_numbers: "Com prefereixes que es mostrin els números? Seleccioneu l'exemple que us sembli més correcte."

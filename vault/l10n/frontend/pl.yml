@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Polish language data for the front-end (last modified: 2026.12.28).
+# This file: Polish language data for the front-end (last modified: 2026.12.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -243,7 +243,7 @@ config: !lazy
  general: "Ogólna konfiguracja (dowolna konfiguracja podstawowa nienależąca do innych kategorii)."
  general_allow_gethostbyaddr_lookup: "Zezwolić na wyszukiwanie gethostbyaddr, gdy UDP jest niedostępny? True (Prawdziwe) = Tak [Domyślna]; False (Fałszywy) = Nie."
  general_default_algo: "Określa, którego algorytmu należy używać dla wszystkich przyszłych haseł i sesji."
- general_default_dns: "Lista serwerów DNS używanych do wyszukiwania nazw hostów. OSTRZEŻENIE: Nie zmieniaj tego, chyba że wiesz, co robisz!"
+ general_default_dns: "Lista serwerów DNS używanych do wyszukiwania nazw hostów. OSTRZEŻENIE: Nie zmieniaj tego, chyba że rozumiesz konsekwencje."
  general_default_timeout: "Domyślny limit czasu używany dla żądań zewnętrznych? Domyślna = 12 sekund."
  general_disabled_channels: "Można tego użyć, aby zapobiec korzystaniu przez CIDRAM z określonych kanałów podczas wysyłania żądań (np., podczas aktualizacji, podczas pobierania metadanych komponentu, itp)."
  general_email_notification_address: "Jeśli zdecydowałeś się otrzymywać powiadomienia z CIDRAM za pośrednictwem e-mail, np., gdy zostaną uruchomione określone reguły pomocnicze, możesz tutaj określić adres odbiorcy tych powiadomień."
@@ -254,7 +254,7 @@ config: !lazy
  general_fields: "Kontrole na polach podczas imprez blokowych (gdy żądanie jest zablokowane)."
  general_force_hostname_lookup: "Wymuszać wyszukiwanie nazw hostów? True (Prawdziwe) = Tak; False (Fałszywy) = Nie [Domyślna]. Wyszukiwanie nazw hostów jest zwykle wykonywane „na żądanie”, ale można je wymusić dla wszystkich żądań. Może to być przydatne jako sposób na dostarczenie bardziej szczegółowych informacji w plikach dziennika, ale może również mieć nieco negatywny wpływ na wydajność."
  general_http_response_header_code: "Który komunikat o stanie HTTP powinien wysłać CIDRAM podczas blokowania żądań?"
- general_ipaddr: "Gdzie znaleźć adres IP żądań połączenia? Przydatny w przypadku usług takich jak Cloudflare. Domyślna = REMOTE_ADDR. OSTRZEŻENIE: Nie zmieniaj tego, jeśli nie wiesz, co robisz!"
+ general_ipaddr: "Gdzie znaleźć adres IP żądań połączenia? Przydatny w przypadku usług takich jak Cloudflare. Domyślna = REMOTE_ADDR. OSTRZEŻENIE: Nie zmieniaj tego, chyba że rozumiesz konsekwencje."
  general_lang: "Określ domyślny język dla CIDRAM."
  general_lang_override: "Kiedy to możliwe, lokalizuj według HTTP_ACCEPT_LANGUAGE? True (Prawdziwe) = Tak [Domyślna]; False (Fałszywy) = Nie."
  general_numbers: "Jak wolisz wyświetlać liczby? Wybierz przykład, który wygląda najlepiej dla ciebie."

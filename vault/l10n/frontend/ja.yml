@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Japanese language data for the front-end (last modified: 2026.12.27).
+# This file: Japanese language data for the front-end (last modified: 2026.12.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -243,7 +243,7 @@ config: !lazy
  general: "全般的な設定（他のカテゴリに属さない設定）。"
  general_allow_gethostbyaddr_lookup: "ＵＤＰが利用できない場合、gethostbyaddrルックアップを許可しますか？ True = はい（Default/デフォルト）。 False = いいえ。"
  general_default_algo: "将来のすべてのパスワードとセッションに使用するアルゴリズムを定義します。"
- general_default_dns: "ホスト名検索に使用する、ＤＮＳ（ドメイン・ネーム・システム）サーバーのリスト。 注意：あなたが何をしているのか、分からない限り、これを変更しないでください。"
+ general_default_dns: "ホスト名検索に使用する、ＤＮＳ（ドメイン・ネーム・システム）サーバーのリスト。 注意：結果を理解していない限り、これを変更しないでください。"
  general_default_timeout: "外部リクエストに使用するデフォルトのタイムアウト？ Default/デフォルト = １２秒。"
  general_disabled_channels: "これは、リクエストを送信するときにCIDRAMが特定のチャネルを使用しないようにするために使用できます（例えば、更新時、コンポーネント・メタデータの取得時、など）。"
  general_email_notification_address: "CIDRAMからＥメールで通知を受け取ることを選択した場合、例えば、特定の補助ルールがトリガーされたとき、ここで、これらの通知の受信者アドレスを指定できます。"
@@ -254,7 +254,7 @@ config: !lazy
  general_fields: "ブロック・イベント中のフィールドのコントロールです （リクエストがブロックされたとき）。"
  general_force_hostname_lookup: "ホスト名検索を強制しますか？ True = はい。 False = いいえ（Default/デフォルト）。 ホスト名検索は、通常、「必要に応じて」実行されますが、すべてのリクエストに対して強制することができます。 これは、より詳細な情報をログ・ファイルに提供する手段として有用ですが、パフォーマンスに多少の悪影響を及ぼすこともあります。"
  general_http_response_header_code: "リクエストをブロックするときに、CIDRAMが送信するＨＴＴＰステータス・メッセージはどれですか？"
- general_ipaddr: "接続リクエストのＩＰアドレスをどこで見つけるべきかについて（Cloudflareなどのサービスに役立ちます）。 Default/デフォルト = REMOTE_ADDR。 注意：あなたが何をしているのか、分からない限り、これを変更しないでください。"
+ general_ipaddr: "接続リクエストのＩＰアドレスをどこで見つけるべきかについて（Cloudflareなどのサービスに役立ちます）。 Default/デフォルト = REMOTE_ADDR。 注意：結果を理解していない限り、これを変更しないでください。"
  general_lang: "CIDRAMのデフォルト言語を設定。"
  general_lang_override: "可能な限り「HTTP_ACCEPT_LANGUAGE」に従ってローカライズしますか？ True = はい（Default/デフォルト）。 False = いいえ。"
  general_numbers: "どのように数字を表示するのが好きですか？あなたにとって一番正しい例を選択してください。"

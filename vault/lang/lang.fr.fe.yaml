@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: French language data for the front-end (last modified: 2026.12.22).
+# This file: French language data for the front-end (last modified: 2026.12.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -101,7 +101,7 @@ config_general_allow_gethostbyaddr_lookup: "Autoriser les recherches par gethost
 config_general_ban_override: "Remplacer «\_forbid_on_block\_» lorsque «\_infraction_limit\_» est dépassé\_? En cas de remplacement\_: Les requêtes bloquées renvoient une page blanche (les fichiers modèles ne sont pas utilisés). 200 = Ne pas remplacer [Défaut]. Les autres valeurs sont les mêmes que les valeurs disponibles pour «\_forbid_on_block\_»."
 config_general_config_imports: "Une liste délimitée par des virgules de fichiers à importer dans la configuration par défaut du CIDRAM. Généralement renseigné par la page des mises à jour lors de l'activation des composants qui en ont besoin si nécessaire. Dans la plupart des cas, peut l'ignorer."
 config_general_default_algo: "Définit quel algorithme utiliser pour tous les mots de passe et les sessions à l'avenir. Options\_: PASSWORD_DEFAULT (défaut), PASSWORD_BCRYPT, PASSWORD_ARGON2I (nécessite PHP &gt;= 7.2.0), PASSWORD_ARGON2ID (nécessite PHP &gt;= 7.3.0)."
-config_general_default_dns: "Une liste délimitée par des virgules de serveurs DNS à utiliser pour les recherches de noms d'hôtes. Par Défaut = «\_8.8.8.8,8.8.4.4\_» (Google DNS). AVERTISSEMENT\_: Ne modifiez pas ceci si vous ne comprenez pas les conséquences\_!"
+config_general_default_dns: "Une liste délimitée par des virgules de serveurs DNS à utiliser pour les recherches de noms d'hôtes. Par Défaut = «\_8.8.8.8,8.8.4.4\_» (Google DNS). AVERTISSEMENT\_: Ne modifiez pas ceci si vous ne comprenez pas les conséquences."
 config_general_default_timeout: "Délai d'attente par défaut à utiliser pour les requêtes externes\_? Défaut = 12 secondes."
 config_general_disable_cli: "Désactiver le mode CLI\_? Le mode CLI est activé par défaut, mais peut parfois interférer avec certains test outils (comme PHPUnit, par exemple) et d'autres applications basées sur CLI. Si vous n'avez pas besoin désactiver le mode CLI, vous devrait ignorer cette directive. False = Activer le mode CLI [Défaut]\_; True = Désactiver le mode CLI."
 config_general_disable_frontend: "Désactiver l'accès frontal\_? L'accès frontal peut rendre CIDRAM plus facile à gérer, mais peut aussi être un risque potentiel pour la sécurité. Il est recommandé de gérer CIDRAM via le back-end chaque fois que possible, mais l'accès frontal est prévu pour quand il est impossible. Seulement activer si vous avez besoin. False = Activer l'accès frontal\_; True = Désactiver l'accès frontal [Défaut]."
@@ -116,7 +116,7 @@ config_general_events: "Les fichiers répertoriés ici sont chargés directement
 config_general_forbid_on_block: "Quel message d'état HTTP devrait être envoyé par CIDRAM lors du blocage des requêtes\_?"
 config_general_force_hostname_lookup: "Forcer les recherches de nom d'hôte\_? True = Oui\_; False = Non [Défaut]. Les recherches de nom d'hôte sont normalement effectuées «\_au besoin\_», mais peuvent être forcées pour toutes les requêtes. Cela peut être utile pour fournir des informations plus détaillées dans les fichiers journaux, mais peut également avoir un effet légèrement négatif sur les performances."
 config_general_hide_version: "Masquer les informations de version à partir des journaux et de la sortie de la page\_? True = Oui\_; False = Non [Défaut]."
-config_general_ipaddr: "Où trouver l'adresse IP des requêtes\_? (Utile pour services tels que Cloudflare et similaires). Par Défaut = REMOTE_ADDR. AVERTISSEMENT\_: Ne modifiez pas ceci si vous ne comprenez pas les conséquences\_!"
+config_general_ipaddr: "Où trouver l'adresse IP des requêtes\_? (Utile pour services tels que Cloudflare et similaires). Par Défaut = REMOTE_ADDR. AVERTISSEMENT\_: Ne modifiez pas ceci si vous ne comprenez pas les conséquences."
 config_general_lang: "Spécifiez la langue par défaut pour CIDRAM."
 config_general_lang_override: "Localiser selon HTTP_ACCEPT_LANGUAGE autant que possible\_? True = Oui [Défaut]\_; False = Non."
 config_general_log_banned_ips: "Inclure les requêtes bloquées provenant d'IP interdites dans les fichiers journaux\_? True = Oui [Défaut]\_; False = Non."

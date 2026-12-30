@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Chinese (traditional) language data for the front-end (last modified: 2026.12.20).
+# This file: Chinese (traditional) language data for the front-end (last modified: 2026.12.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -101,7 +101,7 @@ config_general_allow_gethostbyaddr_lookup: "當UDP不可用時允許gethostbyadd
 config_general_ban_override: "覆蓋「forbid_on_block」當「infraction_limit」已被超過？ 當覆蓋：已阻止的請求返回一個空白頁（不使用範本檔案）。 200 = 不要覆蓋【預設】。 其他值與「forbid_on_block」的可用值相同。"
 config_general_config_imports: "要匯入CIDRAM預設設定的以逗號分隔的檔案列表。 通常在啟用組件時由更新頁面按需填充。 大多數情況下，可以忽略它。"
 config_general_default_algo: "定義要用於所有未來密碼和會話的算法。 選項：PASSWORD_DEFAULT（預設），PASSWORD_BCRYPT，PASSWORD_ARGON2I（需要PHP &gt;= 7.2.0），PASSWORD_ARGON2ID（需要PHP &gt;= 7.3.0）。"
-config_general_default_dns: "以逗號分隔的 DNS伺服器列表，用於主機名查詢。 預設 = 「8.8.8.8,8.8.4.4」 (Google DNS)。 警告：不要修改此除非您知道什麼您做著！"
+config_general_default_dns: "以逗號分隔的 DNS伺服器列表，用於主機名查詢。 預設 = 「8.8.8.8,8.8.4.4」 (Google DNS)。 警告：除非您了解這樣做的後果，否則請勿變更此項。"
 config_general_default_timeout: "用於外部請求的預設逾時？ 預設 = 12秒。"
 config_general_disable_cli: "關閉CLI模式嗎？ CLI模式是按說激活作為預設，但可以有時干擾某些測試工具（例如PHPUnit，為例子）和其他基於CLI應用。 如果您沒有需要關閉CLI模式，您應該忽略這個指令。 False（假）=激活CLI模式【預設】； True（真）=關閉CLI模式。"
 config_general_disable_frontend: "關閉前端存取嗎？ 前端存取可以使CIDRAM更易於管理，但也可能是潛在的安全風險。 建議管理CIDRAM 透過後端只要有可能，但前端存取提供當不可能。 保持關閉除非您需要它。 False（假）=激活前端存取； True（真）=關閉前端存取【預設】。"
@@ -116,7 +116,7 @@ config_general_events: "此處列出的檔案在事件處理程序檔案之後�
 config_general_forbid_on_block: "阻止請求時，CIDRAM應傳送哪個HTTP狀態消息？"
 config_general_force_hostname_lookup: "強制主機名查詢？ True（真）=跟踪； False（假）=不跟踪【預設】。 主機名查詢通常在「根據需要」的基礎上執行，但可以在所有請求上強制。 這可能會有助於提供日誌檔案中更詳細的資訊，但也可能會對性能產生輕微的負面影響。"
 config_general_hide_version: "從日誌和頁面輸出中隱藏版本資訊嗎？ True（真）=關閉； False（假）=不關閉【預設】。"
-config_general_ipaddr: "應從哪裡取得連線請求的 IP 位址？對 Cloudflare 等服務有用。 預設值 = REMOTE_ADDR。 警告：除非您了解這樣做的後果，否則請勿變更此項！"
+config_general_ipaddr: "應從哪裡取得連線請求的 IP 位址？對 Cloudflare 等服務有用。 預設值 = REMOTE_ADDR。 警告：除非您了解這樣做的後果，否則請勿變更此項。"
 config_general_lang: "指定預設CIDRAM語言。"
 config_general_lang_override: "盡可能根據HTTP_ACCEPT_LANGUAGE進行本地化？True（真）=進行本地化【預設】； False（假）=不要本地化。"
 config_general_log_banned_ips: "包括IP禁止從阻止請求在日誌檔案嗎？ True（真）=是【預設】； False（假）=不是。"

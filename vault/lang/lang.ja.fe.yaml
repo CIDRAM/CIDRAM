@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Japanese language data for the front-end (last modified: 2026.12.24).
+# This file: Japanese language data for the front-end (last modified: 2026.12.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -101,7 +101,7 @@ config_general_allow_gethostbyaddr_lookup: "ＵＤＰが利用できない場合
 config_general_ban_override: "「infraction_limit」を超えたときに「forbid_on_block」を上書きしますか？​上書きするとき：ブロックされたリクエストは空白のページを返します（テンプレートファイルは使用されません）。 ２００ = 上書きしない（Default/デフォルト）。 他の値は、「forbid_on_block」の利用可能な値と同じです。"
 config_general_config_imports: "CIDRAMのデフォルト・コンフィグレーションにインポートするファイルのコンマ区切りリスト。 通常、コンポーネントをアクティブ化するときに、アップデート・ページによって必要に応じて入力されます。 ほとんどの場合、それを無視することができます。"
 config_general_default_algo: "将来のすべてのパスワードとセッションに使用するアルゴリズムを定義します。 オプション：​PASSWORD_DEFAULT（Default/デフォルト）、PASSWORD_BCRYPT、PASSWORD_ARGON2I （ＰＨＰ &gt;= 7.2.0 が必要です）、PASSWORD_ARGON2ID （ＰＨＰ &gt;= 7.3.0 が必要です）。"
-config_general_default_dns: "ホスト名検索に使用する、ＤＮＳ（ドメイン・ネーム・システム）サーバーのカンマ区切りリスト。 Default（デフォルト） = "8.8.8.8,8.8.4.4" （Google DNS）。 注意：あなたが何をしているのか、分からない限り、これを変更しないでください。"
+config_general_default_dns: "ホスト名検索に使用する、ＤＮＳ（ドメイン・ネーム・システム）サーバーのカンマ区切りリスト。 Default（デフォルト） = "8.8.8.8,8.8.4.4" （Google DNS）。 注意：結果を理解していない限り、これを変更しないでください。"
 config_general_default_timeout: "外部リクエストに使用するデフォルトのタイムアウト？ Default/デフォルト = １２秒。"
 config_general_disable_cli: "ＣＬＩモードを無効にするか？​ＣＬＩモード（シーエルアイ・モード）はデフォルトでは有効になっていますが、テストツール（PHPUnit等）やＣＬＩベースのアプリケーションと干渉しあう可能性が無いとは言い切れません。 ＣＬＩモードを無効にする必要がなければ、このデレクティブは無視してもらって結構です。 <code>false</code>（偽） = ＣＬＩモードを有効にします（Default/デフォルト）；​<code>true</code>（真） = ＣＬＩモードを無効にします。"
 config_general_disable_frontend: "フロントエンドへのアクセスを無効にするか？​フロントエンドへのアクセスは、CIDRAMをより管理しやすくすることができます。 前記、それはまた、潜在的なセキュリティリスクになる可能性があります。 バックエンドを経由して管理することをお勧めします、しかし、これが不可能な場合、フロントエンドへのアクセスが提供され。 あなたがそれを必要としない限り、それを無効にします。 <code>false</code>（偽） = フロントエンドへのアクセスを有効にします；​<code>true</code>（真） = フロントエンドへのアクセスを無効にします（Default/デフォルト）。"
@@ -116,7 +116,7 @@ config_general_events: "ここにリストされているファイルは、イ�
 config_general_forbid_on_block: "リクエストをブロックするときに、CIDRAMが送信するＨＴＴＰステータス・メッセージはどれですか？"
 config_general_force_hostname_lookup: "ホスト名検索を強制しますか？ True = はい。 False = いいえ（Default/デフォルト）。 ホスト名検索は、通常、「必要に応じて」実行されますが、すべてのリクエストに対して強制することができます。 これは、より詳細な情報をログ・ファイルに提供する手段として有用ですが、パフォーマンスに多少の悪影響を及ぼすこともあります。"
 config_general_hide_version: "ログとページ出力からバージョン情報を隠すか？ True = はい。 False = いいえ（Default/デフォルト）。"
-config_general_ipaddr: "接続リクエストのＩＰアドレスをどこで見つけるべきかについて（Cloudflareのようなサービスに対して有効）。 Default/デフォルト = REMOTE_ADDR。 注意：あなたが何をしているのか、分からない限り、これを変更しないでください。"
+config_general_ipaddr: "接続リクエストのＩＰアドレスをどこで見つけるべきかについて（Cloudflareのようなサービスに対して有効）。 Default/デフォルト = REMOTE_ADDR。 注意：結果を理解していない限り、これを変更しないでください。"
 config_general_lang: "CIDRAMのデフォルト言語を設定。"
 config_general_lang_override: "可能な限り「HTTP_ACCEPT_LANGUAGE」に従ってローカライズしますか？ True = はい（Default/デフォルト）。 False = いいえ。"
 config_general_log_banned_ips: "禁止されたＩＰからブロックされたリクエストをログ・ファイルに含めますか？ True = はい（Default/デフォルト）。 False = いいえ。"
